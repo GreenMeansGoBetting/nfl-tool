@@ -15103,98 +15103,98 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.1973,
+    "lead": 0.1975,
     "name": "Luka Doncic",
     "proj": 48.9,
     "team": "LAL"
    },
    {
     "id": "3032977",
-    "lead": 0.1381,
+    "lead": 0.1392,
     "name": "Giannis Antetokounmpo",
     "proj": 46.6,
     "team": "MIA"
    },
    {
     "id": "3112335",
-    "lead": 0.1182,
+    "lead": 0.1191,
     "name": "Nikola Jokic",
     "proj": 45.2,
     "team": "DEN"
    },
    {
     "id": "5104157",
-    "lead": 0.1154,
+    "lead": 0.1161,
     "name": "Victor Wembanyama",
     "proj": 45.2,
     "team": "SA"
    },
    {
     "id": "4566434",
-    "lead": 0.0758,
+    "lead": 0.0759,
     "name": "Franz Wagner",
     "proj": 42.2,
     "team": "ORL"
    },
    {
     "id": "3136195",
-    "lead": 0.0651,
+    "lead": 0.062,
     "name": "Karl-Anthony Towns",
-    "proj": 40.9,
+    "proj": 40.6,
     "team": "NY"
    },
    {
     "id": "4433134",
-    "lead": 0.0404,
+    "lead": 0.0408,
     "name": "Scottie Barnes",
     "proj": 39.2,
     "team": "TOR"
    },
    {
     "id": "4683021",
-    "lead": 0.0363,
+    "lead": 0.0364,
     "name": "Deni Avdija",
     "proj": 39.3,
     "team": "POR"
    },
    {
     "id": "3908809",
-    "lead": 0.029,
+    "lead": 0.0293,
     "name": "Donovan Mitchell",
     "proj": 38.1,
     "team": "CLE"
    },
    {
     "id": "4065648",
-    "lead": 0.0274,
+    "lead": 0.0275,
     "name": "Jayson Tatum",
     "proj": 37.3,
     "team": "BOS"
    },
    {
     "id": "4432166",
-    "lead": 0.0226,
+    "lead": 0.0227,
     "name": "Cade Cunningham",
     "proj": 36.3,
     "team": "DET"
    },
    {
     "id": "3936299",
-    "lead": 0.019,
+    "lead": 0.0192,
     "name": "Jamal Murray",
     "proj": 36.5,
     "team": "DEN"
    },
    {
     "id": "3934672",
-    "lead": 0.014,
+    "lead": 0.0129,
     "name": "Jalen Brunson",
-    "proj": 34.4,
+    "proj": 34.1,
     "team": "NY"
    },
    {
     "id": "3136193",
-    "lead": 0.0126,
+    "lead": 0.0128,
     "name": "Devin Booker",
     "proj": 34.2,
     "team": "PHX"
@@ -15215,9 +15215,9 @@
    },
    {
     "id": "4701230",
-    "lead": 0.0091,
+    "lead": 0.0084,
     "name": "Jalen Johnson",
-    "proj": 33.6,
+    "proj": 33.3,
     "team": "ATL"
    },
    {
@@ -15229,14 +15229,14 @@
    },
    {
     "id": "4433627",
-    "lead": 0.0069,
+    "lead": 0.0071,
     "name": "Keyonte George",
     "proj": 31.7,
     "team": "UTAH"
    },
    {
     "id": "3992",
-    "lead": 0.0067,
+    "lead": 0.0068,
     "name": "James Harden",
     "proj": 32.9,
     "team": "CLE"
@@ -15270,18 +15270,18 @@
     "team": "MIA"
    },
    {
+    "id": "4395628",
+    "lead": 0.0019,
+    "name": "Zion Williamson",
+    "proj": 29.5,
+    "team": "NO"
+   },
+   {
     "id": "4396907",
     "lead": 0.0019,
     "name": "Darius Garland",
     "proj": 29.2,
     "team": "LAC"
-   },
-   {
-    "id": "4395628",
-    "lead": 0.0018,
-    "name": "Zion Williamson",
-    "proj": 29.5,
-    "team": "NO"
    },
    {
     "id": "5105565",
@@ -15354,18 +15354,18 @@
     "team": "MIN"
    },
    {
-    "id": "4278039",
-    "lead": 0.0007,
-    "name": "Nickeil Alexander-Walker",
-    "proj": 26.5,
-    "team": "ATL"
-   },
-   {
     "id": "5144091",
-    "lead": 0.0005,
+    "lead": 0.0006,
     "name": "Jeremiah Fears",
     "proj": 26.3,
     "team": "NO"
+   },
+   {
+    "id": "4278039",
+    "lead": 0.0005,
+    "name": "Nickeil Alexander-Walker",
+    "proj": 26.2,
+    "team": "ATL"
    },
    {
     "id": "3913176",
@@ -15399,7 +15399,7 @@
     "id": "4431680",
     "lead": 0.0002,
     "name": "Onyeka Okongwu",
-    "proj": 24.6,
+    "proj": 24.3,
     "team": "ATL"
    },
    {
@@ -15455,7 +15455,7 @@
     "id": "4869342",
     "lead": 0.0001,
     "name": "Dyson Daniels",
-    "proj": 22.9,
+    "proj": 22.7,
     "team": "ATL"
    },
    {
