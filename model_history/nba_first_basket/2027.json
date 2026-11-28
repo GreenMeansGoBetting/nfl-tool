@@ -24590,6 +24590,13 @@
    ]
   ],
   "players": {
+   "2990984": [
+    "Buddy Hield",
+    0.093,
+    1000,
+    false,
+    "fanduel"
+   ],
    "3133603": [
     "Kelly Oubre Jr.",
     0.111,
@@ -24613,7 +24620,7 @@
    ],
    "4278067": [
     "Nic Claxton",
-    0.075,
+    0.074,
     null,
     false,
     null
@@ -24634,29 +24641,22 @@
    ],
    "4397189": [
     "Jalen Smith",
-    0.104,
+    0.103,
     650,
     false,
     "fanduel"
    ],
    "4432822": [
     "Isaac Okoro",
-    0.073,
+    0.072,
     1200,
     false,
     "draftkings"
    ],
    "4711294": [
     "Matas Buzelis",
-    0.074,
+    0.073,
     760,
-    false,
-    "draftkings"
-   ],
-   "4871145": [
-    "Josh Giddey",
-    0.087,
-    910,
     false,
     "draftkings"
    ]
