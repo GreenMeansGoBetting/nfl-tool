@@ -15110,21 +15110,21 @@
    },
    {
     "id": "3032977",
-    "lead": 0.1389,
+    "lead": 0.1387,
     "name": "Giannis Antetokounmpo",
     "proj": 46.6,
     "team": "MIA"
    },
    {
     "id": "3112335",
-    "lead": 0.1192,
+    "lead": 0.1191,
     "name": "Nikola Jokic",
     "proj": 45.2,
     "team": "DEN"
    },
    {
     "id": "5104157",
-    "lead": 0.1163,
+    "lead": 0.1161,
     "name": "Victor Wembanyama",
     "proj": 45.2,
     "team": "SA"
@@ -15145,7 +15145,7 @@
    },
    {
     "id": "4433134",
-    "lead": 0.0407,
+    "lead": 0.0406,
     "name": "Scottie Barnes",
     "proj": 39.2,
     "team": "TOR"
@@ -15159,14 +15159,14 @@
    },
    {
     "id": "3908809",
-    "lead": 0.0287,
+    "lead": 0.0291,
     "name": "Donovan Mitchell",
-    "proj": 38.0,
+    "proj": 38.1,
     "team": "CLE"
    },
    {
     "id": "4065648",
-    "lead": 0.0277,
+    "lead": 0.0276,
     "name": "Jayson Tatum",
     "proj": 37.3,
     "team": "BOS"
@@ -15236,9 +15236,9 @@
    },
    {
     "id": "3992",
-    "lead": 0.0063,
+    "lead": 0.0067,
     "name": "James Harden",
-    "proj": 32.8,
+    "proj": 32.9,
     "team": "CLE"
    },
    {
@@ -15250,7 +15250,7 @@
    },
    {
     "id": "3155942",
-    "lead": 0.0053,
+    "lead": 0.0052,
     "name": "Domantas Sabonis",
     "proj": 31.7,
     "team": "SAC"
@@ -15305,18 +15305,18 @@
     "team": "SA"
    },
    {
-    "id": "6606",
-    "lead": 0.0014,
-    "name": "Damian Lillard",
-    "proj": 29.0,
-    "team": "POR"
-   },
-   {
     "id": "4395724",
     "lead": 0.0014,
     "name": "Immanuel Quickley",
     "proj": 28.4,
     "team": "TOR"
+   },
+   {
+    "id": "6606",
+    "lead": 0.0013,
+    "name": "Damian Lillard",
+    "proj": 29.0,
+    "team": "POR"
    },
    {
     "id": "5175737",
@@ -15434,7 +15434,7 @@
     "id": "4066328",
     "lead": 0.0002,
     "name": "Jarrett Allen",
-    "proj": 21.2,
+    "proj": 21.3,
     "team": "CLE"
    },
    {
