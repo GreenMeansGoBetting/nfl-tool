@@ -24399,7 +24399,7 @@
  "401910046": {
   "away": "ORL",
   "date": "2026-11-28",
-  "first_home": 0.5,
+  "first_home": 0.491,
   "home": "WSH",
   "jumpers": [
    [
@@ -24407,83 +24407,83 @@
     "Wendell Carter Jr."
    ],
    [
-    "6583",
-    "Anthony Davis"
+    "5160992",
+    "Alex Sarr"
    ]
   ],
   "players": {
    "4066320": [
     "Desmond Bane",
-    0.096,
+    0.098,
     800,
     false,
     "fanduel"
    ],
    "4277847": [
     "Wendell Carter Jr.",
-    0.094,
+    0.096,
     800,
     false,
     "bet365"
    ],
    "4277905": [
     "Trae Young",
-    0.086,
+    0.089,
     900,
     false,
     "thescore"
    ],
    "4432165": [
     "Jalen Suggs",
-    0.078,
+    0.08,
     960,
     false,
     "draftkings"
    ],
    "4566434": [
     "Franz Wagner",
-    0.136,
+    0.138,
     700,
-    false,
+    true,
     "bet365"
+   ],
+   "5104155": [
+    "Bilal Coulibaly",
+    0.094,
+    null,
+    false,
+    null
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.099,
+    0.103,
     800,
     false,
     "thescore"
    ],
    "5160992": [
     "Alex Sarr",
-    0.088,
+    0.09,
     null,
     false,
     null
    ],
    "5174563": [
     "Kyshawn George",
-    0.092,
+    0.095,
     900,
     false,
     "thescore"
    ],
    "5239561": [
     "Jase Richardson",
-    0.076,
+    0.077,
     null,
     false,
     null
-   ],
-   "6583": [
-    "Anthony Davis",
-    0.116,
-    596,
-    false,
-    "draftkings"
    ]
   },
-  "tip_home": 0.501
+  "tip_home": 0.473
  },
  "401910047": {
   "away": "BKN",
@@ -25734,12 +25734,12 @@
  "401910061": {
   "away": "WSH",
   "date": "2026-11-30",
-  "first_home": 0.441,
+  "first_home": 0.45,
   "home": "CHA",
   "jumpers": [
    [
-    "6583",
-    "Anthony Davis"
+    "5160992",
+    "Alex Sarr"
    ],
    [
     "4433249",
@@ -25749,76 +25749,76 @@
   "players": {
    "4277905": [
     "Trae Young",
-    0.096,
+    0.1,
     null,
     false,
     null
    ],
    "4395651": [
     "Coby White",
-    0.096,
+    0.097,
     null,
     false,
     null
    ],
    "4396971": [
     "Naz Reid",
-    0.105,
+    0.107,
     null,
     false,
     null
    ],
    "4433249": [
     "Moussa Diabate",
-    0.076,
+    0.078,
     null,
     false,
     null
    ],
    "4433287": [
     "Brandon Miller",
-    0.085,
+    0.087,
     null,
     false,
     null
    ],
    "4602025": [
     "Sion James",
-    0.062,
+    0.063,
+    null,
+    false,
+    null
+   ],
+   "5104155": [
+    "Bilal Coulibaly",
+    0.105,
     null,
     false,
     null
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.111,
+    0.115,
     null,
     false,
     null
    ],
    "5160992": [
     "Alex Sarr",
-    0.098,
+    0.101,
     null,
     false,
     null
    ],
    "5174563": [
     "Kyshawn George",
-    0.103,
-    null,
-    false,
-    null
-   ],
-   "6583": [
-    "Anthony Davis",
-    0.129,
+    0.107,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.323
+  "tip_home": 0.348
  },
  "401910062": {
   "away": "DEN",
