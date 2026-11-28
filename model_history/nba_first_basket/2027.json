@@ -24414,7 +24414,7 @@
   "players": {
    "4066320": [
     "Desmond Bane",
-    0.095,
+    0.096,
     800,
     false,
     "fanduel"
@@ -24435,24 +24435,17 @@
    ],
    "4432165": [
     "Jalen Suggs",
-    0.076,
+    0.078,
     960,
     false,
     "draftkings"
    ],
    "4566434": [
     "Franz Wagner",
-    0.137,
+    0.136,
     700,
     false,
     "bet365"
-   ],
-   "4712849": [
-    "Anthony Black",
-    0.078,
-    900,
-    false,
-    "fanduel"
    ],
    "5142718": [
     "AJ Dybantsa",
@@ -24474,6 +24467,13 @@
     900,
     false,
     "thescore"
+   ],
+   "5239561": [
+    "Jase Richardson",
+    0.076,
+    null,
+    false,
+    null
    ],
    "6583": [
     "Anthony Davis",
@@ -25222,7 +25222,7 @@
    ],
    "4066320": [
     "Desmond Bane",
-    0.104,
+    0.106,
     null,
     false,
     null
@@ -25243,7 +25243,7 @@
    ],
    "4432165": [
     "Jalen Suggs",
-    0.084,
+    0.086,
     null,
     false,
     null
@@ -25257,7 +25257,7 @@
    ],
    "4566434": [
     "Franz Wagner",
-    0.151,
+    0.15,
     null,
     false,
     null
@@ -25269,16 +25269,16 @@
     false,
     null
    ],
-   "4712849": [
-    "Anthony Black",
-    0.086,
+   "5107199": [
+    "Daniss Jenkins",
+    0.095,
     null,
     false,
     null
    ],
-   "5107199": [
-    "Daniss Jenkins",
-    0.095,
+   "5239561": [
+    "Jase Richardson",
+    0.084,
     null,
     false,
     null
