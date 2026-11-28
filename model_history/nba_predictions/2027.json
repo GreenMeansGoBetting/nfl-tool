@@ -31227,7 +31227,7 @@ null
 "away": "BKN",
 "book": {
 "ml": [
-233,
+239,
 -245
 ],
 "spread": [
@@ -31240,7 +31240,7 @@ null
 ],
 "total": 212.5,
 "total_odds": [
--102,
+-104,
 -100
 ]
 },
@@ -31385,7 +31385,7 @@ null
 "total": 231.5,
 "total_odds": [
 102,
--106
+-108
 ]
 },
 "date": "2026-11-28",
@@ -31516,14 +31516,14 @@ null
 "book": {
 "ml": [
 -567,
-545
+525
 ],
 "spread": [
 -12.5,
 12.5
 ],
 "spread_odds": [
--111,
+-108,
 106
 ],
 "total": 222.5,
@@ -31672,8 +31672,8 @@ null
 ],
 "total": 219.5,
 "total_odds": [
--108,
-104
+-113,
+106
 ]
 },
 "date": "2026-11-28",
@@ -31941,7 +31941,7 @@ null
 "away": "BOS",
 "book": {
 "ml": [
-167,
+170,
 -178
 ],
 "spread": [
@@ -31949,13 +31949,13 @@ null
 -5.5
 ],
 "spread_odds": [
-null,
-null
+-115,
+-108
 ],
 "total": 212.5,
 "total_odds": [
-null,
-null
+-130,
+-130
 ]
 },
 "date": "2026-11-29",
@@ -32224,17 +32224,17 @@ null
 "book": {
 "ml": [
 -100,
--104
+-108
 ],
 "spread": [
-null,
-null
+1.5,
+-1.5
 ],
 "spread_odds": [
 null,
 null
 ],
-"total": null,
+"total": 238.5,
 "total_odds": [
 null,
 null
@@ -32246,8 +32246,14 @@ null
 0.5047,
 0.4953
 ],
-"spread": null,
-"total": null
+"spread": [
+0.5544,
+0.4456
+],
+"total": [
+0.5297,
+0.4703
+]
 },
 "fair_spread": 0.1,
 "home": "CLE",
@@ -32361,7 +32367,7 @@ null
 "away": "ORL",
 "book": {
 "ml": [
-182,
+170,
 -217
 ],
 "spread": [
@@ -33051,8 +33057,8 @@ null
 "away": "MIN",
 "book": {
 "ml": [
--413,
-365
+-400,
+335
 ],
 "spread": [
 null,
@@ -33327,8 +33333,8 @@ null
 "away": "DEN",
 "book": {
 "ml": [
-106,
--130
+102,
+-133
 ],
 "spread": [
 null,
@@ -33603,7 +33609,7 @@ null
 "away": "LAL",
 "book": {
 "ml": [
-167,
+163,
 -192
 ],
 "spread": [
