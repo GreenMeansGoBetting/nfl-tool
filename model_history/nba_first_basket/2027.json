@@ -24760,6 +24760,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "5082206",
+   "team": "MIL",
+   "tip": "OKC"
+  },
   "tip_home": 0.511
  },
  "401910050": {
@@ -24938,7 +24943,7 @@
     null
    ]
   },
-  "tip_home": 0.337
+  "tip_home": 0.338
  },
  "401910052": {
   "away": "BOS",
@@ -25027,7 +25032,7 @@
     null
    ]
   },
-  "tip_home": 0.819
+  "tip_home": 0.82
  },
  "401910053": {
   "away": "PHX",
@@ -25164,7 +25169,7 @@
    ],
    "4066261": [
     "Bam Adebayo",
-    0.106,
+    0.107,
     null,
     false,
     null
@@ -25199,7 +25204,7 @@
    ],
    "6475": [
     "Klay Thompson",
-    0.082,
+    0.083,
     null,
     false,
     null
@@ -25383,12 +25388,12 @@
     null
    ]
   },
-  "tip_home": 0.599
+  "tip_home": 0.598
  },
  "401910057": {
   "away": "DEN",
   "date": "2026-11-29",
-  "first_home": 0.538,
+  "first_home": 0.537,
   "home": "TOR",
   "jumpers": [
    [
@@ -25472,7 +25477,7 @@
     null
    ]
   },
-  "tip_home": 0.613
+  "tip_home": 0.611
  },
  "401910058": {
   "away": "NO",
@@ -25561,7 +25566,7 @@
     null
    ]
   },
-  "tip_home": 0.795
+  "tip_home": 0.796
  },
  "401910059": {
   "away": "LAC",
@@ -25917,12 +25922,12 @@
     null
    ]
   },
-  "tip_home": 0.437
+  "tip_home": 0.436
  },
  "401910063": {
   "away": "OKC",
   "date": "2026-11-30",
-  "first_home": 0.487,
+  "first_home": 0.48,
   "home": "BKN",
   "jumpers": [
    [
@@ -25937,76 +25942,76 @@
   "players": {
    "3064514": [
     "Julius Randle",
-    0.11,
+    0.108,
     null,
     false,
     null
    ],
    "3133626": [
     "Kenrich Williams",
-    0.083,
+    0.085,
     null,
     false,
     null
    ],
    "4222252": [
     "Isaiah Hartenstein",
-    0.092,
+    0.093,
     null,
     false,
     null
    ],
    "4278073": [
     "Shai Gilgeous-Alexander",
-    0.115,
+    0.116,
     null,
     false,
     null
    ],
    "4278104": [
     "Michael Porter Jr.",
-    0.093,
+    0.092,
     null,
     false,
     null
    ],
    "4432194": [
     "Day'Ron Sharpe",
-    0.103,
+    0.101,
     null,
     false,
     null
    ],
    "4683778": [
     "Jared McCain",
-    0.098,
+    0.1,
     null,
     false,
     null
    ],
    "4900671": [
     "Ajay Mitchell",
-    0.104,
+    0.105,
     null,
     false,
     null
    ],
    "5107173": [
     "Danny Wolf",
-    0.073,
+    0.072,
     null,
     false,
     null
    ],
    "5175643": [
     "Egor Demin",
-    0.088,
+    0.087,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.462
+  "tip_home": 0.439
  },
  "401910064": {
   "away": "LAL",
@@ -26068,7 +26073,7 @@
    ],
    "4433136": [
     "Walker Kessler",
-    0.083,
+    0.082,
     null,
     false,
     null
@@ -26095,12 +26100,12 @@
     null
    ]
   },
-  "tip_home": 0.321
+  "tip_home": 0.322
  },
  "401910065": {
   "away": "BOS",
   "date": "2026-11-30",
-  "first_home": 0.476,
+  "first_home": 0.477,
   "home": "DAL",
   "jumpers": [
    [
@@ -26184,12 +26189,12 @@
     null
    ]
   },
-  "tip_home": 0.427
+  "tip_home": 0.429
  },
  "401910066": {
   "away": "SA",
   "date": "2026-11-30",
-  "first_home": 0.404,
+  "first_home": 0.4,
   "home": "MIL",
   "jumpers": [
    [
@@ -26204,28 +26209,28 @@
   "players": {
    "3133628": [
     "Myles Turner",
-    0.08,
+    0.077,
     null,
     false,
     null
    ],
    "4066259": [
     "De'Aaron Fox",
-    0.13,
+    0.131,
     null,
     false,
     null
    ],
    "4395630": [
     "Devin Vassell",
-    0.104,
+    0.105,
     null,
     false,
     null
    ],
    "4591725": [
     "Ryan Rollins",
-    0.074,
+    0.073,
     null,
     false,
     null
@@ -26239,41 +26244,41 @@
    ],
    "5037871": [
     "Dylan Harper",
-    0.091,
+    0.092,
     null,
     false,
     null
    ],
    "5082206": [
     "Brayden Burries",
-    0.08,
+    0.084,
     null,
     false,
     null
    ],
    "5104157": [
     "Victor Wembanyama",
-    0.152,
+    0.153,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.082,
+    0.08,
     null,
     false,
     null
    ],
    "5164559": [
     "Nate Ament",
-    0.071,
+    0.07,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.211
+  "tip_home": 0.2
  },
  "401910067": {
   "away": "NO",
