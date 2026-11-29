@@ -24671,6 +24671,11 @@
     "draftkings"
    ]
   },
+  "result": {
+   "scorer": "4017837",
+   "team": "IND",
+   "tip": "IND"
+  },
   "tip_home": 0.294
  },
  "401910049": {
@@ -25210,7 +25215,7 @@
     null
    ]
   },
-  "tip_home": 0.491
+  "tip_home": 0.49
  },
  "401910055": {
   "away": "ORL",
@@ -25895,7 +25900,7 @@
    ],
    "4278562": [
     "Paul Reed",
-    0.087,
+    0.086,
     null,
     false,
     null
@@ -25922,7 +25927,7 @@
     null
    ]
   },
-  "tip_home": 0.436
+  "tip_home": 0.435
  },
  "401910063": {
   "away": "OKC",
@@ -25956,7 +25961,7 @@
    ],
    "4222252": [
     "Isaiah Hartenstein",
-    0.093,
+    0.094,
     null,
     false,
     null
@@ -26100,7 +26105,7 @@
     null
    ]
   },
-  "tip_home": 0.322
+  "tip_home": 0.323
  },
  "401910065": {
   "away": "BOS",
@@ -26148,7 +26153,7 @@
    ],
    "4278049": [
     "Daniel Gafford",
-    0.088,
+    0.089,
     null,
     false,
     null
@@ -26189,7 +26194,7 @@
     null
    ]
   },
-  "tip_home": 0.429
+  "tip_home": 0.43
  },
  "401910066": {
   "away": "SA",
@@ -26278,7 +26283,7 @@
     null
    ]
   },
-  "tip_home": 0.2
+  "tip_home": 0.199
  },
  "401910067": {
   "away": "NO",
