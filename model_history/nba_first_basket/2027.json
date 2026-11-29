@@ -24859,6 +24859,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "2581018",
+   "team": "PHI",
+   "tip": "HOU"
+  },
   "tip_home": 0.549
  },
  "401910051": {
@@ -25120,7 +25125,7 @@
    ],
    "5041955": [
     "Darryn Peterson",
-    0.112,
+    0.111,
     830,
     false,
     "draftkings"
@@ -25153,7 +25158,7 @@
    ],
    "3059319": [
     "Andrew Wiggins",
-    0.079,
+    0.08,
     null,
     false,
     null
@@ -25309,7 +25314,7 @@
  "401910056": {
   "away": "ATL",
   "date": "2026-11-29",
-  "first_home": 0.533,
+  "first_home": 0.532,
   "home": "NY",
   "jumpers": [
    [
@@ -25359,7 +25364,7 @@
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
-    0.095,
+    0.096,
     null,
     false,
     null
@@ -25393,12 +25398,12 @@
     null
    ]
   },
-  "tip_home": 0.598
+  "tip_home": 0.597
  },
  "401910057": {
   "away": "DEN",
   "date": "2026-11-29",
-  "first_home": 0.537,
+  "first_home": 0.536,
   "home": "TOR",
   "jumpers": [
    [
@@ -25482,7 +25487,7 @@
     null
    ]
   },
-  "tip_home": 0.611
+  "tip_home": 0.61
  },
  "401910058": {
   "away": "NO",
@@ -25576,7 +25581,7 @@
  "401910059": {
   "away": "LAC",
   "date": "2026-11-29",
-  "first_home": 0.407,
+  "first_home": 0.406,
   "home": "GS",
   "jumpers": [
    [
@@ -25660,7 +25665,7 @@
     null
    ]
   },
-  "tip_home": 0.219
+  "tip_home": 0.218
  },
  "401910060": {
   "away": "MIN",
@@ -25838,12 +25843,12 @@
     null
    ]
   },
-  "tip_home": 0.326
+  "tip_home": 0.324
  },
  "401910062": {
   "away": "DEN",
   "date": "2026-11-30",
-  "first_home": 0.479,
+  "first_home": 0.478,
   "home": "DET",
   "jumpers": [
    [
@@ -25879,7 +25884,7 @@
    ],
    "3908845": [
     "John Collins",
-    0.092,
+    0.091,
     null,
     false,
     null
@@ -25927,12 +25932,12 @@
     null
    ]
   },
-  "tip_home": 0.435
+  "tip_home": 0.434
  },
  "401910063": {
   "away": "OKC",
   "date": "2026-11-30",
-  "first_home": 0.48,
+  "first_home": 0.479,
   "home": "BKN",
   "jumpers": [
    [
@@ -26016,12 +26021,12 @@
     null
    ]
   },
-  "tip_home": 0.439
+  "tip_home": 0.438
  },
  "401910064": {
   "away": "LAL",
   "date": "2026-11-30",
-  "first_home": 0.441,
+  "first_home": 0.446,
   "home": "HOU",
   "jumpers": [
    [
@@ -26036,7 +26041,7 @@
   "players": {
    "2991230": [
     "Fred VanVleet",
-    0.08,
+    0.079,
     null,
     false,
     null
@@ -26050,28 +26055,28 @@
    ],
    "3907498": [
     "Matisse Thybulle",
-    0.083,
+    0.082,
     null,
     false,
     null
    ],
    "3945274": [
     "Luka Doncic",
-    0.175,
+    0.174,
     null,
     false,
     null
    ],
    "4066457": [
     "Austin Reaves",
-    0.119,
+    0.118,
     null,
     false,
     null
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.078,
+    0.077,
     null,
     false,
     null
@@ -26092,7 +26097,7 @@
    ],
    "4684740": [
     "Amen Thompson",
-    0.085,
+    0.091,
     null,
     false,
     null
@@ -26105,7 +26110,7 @@
     null
    ]
   },
-  "tip_home": 0.323
+  "tip_home": 0.337
  },
  "401910065": {
   "away": "BOS",
@@ -26139,7 +26144,7 @@
    ],
    "4065648": [
     "Jayson Tatum",
-    0.145,
+    0.144,
     null,
     false,
     null
