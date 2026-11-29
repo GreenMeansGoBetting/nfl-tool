@@ -35186,23 +35186,23 @@
     "Kelly Oubre Jr.",
     "IND",
     "CHI",
-    0.1804,
+    0.18,
     "over",
     true,
     13.5,
-    -101,
-    "4cx"
+    -102,
+    "pinnacle"
    ],
    [
     "4278067",
     "Nic Claxton",
     "CHI",
     "IND",
-    -0.098,
+    -0.0975,
     "under",
     false,
     8.5,
-    103,
+    105,
     "prophetx"
    ],
    [
@@ -35210,12 +35210,12 @@
     "Tre Jones",
     "CHI",
     "IND",
-    -0.0722,
+    -0.0719,
     "under",
     false,
     15.5,
-    -107,
-    "caesars"
+    -105,
+    "betmgm"
    ]
   ],
   "threes": [
@@ -35224,23 +35224,23 @@
     "Buddy Hield",
     "CHI",
     "IND",
-    0.1011,
+    0.1007,
     "over",
     false,
     2.5,
-    -148,
-    "4cx"
+    -160,
+    "betmgm"
    ],
    [
     "3133603",
     "Kelly Oubre Jr.",
     "IND",
     "CHI",
-    0.0768,
+    0.0751,
     "over",
     false,
     1.5,
-    131,
+    129,
     "prophetx"
    ],
    [
@@ -35248,11 +35248,11 @@
     "Tre Jones",
     "CHI",
     "IND",
-    0.105,
+    0.1042,
     "over",
     false,
     0.5,
-    -112,
+    -108,
     "4cx"
    ],
    [
@@ -35260,19 +35260,19 @@
     "Jalen Smith",
     "CHI",
     "IND",
-    0.0688,
+    0.067,
     "over",
     false,
     1.5,
-    -149,
-    "prophetx"
+    -148,
+    "4cx"
    ],
    [
     "4432822",
     "Isaac Okoro",
     "CHI",
     "IND",
-    0.0778,
+    0.0756,
     "over",
     false,
     1.5,
@@ -35289,7 +35289,7 @@
     "Myles Turner",
     "MIL",
     "OKC",
-    -0.1485,
+    -0.1483,
     "under",
     true,
     10.5,
@@ -35301,7 +35301,7 @@
     "Kel'el Ware",
     "MIL",
     "OKC",
-    -0.2055,
+    -0.2057,
     "under",
     true,
     12.5,
@@ -35315,19 +35315,19 @@
     "Alex Caruso",
     "OKC",
     "MIL",
-    0.0827,
+    0.0819,
     "over",
     false,
     1.5,
-    144,
-    "fanduel"
+    149,
+    "prophetx"
    ],
    [
     "3133626",
     "Kenrich Williams",
     "OKC",
     "MIL",
-    0.0977,
+    0.0965,
     "over",
     false,
     1.5,
@@ -35339,19 +35339,31 @@
     "Myles Turner",
     "MIL",
     "OKC",
-    -0.2526,
+    -0.2529,
     "under",
     true,
     1.5,
-    104,
-    "pinnacle"
+    107,
+    "draftkings"
+   ],
+   [
+    "3134907",
+    "Kyle Kuzma",
+    "MIL",
+    "OKC",
+    0.1812,
+    "over",
+    true,
+    1.5,
+    -135,
+    "prophetx"
    ],
    [
     "4278073",
     "Shai Gilgeous-Alexander",
     "OKC",
     "MIL",
-    0.0718,
+    0.0715,
     "over",
     false,
     2.5,
@@ -35363,7 +35375,7 @@
     "Ryan Rollins",
     "MIL",
     "OKC",
-    0.1323,
+    0.1314,
     "over",
     true,
     1.5,
@@ -35375,7 +35387,7 @@
     "Ajay Mitchell",
     "OKC",
     "MIL",
-    0.1162,
+    0.1147,
     "over",
     false,
     1.5,
@@ -35387,48 +35399,48 @@
     "Brayden Burries",
     "MIL",
     "OKC",
-    0.1261,
+    0.1252,
     "over",
     true,
     1.5,
     -101,
-    "4cx"
+    "draftkings"
    ],
    [
     "5105623",
     "Kel'el Ware",
     "MIL",
     "OKC",
-    -0.3522,
+    -0.3528,
     "under",
     true,
     1.5,
-    -172,
-    "fanduel"
+    -167,
+    "draftkings"
    ],
    [
     "5164559",
     "Nate Ament",
     "MIL",
     "OKC",
-    0.2755,
+    0.2738,
     "over",
     true,
     1.5,
-    125,
-    "draftkings"
+    114,
+    "fanduel"
    ],
    [
     "5241364",
     "Bennett Stirtz",
     "OKC",
     "MIL",
-    0.0773,
+    0.0767,
     "over",
     false,
     1.5,
-    -153,
-    "pinnacle"
+    -162,
+    "prophetx"
    ]
   ]
  },
@@ -35440,23 +35452,23 @@
     "Kevin Durant",
     "HOU",
     "PHI",
-    -0.1584,
+    -0.1587,
     "under",
     true,
     20.5,
-    -107,
-    "prophetx"
+    -105,
+    "betmgm"
    ],
    [
     "4431678",
     "Tyrese Maxey",
     "PHI",
     "HOU",
-    0.0731,
+    0.0733,
     "over",
     false,
     26.5,
-    -112,
+    -109,
     "prophetx"
    ],
    [
@@ -35464,11 +35476,11 @@
     "Jabari Walker",
     "PHI",
     "HOU",
-    -0.1075,
+    -0.1067,
     "under",
     false,
     10.5,
-    -104,
+    -108,
     "draftkings"
    ]
   ],
@@ -35478,11 +35490,11 @@
     "Jabari Walker",
     "PHI",
     "HOU",
-    -0.1195,
+    -0.1207,
     "under",
-    false,
+    true,
     0.5,
-    151,
+    142,
     "4cx"
    ],
    [
@@ -35490,7 +35502,7 @@
     "Jabari Smith Jr.",
     "HOU",
     "PHI",
-    -0.0804,
+    -0.0809,
     "under",
     false,
     1.5,
@@ -35502,11 +35514,11 @@
     "Tari Eason",
     "HOU",
     "PHI",
-    -0.3474,
+    -0.3483,
     "under",
     true,
     0.5,
-    168,
+    166,
     "prophetx"
    ]
   ]

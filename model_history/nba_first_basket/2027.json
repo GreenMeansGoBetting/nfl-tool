@@ -24483,6 +24483,11 @@
     null
    ]
   },
+  "result": {
+   "scorer": "4348700",
+   "team": "ORL",
+   "tip": "WSH"
+  },
   "tip_home": 0.473
  },
  "401910047": {
@@ -24666,7 +24671,7 @@
  "401910049": {
   "away": "OKC",
   "date": "2026-11-28",
-  "first_home": 0.503,
+  "first_home": 0.504,
   "home": "MIL",
   "jumpers": [
    [
@@ -24750,7 +24755,7 @@
     "fanduel"
    ]
   },
-  "tip_home": 0.51
+  "tip_home": 0.511
  },
  "401910050": {
   "away": "PHI",
@@ -24791,7 +24796,7 @@
    ],
    "4351851": [
     "Anfernee Simons",
-    0.094,
+    0.095,
     null,
     false,
     null
@@ -24933,7 +24938,7 @@
  "401910052": {
   "away": "BOS",
   "date": "2026-11-29",
-  "first_home": 0.605,
+  "first_home": 0.606,
   "home": "SA",
   "jumpers": [
    [
@@ -25017,7 +25022,7 @@
     null
    ]
   },
-  "tip_home": 0.817
+  "tip_home": 0.818
  },
  "401910053": {
   "away": "PHX",
@@ -25200,7 +25205,7 @@
  "401910055": {
   "away": "ORL",
   "date": "2026-11-29",
-  "first_home": 0.449,
+  "first_home": 0.453,
   "home": "DET",
   "jumpers": [
    [
@@ -25215,42 +25220,42 @@
   "players": {
    "3908845": [
     "John Collins",
-    0.084,
+    0.087,
     null,
     false,
     null
    ],
    "4066320": [
     "Desmond Bane",
-    0.106,
+    0.104,
     null,
     false,
     null
    ],
    "4066372": [
     "Kevin Huerter",
-    0.08,
+    0.084,
     null,
     false,
     null
    ],
    "4277847": [
     "Wendell Carter Jr.",
-    0.104,
+    0.103,
+    null,
+    false,
+    null
+   ],
+   "4278562": [
+    "Paul Reed",
+    0.082,
     null,
     false,
     null
    ],
    "4432165": [
     "Jalen Suggs",
-    0.086,
-    null,
-    false,
-    null
-   ],
-   "4432166": [
-    "Cade Cunningham",
-    0.091,
+    0.085,
     null,
     false,
     null
@@ -25264,27 +25269,27 @@
    ],
    "4684742": [
     "Ausar Thompson",
-    0.081,
+    0.084,
     null,
     false,
     null
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.095,
+    0.099,
     null,
     false,
     null
    ],
    "5239561": [
     "Jase Richardson",
-    0.084,
+    0.083,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.345
+  "tip_home": 0.36
  },
  "401910056": {
   "away": "ATL",
@@ -25325,7 +25330,7 @@
    ],
    "3914044": [
     "Landry Shamet",
-    0.121,
+    0.12,
     null,
     false,
     null
@@ -25373,7 +25378,7 @@
     null
    ]
   },
-  "tip_home": 0.6
+  "tip_home": 0.599
  },
  "401910057": {
   "away": "DEN",
@@ -25462,7 +25467,7 @@
     null
    ]
   },
-  "tip_home": 0.613
+  "tip_home": 0.612
  },
  "401910058": {
   "away": "NO",
@@ -25734,7 +25739,7 @@
  "401910061": {
   "away": "WSH",
   "date": "2026-11-30",
-  "first_home": 0.45,
+  "first_home": 0.441,
   "home": "CHA",
   "jumpers": [
    [
@@ -25749,56 +25754,56 @@
   "players": {
    "4277905": [
     "Trae Young",
-    0.1,
+    0.099,
     null,
     false,
     null
    ],
    "4395651": [
     "Coby White",
-    0.097,
+    0.095,
     null,
     false,
     null
    ],
    "4396971": [
     "Naz Reid",
-    0.107,
+    0.105,
     null,
     false,
     null
    ],
    "4433249": [
     "Moussa Diabate",
-    0.078,
+    0.076,
     null,
     false,
     null
    ],
    "4433287": [
     "Brandon Miller",
-    0.087,
+    0.085,
     null,
     false,
     null
    ],
    "4602025": [
     "Sion James",
-    0.063,
+    0.062,
     null,
     false,
     null
    ],
    "5104155": [
     "Bilal Coulibaly",
-    0.105,
+    0.116,
     null,
     false,
     null
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.115,
+    0.114,
     null,
     false,
     null
@@ -25812,13 +25817,13 @@
    ],
    "5174563": [
     "Kyshawn George",
-    0.107,
+    0.106,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.348
+  "tip_home": 0.321
  },
  "401910062": {
   "away": "DEN",
@@ -25859,7 +25864,7 @@
    ],
    "3908845": [
     "John Collins",
-    0.09,
+    0.092,
     null,
     false,
     null
@@ -25873,7 +25878,14 @@
    ],
    "4066372": [
     "Kevin Huerter",
-    0.086,
+    0.089,
+    null,
+    false,
+    null
+   ],
+   "4278562": [
+    "Paul Reed",
+    0.087,
     null,
     false,
     null
@@ -25885,29 +25897,22 @@
     false,
     null
    ],
-   "4432166": [
-    "Cade Cunningham",
-    0.097,
-    null,
-    false,
-    null
-   ],
    "4684742": [
     "Ausar Thompson",
-    0.086,
+    0.088,
     null,
     false,
     null
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.101,
+    0.104,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.437
+  "tip_home": 0.436
  },
  "401910063": {
   "away": "OKC",
@@ -25996,7 +26001,7 @@
     null
    ]
   },
-  "tip_home": 0.443
+  "tip_home": 0.442
  },
  "401910064": {
   "away": "LAL",
@@ -26174,7 +26179,7 @@
     null
    ]
   },
-  "tip_home": 0.424
+  "tip_home": 0.425
  },
  "401910066": {
   "away": "SA",
@@ -26263,7 +26268,7 @@
     null
    ]
   },
-  "tip_home": 0.21
+  "tip_home": 0.211
  },
  "401910067": {
   "away": "NO",
@@ -26290,7 +26295,7 @@
    ],
    "3155942": [
     "Domantas Sabonis",
-    0.123,
+    0.122,
     null,
     false,
     null
@@ -26352,6 +26357,6 @@
     null
    ]
   },
-  "tip_home": 0.573
+  "tip_home": 0.572
  }
 }
