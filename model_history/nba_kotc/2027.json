@@ -15103,56 +15103,56 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.1933,
+    "lead": 0.1929,
     "name": "Luka Doncic",
     "proj": 48.8,
     "team": "LAL"
    },
    {
     "id": "3032977",
-    "lead": 0.1502,
+    "lead": 0.1523,
     "name": "Giannis Antetokounmpo",
-    "proj": 46.6,
+    "proj": 46.7,
     "team": "MIA"
    },
    {
     "id": "5104157",
-    "lead": 0.1269,
+    "lead": 0.1268,
     "name": "Victor Wembanyama",
     "proj": 45.3,
     "team": "SA"
    },
    {
     "id": "3112335",
-    "lead": 0.1205,
+    "lead": 0.1202,
     "name": "Nikola Jokic",
     "proj": 45.1,
     "team": "DEN"
    },
    {
     "id": "3136195",
-    "lead": 0.059,
+    "lead": 0.0588,
     "name": "Karl-Anthony Towns",
     "proj": 40.6,
     "team": "NY"
    },
    {
     "id": "4566434",
-    "lead": 0.0576,
+    "lead": 0.0572,
     "name": "Franz Wagner",
     "proj": 40.9,
     "team": "ORL"
    },
    {
     "id": "4683021",
-    "lead": 0.0464,
+    "lead": 0.0463,
     "name": "Deni Avdija",
     "proj": 39.4,
     "team": "POR"
    },
    {
     "id": "4433134",
-    "lead": 0.0423,
+    "lead": 0.0421,
     "name": "Scottie Barnes",
     "proj": 39.1,
     "team": "TOR"
@@ -15173,7 +15173,7 @@
    },
    {
     "id": "3936299",
-    "lead": 0.0235,
+    "lead": 0.0234,
     "name": "Jamal Murray",
     "proj": 36.4,
     "team": "DEN"
@@ -15193,29 +15193,29 @@
     "team": "ATL"
    },
    {
-    "id": "5142620",
+    "id": "4066261",
     "lead": 0.0109,
+    "name": "Bam Adebayo",
+    "proj": 33.9,
+    "team": "MIA"
+   },
+   {
+    "id": "5142620",
+    "lead": 0.0108,
     "name": "Darius Acuff Jr.",
     "proj": 33.5,
     "team": "SAC"
    },
    {
-    "id": "4066261",
-    "lead": 0.0106,
-    "name": "Bam Adebayo",
-    "proj": 33.8,
-    "team": "MIA"
-   },
-   {
     "id": "3136193",
-    "lead": 0.0103,
+    "lead": 0.0101,
     "name": "Devin Booker",
     "proj": 34.0,
     "team": "PHX"
    },
    {
     "id": "4065733",
-    "lead": 0.0089,
+    "lead": 0.0088,
     "name": "Ty Jerome",
     "proj": 32.9,
     "team": "MEM"
@@ -15250,7 +15250,7 @@
    },
    {
     "id": "4278053",
-    "lead": 0.0036,
+    "lead": 0.0035,
     "name": "Davion Mitchell",
     "proj": 30.7,
     "team": "MIA"
@@ -15313,7 +15313,7 @@
    },
    {
     "id": "4903027",
-    "lead": 0.001,
+    "lead": 0.0009,
     "name": "Cedric Coward",
     "proj": 27.6,
     "team": "MEM"
