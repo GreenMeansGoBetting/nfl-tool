@@ -25238,16 +25238,9 @@
    ]
   ],
   "players": {
-   "3157465": [
-    "Duncan Robinson",
-    0.08,
-    null,
-    false,
-    null
-   ],
    "3908845": [
     "John Collins",
-    0.088,
+    0.087,
     null,
     false,
     null
@@ -25269,6 +25262,13 @@
    "4277847": [
     "Wendell Carter Jr.",
     0.103,
+    null,
+    false,
+    null
+   ],
+   "4278562": [
+    "Paul Reed",
+    0.082,
     null,
     false,
     null
@@ -25882,16 +25882,9 @@
     false,
     null
    ],
-   "3157465": [
-    "Duncan Robinson",
-    0.085,
-    null,
-    false,
-    null
-   ],
    "3908845": [
     "John Collins",
-    0.093,
+    0.091,
     null,
     false,
     null
@@ -25905,7 +25898,14 @@
    ],
    "4066372": [
     "Kevin Huerter",
-    0.088,
+    0.089,
+    null,
+    false,
+    null
+   ],
+   "4278562": [
+    "Paul Reed",
+    0.086,
     null,
     false,
     null
@@ -25919,14 +25919,14 @@
    ],
    "4684742": [
     "Ausar Thompson",
-    0.089,
+    0.088,
     null,
     false,
     null
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.105,
+    0.104,
     null,
     false,
     null
