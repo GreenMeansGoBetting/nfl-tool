@@ -25505,11 +25505,18 @@
    ]
   ],
   "players": {
+   "3442": [
+    "DeAndre Jordan",
+    0.058,
+    null,
+    false,
+    null
+   ],
    "4277813": [
     "Herbert Jones",
-    0.07,
+    0.077,
     1400,
-    false,
+    true,
     "fanduel"
    ],
    "4279888": [
@@ -25519,16 +25526,9 @@
     false,
     "fanduel"
    ],
-   "4395628": [
-    "Zion Williamson",
-    0.087,
-    850,
-    false,
-    "fanduel"
-   ],
    "4397688": [
     "Trey Murphy III",
-    0.086,
+    0.094,
     1000,
     false,
     "fanduel"
@@ -25549,9 +25549,9 @@
    ],
    "5061589": [
     "Yves Missi",
-    0.064,
+    0.069,
     1500,
-    false,
+    true,
     "fanduel"
    ],
    "5081727": [
@@ -25570,7 +25570,7 @@
    ],
    "5144091": [
     "Jeremiah Fears",
-    0.079,
+    0.088,
     1060,
     false,
     "draftkings"
@@ -26313,6 +26313,13 @@
     false,
     null
    ],
+   "3442": [
+    "DeAndre Jordan",
+    0.069,
+    null,
+    false,
+    null
+   ],
    "4065732": [
     "De'Andre Hunter",
     0.09,
@@ -26322,21 +26329,14 @@
    ],
    "4277813": [
     "Herbert Jones",
-    0.083,
-    null,
-    false,
-    null
-   ],
-   "4395628": [
-    "Zion Williamson",
-    0.103,
+    0.091,
     null,
     false,
     null
    ],
    "4397688": [
     "Trey Murphy III",
-    0.102,
+    0.112,
     null,
     false,
     null
@@ -26357,7 +26357,7 @@
    ],
    "5061589": [
     "Yves Missi",
-    0.076,
+    0.082,
     null,
     false,
     null
@@ -26371,7 +26371,7 @@
    ],
    "5144091": [
     "Jeremiah Fears",
-    0.094,
+    0.104,
     null,
     false,
     null
