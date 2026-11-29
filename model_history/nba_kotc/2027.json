@@ -15103,42 +15103,42 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.1917,
+    "lead": 0.1914,
     "name": "Luka Doncic",
     "proj": 48.8,
     "team": "LAL"
    },
    {
     "id": "3032977",
-    "lead": 0.1497,
+    "lead": 0.1518,
     "name": "Giannis Antetokounmpo",
-    "proj": 46.6,
+    "proj": 46.7,
     "team": "MIA"
    },
    {
     "id": "5104157",
-    "lead": 0.1318,
+    "lead": 0.1313,
     "name": "Victor Wembanyama",
     "proj": 45.4,
     "team": "SA"
    },
    {
     "id": "3112335",
-    "lead": 0.1168,
+    "lead": 0.1163,
     "name": "Nikola Jokic",
     "proj": 45.1,
     "team": "DEN"
    },
    {
     "id": "4566434",
-    "lead": 0.0655,
+    "lead": 0.0654,
     "name": "Franz Wagner",
     "proj": 40.9,
     "team": "ORL"
    },
    {
     "id": "3136195",
-    "lead": 0.057,
+    "lead": 0.0568,
     "name": "Karl-Anthony Towns",
     "proj": 40.6,
     "team": "NY"
@@ -15152,7 +15152,7 @@
    },
    {
     "id": "4433134",
-    "lead": 0.0435,
+    "lead": 0.0434,
     "name": "Scottie Barnes",
     "proj": 39.1,
     "team": "TOR"
@@ -15173,14 +15173,14 @@
    },
    {
     "id": "3936299",
-    "lead": 0.0257,
+    "lead": 0.0256,
     "name": "Jamal Murray",
     "proj": 36.4,
     "team": "DEN"
    },
    {
     "id": "3934672",
-    "lead": 0.0136,
+    "lead": 0.0134,
     "name": "Jalen Brunson",
     "proj": 34.1,
     "team": "NY"
@@ -15215,9 +15215,9 @@
    },
    {
     "id": "4066261",
-    "lead": 0.008,
+    "lead": 0.0081,
     "name": "Bam Adebayo",
-    "proj": 33.8,
+    "proj": 33.9,
     "team": "MIA"
    },
    {
@@ -15264,7 +15264,7 @@
    },
    {
     "id": "4395628",
-    "lead": 0.0026,
+    "lead": 0.0025,
     "name": "Zion Williamson",
     "proj": 29.5,
     "team": "NO"
@@ -15326,13 +15326,6 @@
     "team": "ATL"
    },
    {
-    "id": "4251",
-    "lead": 0.0007,
-    "name": "Paul George",
-    "proj": 26.0,
-    "team": "BOS"
-   },
-   {
     "id": "5037871",
     "lead": 0.0007,
     "name": "Dylan Harper",
@@ -15345,6 +15338,13 @@
     "name": "Walker Kessler",
     "proj": 25.3,
     "team": "LAL"
+   },
+   {
+    "id": "4251",
+    "lead": 0.0006,
+    "name": "Paul George",
+    "proj": 26.0,
+    "team": "BOS"
    },
    {
     "id": "5144091",
