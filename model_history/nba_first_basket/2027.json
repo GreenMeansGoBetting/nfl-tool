@@ -25327,37 +25327,37 @@
    ]
   ],
   "players": {
-   "3062679": [
-    "Josh Hart",
-    0.068,
-    1100,
-    false,
-    "hard_rock"
-   ],
    "3136195": [
     "Karl-Anthony Towns",
-    0.106,
+    0.098,
     600,
     false,
     "fanduel"
    ],
    "3147657": [
     "Mikal Bridges",
-    0.09,
+    0.081,
     850,
     false,
     "fanduel"
    ],
+   "3914044": [
+    "Landry Shamet",
+    0.11,
+    null,
+    false,
+    null
+   ],
    "3934672": [
     "Jalen Brunson",
-    0.132,
+    0.119,
     440,
     false,
     "fanduel"
    ],
    "3934719": [
     "OG Anunoby",
-    0.115,
+    0.103,
     700,
     false,
     "fanduel"
@@ -26662,37 +26662,37 @@
    ]
   ],
   "players": {
-   "3062679": [
-    "Josh Hart",
-    0.072,
-    null,
-    false,
-    null
-   ],
    "3136195": [
     "Karl-Anthony Towns",
-    0.113,
+    0.104,
     null,
     false,
     null
    ],
    "3147657": [
     "Mikal Bridges",
-    0.095,
+    0.086,
+    null,
+    false,
+    null
+   ],
+   "3914044": [
+    "Landry Shamet",
+    0.117,
     null,
     false,
     null
    ],
    "3934672": [
     "Jalen Brunson",
-    0.14,
+    0.126,
     null,
     false,
     null
    ],
    "3934719": [
     "OG Anunoby",
-    0.122,
+    0.11,
     null,
     false,
     null
