@@ -24869,7 +24869,7 @@
  "401910051": {
   "away": "LAL",
   "date": "2026-11-29",
-  "first_home": 0.446,
+  "first_home": 0.395,
   "home": "MEM",
   "jumpers": [
    [
@@ -24877,83 +24877,83 @@
     "Walker Kessler"
    ],
    [
-    "4600663",
-    "Zach Edey"
+    "4432810",
+    "Isaiah Stewart"
    ]
   ],
   "players": {
    "3907498": [
     "Matisse Thybulle",
-    0.082,
+    0.09,
     null,
     false,
     null
    ],
    "3945274": [
     "Luka Doncic",
-    0.174,
+    0.19,
     null,
     false,
     null
    ],
    "4065733": [
     "Ty Jerome",
-    0.095,
+    0.083,
     null,
     false,
     null
    ],
    "4066457": [
     "Austin Reaves",
-    0.118,
+    0.128,
+    null,
+    false,
+    null
+   ],
+   "4432810": [
+    "Isaiah Stewart",
+    0.076,
     null,
     false,
     null
    ],
    "4433083": [
     "Cam Spencer",
-    0.076,
+    0.066,
     null,
     false,
     null
    ],
    "4433136": [
     "Walker Kessler",
-    0.082,
+    0.089,
     null,
     false,
     null
    ],
    "4592691": [
     "Jake LaRavia",
-    0.077,
-    null,
-    false,
-    null
-   ],
-   "4600663": [
-    "Zach Edey",
-    0.082,
+    0.084,
     null,
     false,
     null
    ],
    "4903027": [
     "Cedric Coward",
-    0.086,
+    0.075,
     null,
     false,
     null
    ],
    "5112087": [
     "Jaylen Wells",
-    0.088,
+    0.078,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.338
+  "tip_home": 0.183
  },
  "401910052": {
   "away": "BOS",
@@ -26471,12 +26471,12 @@
  "401910069": {
   "away": "MEM",
   "date": "2026-12-01",
-  "first_home": 0.522,
+  "first_home": 0.582,
   "home": "PHI",
   "jumpers": [
    [
-    "4600663",
-    "Zach Edey"
+    "4432810",
+    "Isaiah Stewart"
    ],
    [
     "3059318",
@@ -26486,76 +26486,76 @@
   "players": {
    "1966": [
     "LeBron James",
-    0.095,
+    0.106,
     null,
     false,
     null
    ],
    "3059318": [
     "Joel Embiid",
-    0.096,
+    0.107,
     null,
     false,
     null
    ],
    "3917376": [
     "Jaylen Brown",
-    0.114,
+    0.127,
     null,
     false,
     null
    ],
    "4065733": [
     "Ty Jerome",
-    0.102,
+    0.088,
     null,
     false,
     null
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.116,
+    0.13,
+    null,
+    false,
+    null
+   ],
+   "4432810": [
+    "Isaiah Stewart",
+    0.081,
     null,
     false,
     null
    ],
    "4433083": [
     "Cam Spencer",
-    0.082,
-    null,
-    false,
-    null
-   ],
-   "4600663": [
-    "Zach Edey",
-    0.088,
+    0.07,
     null,
     false,
     null
    ],
    "4903027": [
     "Cedric Coward",
-    0.092,
+    0.08,
     null,
     false,
     null
    ],
    "5112087": [
     "Jaylen Wells",
-    0.095,
+    0.083,
     null,
     false,
     null
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.08,
+    0.089,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.566
+  "tip_home": 0.748
  },
  "401910070": {
   "away": "ATL",
