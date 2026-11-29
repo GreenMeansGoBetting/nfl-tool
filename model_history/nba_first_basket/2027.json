@@ -25690,23 +25690,16 @@
     false,
     null
    ],
-   "3064440": [
-    "Zach LaVine",
-    0.08,
-    null,
-    false,
-    null
-   ],
    "3155942": [
     "Domantas Sabonis",
-    0.104,
+    0.105,
     null,
     false,
     null
    ],
    "4065732": [
     "De'Andre Hunter",
-    0.075,
+    0.077,
     null,
     false,
     null
@@ -25721,6 +25714,13 @@
    "4431671": [
     "Jaden McDaniels",
     0.114,
+    null,
+    false,
+    null
+   ],
+   "4431679": [
+    "Precious Achiuwa",
+    0.072,
     null,
     false,
     null
@@ -25741,14 +25741,14 @@
    ],
    "4594327": [
     "Keegan Murray",
-    0.075,
+    0.077,
     null,
     false,
     null
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.093,
+    0.096,
     null,
     false,
     null
@@ -26306,23 +26306,16 @@
    ]
   ],
   "players": {
-   "3064440": [
-    "Zach LaVine",
-    0.094,
-    null,
-    false,
-    null
-   ],
    "3155942": [
     "Domantas Sabonis",
-    0.122,
+    0.124,
     null,
     false,
     null
    ],
    "4065732": [
     "De'Andre Hunter",
-    0.088,
+    0.09,
     null,
     false,
     null
@@ -26348,9 +26341,16 @@
     false,
     null
    ],
+   "4431679": [
+    "Precious Achiuwa",
+    0.085,
+    null,
+    false,
+    null
+   ],
    "4594327": [
     "Keegan Murray",
-    0.089,
+    0.091,
     null,
     false,
     null
@@ -26364,7 +26364,7 @@
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.11,
+    0.113,
     null,
     false,
     null
