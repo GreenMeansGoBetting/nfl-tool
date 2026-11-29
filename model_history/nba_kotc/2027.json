@@ -15103,14 +15103,14 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.198,
+    "lead": 0.1982,
     "name": "Luka Doncic",
     "proj": 48.8,
     "team": "LAL"
    },
    {
     "id": "3032977",
-    "lead": 0.1517,
+    "lead": 0.1518,
     "name": "Giannis Antetokounmpo",
     "proj": 46.6,
     "team": "MIA"
@@ -15138,7 +15138,7 @@
    },
    {
     "id": "3136195",
-    "lead": 0.0554,
+    "lead": 0.0556,
     "name": "Karl-Anthony Towns",
     "proj": 40.6,
     "team": "NY"
@@ -15159,9 +15159,9 @@
    },
    {
     "id": "3908809",
-    "lead": 0.0338,
+    "lead": 0.0334,
     "name": "Donovan Mitchell",
-    "proj": 38.1,
+    "proj": 38.0,
     "team": "CLE"
    },
    {
@@ -15208,9 +15208,9 @@
    },
    {
     "id": "3992",
-    "lead": 0.0097,
+    "lead": 0.0096,
     "name": "James Harden",
-    "proj": 32.9,
+    "proj": 32.8,
     "team": "CLE"
    },
    {
@@ -15285,9 +15285,9 @@
    },
    {
     "id": "5175737",
-    "lead": 0.0021,
+    "lead": 0.0022,
     "name": "Yaxel Lendeborg",
-    "proj": 28.5,
+    "proj": 28.6,
     "team": "GS"
    },
    {
