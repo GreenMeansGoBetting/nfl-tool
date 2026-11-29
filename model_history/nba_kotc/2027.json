@@ -15110,7 +15110,7 @@
    },
    {
     "id": "3032977",
-    "lead": 0.1532,
+    "lead": 0.1533,
     "name": "Giannis Antetokounmpo",
     "proj": 46.6,
     "team": "MIA"
@@ -15131,21 +15131,21 @@
    },
    {
     "id": "4566434",
-    "lead": 0.0625,
+    "lead": 0.0626,
     "name": "Franz Wagner",
     "proj": 41.1,
     "team": "ORL"
    },
    {
     "id": "3136195",
-    "lead": 0.0574,
+    "lead": 0.0575,
     "name": "Karl-Anthony Towns",
     "proj": 40.6,
     "team": "NY"
    },
    {
     "id": "4683021",
-    "lead": 0.047,
+    "lead": 0.0471,
     "name": "Deni Avdija",
     "proj": 39.4,
     "team": "POR"
@@ -15173,7 +15173,7 @@
    },
    {
     "id": "3936299",
-    "lead": 0.0237,
+    "lead": 0.0236,
     "name": "Jamal Murray",
     "proj": 36.3,
     "team": "DEN"
@@ -15215,9 +15215,9 @@
    },
    {
     "id": "4065733",
-    "lead": 0.009,
+    "lead": 0.0087,
     "name": "Ty Jerome",
-    "proj": 32.9,
+    "proj": 32.8,
     "team": "MEM"
    },
    {
@@ -15229,7 +15229,7 @@
    },
    {
     "id": "4066457",
-    "lead": 0.0068,
+    "lead": 0.0069,
     "name": "Austin Reaves",
     "proj": 31.7,
     "team": "LAL"
@@ -15273,7 +15273,7 @@
     "id": "4395628",
     "lead": 0.0022,
     "name": "Zion Williamson",
-    "proj": 29.5,
+    "proj": 29.6,
     "team": "NO"
    },
    {
@@ -15334,9 +15334,9 @@
    },
    {
     "id": "4433136",
-    "lead": 0.0007,
+    "lead": 0.0006,
     "name": "Walker Kessler",
-    "proj": 25.3,
+    "proj": 25.2,
     "team": "LAL"
    },
    {
@@ -15392,7 +15392,7 @@
     "id": "3995",
     "lead": 0.0002,
     "name": "Jrue Holiday",
-    "proj": 23.6,
+    "proj": 23.7,
     "team": "POR"
    },
    {
@@ -15401,13 +15401,6 @@
     "name": "Trey Murphy III",
     "proj": 23.4,
     "team": "NO"
-   },
-   {
-    "id": "4433083",
-    "lead": 0.0002,
-    "name": "Cam Spencer",
-    "proj": 23.3,
-    "team": "MEM"
    },
    {
     "id": "5107199",
@@ -15450,6 +15443,13 @@
     "name": "Dylan Harper",
     "proj": 25.7,
     "team": "SA"
+   },
+   {
+    "id": "4433083",
+    "lead": 0.0001,
+    "name": "Cam Spencer",
+    "proj": 23.2,
+    "team": "MEM"
    },
    {
     "id": "3157465",

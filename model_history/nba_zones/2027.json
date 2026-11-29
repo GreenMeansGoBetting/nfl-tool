@@ -35534,8 +35534,8 @@
     0.0634,
     "over",
     false,
-    12.5,
-    -107,
+    13.5,
+    -103,
     "prophetx"
    ],
    [
@@ -35547,8 +35547,8 @@
     "under",
     false,
     5.5,
-    100,
-    "caesars"
+    -102,
+    "fanduel"
    ]
   ],
   "threes": [
@@ -35561,8 +35561,8 @@
     "under",
     false,
     1.5,
-    -148,
-    "fanduel"
+    -150,
+    "caesars"
    ],
    [
     "3945274",
@@ -35573,8 +35573,8 @@
     "under",
     false,
     4.5,
-    -132,
-    "caesars"
+    -116,
+    "draftkings"
    ],
    [
     "4066457",
@@ -35584,9 +35584,9 @@
     -0.1108,
     "under",
     false,
-    2.5,
-    -207,
-    "prophetx"
+    1.5,
+    129,
+    "caesars"
    ],
    [
     "4397014",
@@ -35597,8 +35597,8 @@
     "under",
     false,
     1.5,
-    -158,
-    "fanduel"
+    -159,
+    "prophetx"
    ],
    [
     "4432810",
@@ -35609,8 +35609,20 @@
     "over",
     true,
     0.5,
-    -135,
-    "fliff"
+    -113,
+    "prophetx"
+   ],
+   [
+    "4433137",
+    "Ziaire Williams",
+    "LAL",
+    "MEM",
+    -0.0763,
+    "under",
+    false,
+    0.5,
+    149,
+    "draftkings"
    ],
    [
     "4592691",
@@ -35621,7 +35633,7 @@
     "under",
     false,
     0.5,
-    138,
+    136,
     "fanduel"
    ]
   ]
@@ -35638,8 +35650,8 @@
     "under",
     false,
     12.5,
-    -118,
-    "fanduel"
+    -104,
+    "draftkings"
    ],
    [
     "4395723",
@@ -35650,8 +35662,8 @@
     "under",
     true,
     7.5,
-    -120,
-    "fanduel"
+    -109,
+    "caesars"
    ],
    [
     "4845367",
@@ -35662,8 +35674,8 @@
     "under",
     false,
     15.5,
-    -124,
-    "caesars"
+    -125,
+    "fanduel"
    ],
    [
     "5037871",
@@ -35674,7 +35686,7 @@
     "under",
     false,
     13.5,
-    -109,
+    -113,
     "caesars"
    ]
   ],
@@ -35688,8 +35700,8 @@
     "over",
     true,
     2.5,
-    115,
-    "fliff"
+    119,
+    "prophetx"
    ],
    [
     "4845367",
@@ -35700,15 +35712,40 @@
     "under",
     false,
     1.5,
-    142,
-    "fanduel"
+    144,
+    "draftkings"
    ]
   ]
  },
  "401910053": {
   "date": "2026-11-29",
-  "points": [],
+  "points": [
+   [
+    "3133602",
+    "Svi Mykhailiuk",
+    "UTAH",
+    "PHX",
+    0.0635,
+    "over",
+    false,
+    9.5,
+    100,
+    "draftkings"
+   ]
+  ],
   "threes": [
+   [
+    "3133602",
+    "Svi Mykhailiuk",
+    "UTAH",
+    "PHX",
+    0.0958,
+    "over",
+    false,
+    1.5,
+    -147,
+    "draftkings"
+   ],
    [
     "3155526",
     "Dillon Brooks",
@@ -35718,8 +35755,8 @@
     "over",
     false,
     1.5,
-    -143,
-    "caesars"
+    -125,
+    "fanatics"
    ],
    [
     "4278585",
@@ -35730,8 +35767,20 @@
     "under",
     false,
     2.5,
-    -172,
-    "fanduel"
+    -170,
+    "prophetx"
+   ],
+   [
+    "4432811",
+    "Josh Green",
+    "UTAH",
+    "PHX",
+    -0.0519,
+    "under",
+    false,
+    1.5,
+    -186,
+    "draftkings"
    ],
    [
     "4437244",
@@ -35742,8 +35791,8 @@
     "under",
     true,
     1.5,
-    -112,
-    "fanduel"
+    -113,
+    "prophetx"
    ],
    [
     "5041955",
@@ -35754,8 +35803,8 @@
     "over",
     false,
     1.5,
-    -200,
-    "fliff"
+    -172,
+    "prophetx"
    ]
   ]
  },
@@ -35771,8 +35820,8 @@
     "over",
     false,
     29.5,
-    -103,
-    "prophetx"
+    -110,
+    "fanatics"
    ],
    [
     "3908809",
@@ -35783,8 +35832,8 @@
     "over",
     false,
     25.5,
-    -107,
-    "draftkings"
+    -113,
+    "caesars"
    ],
    [
     "3992",
@@ -35795,7 +35844,7 @@
     "over",
     true,
     20.5,
-    -102,
+    -107,
     "prophetx"
    ],
    [
@@ -35807,8 +35856,8 @@
     "over",
     true,
     8.5,
-    -118,
-    "prophetx"
+    -132,
+    "fanduel"
    ],
    [
     "4576087",
@@ -35819,8 +35868,8 @@
     "under",
     false,
     11.5,
-    -110,
-    "caesars"
+    -118,
+    "fanduel"
    ],
    [
     "4683747",
@@ -35831,8 +35880,8 @@
     "under",
     false,
     9.5,
-    -121,
-    "caesars"
+    -119,
+    "prophetx"
    ],
    [
     "6475",
@@ -35857,7 +35906,7 @@
     "under",
     false,
     0.5,
-    -112,
+    -109,
     "draftkings"
    ],
    [
@@ -35869,8 +35918,8 @@
     "over",
     true,
     2.5,
-    105,
-    "draftkings"
+    113,
+    "prophetx"
    ],
    [
     "3992",
@@ -35881,7 +35930,7 @@
     "over",
     true,
     2.5,
-    -107,
+    -112,
     "prophetx"
    ],
    [
@@ -35929,19 +35978,213 @@
     "under",
     false,
     1.5,
-    -128,
-    "fanduel"
+    -126,
+    "prophetx"
    ]
   ]
  },
  "401910055": {
   "date": "2026-11-29",
-  "points": [],
-  "threes": []
+  "points": [
+   [
+    "3908845",
+    "John Collins",
+    "DET",
+    "ORL",
+    -0.0726,
+    "under",
+    false,
+    11.5,
+    -122,
+    "fanduel"
+   ],
+   [
+    "4066320",
+    "Desmond Bane",
+    "ORL",
+    "DET",
+    -0.0821,
+    "under",
+    false,
+    18.5,
+    -102,
+    "fanduel"
+   ],
+   [
+    "4066372",
+    "Kevin Huerter",
+    "DET",
+    "ORL",
+    0.1014,
+    "over",
+    false,
+    11.5,
+    -120,
+    "draftkings"
+   ],
+   [
+    "4395702",
+    "Isaiah Joe",
+    "DET",
+    "ORL",
+    0.1541,
+    "over",
+    true,
+    15.5,
+    -109,
+    "draftkings"
+   ],
+   [
+    "4432165",
+    "Jalen Suggs",
+    "ORL",
+    "DET",
+    -0.0879,
+    "under",
+    false,
+    11.5,
+    -125,
+    "fliff"
+   ]
+  ],
+  "threes": [
+   [
+    "2596112",
+    "Javonte Green",
+    "DET",
+    "ORL",
+    0.12,
+    "over",
+    true,
+    1.5,
+    126,
+    "prophetx"
+   ],
+   [
+    "3908845",
+    "John Collins",
+    "DET",
+    "ORL",
+    -0.1473,
+    "under",
+    true,
+    1.5,
+    -205,
+    "draftkings"
+   ],
+   [
+    "4066320",
+    "Desmond Bane",
+    "ORL",
+    "DET",
+    -0.1614,
+    "under",
+    true,
+    3.5,
+    -170,
+    "caesars"
+   ],
+   [
+    "4066372",
+    "Kevin Huerter",
+    "DET",
+    "ORL",
+    0.1076,
+    "over",
+    false,
+    1.5,
+    -137,
+    "draftkings"
+   ],
+   [
+    "4277847",
+    "Wendell Carter Jr.",
+    "ORL",
+    "DET",
+    -0.3383,
+    "under",
+    true,
+    0.5,
+    131,
+    "prophetx"
+   ],
+   [
+    "4395702",
+    "Isaiah Joe",
+    "DET",
+    "ORL",
+    0.1984,
+    "over",
+    true,
+    2.5,
+    -152,
+    "prophetx"
+   ],
+   [
+    "4432165",
+    "Jalen Suggs",
+    "ORL",
+    "DET",
+    -0.0854,
+    "under",
+    false,
+    1.5,
+    -115,
+    "fliff"
+   ],
+   [
+    "4566434",
+    "Franz Wagner",
+    "ORL",
+    "DET",
+    -0.1663,
+    "under",
+    true,
+    1.5,
+    -142,
+    "draftkings"
+   ],
+   [
+    "4702382",
+    "Tristan da Silva",
+    "ORL",
+    "DET",
+    -0.1085,
+    "under",
+    false,
+    2.5,
+    -125,
+    "fliff"
+   ],
+   [
+    "5107199",
+    "Daniss Jenkins",
+    "DET",
+    "ORL",
+    0.1247,
+    "over",
+    true,
+    2.5,
+    149,
+    "prophetx"
+   ]
+  ]
  },
  "401910056": {
   "date": "2026-11-29",
   "points": [
+   [
+    "4397020",
+    "Luguentz Dort",
+    "ATL",
+    "NY",
+    -0.078,
+    "under",
+    false,
+    8.5,
+    101,
+    "draftkings"
+   ],
    [
     "4701230",
     "Jalen Johnson",
@@ -35951,8 +36194,8 @@
     "under",
     false,
     19.5,
-    -120,
-    "fliff"
+    -106,
+    "fanduel"
    ]
   ],
   "threes": [
@@ -35965,8 +36208,8 @@
     "under",
     false,
     1.5,
-    -155,
-    "fliff"
+    -205,
+    "fanduel"
    ],
    [
     "3934672",
@@ -35977,8 +36220,20 @@
     "under",
     true,
     2.5,
-    -120,
-    "fliff"
+    124,
+    "fanduel"
+   ],
+   [
+    "4397020",
+    "Luguentz Dort",
+    "ATL",
+    "NY",
+    -0.1191,
+    "under",
+    false,
+    1.5,
+    114,
+    "fanduel"
    ],
    [
     "4431680",
@@ -35989,8 +36244,8 @@
     "over",
     true,
     1.5,
-    -165,
-    "fliff"
+    -151,
+    "draftkings"
    ],
    [
     "4701230",
@@ -36001,8 +36256,8 @@
     "under",
     false,
     1.5,
-    -135,
-    "fliff"
+    -154,
+    "caesars"
    ]
   ]
  },
@@ -36017,9 +36272,9 @@
     0.1671,
     "over",
     true,
-    25.5,
+    24.5,
     -120,
-    "fliff"
+    "draftkings"
    ],
    [
     "3134908",
@@ -36029,9 +36284,9 @@
     -0.0823,
     "under",
     false,
-    11.5,
-    -120,
-    "fliff"
+    12.5,
+    -126,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -36044,8 +36299,8 @@
     "over",
     true,
     1.5,
-    125,
-    "fliff"
+    168,
+    "prophetx"
    ],
    [
     "4395724",
@@ -36056,8 +36311,8 @@
     "under",
     false,
     2.5,
-    100,
-    "fliff"
+    -104,
+    "fanduel"
    ]
   ]
  },
@@ -36085,8 +36340,8 @@
     "under",
     false,
     10.5,
-    -117,
-    "caesars"
+    -116,
+    "draftkings"
    ],
    [
     "4279888",
@@ -36097,7 +36352,7 @@
     "over",
     false,
     15.5,
-    -106,
+    -102,
     "fanduel"
    ],
    [
@@ -36109,8 +36364,8 @@
     "under",
     false,
     21.5,
-    -121,
-    "caesars"
+    -120,
+    "fanduel"
    ],
    [
     "4397136",
@@ -36120,9 +36375,9 @@
     -0.1034,
     "under",
     false,
-    15.5,
-    -129,
-    "caesars"
+    14.5,
+    100,
+    "fanduel"
    ],
    [
     "4397688",
@@ -36133,8 +36388,8 @@
     "under",
     false,
     15.5,
-    -130,
-    "fliff"
+    -115,
+    "draftkings"
    ],
    [
     "4683678",
@@ -36157,8 +36412,8 @@
     "over",
     false,
     10.5,
-    -136,
-    "fanduel"
+    -106,
+    "draftkings"
    ],
    [
     "5144091",
@@ -36169,7 +36424,7 @@
     "under",
     false,
     16.5,
-    -120,
+    -118,
     "fanduel"
    ]
   ],
@@ -36183,8 +36438,8 @@
     "under",
     false,
     1.5,
-    -120,
-    "fanduel"
+    -118,
+    "prophetx"
    ],
    [
     "4397136",
@@ -36195,8 +36450,8 @@
     "under",
     true,
     1.5,
-    124,
-    "caesars"
+    120,
+    "fanduel"
    ],
    [
     "4397688",
@@ -36207,8 +36462,8 @@
     "under",
     false,
     2.5,
-    -154,
-    "caesars"
+    -160,
+    "fanduel"
    ],
    [
     "5144091",
@@ -36228,6 +36483,18 @@
   "date": "2026-11-29",
   "points": [
    [
+    "5175737",
+    "Yaxel Lendeborg",
+    "GS",
+    "LAC",
+    0.1013,
+    "over",
+    false,
+    19.5,
+    -120,
+    "prophetx"
+   ],
+   [
     "6589",
     "Draymond Green",
     "GS",
@@ -36236,8 +36503,8 @@
     "over",
     false,
     5.5,
-    -114,
-    "fanduel"
+    -107,
+    "prophetx"
    ]
   ],
   "threes": [
@@ -36254,6 +36521,18 @@
     "caesars"
    ],
    [
+    "3936099",
+    "Derrick Jones Jr.",
+    "LAC",
+    "GS",
+    0.06,
+    "over",
+    false,
+    0.5,
+    -180,
+    "draftkings"
+   ],
+   [
     "4065778",
     "Max Strus",
     "LAC",
@@ -36262,8 +36541,8 @@
     "over",
     false,
     1.5,
-    -135,
-    "fliff"
+    -110,
+    "fanatics"
    ],
    [
     "4066436",
@@ -36274,7 +36553,7 @@
     "under",
     false,
     2.5,
-    -141,
+    -148,
     "caesars"
    ],
    [
@@ -36286,8 +36565,8 @@
     "under",
     false,
     2.5,
-    -124,
-    "caesars"
+    -128,
+    "prophetx"
    ],
    [
     "4897262",
@@ -36298,8 +36577,8 @@
     "under",
     true,
     0.5,
-    164,
-    "fanduel"
+    169,
+    "draftkings"
    ],
    [
     "5254165",
@@ -36310,8 +36589,8 @@
     "under",
     false,
     0.5,
-    158,
-    "fanduel"
+    168,
+    "draftkings"
    ]
   ]
  },
@@ -36327,8 +36606,20 @@
     "under",
     false,
     16.5,
-    -120,
-    "fliff"
+    -109,
+    "draftkings"
+   ],
+   [
+    "3136196",
+    "Trey Lyles",
+    "MIN",
+    "SAC",
+    0.136,
+    "over",
+    true,
+    7.5,
+    -107,
+    "draftkings"
    ],
    [
     "4065732",
@@ -36339,8 +36630,8 @@
     "under",
     false,
     14.5,
-    -115,
-    "fanatics"
+    100,
+    "draftkings"
    ],
    [
     "4431671",
@@ -36363,8 +36654,8 @@
     "under",
     false,
     13.5,
-    -115,
-    "fanatics"
+    -109,
+    "draftkings"
    ],
    [
     "5142620",
@@ -36374,12 +36665,24 @@
     -0.0704,
     "under",
     false,
-    23.5,
-    -120,
-    "fliff"
+    24.5,
+    -127,
+    "caesars"
    ]
   ],
   "threes": [
+   [
+    "3155942",
+    "Domantas Sabonis",
+    "SAC",
+    "MIN",
+    -0.0715,
+    "under",
+    false,
+    0.5,
+    -270,
+    "fliff"
+   ],
    [
     "4065732",
     "De'Andre Hunter",
@@ -36389,8 +36692,8 @@
     "under",
     true,
     1.5,
-    -105,
-    "fliff"
+    130,
+    "fanduel"
    ],
    [
     "4431671",
@@ -36401,7 +36704,7 @@
     "over",
     true,
     1.5,
-    -120,
+    -115,
     "fanatics"
    ],
    [
@@ -36413,7 +36716,7 @@
     "over",
     true,
     1.5,
-    102,
+    100,
     "prophetx"
    ],
    [
@@ -36425,8 +36728,8 @@
     "under",
     true,
     1.5,
-    -120,
-    "fliff"
+    102,
+    "fanduel"
    ]
   ]
  }
