@@ -15810,7 +15810,7 @@
     "id": "3157465",
     "lead": 0.0002,
     "name": "Duncan Robinson",
-    "proj": 21.8,
+    "proj": 21.7,
     "team": "DET"
    },
    {
@@ -15919,18 +15919,18 @@
     "team": "OKC"
    },
    {
-    "id": "3138196",
-    "lead": 0.0,
-    "name": "Cameron Johnson",
-    "proj": 19.5,
-    "team": "DEN"
-   },
-   {
     "id": "4066259",
     "lead": 0.0,
     "name": "De'Aaron Fox",
     "proj": 19.5,
     "team": "SA"
+   },
+   {
+    "id": "3138196",
+    "lead": 0.0,
+    "name": "Cameron Johnson",
+    "proj": 19.4,
+    "team": "DEN"
    },
    {
     "id": "3134907",
