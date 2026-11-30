@@ -36801,11 +36801,11 @@
     "Grayson Allen",
     "CHA",
     "WSH",
-    -0.0954,
+    -0.0977,
     "under",
     false,
-    11.5,
-    -124,
+    12.5,
+    -120,
     "caesars"
    ],
    [
@@ -36813,12 +36813,24 @@
     "Moussa Diabate",
     "CHA",
     "WSH",
-    0.0835,
+    0.0885,
     "over",
     false,
     9.5,
-    -112,
+    -110,
     "prophetx"
+   ],
+   [
+    "5060701",
+    "Christian Anderson",
+    "CHA",
+    "WSH",
+    -0.0741,
+    "under",
+    false,
+    6.5,
+    -118,
+    "fanduel"
    ]
   ],
   "threes": [
@@ -36827,11 +36839,11 @@
     "Grayson Allen",
     "CHA",
     "WSH",
-    -0.1397,
+    -0.1443,
     "under",
     true,
     2.5,
-    -147,
+    -141,
     "prophetx"
    ],
    [
@@ -36839,11 +36851,11 @@
     "Trae Young",
     "WSH",
     "CHA",
-    0.2166,
+    0.2101,
     "over",
     true,
     1.5,
-    -172,
+    -162,
     "4cx"
    ],
    [
@@ -36851,11 +36863,11 @@
     "Coby White",
     "CHA",
     "WSH",
-    -0.1561,
+    -0.1606,
     "under",
     true,
     2.5,
-    -160,
+    -155,
     "betmgm"
    ],
    [
@@ -36863,23 +36875,23 @@
     "Naz Reid",
     "CHA",
     "WSH",
-    -0.0556,
+    -0.0511,
     "under",
     false,
     2.5,
-    -148,
-    "4cx"
+    -146,
+    "prophetx"
    ],
    [
     "4433287",
     "Brandon Miller",
     "CHA",
     "WSH",
-    -0.1282,
+    -0.1328,
     "under",
     true,
     2.5,
-    144,
+    141,
     "prophetx"
    ],
    [
@@ -36887,7 +36899,7 @@
     "Kyshawn George",
     "WSH",
     "CHA",
-    0.1363,
+    0.13,
     "over",
     true,
     2.5,
@@ -36899,12 +36911,12 @@
     "Anthony Davis",
     "WSH",
     "CHA",
-    0.1495,
+    0.1552,
     "over",
     true,
     0.5,
     -110,
-    "4cx"
+    "prophetx"
    ]
   ]
  },
@@ -36912,39 +36924,27 @@
   "date": "2026-11-30",
   "points": [
    [
-    "3908845",
-    "John Collins",
-    "DET",
-    "DEN",
-    0.1891,
-    "over",
-    true,
-    11.5,
-    -104,
-    "fanduel"
-   ],
-   [
     "3936299",
     "Jamal Murray",
     "DEN",
     "DET",
-    -0.1258,
+    -0.1314,
     "under",
     true,
-    21.5,
-    -105,
-    "caesars"
+    22.5,
+    -115,
+    "betmgm"
    ],
    [
     "4684742",
     "Ausar Thompson",
     "DET",
     "DEN",
-    0.0941,
+    0.0929,
     "over",
     false,
     12.5,
-    -107,
+    100,
     "prophetx"
    ]
   ],
@@ -36954,23 +36954,23 @@
     "Aaron Gordon",
     "DEN",
     "DET",
-    -0.0995,
+    -0.1137,
     "under",
     false,
     1.5,
-    -200,
-    "betmgm"
+    -215,
+    "draftkings"
    ],
    [
     "3112335",
     "Nikola Jokic",
     "DEN",
     "DET",
-    -0.3905,
+    -0.3916,
     "under",
     true,
     1.5,
-    -175,
+    -165,
     "betmgm"
    ],
    [
@@ -36978,11 +36978,11 @@
     "John Collins",
     "DET",
     "DEN",
-    0.6481,
+    0.6174,
     "over",
     true,
     1.5,
-    172,
+    176,
     "4cx"
    ],
    [
@@ -36990,9 +36990,9 @@
     "Jamal Murray",
     "DEN",
     "DET",
-    -0.1282,
+    -0.1147,
     "under",
-    true,
+    false,
     2.5,
     -155,
     "betmgm"
@@ -37007,35 +37007,35 @@
     "Julius Randle",
     "BKN",
     "OKC",
-    -0.0925,
+    -0.095,
     "under",
     false,
     20.5,
-    -118,
-    "caesars"
+    -109,
+    "prophetx"
    ],
    [
     "3133626",
     "Kenrich Williams",
     "OKC",
     "BKN",
-    0.1209,
+    0.1206,
     "over",
     true,
     8.5,
-    -103,
-    "prophetx"
+    -133,
+    "pinnacle"
    ],
    [
     "4432194",
     "Day'Ron Sharpe",
     "BKN",
     "OKC",
-    -0.1498,
+    -0.1481,
     "under",
     true,
     9.5,
-    -115,
+    -110,
     "betmgm"
    ],
    [
@@ -37043,12 +37043,12 @@
     "Ajay Mitchell",
     "OKC",
     "BKN",
-    0.0685,
+    0.0642,
     "over",
     false,
     18.5,
-    102,
-    "fanduel"
+    109,
+    "prophetx"
    ]
   ],
   "threes": [
@@ -37057,7 +37057,7 @@
     "Kenrich Williams",
     "OKC",
     "BKN",
-    0.1499,
+    0.1566,
     "over",
     true,
     1.5,
@@ -37069,23 +37069,23 @@
     "Michael Porter Jr.",
     "BKN",
     "OKC",
-    0.1336,
+    0.153,
     "over",
     true,
     2.5,
-    -140,
-    "betmgm"
+    -137,
+    "4cx"
    ],
    [
     "4432194",
     "Day'Ron Sharpe",
     "BKN",
     "OKC",
-    -0.1177,
+    -0.1232,
     "under",
-    false,
+    true,
     0.5,
-    -207,
+    -315,
     "draftkings"
    ],
    [
@@ -37093,11 +37093,11 @@
     "Ajay Mitchell",
     "OKC",
     "BKN",
-    0.1347,
+    0.1406,
     "over",
     true,
     1.5,
-    172,
+    184,
     "4cx"
    ],
    [
@@ -37105,11 +37105,11 @@
     "Mikel Brown Jr.",
     "BKN",
     "OKC",
-    0.1,
+    0.1182,
     "over",
     false,
     2.5,
-    137,
+    139,
     "prophetx"
    ],
    [
@@ -37117,9 +37117,9 @@
     "Egor Demin",
     "BKN",
     "OKC",
-    0.1139,
+    0.1349,
     "over",
-    false,
+    true,
     2.5,
     162,
     "prophetx"
@@ -37134,23 +37134,23 @@
     "Matisse Thybulle",
     "LAL",
     "HOU",
-    -0.1156,
+    -0.1133,
     "under",
     false,
     5.5,
-    107,
-    "draftkings"
+    104,
+    "prophetx"
    ],
    [
     "3945274",
     "Luka Doncic",
     "LAL",
     "HOU",
-    0.072,
+    0.0729,
     "over",
     false,
     32.5,
-    -107,
+    -105,
     "prophetx"
    ],
    [
@@ -37158,11 +37158,11 @@
     "Austin Reaves",
     "LAL",
     "HOU",
-    0.07,
+    0.0685,
     "over",
     false,
     20.5,
-    -107,
+    -111,
     "prophetx"
    ],
    [
@@ -37170,24 +37170,24 @@
     "Jake LaRavia",
     "LAL",
     "HOU",
-    -0.0691,
+    -0.06,
     "under",
     false,
     6.5,
-    -114,
-    "4cx"
+    -115,
+    "draftkings"
    ],
    [
     "4684740",
     "Amen Thompson",
     "HOU",
     "LAL",
-    -0.1358,
+    -0.1451,
     "under",
     true,
     15.5,
-    -111,
-    "prophetx"
+    -105,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -37196,11 +37196,11 @@
     "Marcus Smart",
     "HOU",
     "LAL",
-    0.1741,
+    0.1829,
     "over",
     true,
     0.5,
-    -199,
+    -209,
     "draftkings"
    ],
    [
@@ -37208,7 +37208,7 @@
     "Matisse Thybulle",
     "LAL",
     "HOU",
-    -0.1758,
+    -0.1762,
     "under",
     true,
     1.5,
@@ -37220,24 +37220,24 @@
     "Amen Thompson",
     "HOU",
     "LAL",
-    0.2156,
+    0.2237,
     "over",
     true,
     0.5,
-    371,
-    "prophetx"
+    427,
+    "4cx"
    ],
    [
     "4871144",
     "Alperen Sengun",
     "HOU",
     "LAL",
-    0.3086,
+    0.3037,
     "over",
     true,
     0.5,
-    -132,
-    "caesars"
+    -116,
+    "4cx"
    ]
   ]
  },
@@ -37245,16 +37245,28 @@
   "date": "2026-11-30",
   "points": [
    [
+    "4065648",
+    "Jayson Tatum",
+    "BOS",
+    "DAL",
+    0.07,
+    "over",
+    false,
+    27.5,
+    -103,
+    "prophetx"
+   ],
+   [
     "6442",
     "Kyrie Irving",
     "DAL",
     "BOS",
-    -0.0642,
+    -0.0731,
     "under",
     false,
-    20.5,
-    -118,
-    "draftkings"
+    19.5,
+    -105,
+    "caesars"
    ]
   ],
   "threes": [
@@ -37263,11 +37275,11 @@
     "Jayson Tatum",
     "BOS",
     "DAL",
-    0.0673,
+    0.0572,
     "over",
     false,
     2.5,
-    -151,
+    -155,
     "4cx"
    ],
    [
@@ -37275,19 +37287,19 @@
     "P.J. Washington",
     "DAL",
     "BOS",
-    0.1957,
+    0.2047,
     "over",
     true,
     1.5,
-    -123,
-    "prophetx"
+    -121,
+    "4cx"
    ],
    [
     "4278594",
     "Naji Marshall",
     "DAL",
     "BOS",
-    0.1793,
+    0.1884,
     "over",
     true,
     0.5,
@@ -37299,11 +37311,11 @@
     "Cooper Flagg",
     "DAL",
     "BOS",
-    0.2102,
+    0.2125,
     "over",
     true,
     1.5,
-    -105,
+    -101,
     "prophetx"
    ],
    [
@@ -37311,12 +37323,12 @@
     "Zaccharie Risacher",
     "DAL",
     "BOS",
-    0.2167,
+    0.2264,
     "over",
     true,
     0.5,
-    -183,
-    "4cx"
+    -197,
+    "caesars"
    ]
   ]
  },
@@ -37324,40 +37336,28 @@
   "date": "2026-11-30",
   "points": [
    [
-    "3134907",
-    "Kyle Kuzma",
-    "MIL",
-    "SA",
-    -0.0852,
-    "under",
-    false,
-    12.5,
-    -106,
-    "fanduel"
-   ],
-   [
     "4432848",
     "Jaime Jaquez Jr.",
     "MIL",
     "SA",
-    -0.0754,
+    -0.0719,
     "under",
     false,
     12.5,
     -118,
-    "fanduel"
+    "prophetx"
    ],
    [
     "5164559",
     "Nate Ament",
     "MIL",
     "SA",
-    -0.1075,
+    -0.1053,
     "under",
     false,
     7.5,
-    101,
-    "4cx"
+    -110,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -37366,7 +37366,7 @@
     "De'Aaron Fox",
     "SA",
     "MIL",
-    0.1108,
+    0.1052,
     "over",
     false,
     1.5,
@@ -37378,7 +37378,7 @@
     "Dylan Harper",
     "SA",
     "MIL",
-    0.0785,
+    0.1169,
     "over",
     false,
     0.5,
@@ -37395,23 +37395,23 @@
     "Zach LaVine",
     "SAC",
     "NO",
-    0.1127,
+    0.1124,
     "over",
     false,
     18.5,
-    -101,
-    "4cx"
+    -104,
+    "draftkings"
    ],
    [
     "3155942",
     "Domantas Sabonis",
     "SAC",
     "NO",
-    0.1388,
+    0.1287,
     "over",
     true,
     14.5,
-    -103,
+    -113,
     "prophetx"
    ],
    [
@@ -37419,7 +37419,7 @@
     "De'Andre Hunter",
     "SAC",
     "NO",
-    -0.1256,
+    -0.1232,
     "under",
     true,
     15.5,
@@ -37431,47 +37431,47 @@
     "Herbert Jones",
     "NO",
     "SAC",
-    0.0646,
+    0.0727,
     "over",
     false,
     8.5,
-    -118,
-    "prophetx"
+    -101,
+    "4cx"
    ],
    [
     "4594327",
     "Keegan Murray",
     "SAC",
     "NO",
-    -0.1421,
+    -0.1406,
     "under",
     true,
     11.5,
-    126,
-    "prophetx"
+    112,
+    "4cx"
    ],
    [
     "5061589",
     "Yves Missi",
     "NO",
     "SAC",
-    0.1441,
+    0.1493,
     "over",
     true,
     5.5,
-    -106,
-    "draftkings"
+    -123,
+    "prophetx"
    ],
    [
     "5142620",
     "Darius Acuff Jr.",
     "SAC",
     "NO",
-    0.0854,
+    0.0857,
     "over",
     false,
     24.5,
-    -107,
+    -105,
     "prophetx"
    ]
   ],
@@ -37481,24 +37481,24 @@
     "Zach LaVine",
     "SAC",
     "NO",
-    0.0563,
+    0.0502,
     "over",
     false,
     2.5,
-    103,
-    "caesars"
+    114,
+    "prophetx"
    ],
    [
     "4277813",
     "Herbert Jones",
     "NO",
     "SAC",
-    0.1689,
+    0.1559,
     "over",
     true,
     1.5,
-    128,
-    "4cx"
+    129,
+    "prophetx"
    ]
   ]
  }
