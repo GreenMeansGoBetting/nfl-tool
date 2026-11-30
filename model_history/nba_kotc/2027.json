@@ -15535,7 +15535,7 @@
    },
    {
     "id": "4278073",
-    "lead": 0.1418,
+    "lead": 0.1419,
     "name": "Shai Gilgeous-Alexander",
     "proj": 42.5,
     "team": "OKC"
@@ -15654,9 +15654,9 @@
    },
    {
     "id": "4251",
-    "lead": 0.0037,
+    "lead": 0.0036,
     "name": "Paul George",
-    "proj": 27.5,
+    "proj": 27.4,
     "team": "BOS"
    },
    {
@@ -15835,6 +15835,13 @@
     "team": "BOS"
    },
    {
+    "id": "5107199",
+    "lead": 0.0001,
+    "name": "Daniss Jenkins",
+    "proj": 22.8,
+    "team": "DET"
+   },
+   {
     "id": "5082206",
     "lead": 0.0001,
     "name": "Brayden Burries",
@@ -15860,13 +15867,6 @@
     "lead": 0.0001,
     "name": "Kevin Huerter",
     "proj": 16.7,
-    "team": "DET"
-   },
-   {
-    "id": "5107199",
-    "lead": 0.0,
-    "name": "Daniss Jenkins",
-    "proj": 22.8,
     "team": "DET"
    },
    {
