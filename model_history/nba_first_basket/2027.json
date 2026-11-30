@@ -25932,9 +25932,16 @@
     true,
     "draftkings"
    ],
+   "3157465": [
+    "Duncan Robinson",
+    0.082,
+    null,
+    false,
+    null
+   ],
    "3908845": [
     "John Collins",
-    0.088,
+    0.089,
     700,
     false,
     "fanduel"
@@ -25952,13 +25959,6 @@
     700,
     false,
     "hard_rock"
-   ],
-   "4278562": [
-    "Paul Reed",
-    0.084,
-    null,
-    false,
-    null
    ],
    "4431767": [
     "Christian Braun",
@@ -27157,9 +27157,16 @@
    ]
   ],
   "players": {
+   "3157465": [
+    "Duncan Robinson",
+    0.082,
+    null,
+    false,
+    null
+   ],
    "3908845": [
     "John Collins",
-    0.087,
+    0.088,
     null,
     false,
     null
@@ -27174,13 +27181,6 @@
    "4066372": [
     "Kevin Huerter",
     0.09,
-    null,
-    false,
-    null
-   ],
-   "4278562": [
-    "Paul Reed",
-    0.083,
     null,
     false,
     null
@@ -27201,7 +27201,7 @@
    ],
    "4684742": [
     "Ausar Thompson",
-    0.084,
+    0.085,
     null,
     false,
     null
