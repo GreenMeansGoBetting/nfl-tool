@@ -2197,6 +2197,10 @@
   "away": "ATL",
   "away_pts": 14.7,
   "date": "2026-11-29",
+  "final": [
+   14,
+   28
+  ],
   "frozen": true,
   "home": "MIN",
   "home_pts": 22.3,
@@ -2243,9 +2247,11 @@
   "spread": -6.5,
   "spread_edge": 1.2,
   "spread_pick": "home",
+  "spread_result": "win",
   "total": 41.5,
   "total_edge": 4.5,
   "total_pick": "under",
+  "total_result": "loss",
   "updated": "2026-11-28T20:18Z",
   "week": 12
  },
@@ -2253,6 +2259,10 @@
   "away": "BAL",
   "away_pts": 14.7,
   "date": "2026-11-29",
+  "final": [
+   23,
+   26
+  ],
   "frozen": true,
   "home": "HOU",
   "home_pts": 27.1,
@@ -2301,9 +2311,11 @@
   "spread": -6.5,
   "spread_edge": 5.9,
   "spread_pick": "home",
+  "spread_result": "loss",
   "total": 47.5,
   "total_edge": 5.7,
   "total_pick": "under",
+  "total_result": "loss",
   "updated": "2026-11-28T20:18Z",
   "week": 12
  },
@@ -2557,10 +2569,76 @@
   "updated": "2026-11-26T21:47Z",
   "week": 12
  },
+ "2026_12_LV_CLE": {
+  "away": "LV",
+  "away_pts": 20.1,
+  "date": "2026-11-29",
+  "final": [
+   16,
+   13
+  ],
+  "frozen": true,
+  "home": "CLE",
+  "home_pts": 23.9,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": -0.07,
+     "explosive": 1.086,
+     "passing": 0.337,
+     "penalties": 1.925,
+     "redzone": 0.736,
+     "rushing": -0.935,
+     "sacks": 0.159,
+     "scheme": -0.382,
+     "third": 0.841,
+     "trenches": -1.23,
+     "turnovers": -0.008
+    },
+    "r": -5.8,
+    "s": 1.66,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": 0.732,
+     "explosive": 0.975,
+     "passing": 1.078,
+     "penalties": -1.354,
+     "redzone": 0.647,
+     "rushing": 0.508,
+     "sacks": -2.262,
+     "scheme": 1.236,
+     "third": 0.125,
+     "trenches": -2.08,
+     "turnovers": -0.388
+    },
+    "r": -2.72,
+    "s": 2.132,
+    "t": 1.0
+   },
+   "league": 23.115
+  },
+  "qb_out": [],
+  "spread": -6.5,
+  "spread_edge": 2.7,
+  "spread_pick": "away",
+  "spread_result": "win",
+  "total": 38.5,
+  "total_edge": 5.5,
+  "total_pick": "over",
+  "total_result": "loss",
+  "updated": "2026-11-29T20:42Z",
+  "week": 12
+ },
  "2026_12_NE_LAC": {
   "away": "NE",
   "away_pts": 18.0,
   "date": "2026-11-29",
+  "final": [
+   35,
+   10
+  ],
   "frozen": true,
   "home": "LAC",
   "home_pts": 15.8,
@@ -2610,9 +2688,11 @@
   "spread": 2.5,
   "spread_edge": 0.3,
   "spread_pick": "home",
+  "spread_result": "loss",
   "total": 35.5,
   "total_edge": 1.6,
   "total_pick": "under",
+  "total_result": "loss",
   "updated": "2026-11-28T20:18Z",
   "week": 12
  },
@@ -2620,6 +2700,10 @@
   "away": "NO",
   "away_pts": 20.6,
   "date": "2026-11-29",
+  "final": [
+   9,
+   19
+  ],
   "frozen": true,
   "home": "CIN",
   "home_pts": 31.7,
@@ -2666,9 +2750,11 @@
   "spread": -9.5,
   "spread_edge": 1.6,
   "spread_pick": "home",
+  "spread_result": "win",
   "total": 48.5,
   "total_edge": 3.8,
   "total_pick": "over",
+  "total_result": "loss",
   "updated": "2026-11-28T20:18Z",
   "week": 12
  },
@@ -2676,6 +2762,10 @@
   "away": "NYG",
   "away_pts": 22.1,
   "date": "2026-11-29",
+  "final": [
+   34,
+   30
+  ],
   "frozen": true,
   "home": "IND",
   "home_pts": 16.5,
@@ -2724,9 +2814,11 @@
   "spread": 5.5,
   "spread_edge": 0.2,
   "spread_pick": "away",
+  "spread_result": "loss",
   "total": 42.5,
   "total_edge": 3.9,
   "total_pick": "under",
+  "total_result": "loss",
   "updated": "2026-11-28T20:18Z",
   "week": 12
  },
@@ -2734,6 +2826,10 @@
   "away": "NYJ",
   "away_pts": 22.3,
   "date": "2026-11-29",
+  "final": [
+   23,
+   12
+  ],
   "frozen": true,
   "home": "MIA",
   "home_pts": 16.9,
@@ -2782,9 +2878,11 @@
   "spread": 5.5,
   "spread_edge": 0.1,
   "spread_pick": "home",
+  "spread_result": "loss",
   "total": 40.5,
   "total_edge": 1.2,
   "total_pick": "under",
+  "total_result": "win",
   "updated": "2026-11-28T20:18Z",
   "week": 12
  },
@@ -2856,6 +2954,10 @@
   "away": "SEA",
   "away_pts": 20.4,
   "date": "2026-11-29",
+  "final": [
+   17,
+   20
+  ],
   "frozen": true,
   "home": "SF",
   "home_pts": 20.8,
@@ -2904,9 +3006,11 @@
   "spread": 1.5,
   "spread_edge": 1.9,
   "spread_pick": "home",
+  "spread_result": "win",
   "total": 42.5,
   "total_edge": 1.2,
   "total_pick": "under",
+  "total_result": "win",
   "updated": "2026-11-28T20:18Z",
   "week": 12
  },
@@ -2914,6 +3018,10 @@
   "away": "TEN",
   "away_pts": 15.2,
   "date": "2026-11-29",
+  "final": [
+   20,
+   37
+  ],
   "frozen": true,
   "home": "JAX",
   "home_pts": 32.4,
@@ -2960,9 +3068,11 @@
   "spread": -14.5,
   "spread_edge": 2.7,
   "spread_pick": "home",
+  "spread_result": "win",
   "total": 48.5,
   "total_edge": 0.9,
   "total_pick": "under",
+  "total_result": "loss",
   "updated": "2026-11-28T20:18Z",
   "week": 12
  },
@@ -2970,6 +3080,10 @@
   "away": "WAS",
   "away_pts": 25.3,
   "date": "2026-11-29",
+  "final": [
+   27,
+   17
+  ],
   "frozen": true,
   "home": "ARI",
   "home_pts": 21.7,
@@ -3016,9 +3130,11 @@
   "spread": 6.5,
   "spread_edge": 2.9,
   "spread_pick": "home",
+  "spread_result": "loss",
   "total": 41.5,
   "total_edge": 5.6,
   "total_pick": "over",
+  "total_result": "win",
   "updated": "2026-11-28T20:18Z",
   "week": 12
  }
