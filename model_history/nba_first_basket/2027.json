@@ -26353,16 +26353,9 @@
    ]
   ],
   "players": {
-   "3064440": [
-    "Zach LaVine",
-    0.088,
-    950,
-    false,
-    "fanduel"
-   ],
    "3155942": [
     "Domantas Sabonis",
-    0.114,
+    0.115,
     750,
     false,
     "hard_rock"
@@ -26376,7 +26369,7 @@
    ],
    "4065732": [
     "De'Andre Hunter",
-    0.082,
+    0.084,
     950,
     false,
     "fanduel"
@@ -26395,9 +26388,16 @@
     false,
     null
    ],
+   "4431679": [
+    "Precious Achiuwa",
+    0.08,
+    null,
+    false,
+    null
+   ],
    "4594327": [
     "Keegan Murray",
-    0.081,
+    0.083,
     1100,
     false,
     "hard_rock"
@@ -26411,7 +26411,7 @@
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.109,
+    0.111,
     850,
     false,
     "bet365"
@@ -27777,13 +27777,6 @@
    ]
   ],
   "players": {
-   "3064440": [
-    "Zach LaVine",
-    0.094,
-    null,
-    false,
-    null
-   ],
    "3136193": [
     "Devin Booker",
     0.118,
@@ -27800,14 +27793,14 @@
    ],
    "3155942": [
     "Domantas Sabonis",
-    0.121,
+    0.122,
     null,
     false,
     null
    ],
    "4065732": [
     "De'Andre Hunter",
-    0.087,
+    0.089,
     null,
     false,
     null
@@ -27815,6 +27808,13 @@
    "4066383": [
     "Miles Bridges",
     0.087,
+    null,
+    false,
+    null
+   ],
+   "4431679": [
+    "Precious Achiuwa",
+    0.085,
     null,
     false,
     null
@@ -27828,7 +27828,7 @@
    ],
    "4594327": [
     "Keegan Murray",
-    0.086,
+    0.088,
     null,
     false,
     null
@@ -27842,7 +27842,7 @@
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.115,
+    0.118,
     null,
     false,
     null
