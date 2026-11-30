@@ -25911,23 +25911,16 @@
    ]
   ],
   "players": {
-   "3064290": [
-    "Aaron Gordon",
-    0.097,
-    980,
-    false,
-    "draftkings"
-   ],
    "3112335": [
     "Nikola Jokic",
-    0.114,
+    0.152,
     490,
     false,
     "fanduel"
    ],
    "3138196": [
     "Cameron Johnson",
-    0.103,
+    0.135,
     1200,
     true,
     "draftkings"
@@ -25946,13 +25939,6 @@
     false,
     "fanduel"
    ],
-   "3936299": [
-    "Jamal Murray",
-    0.107,
-    500,
-    false,
-    "hard_rock"
-   ],
    "4066372": [
     "Kevin Huerter",
     0.091,
@@ -25960,12 +25946,12 @@
     false,
     "hard_rock"
    ],
-   "4431767": [
-    "Christian Braun",
-    0.092,
-    1500,
-    true,
-    "fanduel"
+   "4565698": [
+    "Bryce Hopkins",
+    0.106,
+    null,
+    false,
+    null
    ],
    "4684742": [
     "Ausar Thompson",
@@ -25973,6 +25959,13 @@
     1100,
     false,
     "fanduel"
+   ],
+   "4698719": [
+    "Trevon Brazile",
+    0.12,
+    null,
+    false,
+    null
    ],
    "5107199": [
     "Daniss Jenkins",
@@ -27264,30 +27257,16 @@
     false,
     null
    ],
-   "3064290": [
-    "Aaron Gordon",
-    0.086,
-    null,
-    false,
-    null
-   ],
    "3112335": [
     "Nikola Jokic",
-    0.101,
+    0.134,
     null,
     false,
     null
    ],
    "3138196": [
     "Cameron Johnson",
-    0.091,
-    null,
-    false,
-    null
-   ],
-   "3936299": [
-    "Jamal Murray",
-    0.095,
+    0.12,
     null,
     false,
     null
@@ -27299,9 +27278,16 @@
     false,
     null
    ],
-   "4431767": [
-    "Christian Braun",
-    0.082,
+   "4565698": [
+    "Bryce Hopkins",
+    0.094,
+    null,
+    false,
+    null
+   ],
+   "4698719": [
+    "Trevon Brazile",
+    0.106,
     null,
     false,
     null
