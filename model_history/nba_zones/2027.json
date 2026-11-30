@@ -36792,5 +36792,199 @@
     "pinnacle"
    ]
   ]
+ },
+ "401910061": {
+  "date": "2026-11-30",
+  "points": [],
+  "threes": [
+   [
+    "4277905",
+    "Trae Young",
+    "WSH",
+    "CHA",
+    0.2166,
+    "over",
+    true,
+    1.5,
+    -176,
+    "prophetx"
+   ],
+   [
+    "5174563",
+    "Kyshawn George",
+    "WSH",
+    "CHA",
+    0.1363,
+    "over",
+    true,
+    2.5,
+    154,
+    "fanduel"
+   ],
+   [
+    "6583",
+    "Anthony Davis",
+    "WSH",
+    "CHA",
+    0.1495,
+    "over",
+    true,
+    0.5,
+    -111,
+    "prophetx"
+   ]
+  ]
+ },
+ "401910062": {
+  "date": "2026-11-30",
+  "points": [],
+  "threes": []
+ },
+ "401910063": {
+  "date": "2026-11-30",
+  "points": [
+   [
+    "3064514",
+    "Julius Randle",
+    "BKN",
+    "OKC",
+    -0.0925,
+    "under",
+    false,
+    20.5,
+    -117,
+    "caesars"
+   ],
+   [
+    "3133626",
+    "Kenrich Williams",
+    "OKC",
+    "BKN",
+    0.1209,
+    "over",
+    true,
+    7.5,
+    -127,
+    "caesars"
+   ],
+   [
+    "4432194",
+    "Day'Ron Sharpe",
+    "BKN",
+    "OKC",
+    -0.1498,
+    "under",
+    true,
+    9.5,
+    -114,
+    "caesars"
+   ],
+   [
+    "4900671",
+    "Ajay Mitchell",
+    "OKC",
+    "BKN",
+    0.0685,
+    "over",
+    false,
+    18.5,
+    -107,
+    "prophetx"
+   ]
+  ],
+  "threes": [
+   [
+    "3133626",
+    "Kenrich Williams",
+    "OKC",
+    "BKN",
+    0.1499,
+    "over",
+    true,
+    1.5,
+    131,
+    "caesars"
+   ],
+   [
+    "4278104",
+    "Michael Porter Jr.",
+    "BKN",
+    "OKC",
+    0.1336,
+    "over",
+    true,
+    2.5,
+    -128,
+    "prophetx"
+   ],
+   [
+    "4432194",
+    "Day'Ron Sharpe",
+    "BKN",
+    "OKC",
+    -0.1177,
+    "under",
+    false,
+    0.5,
+    -208,
+    "draftkings"
+   ],
+   [
+    "4900671",
+    "Ajay Mitchell",
+    "OKC",
+    "BKN",
+    0.1347,
+    "over",
+    true,
+    1.5,
+    165,
+    "caesars"
+   ],
+   [
+    "5101761",
+    "Mikel Brown Jr.",
+    "BKN",
+    "OKC",
+    0.1,
+    "over",
+    false,
+    2.5,
+    114,
+    "prophetx"
+   ],
+   [
+    "5175643",
+    "Egor Demin",
+    "BKN",
+    "OKC",
+    0.1139,
+    "over",
+    false,
+    2.5,
+    125,
+    "caesars"
+   ]
+  ]
+ },
+ "401910064": {
+  "date": "2026-11-30",
+  "points": [],
+  "threes": []
+ },
+ "401910065": {
+  "date": "2026-11-30",
+  "points": [],
+  "threes": []
+ },
+ "401910066": {
+  "date": "2026-11-30",
+  "points": [],
+  "threes": []
+ },
+ "401910067": {
+  "date": "2026-11-30",
+  "points": [],
+  "threes": []
  }
 }
