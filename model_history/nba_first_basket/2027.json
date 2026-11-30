@@ -25611,6 +25611,11 @@
     "draftkings"
    ]
   },
+  "result": {
+   "scorer": "4683021",
+   "team": "POR",
+   "tip": "POR"
+  },
   "tip_home": 0.796
  },
  "401910059": {
@@ -25967,7 +25972,7 @@
     null
    ]
   },
-  "tip_home": 0.396
+  "tip_home": 0.395
  },
  "401910063": {
   "away": "OKC",
@@ -26145,7 +26150,7 @@
     null
    ]
   },
-  "tip_home": 0.325
+  "tip_home": 0.324
  },
  "401910065": {
   "away": "BOS",
@@ -26328,7 +26333,7 @@
  "401910067": {
   "away": "NO",
   "date": "2026-11-30",
-  "first_home": 0.524,
+  "first_home": 0.528,
   "home": "SAC",
   "jumpers": [
    [
@@ -26343,35 +26348,35 @@
   "players": {
    "3155942": [
     "Domantas Sabonis",
-    0.124,
+    0.125,
     null,
     false,
     null
    ],
    "3442": [
     "DeAndre Jordan",
-    0.069,
+    0.068,
     null,
     false,
     null
    ],
    "4065732": [
     "De'Andre Hunter",
-    0.09,
+    0.091,
     null,
     false,
     null
    ],
    "4277813": [
     "Herbert Jones",
-    0.091,
+    0.088,
     null,
     false,
     null
    ],
    "4397688": [
     "Trey Murphy III",
-    0.112,
+    0.116,
     null,
     false,
     null
@@ -26385,34 +26390,34 @@
    ],
    "4594327": [
     "Keegan Murray",
-    0.091,
+    0.092,
     null,
     false,
     null
    ],
    "5061589": [
     "Yves Missi",
-    0.082,
+    0.08,
     null,
     false,
     null
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.113,
+    0.114,
     null,
     false,
     null
    ],
    "5144091": [
     "Jeremiah Fears",
-    0.104,
+    0.101,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.573
+  "tip_home": 0.583
  },
  "401910068": {
   "away": "IND",
@@ -26501,7 +26506,7 @@
     null
    ]
   },
-  "tip_home": 0.518
+  "tip_home": 0.519
  },
  "401910069": {
   "away": "MEM",
@@ -26951,7 +26956,7 @@
  "401910074": {
   "away": "MIN",
   "date": "2026-12-01",
-  "first_home": 0.532,
+  "first_home": 0.534,
   "home": "POR",
   "jumpers": [
    [
@@ -26973,14 +26978,14 @@
    ],
    "4279888": [
     "Ja Morant",
-    0.121,
+    0.12,
     null,
     false,
     null
    ],
    "4397002": [
     "Ayo Dosunmu",
-    0.103,
+    0.102,
     null,
     false,
     null
@@ -26994,14 +26999,14 @@
    ],
    "4431736": [
     "Toumani Camara",
-    0.081,
+    0.08,
     null,
     false,
     null
    ],
    "4432847": [
     "Terrence Shannon Jr.",
-    0.086,
+    0.085,
     null,
     false,
     null
@@ -27015,27 +27020,27 @@
    ],
    "4683021": [
     "Deni Avdija",
-    0.136,
+    0.141,
     null,
     false,
     null
    ],
    "5081727": [
     "Sidy Cissoko",
-    0.087,
+    0.086,
     null,
     false,
     null
    ],
    "5105565": [
     "Donovan Clingan",
-    0.086,
+    0.085,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.597
+  "tip_home": 0.603
  },
  "401910075": {
   "away": "UTAH",
