@@ -15528,21 +15528,21 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.2779,
+    "lead": 0.2777,
     "name": "Victor Wembanyama",
     "proj": 50.2,
     "team": "SA"
    },
    {
     "id": "3945274",
-    "lead": 0.2065,
+    "lead": 0.2062,
     "name": "Luka Doncic",
     "proj": 47.8,
     "team": "LAL"
    },
    {
     "id": "4278073",
-    "lead": 0.1062,
+    "lead": 0.1061,
     "name": "Shai Gilgeous-Alexander",
     "proj": 42.5,
     "team": "OKC"
@@ -15584,9 +15584,9 @@
    },
    {
     "id": "4871144",
-    "lead": 0.0294,
+    "lead": 0.0298,
     "name": "Alperen Sengun",
-    "proj": 36.1,
+    "proj": 36.2,
     "team": "HOU"
    },
    {
@@ -15612,9 +15612,9 @@
    },
    {
     "id": "4066457",
-    "lead": 0.0099,
+    "lead": 0.0101,
     "name": "Austin Reaves",
-    "proj": 31.7,
+    "proj": 31.8,
     "team": "LAL"
    },
    {
