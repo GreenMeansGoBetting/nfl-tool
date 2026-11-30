@@ -26340,12 +26340,12 @@
  "401910067": {
   "away": "NO",
   "date": "2026-11-30",
-  "first_home": 0.535,
+  "first_home": 0.494,
   "home": "SAC",
   "jumpers": [
    [
-    "5061589",
-    "Yves Missi"
+    "3442",
+    "DeAndre Jordan"
    ],
    [
     "3155942",
@@ -26355,76 +26355,76 @@
   "players": {
    "3064440": [
     "Zach LaVine",
-    0.096,
+    0.088,
     950,
     false,
     "fanduel"
    ],
    "3155942": [
     "Domantas Sabonis",
-    0.123,
+    0.114,
     750,
     false,
     "hard_rock"
    ],
+   "3442": [
+    "DeAndre Jordan",
+    0.068,
+    null,
+    false,
+    null
+   ],
    "4065732": [
     "De'Andre Hunter",
-    0.089,
+    0.082,
     950,
     false,
     "fanduel"
    ],
-   "4277813": [
-    "Herbert Jones",
-    0.079,
-    1100,
-    false,
-    "bet365"
-   ],
    "4395628": [
     "Zion Williamson",
-    0.1,
+    0.114,
     650,
     false,
     "fanduel"
    ],
-   "4397688": [
-    "Trey Murphy III",
-    0.104,
-    700,
+   "4397136": [
+    "Saddiq Bey",
+    0.088,
+    null,
     false,
-    "bet365"
+    null
    ],
    "4594327": [
     "Keegan Murray",
-    0.088,
+    0.081,
     1100,
     false,
     "hard_rock"
    ],
-   "5061589": [
-    "Yves Missi",
-    0.073,
-    1270,
+   "4869780": [
+    "Derik Queen",
+    0.114,
+    null,
     false,
-    "fliff"
+    null
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.118,
+    0.109,
     850,
-    true,
+    false,
     "bet365"
    ],
    "5144091": [
     "Jeremiah Fears",
-    0.09,
+    0.102,
     650,
     false,
     "fanduel"
    ]
   },
-  "tip_home": 0.606
+  "tip_home": 0.481
  },
  "401910068": {
   "away": "IND",
@@ -27586,7 +27586,7 @@
  "401910081": {
   "away": "LAL",
   "date": "2026-12-02",
-  "first_home": 0.398,
+  "first_home": 0.428,
   "home": "NO",
   "jumpers": [
    [
@@ -27594,83 +27594,83 @@
     "Walker Kessler"
    ],
    [
-    "5061589",
-    "Yves Missi"
+    "3442",
+    "DeAndre Jordan"
    ]
   ],
   "players": {
+   "3442": [
+    "DeAndre Jordan",
+    0.057,
+    null,
+    false,
+    null
+   ],
    "3907498": [
     "Matisse Thybulle",
-    0.088,
+    0.084,
     null,
     false,
     null
    ],
    "3945274": [
     "Luka Doncic",
-    0.187,
+    0.177,
     null,
     false,
     null
    ],
    "4066457": [
     "Austin Reaves",
-    0.127,
-    null,
-    false,
-    null
-   ],
-   "4277813": [
-    "Herbert Jones",
-    0.068,
+    0.12,
     null,
     false,
     null
    ],
    "4395628": [
     "Zion Williamson",
-    0.086,
+    0.096,
     null,
     false,
     null
    ],
-   "4397688": [
-    "Trey Murphy III",
-    0.089,
+   "4397136": [
+    "Saddiq Bey",
+    0.074,
     null,
     false,
     null
    ],
    "4433136": [
     "Walker Kessler",
-    0.095,
+    0.09,
     null,
     false,
     null
    ],
    "4592691": [
     "Jake LaRavia",
-    0.082,
+    0.078,
     null,
     false,
     null
    ],
-   "5061589": [
-    "Yves Missi",
-    0.063,
+   "4869780": [
+    "Derik Queen",
+    0.096,
     null,
     false,
     null
    ],
    "5144091": [
     "Jeremiah Fears",
-    0.077,
+    0.086,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.191
+  "tip_home": 0.282
  },
  "401910082": {
   "away": "BKN",
