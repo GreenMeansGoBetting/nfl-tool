@@ -25141,6 +25141,11 @@
     "draftkings"
    ]
   },
+  "result": {
+   "scorer": "3136193",
+   "team": "PHX",
+   "tip": "UTAH"
+  },
   "tip_home": 0.623
  },
  "401910054": {
@@ -25769,7 +25774,7 @@
     "thescore"
    ]
   },
-  "tip_home": 0.336
+  "tip_home": 0.335
  },
  "401910061": {
   "away": "WSH",
@@ -26159,7 +26164,7 @@
    ],
    "4065648": [
     "Jayson Tatum",
-    0.141,
+    0.142,
     null,
     false,
     null
@@ -26214,7 +26219,7 @@
     null
    ]
   },
-  "tip_home": 0.437
+  "tip_home": 0.436
  },
  "401910066": {
   "away": "SA",
@@ -26639,7 +26644,7 @@
    ],
    "4869342": [
     "Dyson Daniels",
-    0.083,
+    0.082,
     null,
     false,
     null
@@ -26659,7 +26664,7 @@
     null
    ]
   },
-  "tip_home": 0.629
+  "tip_home": 0.63
  },
  "401910071": {
   "away": "NY",
@@ -26837,12 +26842,12 @@
     null
    ]
   },
-  "tip_home": 0.422
+  "tip_home": 0.421
  },
  "401910073": {
   "away": "LAC",
   "date": "2026-12-01",
-  "first_home": 0.425,
+  "first_home": 0.422,
   "home": "PHX",
   "jumpers": [
    [
@@ -26864,21 +26869,21 @@
    ],
    "3136193": [
     "Devin Booker",
-    0.101,
+    0.104,
     null,
     false,
     null
    ],
    "3155526": [
     "Dillon Brooks",
-    0.075,
+    0.073,
     null,
     false,
     null
    ],
    "3913176": [
     "Brandon Ingram",
-    0.118,
+    0.119,
     null,
     false,
     null
@@ -26892,41 +26897,41 @@
    ],
    "4066383": [
     "Miles Bridges",
-    0.078,
+    0.077,
     null,
     false,
     null
    ],
    "4066648": [
     "Rui Hachimura",
-    0.125,
+    0.126,
     null,
     false,
     null
    ],
    "4396907": [
     "Darius Garland",
-    0.137,
+    0.138,
     null,
     false,
     null
    ],
    "4437244": [
     "Jalen Green",
-    0.089,
+    0.088,
     null,
     false,
     null
    ],
    "4601023": [
     "Oso Ighodaro",
-    0.065,
+    0.063,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.274
+  "tip_home": 0.264
  },
  "401910074": {
   "away": "MIN",
@@ -27049,14 +27054,14 @@
    ],
    "4432811": [
     "Josh Green",
-    0.082,
+    0.08,
     null,
     false,
     null
    ],
    "4433627": [
     "Keyonte George",
-    0.146,
+    0.144,
     null,
     false,
     null
@@ -27070,7 +27075,7 @@
    ],
    "4873138": [
     "Ace Bailey",
-    0.11,
+    0.109,
     null,
     false,
     null
@@ -27084,7 +27089,7 @@
    ],
    "5041955": [
     "Darryn Peterson",
-    0.116,
+    0.122,
     null,
     false,
     null
