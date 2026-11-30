@@ -36646,15 +36646,27 @@
   "date": "2026-11-29",
   "points": [
    [
+    "3064440",
+    "Zach LaVine",
+    "SAC",
+    "MIN",
+    -0.0913,
+    "under",
+    false,
+    16.5,
+    -130,
+    "pinnacle"
+   ],
+   [
     "3136196",
     "Trey Lyles",
     "MIN",
     "SAC",
-    0.1187,
+    0.1192,
     "over",
     false,
     7.5,
-    106,
+    108,
     "prophetx"
    ],
    [
@@ -36662,11 +36674,11 @@
     "De'Andre Hunter",
     "SAC",
     "MIN",
-    -0.0736,
+    -0.0744,
     "under",
     false,
     14.5,
-    118,
+    109,
     "prophetx"
    ],
    [
@@ -36674,11 +36686,11 @@
     "Jaden McDaniels",
     "MIN",
     "SAC",
-    0.116,
+    0.1162,
     "over",
     false,
     19.5,
-    -109,
+    -107,
     "prophetx"
    ],
    [
@@ -36690,15 +36702,15 @@
     "under",
     false,
     14.5,
-    -115,
-    "betmgm"
+    -117,
+    "prophetx"
    ],
    [
     "5106058",
     "Emanuel Sharp",
     "SAC",
     "MIN",
-    -0.0777,
+    -0.0774,
     "under",
     false,
     6.5,
@@ -36714,8 +36726,8 @@
     "under",
     false,
     24.5,
-    -106,
-    "caesars"
+    -102,
+    "prophetx"
    ]
   ],
   "threes": [
@@ -36724,7 +36736,7 @@
     "Domantas Sabonis",
     "SAC",
     "MIN",
-    -0.0645,
+    -0.0642,
     "under",
     false,
     0.5,
@@ -36736,11 +36748,11 @@
     "De'Andre Hunter",
     "SAC",
     "MIN",
-    -0.1434,
+    -0.1426,
     "under",
     true,
     1.5,
-    135,
+    139,
     "prophetx"
    ],
    [
@@ -36748,36 +36760,36 @@
     "Jaden McDaniels",
     "MIN",
     "SAC",
-    0.1794,
+    0.1813,
     "over",
     true,
     1.5,
-    -117,
-    "prophetx"
+    -119,
+    "4cx"
    ],
    [
     "4433247",
     "Jonathan Kuminga",
     "MIN",
     "SAC",
-    0.1667,
+    0.1697,
     "over",
     true,
     1.5,
-    103,
-    "prophetx"
+    105,
+    "4cx"
    ],
    [
     "4594327",
     "Keegan Murray",
     "SAC",
     "MIN",
-    -0.1597,
+    -0.1582,
     "under",
     true,
     1.5,
     106,
-    "caesars"
+    "pinnacle"
    ]
   ]
  }
