@@ -26479,17 +26479,10 @@
    ],
    "3908809": [
     "Donovan Mitchell",
-    0.115,
+    0.119,
     490,
     false,
     "fanduel"
-   ],
-   "3992": [
-    "James Harden",
-    0.093,
-    750,
-    false,
-    "hard_rock"
    ],
    "4017837": [
     "Ivica Zubac",
@@ -26500,10 +26493,17 @@
    ],
    "4066328": [
     "Jarrett Allen",
-    0.105,
+    0.107,
     675,
     false,
     "fliff"
+   ],
+   "4066757": [
+    "Sam Merrill",
+    0.079,
+    null,
+    false,
+    null
    ],
    "4395712": [
     "Andrew Nembhard",
@@ -26528,14 +26528,14 @@
    ],
    "4576087": [
     "Peyton Watson",
-    0.087,
+    0.09,
     800,
     false,
     "fanduel"
    ],
    "4683747": [
     "Jaylon Tyson",
-    0.086,
+    0.09,
     1100,
     false,
     "bet365"
@@ -28163,24 +28163,24 @@
   "players": {
    "3908809": [
     "Donovan Mitchell",
-    0.131,
+    0.136,
     470,
-    false,
-    "fanduel"
-   ],
-   "3992": [
-    "James Harden",
-    0.107,
-    750,
     false,
     "fanduel"
    ],
    "4066328": [
     "Jarrett Allen",
-    0.121,
+    0.123,
     425,
     false,
     "bet365"
+   ],
+   "4066757": [
+    "Sam Merrill",
+    0.091,
+    null,
+    false,
+    null
    ],
    "4278067": [
     "Nic Claxton",
@@ -28205,14 +28205,14 @@
    ],
    "4576087": [
     "Peyton Watson",
-    0.1,
+    0.103,
     850,
     false,
     "draftkings"
    ],
    "4683747": [
     "Jaylon Tyson",
-    0.098,
+    0.103,
     950,
     false,
     "bet365"
