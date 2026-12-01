@@ -15953,14 +15953,14 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.3055,
+    "lead": 0.3056,
     "name": "Giannis Antetokounmpo",
     "proj": 48.3,
     "team": "MIA"
    },
    {
     "id": "3136195",
-    "lead": 0.1236,
+    "lead": 0.1235,
     "name": "Karl-Anthony Towns",
     "proj": 41.2,
     "team": "NY"
@@ -15974,14 +15974,14 @@
    },
    {
     "id": "4433134",
-    "lead": 0.0647,
+    "lead": 0.0639,
     "name": "Scottie Barnes",
-    "proj": 37.9,
+    "proj": 37.8,
     "team": "TOR"
    },
    {
     "id": "4396993",
-    "lead": 0.0589,
+    "lead": 0.0591,
     "name": "Tyrese Haliburton",
     "proj": 37.2,
     "team": "IND"
@@ -15995,7 +15995,7 @@
    },
    {
     "id": "4701230",
-    "lead": 0.0504,
+    "lead": 0.0505,
     "name": "Jalen Johnson",
     "proj": 36.1,
     "team": "ATL"
@@ -16009,21 +16009,21 @@
    },
    {
     "id": "4683021",
-    "lead": 0.0282,
+    "lead": 0.0281,
     "name": "Deni Avdija",
     "proj": 34.0,
     "team": "POR"
    },
    {
     "id": "3136193",
-    "lead": 0.0277,
+    "lead": 0.0278,
     "name": "Devin Booker",
     "proj": 33.5,
     "team": "PHX"
    },
    {
     "id": "4066261",
-    "lead": 0.0207,
+    "lead": 0.0208,
     "name": "Bam Adebayo",
     "proj": 33.4,
     "team": "MIA"
@@ -16037,9 +16037,9 @@
    },
    {
     "id": "3149673",
-    "lead": 0.0151,
+    "lead": 0.0156,
     "name": "Pascal Siakam",
-    "proj": 31.5,
+    "proj": 31.6,
     "team": "IND"
    },
    {
@@ -16114,16 +16114,16 @@
    },
    {
     "id": "5175737",
-    "lead": 0.0038,
+    "lead": 0.0039,
     "name": "Yaxel Lendeborg",
     "proj": 28.1,
     "team": "GS"
    },
    {
     "id": "3202",
-    "lead": 0.0037,
+    "lead": 0.0036,
     "name": "Kevin Durant",
-    "proj": 27.5,
+    "proj": 27.4,
     "team": "HOU"
    },
    {
@@ -16134,18 +16134,18 @@
     "team": "CHI"
    },
    {
-    "id": "4395724",
-    "lead": 0.0033,
-    "name": "Immanuel Quickley",
-    "proj": 28.0,
-    "team": "TOR"
-   },
-   {
     "id": "4431671",
     "lead": 0.0033,
     "name": "Jaden McDaniels",
     "proj": 27.3,
     "team": "MIN"
+   },
+   {
+    "id": "4395724",
+    "lead": 0.0032,
+    "name": "Immanuel Quickley",
+    "proj": 27.9,
+    "team": "TOR"
    },
    {
     "id": "4397002",
@@ -16326,7 +16326,7 @@
     "id": "4432639",
     "lead": 0.0,
     "name": "Jabari Smith Jr.",
-    "proj": 21.4,
+    "proj": 21.3,
     "team": "HOU"
    },
    {
