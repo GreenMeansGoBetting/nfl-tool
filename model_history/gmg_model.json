@@ -2319,6 +2319,62 @@
   "updated": "2026-11-28T20:18Z",
   "week": 12
  },
+ "2026_12_CAR_TB": {
+  "away": "CAR",
+  "away_pts": 19.4,
+  "date": "2026-11-30",
+  "frozen": true,
+  "home": "TB",
+  "home_pts": 24.8,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": -1.575,
+     "explosive": -0.142,
+     "passing": -0.769,
+     "penalties": -3.035,
+     "redzone": -0.57,
+     "rushing": -0.792,
+     "sacks": 0.438,
+     "scheme": -0.792,
+     "third": -1.206,
+     "trenches": -0.28,
+     "turnovers": -2.057
+    },
+    "r": -2.73,
+    "s": -0.926,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": -0.312,
+     "explosive": -1.904,
+     "passing": -2.058,
+     "penalties": 1.97,
+     "redzone": 0.296,
+     "rushing": 1.598,
+     "sacks": 1.189,
+     "scheme": -0.346,
+     "third": 1.574,
+     "trenches": 2.47,
+     "turnovers": -1.544
+    },
+    "r": 0.41,
+    "s": 3.284,
+    "t": 1.0
+   },
+   "league": 23.086
+  },
+  "qb_out": [],
+  "spread": -3.5,
+  "spread_edge": 1.9,
+  "spread_pick": "home",
+  "total": 43.5,
+  "total_edge": 0.7,
+  "total_pick": "over",
+  "updated": "2026-11-30T08:39Z",
+  "week": 12
+ },
  "2026_12_CHI_DET": {
   "away": "CHI",
   "away_pts": 24.8,
