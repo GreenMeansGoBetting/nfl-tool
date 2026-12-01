@@ -25927,24 +25927,24 @@
    ],
    "3157465": [
     "Duncan Robinson",
-    0.082,
+    0.08,
     null,
     false,
     null
    ],
    "3908845": [
     "John Collins",
-    0.089,
+    0.086,
     700,
     false,
     "fanduel"
    ],
-   "4066372": [
-    "Kevin Huerter",
-    0.091,
-    700,
+   "4395702": [
+    "Isaiah Joe",
+    0.101,
+    null,
     false,
-    "hard_rock"
+    null
    ],
    "4565698": [
     "Bryce Hopkins",
@@ -25955,7 +25955,7 @@
    ],
    "4684742": [
     "Ausar Thompson",
-    0.085,
+    0.083,
     1100,
     false,
     "fanduel"
@@ -25969,7 +25969,7 @@
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.099,
+    0.096,
     750,
     false,
     "fanduel"
@@ -27149,14 +27149,14 @@
   "players": {
    "3157465": [
     "Duncan Robinson",
-    0.093,
+    0.091,
     null,
     false,
     null
    ],
    "3908845": [
     "John Collins",
-    0.1,
+    0.098,
     null,
     false,
     null
@@ -27168,9 +27168,9 @@
     false,
     null
    ],
-   "4066372": [
-    "Kevin Huerter",
-    0.104,
+   "4395702": [
+    "Isaiah Joe",
+    0.114,
     null,
     false,
     null
@@ -27191,7 +27191,7 @@
    ],
    "4684742": [
     "Ausar Thompson",
-    0.097,
+    0.094,
     null,
     false,
     null
@@ -27205,7 +27205,7 @@
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.112,
+    0.109,
     null,
     false,
     null
