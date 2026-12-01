@@ -25980,6 +25980,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "3908845",
+   "team": "DET",
+   "tip": null
+  },
   "tip_home": 0.395
  },
  "401910063": {
@@ -27154,14 +27159,14 @@
   "players": {
    "3157465": [
     "Duncan Robinson",
-    0.091,
+    0.09,
     null,
     false,
     null
    ],
    "3908845": [
     "John Collins",
-    0.098,
+    0.104,
     null,
     false,
     null
@@ -27175,7 +27180,7 @@
    ],
    "4395702": [
     "Isaiah Joe",
-    0.114,
+    0.111,
     null,
     false,
     null
@@ -27210,7 +27215,7 @@
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.109,
+    0.107,
     null,
     false,
     null
@@ -27264,14 +27269,14 @@
    ],
    "3112335": [
     "Nikola Jokic",
-    0.134,
+    0.111,
     null,
     false,
     null
    ],
    "3138196": [
     "Cameron Johnson",
-    0.12,
+    0.095,
     null,
     false,
     null
@@ -27283,16 +27288,23 @@
     false,
     null
    ],
+   "4432181": [
+    "Julian Strawther",
+    0.091,
+    null,
+    false,
+    null
+   ],
    "4565698": [
     "Bryce Hopkins",
-    0.094,
+    0.075,
     null,
     false,
     null
    ],
    "4698719": [
     "Trevon Brazile",
-    0.106,
+    0.082,
     null,
     false,
     null
