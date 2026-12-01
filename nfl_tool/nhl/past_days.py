@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 from shots_page import shots_play
-from goals_page import goals_play
+from goals_page import goals_record_play
 from points_page import points_play
 from goalie_pages import saves_play
 # ---- Past days (site/nhl/past_<market>.json) ----
@@ -17,11 +17,12 @@ from goalie_pages import saves_play
 PAST_COLS = ("game", "id", "name", "team", "line", "side", "price", "chance", "edge", "size", "actual")
 
 
-def past_play(market: str, r: dict):
+def past_play(market: str, r: dict, date: str = ""):
     """(side, line, play) for one saved record row, the way its page files it
-    today, or None (no price)."""
+    today, or None (no price). Goals: by the rule live that day
+    (goals_record_play; the market-anchored rule needs the saved `mkt`)."""
     if market == "goals":
-        play = goals_play(r.get("chance"), r.get("odds"), r.get("move"))
+        play = goals_record_play(date, r.get("chance"), r.get("odds"), r.get("move"), r.get("mkt"))
         return ("yes", 0.5, play) if play else None
     if r.get("line") is None or r.get("chance_over") is None:
         return None
@@ -46,14 +47,14 @@ def past_file(market: str, folder: Path, cols: tuple) -> dict:
             games[gid] = [game["away"], game["home"]]
             for raw in game["plays"]:
                 r = dict(zip(names, raw))  # rows saved before a column was kept are just shorter
-                found = past_play(market, r)
+                found = past_play(market, r, game["date"])
                 if found is None or r.get("actual") is None:
                     continue
                 side, line, play = found
                 days.setdefault(game["date"], []).append([gid, r["id"], r["name"], r["team"], line, side, play["price"],
-                                                          round(play["chance"], 3), round(play["edge"], 3), play["size"], r["actual"]])
+                                                          round(play["chance"] if play["chance"] is not None else play["model"], 3), round(play["edge"], 3) if play["edge"] is not None else None, play["size"], r["actual"]])
     for rows in days.values():
-        rows.sort(key=lambda row: -row[8])
+        rows.sort(key=lambda row: -(row[8] if row[8] is not None else -1))
     return {"cols": PAST_COLS, "games": games, "days": {d: days[d] for d in sorted(days)}}
 
 

@@ -1271,6 +1271,27 @@ information."
   proof that nothing moved (every element's computed style, old file against new) is for a
   structural move like this one only, never for ordinary changes.
 
+## 2026-12-01: NHL Goals starts from the market
+
+The owner, reading the weekly factor report: "goals is the issue then? can we restructure the
+formula? i mean that amount of units is disasterous. plus most i see are super high odds." Goals
+stood at 189-1014, -60.7u (Oct 14 - Nov 30; Oct +27.7u, Nov -79.9u) while Shots and Points were
++49u and +40u. What the record showed:
+- The -60u was mostly within luck at these prices (median play +567; one standard error about
+  +-70-90u over that many plays). Not proof by itself.
+- The model's chances were honest across every player (said vs scored matched in every bucket),
+  but on the 8,358 priced players with both Novig sides it predicted slightly WORSE than Novig's
+  fair chance (log loss 0.4247 vs 0.4242); half and half beat both (0.4236).
+- Novig moved AWAY from 719 of 846 plays before puck drop: the model's big gaps were mostly news
+  it hadn't seen (lines, PP units, goalies). Plays past +700: 352 of 905, -31u.
+- Replayed on the season, the 50/50 mix with a +700 cap was +18u to +36u depending on the bar:
+  noise-sized. The case for it is the better prediction, not the units. There is no history of
+  goal prices for past seasons, so this season is the only test.
+Shipped: the edge reads the mix (`goals_blend`), bars 2 / 3 / 6, no play past +700 (the owner
+chose the cap), a fresh record from 2026-12-01 with the old formula's line kept apart (old days
+are never re-filed by the new rule). First board under it: 11 plays from +111 to +567 (it had
+been dozens a night, many past +700).
+
 ## 2026-10-19: the NHL Shots bar (shown or left out)
 
 The owner asked for an audit of every graded Shots, Points and Goals play, to find the losing

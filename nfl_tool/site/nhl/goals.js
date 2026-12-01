@@ -6,6 +6,9 @@
 // doesn't have liquidity on every player, so a player with no price is still
 // listed with the model's fair price (under the plays). This season's numbers
 // only, like every NHL prop tool.
+// Since 2026-12-01 `chance` (what Fair and Edge read) is the build's mix: Novig's
+// fair chance moved halfway to the model's (`model`; Novig's alone is `mkt`),
+// and no play past +700 (`long`). See goals_page.py, GOALS_BLEND.
 // No goal math lives here: the build sends each player's chance, fair price,
 // edge and bucket (`size`, the same one the record is graded by); the page
 // draws them. The rink's defense boxes come from shots.json (the Shots page's
@@ -18,8 +21,9 @@ let gameId = null;
 // adv: the "advanced stats" columns shown or folded away (shared with the Shots page, per device).
 const goalsView = { pos: "all", lineup: "all", minEdge: "all", odds: "all", zone: "all", sort: "edge", dir: -1, open: null, record: "edge", when: "all", checks: true, adv: nhlAdvancedStats() };
 
-const edgeAt = (size) => ((GOALS || {}).edges || { lean: 0.03, strong: 0.06, check: 0.12 })[size];
-// Set apart, the Shots page's way: a gap of 12+ points, or a player moved down a line tonight
+const edgeAt = (size) => ((GOALS || {}).edges || { lean: 0.02, strong: 0.03, check: 0.06 })[size];
+const MAX_ODDS = 700; // goals_page.GOALS_MAX_ODDS: never a play past it
+// Set apart, the Shots page's way: a gap of 6+ points, or a player moved down a line tonight
 // (the build's goals_play files both as "check").
 const needsCheck = (x) => x.r.size === "check";
 const LIFT_CALL = 0.025;
@@ -113,7 +117,7 @@ const SORTS = {
 const rankedByEdge = () => goalsView.sort === "edge" && goalsView.dir < 0;
 // Ranked by edge: "check first" on top (as on the Shots page), then the plays, then Model Unsure, then
 // everyone with no odds by his chance to score.
-const rankGroup = (x) => (needsCheck(x) ? 0 : x.r.size === "unsure" ? 2 : has(x.r.edge) ? 1 : 3);
+const rankGroup = (x) => (needsCheck(x) ? 0 : x.r.size === "unsure" || x.r.long ? 2 : has(x.r.edge) ? 1 : 3);
 function sortedRows(date, lineup = goalsView.lineup, checks = goalsView.checks) {
   const get = SORTS[goalsView.sort] || SORTS.edge;
   return rowsFor(date)
@@ -202,6 +206,7 @@ function zoneCell(r) {
 // The build's bucket (the one the record grades), said on the row: Strong / Lean / Check.
 function ratingCell(x) {
   const tag = bucketTag(x.r, { lean: edgeAt("lean"), strong: edgeAt("strong"), check: edgeAt("check") });
+  if (!tag && x.r.long) return `<td class="shots-rating"><span class="muted-label" title="Longer than +${MAX_ODDS}: never rated a play, whatever the edge">Past +${MAX_ODDS}</span></td>`;
   return `<td class="shots-rating">${tag || `<span class="muted-label">--</span>`}</td>`;
 }
 function edgeCell(x) {
@@ -213,8 +218,10 @@ function edgeCell(x) {
   const alpha = cls === "tier-good" ? ` style="--tier-a:${Math.min(0.34, 0.08 + (r.edge - lean) * 3).toFixed(2)}"` : "";
   // Check / New line are said in the Rating column.
   const flag = r.thin ? `<span class="shots-flag" title="Only one side priced on Novig: treat the price with care">thin</span>` : "";
-  return `<td class="num shots-edge ${cls}"${alpha} title="The model's ${Math.round(r.chance * 100)}% minus the ${Math.round(breakEven(r.odds) * 100)}% this price needs to break even">${points(r.edge)}${flag}</td>`;
+  return `<td class="num shots-edge ${cls}"${alpha} title="Our ${Math.round(r.chance * 100)}% (${chanceWords(r)}) minus the ${Math.round(breakEven(r.odds) * 100)}% this price needs to break even">${points(r.edge)}${flag}</td>`;
 }
+// How `chance` was made, said in a hover: the mix, or the model alone with no market price.
+const chanceWords = (r) => (has(r.mkt) && has(r.model) ? `Novig's ${pct(r.mkt, 0)} moved halfway to the model's ${pct(r.model, 0)}` : `the model's own; no market price to start from`);
 function minutesCell(x) {
   const s = x.season;
   const trend = s && has(s.toi) ? x.r.minutes - s.toi : 0;
@@ -302,7 +309,8 @@ function detailRow(x, columns) {
       ${step("Net-front trim", r.lift.low, "Shooters who live in the low slot ran a little under their projection in the replay")}
       ${step("Off wing", r.lift.onetimer, "His off-wing (one-timer side) shots, worth a little more than the same shot from his own side")}
       ${step("Home / rest", siteLift(r), siteTip(r))}
-      <span class="shots-step shots-step-end"><small>Tonight</small><b>${fmt(r.mean, 2)} xG &middot; ${pct(r.chance, 0)}</b></span>
+      <span class="shots-step shots-step-end"><small>Model tonight</small><b>${fmt(r.mean, 2)} xG &middot; ${pct(has(r.model) ? r.model : r.chance, 0)}</b></span>
+      ${has(r.mkt) && has(r.model) ? `<span class="shots-step shots-step-end" title="What the price is judged against: Novig's fair chance (the cut taken out) moved halfway to the model's. The model alone predicted a little worse than the market this season; the two together beat both."><small>With Novig's ${pct(r.mkt, 0)}</small><b>Ours ${pct(r.chance, 0)}</b></span>` : ""}
     </div>`;
   const posted = (((SHOTS || {}).lineups || {})[x.game.game_id] || {})[r.team];
   const mates = posted ? (posted.lines.find((names) => names.some((name) => plainName(name) === plainName(r.name))) || []).join(" &ndash; ") : "";
@@ -384,12 +392,12 @@ const COLUMNS = [
   { key: null, label: "Player", search: true, cls: "shots-th-player", cell: (x) => `<td class="nba-player shots-player">${playerClick(x.r.id, `${headshot(x.season || {})}<span>${x.r.name}</span>`)}<span class="muted-label">${x.r.pos}</span><span class="shots-vs">${logo(x.r.team, 30)}<span class="at">${x.r.home ? "vs" : "@"}</span>${logo(x.r.opp, 30)}</span></td>` },
   { key: "line", label: "Line", title: "His line (L1 to L4) or pair (D1 to D3) in the NHL's projected lineup for tonight. An arrow = above or below the line his minutes say he has been on. -- = not posted yet.", cell: (x) => lineCell(x.r) },
   { key: null, label: "Anytime", title: "The best price across books for him to score (No odds = not priced yet)", cell: (x) => `<td class="shots-play-cell">${priceChip(x.r)}${has(x.r.odds) ? nhlPlayBox(nhlPlayEntry({ market: "goal", g: x.game, r: x.r, price: x.r.odds })) : ""}${noGoalChip(x)}</td>` },
-  { key: null, label: "Rating", title: "How the record files the play: Strong (an edge of 6 to 12 points), Lean (3 to 6), Check (12+, or moved down a line tonight: look for news first)", cell: ratingCell },
+  { key: null, label: "Rating", title: "How the record files the play: Strong (an edge of 3 to 6 points), Lean (2 to 3), Check (6+, or moved down a line tonight: look for news first). Never a play past +700", cell: ratingCell },
   { key: null, label: "Zone", title: "Zone Match: his heavy shooting area (low slot or slot) against a defense that allows a lot from it. Tracked in the record, not in the number", cell: (x) => zoneCell(x.r) },
   { key: "goals", label: "G", title: "His goals this season", cell: (x) => `<td class="num" title="${x.r.goals} goals in ${x.r.games} games this season">${x.r.goals}<small class="muted-label"> /${x.r.games}gp</small></td>` },
   { key: "xg", label: "xG", title: "His expected goals this season: what his shots should have scored from where and how they were taken", cell: (x) => `<td class="num">${fmt(x.r.xg, 1)}</td>` },
-  { key: "chance", label: "Fair", title: "The price with no cut at which the model's chance to score breaks even", cell: (x) => `<td class="num" title="The model's chance he scores: ${pct(x.r.chance, 0)}">${odds(x.r.fair) || "--"}</td>` },
-  { key: "edge", label: "Edge", title: "The model's chance minus the chance the price needs to break even, in points. Green from 3; from 12 it is set apart to be checked.", cell: edgeCell },
+  { key: "chance", label: "Fair", title: "The price with no cut at which our chance to score breaks even: Novig's fair chance moved halfway to the model's", cell: (x) => `<td class="num" title="Our chance he scores: ${pct(x.r.chance, 0)} (${chanceWords(x.r)})">${odds(x.r.fair) || "--"}</td>` },
+  { key: "edge", label: "Edge", title: "Our chance (Novig's fair chance moved halfway to the model's) minus the chance the price needs to break even, in points. Green from 2; from 6 it is set apart to be checked. Never a play past +700.", cell: edgeCell },
   { key: "minutes", label: "Min", adv: true, title: "Ice time the model expects tonight (even strength + power play)", cell: minutesCell },
   { key: "opp", label: "Opp", adv: true, title: "The other defense's expected goals allowed against the league", cell: (x) => liftCell(x.r.lift.opp, oppTip(x.r)) },
   { key: "goalie", label: "Goalie", adv: true, title: "Tonight's expected goalie: goals he has allowed against what the shots on him should have scored", cell: (x) => liftCell(x.r.lift.goalie, PIECE_TIPS.goalie(x.r)) },
@@ -466,7 +474,7 @@ function renderRecord() {
   const honest = (record.honest || []).filter((b) => b.players).map((b) => `<tr><td>${Math.round(b.lo * 100)}-${Math.round(Math.min(b.hi, 1) * 100)}%</td><td class="num">${b.players}</td><td class="num">${pct(b.said / b.players, 0)}</td><td class="num"><b>${pct(b.scored / b.players, 0)}</b></td></tr>`).join("");
   nhlYtd(box, {
     record,
-    intro: `<div class="shots-detail-label">The record so far <span class="muted-label">${shortDate(record.since)} to ${shortDate(record.through)}, ${record.games} games, ${record.players} players graded; anytime bets at the price at the last refresh before puck drop, up to 30 minutes before; u = units won risking 1 a play</span></div>`,
+    intro: `<div class="shots-detail-label">The record so far <span class="muted-label">${shortDate(record.since)} to ${shortDate(record.through)}, ${record.games} games, ${record.players} players graded; anytime bets at the price at the last refresh before puck drop, up to 30 minutes before; u = units won risking 1 a play</span></div>${oldRuleNote(record)}`,
     tracker: {
       key: "nhl-goals",
       markets: [
@@ -480,6 +488,13 @@ function renderRecord() {
     ${honest ? `<table class="data-table shots-ladder goals-honest"><thead><tr><th>Model said</th><th>Players</th><th>Said</th><th>Scored</th></tr></thead><tbody>${honest}</tbody></table>` : ""}`,
     list: () => recordPlays(record),
   });
+}
+// The record restarted with the market-anchored rule (record.rule_from); the old one's plays, said once.
+function oldRuleNote(record) {
+  const o = record.old;
+  if (!o || !(o.wins + o.losses)) return "";
+  const u = `${o.units >= 0 ? "+" : ""}${fmt(o.units, 1)}u`;
+  return `<p class="shots-record-note">Plays count from ${shortDate(record.rule_from)}, when the edge started from Novig's fair chance (the model moves it halfway) and long shots past +${MAX_ODDS} stopped being plays. The old formula, model alone, ${shortDate(o.since)} to ${shortDate(o.through)}: ${o.wins}-${o.losses}, ${u}.</p>`;
 }
 function recordPlays(record) {
   const all = record.plays || [];

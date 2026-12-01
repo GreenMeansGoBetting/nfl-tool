@@ -79,8 +79,8 @@ class TheRecords(unittest.TestCase):
         clv = self.summary("2026-10-20", [points], points_page.points_record_summary)
         self.assertEqual((clv["plays"], clv["shortened"]), (1, 1))
         self.assertAlmostEqual(clv["points"], round(nv(110, -140) - nv(130, -160), 4))
-        goal = ["g", "G", "AAA", 0.32, 0.39, 300, 300, False, None, 1, None, None, [350, -500, 300, -450]]  # strong: edge 7
-        clv = self.summary("2026-10-20", [goal], goals_page.goals_record_summary)
+        goal = ["g", "G", "AAA", 0.34, 0.42, 300, 300, False, None, 1, None, None, [350, -500, 300, -450], 0.26]  # mix 30%: strong, edge 5
+        clv = self.summary("2026-12-02", [goal], goals_page.goals_record_summary)
         self.assertEqual((clv["plays"], clv["shortened"]), (1, 1))
         self.assertAlmostEqual(clv["points"], round(nv(300, -450) - nv(350, -500), 4))
         saves = ["s", "S", "AAA", 26.5, -110, -110, 25.4, 0.40, 26.4, 24, 26.0, 26.5, -110, -110, None, [26.5, -105, -115, -125, 105]]

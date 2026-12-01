@@ -33,18 +33,32 @@ seasons THROUGH it and fits `WEIGHTS`: rerun after any change):
   backup goalie, team-strength gap. A defense's low-slot GOALS allowed is noise; its SHOTS allowed
   is real.
 
+**The edge starts from the market (2026-12-01, the owner: Goals' units were "disastrous", most plays
+long shots).** A price is judged against `goals_blend`: Novig's fair anytime chance (`goal.chance`
+from nhl_prices, cut taken out) moved `GOALS_BLEND` (half) of the way to the model's. The model
+alone predicted a little worse than Novig on the season's priced players and the market moved away
+from 85% of its plays; the mix beat both on log loss. Bars `GOALS_EDGES` 2 / 3 / 6 (lean / strong /
+check, on the mix); **no play past `GOALS_MAX_ODDS` (+700)**: `long`, edge still shown, Rating
+"Past +700". No market chance = no edge. "unsure" still reads the MODEL's own gap. Days before
+`GOALS_RULE_FROM` keep the old rule (`goals_play_old`: model alone, 3 / 6 / 12, no cap) via
+`goals_record_play`, everywhere a record row is graded (summary, past days, factor report). The
+model itself is unchanged (Points still reads its mean). Don't loosen the blend without a fresh
+log-loss check on the record's `mkt` column.
+
 **goals.json** (untracked; `goals_board`): the Shots page's games, players and lock, EVERY skater:
-`chance`, `mean`, `fair`, `lift`, `shares`, `zone`, `games` / `goals` / `xg` / `shots`, `ev_min` /
+`chance` (the mix when priced, else the model's), `model`, `mkt`, `long`, `mean`, `fair` (of `chance`), `lift`, `shares`, `zone`, `games` / `goals` / `xg` / `shots`, `ev_min` /
 `pp_min`, `goalie` (lineup's, else the busiest starter; never "confirmed"), `odds` / `no_odds` /
-`thin`, `first_odds`, `edge`, `size` (`goals_play`, `GOALS_EDGES` 3 / 6 / 12; moved DOWN a line =
-"check"). Also `defense`, `xg`, `league`, `weights`, `zone`, `record`. A failed step still writes
+`thin`, `first_odds`, `edge`, `size` (`goals_play`; moved DOWN a line = "check"). Rows sort by `model`. Also `defense`, `xg`, `league`, `weights`, `zone`, `record`. A failed step still writes
 one with `error`, so putting the live NHL copy back (`--need nhl`) never trips on it.
 
 **Record** (`model_history/nhl_goals/<month>.json`, `GOALS_RECORD_COLS`): every projected player
-who played, the game's locked total and moneylines (`market`); a priced row ends with `factors`
-(`GOALS_FACTORS`, `goal_factors`) then `nv`. `goals_record_summary`: strong / lean / none / check,
-`zone`, `thin`, `clv`, `honest`, `zone_all`, `days` / `plays`. Goals keeps Lean / Strong / Check
-until it has more games graded.
+who played, the game's locked total and moneylines (`market`); `chance` is the MODEL's; a priced row
+ends with `factors` (`GOALS_FACTORS`, `goal_factors`), `nv`, then `mkt` (Novig's fair chance, from
+2026-12-01). `goals_record_summary`: strong / lean / none / check, `zone`, `thin`, `clv`, `days` /
+`plays` / `ledger` count from `rule_from` only (a fresh record, the owner's call); the old rule's
+strong + lean are `old` (W-L, units, since / through; the YTD popup says it in one line,
+`oldRuleNote`). `honest` / `zone_all` read every day (the model's own calibration). Goals keeps
+Lean / Strong / Check until it has more games graded.
 
 **Page** (`goals.html` + `goals.js`; reuses `#shots-app` / `.shots-*`, own `.goals-*`):
 - No goal math: everything from goals.json; the edge cell is colored by `size`, never the rounded
@@ -54,13 +68,14 @@ until it has more games graded.
   (`noGoalChip`); also the card's Odds tab. Saved as market `goal`, side under, line 0.5, id ending `:no`
   (its own play beside the Yes); My Plays grades it a win at 0 goals.
 - Columns: #, Player, Line, Anytime (Novig chip; **"No odds"** outlined chip), **Rating** (Strong /
-  Lean / Check / New line), **Zone** (blue chip), G (/gp), xG, Fair, Edge; advanced: Min, Opp,
+  Lean / Check / New line / Past +700), **Zone** (blue chip), G (/gp), xG, Fair, Edge (hovers say
+  "Novig's X% moved halfway to the model's Y%", `chanceWords`); advanced: Min, Opp,
   Goalie, Finish, EV/PP, **Style**, Home/rest. Result column once final.
-- Ranking: check first (amber), priced plays by edge, then **"No odds yet"** by chance. Filters:
+- Ranking: check first (amber), priced plays by edge, then Model Unsure and Past +700, then **"No odds yet"** by chance. Filters:
   Skaters, Lineups, **Odds**, **Zone Match**, Check plays, live / final.
 - A Zone Match player's breakdown has a blue note: his share, his position's, the defense there,
   "Tracked in the record; not in the number."
-- Breakdown: season G / xG -> usual xG -> each piece -> tonight; defense tiles; price table
+- Breakdown: season G / xG -> usual xG -> each piece -> "Model tonight" -> "With Novig's X%: Ours Y%"; defense tiles; price table
   (anytime, 2+, model, fair, Novig, **First seen**, edge); the rink. Tabs read Scores / No goal.
 - YTD popup: buckets, Zone Match, thin, CLV, "Said vs scored", graded plays (Every edge, Strong,
   Lean, Check first, Zone Match).

@@ -18,7 +18,24 @@ from shots_page import SHOTS_DAYS_AHEAD, UNSURE_EDGE, line_move
 # page's buckets. Goal prices are long (most +150 to +900), so a 3-point edge
 # at 25% is about a 12% return; telling that from luck takes ~900 plays, which
 # is why the record also grades closing line value (goals_record_summary).
-GOALS_EDGES = {"lean": 0.03, "strong": 0.06, "check": 0.12}
+#
+# Since 2026-12-01 (the owner: the Goals record's units were "disastrous" and
+# most plays were long shots) the number a price is judged against is NOT the
+# model alone: it starts from Novig's fair chance (the cut taken out) and the
+# model moves it halfway (GOALS_BLEND). On the season's 8,400 priced players
+# the model alone predicted slightly worse than Novig (log loss 0.4247 vs
+# 0.4242), the half-and-half mix better than both (0.4236), and the market
+# moved AWAY from 719 of 846 old plays before puck drop: the model's biggest
+# gaps were mostly news it hadn't seen. The edge is the mix's chance minus what
+# the price needs, so it is about half the old size; the bars are set for it.
+# No play past +700 (GOALS_MAX_ODDS, the owner's pick): long shots stay listed
+# with their edge, never rated. Rows before GOALS_RULE_FROM stay graded the old
+# way (model alone, GOALS_EDGES_OLD, no cap): the record never re-files history.
+GOALS_BLEND = 0.5  # the model's share; the rest is Novig's fair chance
+GOALS_EDGES = {"lean": 0.02, "strong": 0.03, "check": 0.06}
+GOALS_MAX_ODDS = 700
+GOALS_RULE_FROM = "2026-12-01"
+GOALS_EDGES_OLD = {"lean": 0.03, "strong": 0.06, "check": 0.12}
 GOALS_RECORD_DAYS = 14
 GOALS_RECORD_DIR = Path(__file__).resolve().parent.parent.parent / "model_history" / "nhl_goals"
 GOALS_HONEST = (0.0, 0.08, 0.12, 0.16, 0.2, 0.25, 0.3, 0.35, 1.01)  # the record's "said vs scored" buckets
@@ -54,22 +71,59 @@ def expected_goalie(team: str, posted: dict, goalies: dict) -> str | None:
     return str(listed[0]["id"]) if listed and listed[0].get("id") else None
 
 
-def goals_play(chance: float, odds, move=None) -> dict | None:
-    """The anytime goal at the book's Yes price: the edge (model chance minus
-    the chance the price needs to break even) and how the page files it,
-    the Shots page's way: "strong" / "lean" / "none", or "check" (set
-    apart) when the gap is too big to take at face value or he has been
-    moved DOWN a line tonight (his games so far describe a bigger role)."""
+def goals_blend(model: float | None, mkt: float | None) -> float | None:
+    """The chance a price is judged against: Novig's fair chance moved
+    GOALS_BLEND of the way to the model's. None without a market chance (no
+    play: the model alone is what lost)."""
+    if model is None or mkt is None:
+        return None
+    return GOALS_BLEND * model + (1 - GOALS_BLEND) * mkt
+
+
+def goals_play(chance: float, odds, move=None, mkt=None) -> dict | None:
+    """The anytime goal at the book's Yes price: the edge (the mix's chance,
+    goals_blend, minus the chance the price needs to break even) and how the
+    page files it, the Shots page's way: "strong" / "lean" / "none", or
+    "check" (set apart) when the gap is too big to take at face value or he
+    has been moved DOWN a line tonight (his games so far describe a bigger
+    role). Past GOALS_MAX_ODDS it is never a play (`long`). "unsure" still
+    reads the MODEL's own gap (UNSURE_EDGE: something in its inputs is off).
+    `chance` in is the model's; the returned `chance` is the mix's."""
+    if odds is None or chance is None:
+        return None
+    need = break_even(odds)
+    blend = goals_blend(chance, mkt)
+    edge = blend - need if blend is not None else None
+    size = "none" if edge is None else next((key for key in ("check", "strong", "lean") if edge >= GOALS_EDGES[key]), "none")
+    against_move = move == "down"
+    if against_move and size != "none":
+        size = "check"
+    long = odds > GOALS_MAX_ODDS
+    if long:
+        size = "none"
+    if chance - need >= UNSURE_EDGE:
+        size = "unsure"
+    return {"price": odds, "chance": blend, "model": chance, "mkt": mkt, "edge": edge, "size": size, "against_move": against_move, "long": long}
+
+
+def goals_play_old(chance: float, odds, move=None) -> dict | None:
+    """The rule before GOALS_RULE_FROM (model alone, GOALS_EDGES_OLD, no odds
+    cap), kept so those days stay graded the way they were shown."""
     if odds is None or chance is None:
         return None
     edge = chance - break_even(odds)
-    size = next((key for key in ("check", "strong", "lean") if edge >= GOALS_EDGES[key]), "none")
+    size = next((key for key in ("check", "strong", "lean") if edge >= GOALS_EDGES_OLD[key]), "none")
     against_move = move == "down"
     if against_move and size != "none":
         size = "check"
     if edge >= UNSURE_EDGE:
         size = "unsure"
-    return {"price": odds, "chance": chance, "edge": edge, "size": size, "against_move": against_move}
+    return {"price": odds, "chance": chance, "model": chance, "mkt": None, "edge": edge, "size": size, "against_move": against_move, "long": False}
+
+
+def goals_record_play(date: str, chance, odds, move=None, mkt=None) -> dict | None:
+    """A saved record row filed by the rule that was live that day."""
+    return goals_play(chance, odds, move, mkt) if date >= GOALS_RULE_FROM else goals_play_old(chance, odds, move)
 
 
 def goal_row(model, player: dict, opp: str, home: bool, rest, opp_rest, out: bool, slot, goalie, ranks: dict, odds: dict | None, first_odds, first_nv=None) -> dict | None:
@@ -82,15 +136,20 @@ def goal_row(model, player: dict, opp: str, home: bool, rest, opp_rest, out: boo
     move = line_move(slot, usual_slot)
     season = proj["season"]
     price = (odds or {}).get("odds")
-    play = goals_play(proj["chance"], price, move)
+    mkt = (odds or {}).get("chance")  # Novig's fair chance (nhl_prices: Yes/(Yes+No), one-sided scaled)
+    play = goals_play(proj["chance"], price, move, mkt)
+    chance = play["chance"] if play and play["chance"] is not None else proj["chance"]
     return {
         "id": player["id"], "name": player["name"], "team": player["team"], "opp": opp, "home": home, "pos": player["pos"], "out": out,
         "slot": slot, "usual_slot": usual_slot, "move": move, "goalie": goalie, "rest": rest, "opp_rest": opp_rest,
         # What his season says, plain.
         "games": season.get("games", 0), "goals": season.get("goals", 0), "xg": round(season.get("xg", 0.0), 2), "shots": season.get("shots", 0),
         "minutes": round(proj["minutes"], 1), "ev_min": round(proj["ev_min"], 1), "pp_min": round(proj["pp_min"], 1), "xg60": round(proj["rate60"], 3),
-        # Tonight: expected goals, the chance of 1+, its fair price, what each piece did.
-        "mean": round(proj["mean"], 3), "chance": round(proj["chance"], 3), "fair": shots_model.fair_american(proj["chance"]),
+        # Tonight: expected goals, the chance of 1+ (`chance` = what the price is
+        # judged against: the mix with Novig's when priced; `model` = the model
+        # alone; `mkt` = Novig's fair), its fair price, what each piece did.
+        "mean": round(proj["mean"], 3), "chance": round(chance, 3), "model": round(proj["chance"], 3),
+        "mkt": round(mkt, 3) if mkt is not None else None, "fair": shots_model.fair_american(chance),
         "lift": {key: round(value, 3) for key, value in proj["lift"].items()},
         "shares": {area: round(share, 3) for area, share in proj["shares"].items()},
         "zone": model.zone_match(player["id"], opp, ranks),
@@ -98,7 +157,8 @@ def goal_row(model, player: dict, opp: str, home: bool, rest, opp_rest, out: boo
         "first_odds": first_odds if first_odds is not None else price,
         # Novig's own Yes / No now and at the first look (closing line value).
         "nv": novig_goal_prices(odds), "first_nv": first_nv or novig_goal_prices(odds),
-        "edge": round(play["edge"], 3) if play else None, "size": play["size"] if play else None,
+        "edge": round(play["edge"], 3) if play and play["edge"] is not None else None, "size": play["size"] if play else None,
+        "long": bool(play and play["long"]),
     }
 
 
@@ -149,11 +209,11 @@ def goals_board(model, games: list, lineups: dict, injuries: dict, records: list
                 if row:
                     rows.append(row)
         if rows:
-            out[g["game_id"]] = {"locked": False, "posted": posted.get("posted"), "players": sorted(rows, key=lambda row: -row["chance"])}
+            out[g["game_id"]] = {"locked": False, "posted": posted.get("posted"), "players": sorted(rows, key=lambda row: -row["model"])}
     return out
 
 
-GOALS_RECORD_COLS = ("id", "name", "team", "chance", "mean", "odds", "first_odds", "thin", "zone", "actual", "move", "factors", "nv")
+GOALS_RECORD_COLS = ("id", "name", "team", "chance", "mean", "odds", "first_odds", "thin", "zone", "actual", "move", "factors", "nv", "mkt")
 
 
 def record_goal_games(folder: Path, board: dict, games: list) -> int:
@@ -178,9 +238,9 @@ def record_goal_games(folder: Path, board: dict, games: list) -> int:
         for g, entry in finals:
             if g["game_id"] in saved["games"]:
                 continue
-            plays = [[row["id"], row["name"], row["team"], row["chance"], row["mean"], row.get("odds"), row.get("first_odds"), row.get("thin"),
+            plays = [[row["id"], row["name"], row["team"], row.get("model", row["chance"]), row["mean"], row.get("odds"), row.get("first_odds"), row.get("thin"),
                       (row.get("zone") or {}).get("area"), row["actual"], row.get("move"), goal_factors(row) if row.get("odds") is not None else None,
-                      [(row.get("first_nv") or {}).get("yes"), (row.get("first_nv") or {}).get("no"), (row.get("nv") or {}).get("yes"), (row.get("nv") or {}).get("no")]]
+                      [(row.get("first_nv") or {}).get("yes"), (row.get("first_nv") or {}).get("no"), (row.get("nv") or {}).get("yes"), (row.get("nv") or {}).get("no")], row.get("mkt")]
                      for row in entry["players"] if row.get("actual") is not None]
             if plays:
                 saved["games"][g["game_id"]] = {"date": g["date"], "away": g["away"], "home": g["home"],
@@ -204,9 +264,14 @@ def goals_record_summary(folder: Path) -> dict:
         Hundreds of plays say more here than a season of wins and losses.
       * `honest`: every graded player (priced or not) by what the model said
         against how often he scored; `zone_all` the same for every tagged player.
-      * `days` and `plays` (latest GOALS_RECORD_DAYS days), as the Shots record."""
+      * `days` and `plays` (latest GOALS_RECORD_DAYS days), as the Shots record.
+      * The buckets, `clv`, `days`, `ledger` and `plays` start at GOALS_RULE_FROM
+        (the market-anchored rule's own record, the owner 2026-12-01: a fresh
+        start). The days before, graded the old way, are `old` (strong + lean),
+        never mixed in. `honest` reads every day: it grades the model alone."""
     tally = lambda: {"wins": 0, "losses": 0, "units": 0.0}
     out = {"since": None, "through": None, "games": 0, "players": 0, **{k: tally() for k in ("strong", "lean", "none", "check", "unsure", "zone", "thin")},
+           "rule_from": GOALS_RULE_FROM, "old": {**tally(), "since": None, "through": None},
            "clv": clv_tally(),
            "honest": [{"lo": lo, "hi": hi, "players": 0, "said": 0.0, "scored": 0} for lo, hi in zip(GOALS_HONEST, GOALS_HONEST[1:])],
            "zone_all": {"players": 0, "said": 0.0, "scored": 0}}
@@ -218,6 +283,7 @@ def goals_record_summary(folder: Path) -> dict:
             out["through"] = max(out["through"] or game["date"], game["date"])
             for pid, name, team, chance, mean, odds, first_odds, thin, zone, actual, move, *more in game["plays"]:
                 nv = more[1] if len(more) > 1 else None
+                mkt = more[2] if len(more) > 2 else None
                 scored = actual > 0
                 out["players"] += 1
                 for bucket in out["honest"]:
@@ -229,11 +295,19 @@ def goals_record_summary(folder: Path) -> dict:
                     out["zone_all"]["players"] += 1
                     out["zone_all"]["said"] += chance
                     out["zone_all"]["scored"] += scored
-                play = goals_play(chance, odds, move)
+                play = goals_record_play(game["date"], chance, odds, move, mkt)
                 if play is None:
                     continue
                 units = (100 / -odds if odds < 0 else odds / 100) if scored else -1.0
                 size = play["size"]
+                if game["date"] < GOALS_RULE_FROM:
+                    old = out["old"]
+                    if size in ("strong", "lean"):
+                        old["wins" if scored else "losses"] += 1
+                        old["units"] = round(old["units"] + units, 2)
+                        old["since"] = min(old["since"] or game["date"], game["date"])
+                        old["through"] = max(old["through"] or game["date"], game["date"])
+                    continue
                 for key in (size, *(["zone"] if zone else []), *(["thin"] if thin else [])):
                     out[key]["wins" if scored else "losses"] += 1
                     out[key]["units"] = round(out[key]["units"] + units, 2)
@@ -254,7 +328,7 @@ def goals_record_summary(folder: Path) -> dict:
                     clv_add(out["clv"], game["date"], *clv_move(first, lock, "over", "under"))
                 plays.append({
                     "date": game["date"], "id": pid, "name": name, "team": team, "opp": game["home"] if team == game["away"] else game["away"], "home": team == game["home"],
-                    "price": odds, "first": first_odds, "chance": chance, "edge": round(play["edge"], 3), "size": size, "zone": zone, "thin": thin,
+                    "price": odds, "first": first_odds, "chance": round(play["chance"], 3), "edge": round(play["edge"], 3), "size": size, "zone": zone, "thin": thin,
                     "actual": actual, "won": scored, "units": round(units, 2),
                 })
     for bucket in out["honest"]:

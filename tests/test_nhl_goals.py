@@ -168,19 +168,48 @@ class Projection(unittest.TestCase):
 
 
 class Prices(unittest.TestCase):
-    def test_how_a_price_is_filed(self):
-        # +300 needs 25%.
-        self.assertEqual(goals_page.goals_play(0.27, 300)["size"], "none")
-        self.assertEqual(goals_page.goals_play(0.29, 300)["size"], "lean")
-        self.assertEqual(goals_page.goals_play(0.32, 300)["size"], "strong")
-        self.assertEqual(goals_page.goals_play(0.40, 300)["size"], "check")
-        self.assertAlmostEqual(goals_page.goals_play(0.32, 300)["edge"], 0.07)
-        self.assertIsNone(goals_page.goals_play(0.3, None))
+    """Since 2026-12-01 (the owner: Goals' units were "disastrous", most plays long
+    shots) a price is judged against Novig's fair chance moved halfway to the
+    model's, at 2 / 3 / 6 points, and nothing past +700 is a play."""
+
+    def test_the_edge_starts_from_novigs_fair_chance(self):
+        # +300 needs 25%. The model's 35% against Novig's 25% is 30%: a 5-point edge, not 10.
+        play = goals_page.goals_play(0.35, 300, None, 0.25)
+        self.assertAlmostEqual(play["chance"], 0.30)
+        self.assertAlmostEqual(play["edge"], 0.05)
+        self.assertEqual((play["model"], play["mkt"], play["size"]), (0.35, 0.25, "strong"))
+        self.assertEqual(goals_page.goals_play(0.30, 300, None, 0.25)["size"], "lean")    # 27.5%: edge 2.5
+        self.assertEqual(goals_page.goals_play(0.27, 300, None, 0.25)["size"], "none")    # 26%: edge 1
+        self.assertEqual(goals_page.goals_play(0.40, 300, None, 0.25)["size"], "check")   # 32.5%: edge 7.5
+        self.assertIsNone(goals_page.goals_play(0.3, None, None, 0.25))
+
+    def test_no_market_chance_no_play(self):
+        """The model alone is what lost: without Novig's fair chance there is no edge."""
+        play = goals_page.goals_play(0.40, 300)
+        self.assertEqual((play["edge"], play["size"], play["chance"]), (None, "none", None))
+
+    def test_nothing_past_700_is_a_play(self):
+        long = goals_page.goals_play(0.25, 800, None, 0.12)   # +800 needs 11.1%: mix 18.5%, edge 7.4
+        self.assertEqual((long["size"], long["long"]), ("none", True))
+        self.assertGreater(long["edge"], 0.06, "the edge is still sent for the page")
+        self.assertEqual(goals_page.goals_play(0.25, 700, None, 0.13)["size"], "check")  # +700 itself still counts
 
     def test_a_player_moved_down_a_line_is_set_apart(self):
-        self.assertEqual(goals_page.goals_play(0.32, 300, "down")["size"], "check")
-        self.assertEqual(goals_page.goals_play(0.32, 300, "up")["size"], "strong")
-        self.assertEqual(goals_page.goals_play(0.2, 300, "down")["size"], "none")
+        self.assertEqual(goals_page.goals_play(0.35, 300, "down", 0.25)["size"], "check")
+        self.assertEqual(goals_page.goals_play(0.35, 300, "up", 0.25)["size"], "strong")
+        self.assertEqual(goals_page.goals_play(0.2, 300, "down", 0.25)["size"], "none")
+
+    def test_days_before_the_change_keep_the_old_rule(self):
+        # The old rule: model alone, 3 / 6 / 12, no cap.
+        old = lambda chance, odds, move=None: goals_page.goals_record_play("2026-11-30", chance, odds, move)
+        self.assertEqual(old(0.27, 300)["size"], "none")
+        self.assertEqual(old(0.29, 300)["size"], "lean")
+        self.assertEqual(old(0.32, 300)["size"], "strong")
+        self.assertEqual(old(0.40, 300)["size"], "check")
+        self.assertAlmostEqual(old(0.32, 300)["edge"], 0.07)
+        self.assertEqual(old(0.32, 300, "down")["size"], "check")
+        self.assertEqual(old(0.20, 900)["size"], "strong", "no cap before the change")
+        self.assertEqual(goals_page.goals_record_play(goals_page.GOALS_RULE_FROM, 0.28, 300, None, 0.25)["size"], "none")  # old rule: lean (3 points); mix: 1.5
 
 
 class Board(unittest.TestCase):
@@ -203,17 +232,21 @@ class Board(unittest.TestCase):
         return [{"game_id": "77", "date": "2026-10-13", "start_utc": "2026-10-13T23:00Z", "away": "BUF", "home": "FLA", "status": "scheduled", "away_rest": 2, "home_rest": 2, **changes}]
 
     def board(self, games=None, records=(), previous=None, now=None, odds=None):
-        odds = {"77": {BENSON: {"goal": {"odds": 400, "no_odds": -600, "thin": False}}}} if odds is None else odds
+        odds = {"77": {BENSON: {"goal": {"odds": 400, "no_odds": -600, "thin": False, "chance": 0.15}}}} if odds is None else odds
         return goals_page.goals_board(self.model, games or self.schedule(), self.lineups, {}, list(records), previous, now or self.NOW, None, self.skaters, self.goalies, odds)
 
     def test_every_skater_priced_or_not(self):
         entry = self.board()["77"]
         rows = entry["players"]
         self.assertEqual(Counter(r["team"] for r in rows), Counter(BUF=18, FLA=18))
-        self.assertEqual([r["chance"] for r in rows], sorted((r["chance"] for r in rows), reverse=True))
+        self.assertEqual([r["model"] for r in rows], sorted((r["model"] for r in rows), reverse=True))
         benson = next(r for r in rows if r["id"] == BENSON)
         self.assertEqual((benson["odds"], benson["first_odds"], benson["games"], benson["goals"], benson["shots"]), (400, 400, 1, 0, 3))
         self.assertAlmostEqual(benson["edge"], benson["chance"] - 0.2, delta=0.0011)
+        # The price is judged against Novig's fair 15% moved halfway to the model's.
+        self.assertEqual(benson["mkt"], 0.15)
+        self.assertAlmostEqual(benson["chance"], (benson["model"] + 0.15) / 2, delta=0.0011)
+        self.assertTrue(all(r["chance"] == r["model"] and r["mkt"] is None for r in rows if r["id"] != BENSON), "unpriced: the model's own")
         self.assertAlmostEqual(benson["fair"], shots_model.fair_american(benson["chance"]), delta=3)  # the row's chance is rounded
         unpriced = [r for r in rows if r["id"] != BENSON]
         self.assertTrue(all(r["odds"] is None and r["edge"] is None and r["fair"] for r in unpriced))
@@ -237,12 +270,13 @@ class Board(unittest.TestCase):
         self.assertEqual(saved["factors"], list(goals_page.GOALS_FACTORS))
         plays = {p[0]: p for p in saved["games"]["77"]["plays"]}
         row = next(r for r in entry["players"] if r["id"] == BENSON)
-        f = dict(zip(goals_page.GOALS_FACTORS, plays[BENSON][-2]))  # [-1] = Novig's prices (nv)
+        f = dict(zip(goals_page.GOALS_FACTORS, plays[BENSON][-3]))  # [-2] = Novig's prices (nv), [-1] = Novig's fair chance (mkt)
         self.assertEqual((f["pos"], f["games"], f["goals"], f["home"], f["rest"], f["opp_rest"], f["zone"]), (row["pos"], 1, 0, 0, 1, 2, None))
         self.assertEqual(f["vs_avg"], round(row["mean"] - 0, 3))  # no goals in his one game
         self.assertEqual({k: f[f"l_{k}"] for k in row["lift"]}, row["lift"])
         self.assertEqual({a: f[f"s_{a}"] for a in row["shares"]}, row["shares"])
-        self.assertTrue(all(p[-2] is None for pid, p in plays.items() if pid != BENSON))
+        self.assertTrue(all(p[-3] is None for pid, p in plays.items() if pid != BENSON))
+        self.assertEqual((plays[BENSON][3], plays[BENSON][-1]), (row["model"], 0.15), "the record keeps the model's chance and Novig's")
         # The record still reads it the same way.
         self.assertEqual(len(plays[BENSON]), len(goals_page.GOALS_RECORD_COLS))
 
@@ -266,12 +300,15 @@ class Record(unittest.TestCase):
     def entry(self, rows):
         return {"77": {"locked": True, "final": True, "players": rows}}
 
-    def row(self, pid, chance, odds, first, actual, zone=None, thin=False, move=None):
-        return {"id": pid, "name": f"P{pid}", "team": "BUF", "chance": chance, "mean": -math.log(1 - chance), "odds": odds, "first_odds": first,
-                "thin": thin, "zone": {"area": zone} if zone else None, "actual": actual, "move": move}
+    DATE = "2026-12-02"  # after GOALS_RULE_FROM: the market-anchored rule
 
-    def games(self):
-        return [{"game_id": "77", "date": "2026-10-13", "away": "BUF", "home": "FLA", "total_line": 6.5, "away_ml_implied_prob": 0.45, "home_ml_implied_prob": 0.55}]
+    def row(self, pid, chance, odds, first, actual, zone=None, thin=False, move=None, mkt=None):
+        # On the board `chance` is the mix and `model` the model's; the record keeps the model's and `mkt`.
+        return {"id": pid, "name": f"P{pid}", "team": "BUF", "chance": chance, "model": chance, "mkt": mkt, "mean": -math.log(1 - chance), "odds": odds,
+                "first_odds": first, "nv": {"yes": odds, "no": None}, "first_nv": {"yes": first, "no": None}, "thin": thin, "zone": {"area": zone} if zone else None, "actual": actual, "move": move}
+
+    def games(self, date=None):
+        return [{"game_id": "77", "date": date or self.DATE, "away": "BUF", "home": "FLA", "total_line": 6.5, "away_ml_implied_prob": 0.45, "home_ml_implied_prob": 0.55}]
 
     def test_a_finished_game_is_written_once_with_everyone_who_played(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -279,7 +316,7 @@ class Record(unittest.TestCase):
             rows = [self.row("1", 0.3, 300, 350, 1), self.row("2", 0.1, None, None, 0), {**self.row("3", 0.2, 400, 400, None)}]
             self.assertEqual(goals_page.record_goal_games(folder, self.entry(rows), self.games()), 1)
             self.assertEqual(goals_page.record_goal_games(folder, self.entry([self.row("1", 0.9, 300, 300, 0)]), self.games()), 0)
-            saved = json.loads((folder / "2026-10.json").read_text(encoding="utf-8"))
+            saved = json.loads((folder / "2026-12.json").read_text(encoding="utf-8"))
             game = saved["games"]["77"]
             self.assertEqual(saved["cols"], list(goals_page.GOALS_RECORD_COLS))
             self.assertEqual([p[0] for p in game["plays"]], ["1", "2"])  # the scratch is left out, the unpriced player kept
@@ -289,30 +326,47 @@ class Record(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             folder = Path(folder)
             rows = [
-                self.row("1", 0.32, 300, 350, 1, zone="low_slot"),  # strong, won +3, price shortened 350 -> 300
-                self.row("2", 0.29, 300, 250, 0),                   # lean, lost, price drifted 250 -> 300
-                self.row("3", 0.20, 300, 300, 0),                   # no edge
-                self.row("4", 0.45, 300, 300, 1),                   # check
-                self.row("5", 0.10, None, None, 1, zone="slot"),    # no price: graded for honesty and the tag only
+                self.row("1", 0.34, 300, 350, 1, zone="low_slot", mkt=0.26),  # mix 30%: strong, won +3, price shortened 350 -> 300
+                self.row("2", 0.30, 300, 250, 0, mkt=0.25),                   # mix 27.5%: lean, lost, price drifted 250 -> 300
+                self.row("3", 0.20, 300, 300, 0, mkt=0.25),                   # no edge
+                self.row("4", 0.40, 300, 300, 1, mkt=0.30),                   # mix 35%: check
+                self.row("5", 0.10, None, None, 1, zone="slot"),              # no price: graded for honesty and the tag only
+                self.row("6", 0.20, 900, 900, 0, mkt=0.12),                   # +900: past +700, never a play
             ]
             goals_page.record_goal_games(folder, self.entry(rows), self.games())
             r = goals_page.goals_record_summary(folder)
-            self.assertEqual((r["games"], r["players"]), (1, 5))
+            self.assertEqual((r["games"], r["players"]), (1, 6))
             self.assertEqual(r["strong"], {"wins": 1, "losses": 0, "units": 3.0})
             self.assertEqual(r["lean"], {"wins": 0, "losses": 1, "units": -1.0})
-            self.assertEqual((r["none"]["losses"], r["check"]["wins"]), (1, 1))
+            self.assertEqual((r["none"]["losses"], r["check"]["wins"]), (2, 1))
+            self.assertEqual(r["old"]["wins"] + r["old"]["losses"], 0)
             self.assertEqual(r["zone"], {"wins": 1, "losses": 0, "units": 3.0})
             self.assertEqual((r["zone_all"]["players"], r["zone_all"]["scored"]), (2, 2))
             # Closing line value on the called plays: +3.8 points (350 -> 300) and -3.6 (250 -> 300).
             self.assertEqual((r["clv"]["plays"], r["clv"]["shortened"], r["clv"]["drifted"]), (2, 1, 1))
             self.assertAlmostEqual(r["clv"]["points"], ((0.25 - 100 / 450) + (0.25 - 100 / 350)) / 2, places=4)
-            self.assertEqual(sum(b["players"] for b in r["honest"]), 5)
+            self.assertEqual(sum(b["players"] for b in r["honest"]), 6)
             self.assertEqual([p["id"] for p in r["plays"]], ["4", "1", "2"])
+            self.assertAlmostEqual(r["plays"][1]["chance"], 0.30, msg="the play's chance is the mix")
             # Best Plays' filterable record: every called play (check included), [date, edge, won, units].
-            self.assertEqual([row[:4] for row in r["ledger"]], [["2026-10-13", p["edge"], int(p["won"]), p["units"]] for p in r["plays"]])
+            self.assertEqual([row[:4] for row in r["ledger"]], [[self.DATE, p["edge"], int(p["won"]), p["units"]] for p in r["plays"]])
             # The fifth column: the YTD tracker's split tags (bucket, Zone Match, thin).
             self.assertEqual([row[4][0] for row in r["ledger"]], [p["size"] for p in r["plays"]])
-            self.assertEqual(r["days"], [{"date": "2026-10-13", "wins": 1, "losses": 1, "units": 2.0}])
+            self.assertEqual(r["days"], [{"date": self.DATE, "wins": 1, "losses": 1, "units": 2.0}])
+
+    def test_the_old_rules_days_stay_out_of_the_fresh_record(self):
+        """Days before GOALS_RULE_FROM are graded the old way and kept apart (`old`),
+        never in the buckets, days, ledger or plays (the owner, 2026-12-01: a fresh start)."""
+        with tempfile.TemporaryDirectory() as folder:
+            folder = Path(folder)
+            rows = [self.row("1", 0.32, 300, 300, 1), self.row("2", 0.29, 300, 300, 0), self.row("3", 0.20, 300, 300, 1)]
+            goals_page.record_goal_games(folder, self.entry(rows), self.games("2026-11-30"))
+            r = goals_page.goals_record_summary(folder)
+        self.assertEqual({k: r["old"][k] for k in ("wins", "losses", "units", "since", "through")},
+                         {"wins": 1, "losses": 1, "units": 2.0, "since": "2026-11-30", "through": "2026-11-30"})
+        self.assertEqual((r["strong"]["wins"], r["lean"]["losses"], r["days"], r["ledger"], r["plays"]), (0, 0, [], [], []))
+        self.assertEqual(r["rule_from"], goals_page.GOALS_RULE_FROM)
+        self.assertEqual(sum(b["players"] for b in r["honest"]), 3, "the model's own honesty reads every day")
 
     def test_rows_saved_before_the_factors_still_read(self):
         old = ["1", "P1", "BUF", 0.32, 0.386, 300, 350, False, "low_slot", 1, None]  # 11 columns, no factors
@@ -321,7 +375,7 @@ class Record(unittest.TestCase):
             game = {"date": "2026-10-13", "away": "BUF", "home": "FLA", "plays": [old, new]}
             (Path(folder) / "2026-10.json").write_text(json.dumps({"games": {"77": game}}))
             r = goals_page.goals_record_summary(Path(folder))
-        self.assertEqual(r["strong"], {"wins": 2, "losses": 0, "units": 6.0})
+        self.assertEqual({k: r["old"][k] for k in ("wins", "losses", "units")}, {"wins": 2, "losses": 0, "units": 6.0})
 
 
 if __name__ == "__main__":

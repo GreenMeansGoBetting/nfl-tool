@@ -44,9 +44,24 @@ class Build(unittest.TestCase):
         rows = [dict(zip(blob["cols"], r)) for r in blob["days"][PAST_DAY]]
         self.assertEqual([r["id"] for r in rows], ["2", "4", "1"], "biggest edge first; no price = left out")
         for r in rows:
-            self.assertEqual(r["size"], goals_page.goals_play(r["chance"], r["price"], "down" if r["id"] == "4" else None)["size"])
+            self.assertEqual(r["size"], goals_page.goals_record_play(PAST_DAY, r["chance"], r["price"], "down" if r["id"] == "4" else None)["size"])
         self.assertEqual(rows[1]["size"], "check", "moved down a line is set apart, as on the page")
         self.assertEqual((rows[0]["side"], rows[0]["line"], rows[0]["actual"]), ("yes", 0.5, 1))
+
+    def test_goals_days_after_the_change_use_the_market_mix(self):
+        """From GOALS_RULE_FROM a day is filed the way it was shown: Novig's fair chance
+        moved halfway to the model's, nothing past +700 a play."""
+        day = goals_page.GOALS_RULE_FROM
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            row = lambda pid, chance, odds, mkt: [pid, f"P{pid}", "NJD", chance, 0.4, odds, odds, False, None, 1, None, None, None, mkt]
+            (folder / f"{day[:7]}.json").write_text(json.dumps({"cols": goals_page.GOALS_RECORD_COLS, "games": {"g1": {"date": day, "away": "NJD", "home": "DET", "plays": [
+                row("1", 0.35, 300, 0.25), row("2", 0.25, 800, 0.12), row("3", 0.40, 300, None)]}}}), encoding="utf-8")
+            blob = past_days.past_file("goals", folder, goals_page.GOALS_RECORD_COLS)
+        rows = {r[1]: dict(zip(blob["cols"], r)) for r in blob["days"][day]}
+        self.assertEqual((rows["1"]["size"], rows["1"]["chance"], rows["1"]["edge"]), ("strong", 0.3, 0.05))
+        self.assertEqual(rows["2"]["size"], "none", "past +700")
+        self.assertEqual((rows["3"]["size"], rows["3"]["edge"]), ("none", None), "no market chance, no edge")
 
     def test_shots_keeps_a_push_and_takes_the_better_side(self):
         with tempfile.TemporaryDirectory() as tmp:

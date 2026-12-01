@@ -140,8 +140,8 @@ class TheSafetyNet(unittest.TestCase):
         self.assertEqual(shots_page.shots_play(0.22, 1.5, -110, -110)["size"], "unsure")    # edge 25.6
         self.assertEqual(points_page.points_play(0.22, 0.5, -110, -110)["size"], "unsure")
         self.assertEqual(points_page.points_play(0.22, 1.5, -110, -110, None, "down")["size"], "unsure")
-        self.assertEqual(goals_page.goals_play(0.45, 300)["size"], "check")                  # +300 needs 25%: edge 20
-        self.assertEqual(goals_page.goals_play(0.52, 300)["size"], "unsure")
+        self.assertEqual(goals_page.goals_play(0.45, 300, None, 0.30)["size"], "check")      # +300 needs 25%: the model's gap 20, the mix's 12.5
+        self.assertEqual(goals_page.goals_play(0.52, 300, None, 0.30)["size"], "unsure")     # the MODEL's own gap of 27 points
         self.assertEqual(goalie_pages.saves_play(0.2, 26.5, -110, -110, 25, 22.0, 26.5)["size"], "unsure")
 
     def test_the_record_keeps_it_out_of_the_plays(self):

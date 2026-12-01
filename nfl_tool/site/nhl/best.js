@@ -34,7 +34,10 @@ const edgeAt = (size) => ((SHOTS || {}).edges || { lean: 0.03, strong: 0.06, che
 // The Shots page's bar (shots.js isPlay; SHOTS_BAR in build_nhl.py).
 const shotsBar = () => (SHOTS && has(SHOTS.bar) ? SHOTS.bar : 0.06);
 // The smallest edge a market lists.
-const floorFor = (market) => (market === "sog" ? shotsBar() : edgeAt("lean"));
+// Goals has its own bars since 2026-12-01 (its edge reads the mix with Novig's fair chance) and no play past +700.
+const goalsLean = () => (((GOALS || {}).edges || {}).lean ?? 0.02);
+const GOALS_MAX_ODDS = 700;
+const floorFor = (market) => (market === "sog" ? shotsBar() : market === "goal" ? goalsLean() : edgeAt("lean"));
 const breakEven = (price) => (has(price) ? (price < 0 ? -price / (100 - price) : 100 / (price + 100)) : null);
 // What $1 returns if it wins (the Odds sort: biggest payout first).
 const payout = (price) => (price > 0 ? price / 100 : 100 / -price);
@@ -112,7 +115,10 @@ function priceBook(x) {
   return (x.market === "goal" ? m.book : m[`${x.play.side === "under" ? "under" : "over"}_book`]) || "novig";
 }
 // The worst price this play still has the page's smallest edge at: the "good to" cutoff.
-const goodTo = (x) => fairPrice(x.play.chance - floorFor(x.market));
+const goodTo = (x) => {
+  const price = fairPrice(x.play.chance - floorFor(x.market));
+  return x.market === "goal" && has(price) && price > GOALS_MAX_ODDS ? GOALS_MAX_ODDS : price;
+};
 // Goals and Points plays are picked by the build's bucket, never by the saved (rounded) edge:
 // an edge of 2.98 is saved as 3.0 but is no play on its own page or in the record.
 const BUCKETS = ["strong", "lean", "check"];

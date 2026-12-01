@@ -81,7 +81,7 @@ def goals_plays(folder: Path, since=None, every=False) -> list:
     for saved, game in read_months(folder, since):
         names = saved.get("factors") or goals_page.GOALS_FACTORS
         for pid, name, team, chance, mean, odds, first_odds, thin, zone, actual, move, *rest in game["plays"]:
-            play = goals_page.goals_play(chance, odds, move)
+            play = goals_page.goals_record_play(game["date"], chance, odds, move, rest[2] if len(rest) > 2 else None)
             if play is None or (play["size"] in ("none", "unsure") and not every):
                 continue
             won = actual > 0

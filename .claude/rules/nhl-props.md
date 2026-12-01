@@ -28,7 +28,8 @@ An edge of `UNSURE_EDGE` (25 points) or more is filed **"unsure"** by `shots_pla
   "Model Unsure" after the plays (dashed gray, `unsureTag` / `unsureHead`; no "vs his avg"). Each
   file sends `unsure`.
 - Records grade it in its own `unsure` bucket, never in plays, `days`, `plays` or `ledger`; the
-  factor report skips it. Records are regraded by today's rules.
+  factor report skips it. Records are regraded by today's rules, except Goals: days before
+  `GOALS_RULE_FROM` keep the old rule (nhl-goals-points.md).
 
 ## Best book prices
 
@@ -98,7 +99,7 @@ A short list for a member in a rush; sends people to the other pages for detail.
   amber against the move), "N GP" under 5, "vs avg", "Thin". Centered.
 - **Lineup banner** when an open game has no lineup ("Lineups are in for X of Y games...").
 - Columns: #, Player, Play, Rating, **GMG Fair**, Odds (book named under it; Novig keeps its logo;
-  opens every book), **Good to** (worst price still at a 3-point edge, `goodTo`), Edge, Notes, Puck
+  opens every book), **Good to** (worst price still at the market's smallest edge, `goodTo`; Goals its own 2 points, never past +700), Edge, Notes, Puck
   drop, a "Shots ›" / "Goals ›" link. Every keyed column sorts; Odds = biggest payout first. No Win %.
   Market switches (at least one stays on); Edge menu (`bestView.minEdge`), Lineups menu and **Odds**
   menu (`bestView.odds`, the YTD tracker's `YTD_ODDS` / `ytdOddsOk`; a member, 2026-11-12).
