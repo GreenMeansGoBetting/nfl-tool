@@ -15953,14 +15953,14 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.3041,
+    "lead": 0.3045,
     "name": "Giannis Antetokounmpo",
     "proj": 48.3,
     "team": "MIA"
    },
    {
     "id": "3136195",
-    "lead": 0.1228,
+    "lead": 0.1232,
     "name": "Karl-Anthony Towns",
     "proj": 41.2,
     "team": "NY"
@@ -15974,21 +15974,21 @@
    },
    {
     "id": "4433134",
-    "lead": 0.0671,
+    "lead": 0.0657,
     "name": "Scottie Barnes",
-    "proj": 38.1,
+    "proj": 38.0,
     "team": "TOR"
    },
    {
     "id": "4396993",
-    "lead": 0.0583,
+    "lead": 0.0586,
     "name": "Tyrese Haliburton",
     "proj": 37.2,
     "team": "IND"
    },
    {
     "id": "3908809",
-    "lead": 0.0518,
+    "lead": 0.0519,
     "name": "Donovan Mitchell",
     "proj": 36.6,
     "team": "CLE"
@@ -16016,7 +16016,7 @@
    },
    {
     "id": "3136193",
-    "lead": 0.027,
+    "lead": 0.0272,
     "name": "Devin Booker",
     "proj": 33.4,
     "team": "PHX"
@@ -16037,7 +16037,7 @@
    },
    {
     "id": "3149673",
-    "lead": 0.0148,
+    "lead": 0.0149,
     "name": "Pascal Siakam",
     "proj": 31.5,
     "team": "IND"
@@ -16051,7 +16051,7 @@
    },
    {
     "id": "3992",
-    "lead": 0.0127,
+    "lead": 0.0128,
     "name": "James Harden",
     "proj": 31.9,
     "team": "CLE"
@@ -16072,7 +16072,7 @@
    },
    {
     "id": "1966",
-    "lead": 0.0083,
+    "lead": 0.0084,
     "name": "LeBron James",
     "proj": 30.0,
     "team": "PHI"
@@ -16123,19 +16123,19 @@
     "id": "3202",
     "lead": 0.0037,
     "name": "Kevin Durant",
-    "proj": 27.6,
+    "proj": 27.5,
     "team": "HOU"
    },
    {
     "id": "4395724",
-    "lead": 0.0036,
+    "lead": 0.0033,
     "name": "Immanuel Quickley",
-    "proj": 28.1,
+    "proj": 28.0,
     "team": "TOR"
    },
    {
     "id": "4431671",
-    "lead": 0.0032,
+    "lead": 0.0033,
     "name": "Jaden McDaniels",
     "proj": 27.4,
     "team": "MIN"
@@ -16205,7 +16205,7 @@
    },
    {
     "id": "4395712",
-    "lead": 0.0008,
+    "lead": 0.0009,
     "name": "Andrew Nembhard",
     "proj": 25.4,
     "team": "IND"
