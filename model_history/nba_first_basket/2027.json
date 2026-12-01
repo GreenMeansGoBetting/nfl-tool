@@ -26465,16 +26465,9 @@
    ]
   ],
   "players": {
-   "3133603": [
-    "Kelly Oubre Jr.",
-    0.094,
-    null,
-    false,
-    null
-   ],
    "3149673": [
     "Pascal Siakam",
-    0.108,
+    0.109,
     700,
     false,
     "fanduel"
@@ -26495,7 +26488,7 @@
    ],
    "4017837": [
     "Ivica Zubac",
-    0.097,
+    0.099,
     900,
     false,
     "fanduel"
@@ -26516,10 +26509,17 @@
    ],
    "4396909": [
     "Aaron Nesmith",
-    0.078,
+    0.077,
     1500,
     true,
     "fanduel"
+   ],
+   "4396993": [
+    "Tyrese Haliburton",
+    0.093,
+    1100,
+    true,
+    "bet365"
    ],
    "4576087": [
     "Peyton Watson",
@@ -27978,13 +27978,6 @@
    ]
   ],
   "players": {
-   "3133603": [
-    "Kelly Oubre Jr.",
-    0.105,
-    null,
-    false,
-    null
-   ],
    "3149673": [
     "Pascal Siakam",
     0.12,
@@ -27994,7 +27987,7 @@
    ],
    "4017837": [
     "Ivica Zubac",
-    0.108,
+    0.109,
     null,
     false,
     null
@@ -28008,14 +28001,21 @@
    ],
    "4395712": [
     "Andrew Nembhard",
-    0.108,
+    0.109,
     null,
     false,
     null
    ],
    "4396909": [
     "Aaron Nesmith",
-    0.086,
+    0.085,
+    null,
+    false,
+    null
+   ],
+   "4396993": [
+    "Tyrese Haliburton",
+    0.103,
     null,
     false,
     null
@@ -28050,6 +28050,184 @@
    ]
   },
   "tip_home": 0.354
+ },
+ "401910086": {
+  "away": "WSH",
+  "date": "2026-12-03",
+  "first_home": 0.513,
+  "home": "MIA",
+  "jumpers": [
+   [
+    "6583",
+    "Anthony Davis"
+   ],
+   [
+    "4066261",
+    "Bam Adebayo"
+   ]
+  ],
+  "players": {
+   "3032977": [
+    "Giannis Antetokounmpo",
+    0.127,
+    null,
+    false,
+    null
+   ],
+   "4066261": [
+    "Bam Adebayo",
+    0.107,
+    null,
+    false,
+    null
+   ],
+   "4277905": [
+    "Trae Young",
+    0.082,
+    null,
+    false,
+    null
+   ],
+   "4278053": [
+    "Davion Mitchell",
+    0.091,
+    null,
+    false,
+    null
+   ],
+   "4601025": [
+    "Pelle Larsson",
+    0.084,
+    null,
+    false,
+    null
+   ],
+   "5142718": [
+    "AJ Dybantsa",
+    0.095,
+    null,
+    false,
+    null
+   ],
+   "5160992": [
+    "Alex Sarr",
+    0.09,
+    null,
+    false,
+    null
+   ],
+   "5174563": [
+    "Kyshawn George",
+    0.088,
+    null,
+    false,
+    null
+   ],
+   "6475": [
+    "Klay Thompson",
+    0.083,
+    null,
+    false,
+    null
+   ],
+   "6583": [
+    "Anthony Davis",
+    0.113,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.538
+ },
+ "401910087": {
+  "away": "CLE",
+  "date": "2026-12-03",
+  "first_home": 0.42,
+  "home": "CHI",
+  "jumpers": [
+   [
+    "4066328",
+    "Jarrett Allen"
+   ],
+   [
+    "4397189",
+    "Jalen Smith"
+   ]
+  ],
+  "players": {
+   "3908809": [
+    "Donovan Mitchell",
+    0.131,
+    470,
+    false,
+    "fanduel"
+   ],
+   "3992": [
+    "James Harden",
+    0.107,
+    750,
+    false,
+    "fanduel"
+   ],
+   "4066328": [
+    "Jarrett Allen",
+    0.121,
+    425,
+    false,
+    "bet365"
+   ],
+   "4278067": [
+    "Nic Claxton",
+    0.073,
+    null,
+    false,
+    null
+   ],
+   "4397189": [
+    "Jalen Smith",
+    0.101,
+    850,
+    false,
+    "fanduel"
+   ],
+   "4432822": [
+    "Isaac Okoro",
+    0.07,
+    1500,
+    true,
+    "fanduel"
+   ],
+   "4576087": [
+    "Peyton Watson",
+    0.1,
+    850,
+    false,
+    "draftkings"
+   ],
+   "4683747": [
+    "Jaylon Tyson",
+    0.098,
+    950,
+    false,
+    "bet365"
+   ],
+   "4711294": [
+    "Matas Buzelis",
+    0.073,
+    1100,
+    false,
+    "bet365"
+   ],
+   "4871145": [
+    "Josh Giddey",
+    0.086,
+    1000,
+    false,
+    "fanduel"
+   ]
+  },
+  "tip_home": 0.26
  },
  "401910088": {
   "away": "TOR",
@@ -28139,5 +28317,94 @@
    ]
   },
   "tip_home": 0.764
+ },
+ "401910089": {
+  "away": "UTAH",
+  "date": "2026-12-03",
+  "first_home": 0.557,
+  "home": "POR",
+  "jumpers": [
+   [
+    "4397077",
+    "Jaxson Hayes"
+   ],
+   [
+    "5105565",
+    "Donovan Clingan"
+   ]
+  ],
+  "players": {
+   "4279888": [
+    "Ja Morant",
+    0.126,
+    null,
+    false,
+    null
+   ],
+   "4397077": [
+    "Jaxson Hayes",
+    0.068,
+    null,
+    false,
+    null
+   ],
+   "4431736": [
+    "Toumani Camara",
+    0.084,
+    null,
+    false,
+    null
+   ],
+   "4432811": [
+    "Josh Green",
+    0.063,
+    null,
+    false,
+    null
+   ],
+   "4433627": [
+    "Keyonte George",
+    0.113,
+    null,
+    false,
+    null
+   ],
+   "4683021": [
+    "Deni Avdija",
+    0.147,
+    null,
+    false,
+    null
+   ],
+   "4873138": [
+    "Ace Bailey",
+    0.086,
+    null,
+    false,
+    null
+   ],
+   "5041955": [
+    "Darryn Peterson",
+    0.096,
+    null,
+    false,
+    null
+   ],
+   "5081727": [
+    "Sidy Cissoko",
+    0.09,
+    null,
+    false,
+    null
+   ],
+   "5105565": [
+    "Donovan Clingan",
+    0.089,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.672
  }
 }
