@@ -15953,7 +15953,7 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.2875,
+    "lead": 0.2876,
     "name": "Giannis Antetokounmpo",
     "proj": 48.3,
     "team": "MIA"
@@ -16016,7 +16016,7 @@
    },
    {
     "id": "4066261",
-    "lead": 0.0251,
+    "lead": 0.0252,
     "name": "Bam Adebayo",
     "proj": 33.4,
     "team": "MIA"
@@ -16030,16 +16030,16 @@
    },
    {
     "id": "4431678",
-    "lead": 0.017,
+    "lead": 0.0171,
     "name": "Tyrese Maxey",
     "proj": 32.5,
     "team": "PHI"
    },
    {
     "id": "3992",
-    "lead": 0.0152,
+    "lead": 0.0149,
     "name": "James Harden",
-    "proj": 31.9,
+    "proj": 31.8,
     "team": "CLE"
    },
    {
@@ -16100,14 +16100,14 @@
    },
    {
     "id": "5175737",
-    "lead": 0.0047,
+    "lead": 0.0048,
     "name": "Yaxel Lendeborg",
     "proj": 28.1,
     "team": "GS"
    },
    {
     "id": "4278053",
-    "lead": 0.0043,
+    "lead": 0.0044,
     "name": "Davion Mitchell",
     "proj": 28.0,
     "team": "MIA"
@@ -16184,9 +16184,9 @@
    },
    {
     "id": "4066328",
-    "lead": 0.0013,
+    "lead": 0.0011,
     "name": "Jarrett Allen",
-    "proj": 24.8,
+    "proj": 24.7,
     "team": "CLE"
    },
    {
