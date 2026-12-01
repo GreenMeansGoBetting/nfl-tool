@@ -26826,13 +26826,6 @@
    ]
   ],
   "players": {
-   "2991230": [
-    "Fred VanVleet",
-    0.086,
-    null,
-    false,
-    null
-   ],
    "3134908": [
     "Jakob Poeltl",
     0.08,
@@ -26842,7 +26835,7 @@
    ],
    "3202": [
     "Kevin Durant",
-    0.107,
+    0.109,
     null,
     false,
     null
@@ -26856,7 +26849,7 @@
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.084,
+    0.086,
     null,
     false,
     null
@@ -26864,6 +26857,13 @@
    "4433134": [
     "Scottie Barnes",
     0.13,
+    null,
+    false,
+    null
+   ],
+   "4433192": [
+    "Tari Eason",
+    0.079,
     null,
     false,
     null
@@ -26877,14 +26877,14 @@
    ],
    "4684740": [
     "Amen Thompson",
-    0.098,
+    0.1,
     null,
     false,
     null
    ],
    "4871144": [
     "Alperen Sengun",
-    0.094,
+    0.096,
     null,
     false,
     null
