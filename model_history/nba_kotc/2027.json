@@ -15953,7 +15953,7 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.2874,
+    "lead": 0.2875,
     "name": "Giannis Antetokounmpo",
     "proj": 48.3,
     "team": "MIA"
@@ -15981,7 +15981,7 @@
    },
    {
     "id": "3908809",
-    "lead": 0.0598,
+    "lead": 0.0601,
     "name": "Donovan Mitchell",
     "proj": 36.6,
     "team": "CLE"
@@ -15995,14 +15995,14 @@
    },
    {
     "id": "4701230",
-    "lead": 0.0514,
+    "lead": 0.0515,
     "name": "Jalen Johnson",
     "proj": 36.1,
     "team": "ATL"
    },
    {
     "id": "3934672",
-    "lead": 0.0374,
+    "lead": 0.0375,
     "name": "Jalen Brunson",
     "proj": 35.9,
     "team": "NY"
@@ -16044,9 +16044,9 @@
    },
    {
     "id": "3149673",
-    "lead": 0.0149,
+    "lead": 0.0143,
     "name": "Pascal Siakam",
-    "proj": 31.6,
+    "proj": 31.5,
     "team": "IND"
    },
    {
