@@ -44,7 +44,8 @@ const WHO = {
   ballmove: { title: "Ball Movement", cols: ["ast", "catchS", "assisted"], sort: "ast", also: "catchS", share: "ast" },
   // A team's own DEF box opens its OWN players where they have a number for it (the owner, 2026-11-13:
   // "When I click NY DEF [rebounding] i want to see who on NYK is rebounding the ball"); `own` = the topic
-  // whose Allowed boxes sit beside them.
+  // whose Allowed boxes sit beside them. Beside them: what the OPPONENT gives up to each position (a member,
+  // 2026-11-25: clicking CLE's rebounding showed CLE for both the players and the allowed box).
   glassD: { title: "Defensive Rebounding", cols: ["dreb", "reb", "oreb"], sort: "dreb", share: "dreb", own: "glass" },
   turnoversD: { title: "Steals", cols: ["stl", "tov"], sort: "stl", share: "stl", own: "turnovers" },
 };
@@ -175,6 +176,8 @@ const WHO_DEF_COLS = {
   tov: ["TOV Forced", (s, n) => s.tov / n, numW, "Turnovers a game the position commits against it", true],
   oreb: ["OREB", (s, n) => s.oreb / n, numW, "Offensive rebounds a game it allows the position"],
   reb: ["REB", (s, n) => s.reb / n, numW, "Rebounds a game it allows the position"],
+  dreb: ["DREB", (s, n) => (s.reb - s.oreb) / n, numW, "Defensive rebounds a game the position grabs against it (off its misses)"],
+  stl: ["STL", (s, n) => s.stl / n, numW, "Steals a game the position gets against it"],
   fta: ["FTA", (s, n) => s.fta / n, numW, "Free throws a game it allows the position"],
   fg3a: ["3PA", (s, n) => s.fg3a / n, numW, "Threes tried a game it allows the position"],
   fg3m: ["3PM", (s, n) => s.fg3m / n, numW, "Threes made a game it allows the position"],
@@ -188,6 +191,8 @@ const WHO_DEF_COLS = {
 const WHO_DEF = {
   scoring: ["pts", "fgp"], transition: ["transP"], turnovers: ["tov"], glass: ["oreb", "reb"], ft: ["fta"],
   threes: ["fg3a", "fg3m", "fg3p"], paint: ["paintP", "paintS"], mid: ["midP"], ballmove: ["ast", "astS"],
+  // a team's own DEF box: what the opponent gives up to each position (its misses, its turnovers)
+  glassD: ["dreb", "reb"], turnoversD: ["stl"],
 };
 let WHO_ALLOWED = null; // {team: {pos: sums}, games: {team: n}}
 function whoAllowed() {
@@ -195,7 +200,7 @@ function whoAllowed() {
   const s = nbaCardSeason();
   if (!s) return null;
   const F = s.fields, at = (k) => F.indexOf(k);
-  const keys = ["pts", "fga", "fgm", "tov", "oreb", "reb", "fta", "fg3a", "fg3m", "ast"];
+  const keys = ["pts", "fga", "fgm", "tov", "oreb", "reb", "fta", "fg3a", "fg3m", "ast", "stl"];
   const sums = {}, games = {};
   for (const p of Object.values(s.players || {})) {
     if (!WHO_POS.includes(p.pos)) continue;
@@ -208,7 +213,8 @@ function whoAllowed() {
   }
   return (WHO_ALLOWED = { sums, games: Object.fromEntries(Object.entries(games).map(([t, g]) => [t, g.size])) });
 }
-function whoDefBox(def, off, topic) {
+// label: the banner (a team's own DEF box shows the opponent here: "Gives Up By Position")
+function whoDefBox(def, off, topic, label = "Allowed By Position") {
   const A = whoAllowed();
   const defpos = ((nbaCardProps() || {}).research || {}).defpos || {};
   const cols = WHO_DEF[topic].map((k) => [k, ...WHO_DEF_COLS[k]]);
@@ -240,7 +246,7 @@ function whoDefBox(def, off, topic) {
     }).join("");
     return `<tr><td class="mb-stat mb-who-pos">${pos}</td>${tiles}${leanTile(pos)}</tr>`;
   }).join("");
-  return `<div class="nba-box mb-teambox mb-whobox mb-who-defbox" data-team="${def}" data-side="d" style="--team:${whoRgb(def)}" title="${whoEsc(`${whoTeamOf(def).name} defense`)}">${whoBanner(def, "Allowed By Position")}<table class="mb-table mb-who-table"><tbody>${head}${rows}</tbody></table></div>`;
+  return `<div class="nba-box mb-teambox mb-whobox mb-who-defbox" data-team="${def}" data-side="d" style="--team:${whoRgb(def)}" title="${whoEsc(`${whoTeamOf(def).name} defense`)}">${whoBanner(def, label)}<table class="mb-table mb-who-table"><tbody>${head}${rows}</tbody></table></div>`;
 }
 
 // Allowed By Type (the owner, 2026-11-11): beside Allowed By Position, what this defense gives up to each
@@ -302,13 +308,13 @@ function whoRender(topic, g, dirs) {
       // the two short boxes stacked beside the tall player box (the owner, 2026-11-18: side by side
       // stretched the pop-up wide and left the space under them empty)
       const stack = `<div class="mb-who-stack">${whoDefBox(d.def, d.off, base)}${whoTypeBox(d.def, d.off, base, g)}</div>`;
-      // the defense's own players: that team's boxes together, its players first
-      if (spec.own) return `<div class="mb-who-dir"><div class="mb-who-dirhead">${d.def} Defense vs ${d.off} Offense</div><div class="mb-who-pair">${whoTeam(d.def, spec) + stack}</div></div>`;
+      // the defense's own players, then what the OPPONENT gives up to each position (never the same team twice)
+      if (spec.own) return `<div class="mb-who-dir"><div class="mb-who-dirhead">${d.def} Defense vs ${d.off} Offense</div><div class="mb-who-pair">${whoTeam(d.def, spec)}<div class="mb-who-stack">${whoDefBox(d.off, d.def, topic, "Gives Up By Position")}</div></div></div>`;
       const o = whoTeam(d.off, spec);
       return `<div class="mb-who-dir"><div class="mb-who-dirhead">${d.off} Offense vs ${d.def} Defense</div><div class="mb-who-pair">${d.left === "d" ? stack + o : o + stack}</div></div>`;
     }).join("");
   document.getElementById("mb-who-content").innerHTML = `<h2 class="section-title mb-who-title">${spec.title}: Who's Behind It</h2>
-    <p class="mb-who-note">This season. Players: everyone who has played for the team, its rotation (${WHO_MIN}+ minutes, ${WHO_GP}+ games) first and the rest faded, a game, colored by where he sits among the league's rotation players (green = more; turnovers red = more). Defense: what it allows each position a game, ranked of 30 (1st = stingiest, green; 30th = allows the most, red). The last column: the offense's numbers at that position. Allowed By Type: what the defense gives up to each Player Type in the offense's rotation, over those players' own averages (threes on Threes, points elsewhere), ranked the same way, and how much of the offense's shooting each type takes.</p>${body}`;
+    <p class="mb-who-note">This season. Players: everyone who has played for the team, its rotation (${WHO_MIN}+ minutes, ${WHO_GP}+ games) first and the rest faded, a game, colored by where he sits among the league's rotation players (green = more; turnovers red = more). Defense: what it allows each position a game, ranked of 30 (1st = stingiest, green; 30th = allows the most, red). The last column: the offense's numbers at that position. Allowed By Type: what the defense gives up to each Player Type in the offense's rotation, over those players' own averages (threes on Threes, points elsewhere), ranked the same way, and how much of the offense's shooting each type takes. A team's own Defense box (rebounding, steals): its players, and what the opponent gives up to each position.</p>${body}`;
 }
 // dirs: [{off, def, left}] (whoDirs); none = both directions
 function whoOpen(topic, g, dirs = null) {

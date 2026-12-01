@@ -235,8 +235,20 @@ class WhoIsBehindIt(unittest.TestCase):
             self.assertIn('data-who="threes"', PAGE.evaluate("() => whoTile_('d_3pm', 'DET', 'BOS', true)"))  # no player number for threes allowed
             PAGE.evaluate("() => whoOpen('glassD', DATA.schedule.find((x) => x.game_id === gameId), [{ off: 'BOS', def: 'DET', left: 'd' }])")
             PAGE.wait_for_selector("#mb-who-modal:not([hidden]) .mb-who-dir")
-            self.assertEqual(PAGE.evaluate("() => [...document.querySelectorAll('#mb-who-modal .team-banner-name')].map((b) => b.textContent)")[0], "Detroit Pistons Defense")
+            # ...and beside them what the OPPONENT gives up, never the same team twice (a member, 2026-11-25:
+            # clicking CLE's rebounding showed CLE for both the players and the allowed box)
+            self.assertEqual(PAGE.evaluate("() => [...document.querySelectorAll('#mb-who-modal .team-banner-name')].map((b) => b.textContent)"),
+                             ["Detroit Pistons Defense", "Gives Up By Position"])
+            self.assertEqual(PAGE.evaluate("() => [...document.querySelectorAll('#mb-who-modal .mb-whobox')].map((b) => b.dataset.team)"), ["DET", "BOS"])
+            self.assertEqual(PAGE.evaluate("() => [...document.querySelectorAll('#mb-who-modal .mb-who-defbox .mb-heads th')].map((th) => th.textContent)"),
+                             ["Pos", "DREB", "REB", "DET DREB"])
             self.assertIn("Det Wing", PAGE.evaluate("() => document.querySelector('#mb-who-modal .mb-whobox').innerText"))
+            PAGE.keyboard.press("Escape")
+            PAGE.evaluate("() => whoOpen('turnoversD', DATA.schedule.find((x) => x.game_id === gameId), [{ off: 'BOS', def: 'DET', left: 'd' }])")
+            PAGE.wait_for_selector("#mb-who-modal:not([hidden]) .mb-who-dir")
+            self.assertEqual(PAGE.evaluate("() => [...document.querySelectorAll('#mb-who-modal .mb-whobox')].map((b) => b.dataset.team)"), ["DET", "BOS"])
+            self.assertEqual(PAGE.evaluate("() => [...document.querySelectorAll('#mb-who-modal .mb-who-defbox .mb-heads th')].map((th) => th.textContent)"),
+                             ["Pos", "STL", "DET STL"])
             PAGE.keyboard.press("Escape")
             # a team-only number opens nothing; every colored box with a player split opens it (the owner, 2026-11-09)
             self.assertEqual(PAGE.evaluate("() => [...document.querySelectorAll('.mb-matchup td.mb-mid')].filter((td) => td.textContent === 'Pace' && td.dataset.who).length"), 0)
