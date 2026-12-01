@@ -16,6 +16,7 @@ their wheel", any sport): the button asks which plays go on it (sport, day,
 type, single plays; rows checked in the list start it), a game is one sport's
 matchup on one day, and the column headers sort the list."""
 import unittest
+from urllib.parse import quote
 
 from helpers import nhl_data  # first: puts tools/ on the import path  # noqa: F401
 
@@ -181,6 +182,45 @@ class MyPlays(unittest.TestCase):
             self.assertEqual(page.locator("#plays-export-card .pe-row").count(), 5)
             self.assertEqual(page.locator("#plays-export-card .pe-row-win").count(), 2)
             self.assertIn("NHL", page.inner_text("#plays-export-card .pe-title"))
+        finally:
+            page.close()
+        self.assertEqual(SITE.errors, [])
+
+    def test_checked_plays_grade_and_delete_together(self):
+        # Members, 2026-11-24/25: "if you check all or specific plays a way to delete", "mass grade bets",
+        # "a clear all plays button ... I like to reset it each day".
+        page = open_my_plays()
+        try:
+            pts, nfl = "nhl:pts:2026020088:8479996", "Josh Allen_Anytime TD_99"
+            self.assertIn("Delete All Shown (6)", page.inner_text(".mp-bulk"))  # nothing checked yet
+            for pid in (pts, nfl):
+                page.check(f'.mp-select[data-id="{quote(pid, safe="")}"]')
+            self.assertIn("2 Checked", page.inner_text(".mp-bulk"))
+            page.click('.mp-bulk-result[data-result="push"]')
+            got = page.evaluate(RESULTS)
+            self.assertEqual((got[pts], got[nfl]), ("push", "push"))
+            self.assertEqual(got["nhl:sog:2026020088:8479996"], "win")  # an unchecked play keeps its grade
+            # Auto Grade drops the hand results: the NHL play grades from its box score again (no point: a
+            # loss), the NFL play's week isn't on the schedule, so it waits
+            page.click('.mp-bulk-result[data-result="auto"]')
+            got = page.evaluate(RESULTS)
+            self.assertEqual((got[pts], got[nfl]), ("loss", None))
+            # Delete asks first; saying no keeps everything
+            page.once("dialog", lambda d: d.dismiss())
+            page.click("#mp-delete-checked")
+            self.assertEqual(page.locator(".mp-table tbody tr").count(), 6)
+            page.once("dialog", lambda d: d.accept())
+            page.click("#mp-delete-checked")
+            self.assertEqual(page.locator(".mp-table tbody tr").count(), 4)
+            self.assertNotIn(pts, page.evaluate(RESULTS))
+            self.assertEqual(page.evaluate("() => loadPossiblePlays().length"), 0)
+            # Delete All Shown takes only what the filters show: the NHL plays, here
+            page.click('.mp-sport[data-sport="nhl"]')
+            page.evaluate("() => localStorage.setItem('nfl-tool.possible-plays.v1', JSON.stringify([{ id: 'Keep Me_Anytime TD_99', week: 99, matchup: 'BUF @ KC', category: 'Anytime TD', team: 'BUF', description: 'Keep Me', odds: '+300' }]))")
+            page.evaluate("() => render()")
+            page.once("dialog", lambda d: d.accept())
+            page.click("#mp-delete-shown")
+            self.assertEqual(page.evaluate("() => [loadNhlPlays().length, loadPossiblePlays().length]"), [0, 1])
         finally:
             page.close()
         self.assertEqual(SITE.errors, [])

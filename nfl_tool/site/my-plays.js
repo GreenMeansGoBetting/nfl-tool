@@ -230,6 +230,29 @@ function removePlay(p) {
   else savePossiblePlays(loadPossiblePlays().filter((x) => x.id !== p.id));
   mpSelected.delete(p.id);
 }
+// ---- many plays at once (members, 2026-11-24/25: "a clear all plays button ... I like to reset it each
+// day", "if you check all or specific plays a way to delete", "mass grade bets"). One save per sport.
+function changePlays(ids, change) {
+  const pick = (list) => list.map((x) => (ids.has(x.id) ? change(x) : x)).filter(Boolean);
+  if (allPlays().some((p) => ids.has(p.id) && sportOf(p) === "nfl")) savePossiblePlays(pick(loadPossiblePlays()));
+  if (hasNba() && loadNbaPlays().some((x) => ids.has(x.id))) saveNbaPlays(pick(loadNbaPlays()));
+  if (loadNhlPlays().some((x) => ids.has(x.id))) saveNhlPlays(pick(loadNhlPlays()));
+}
+function deletePlays(ids) {
+  changePlays(ids, () => null);
+  ids.forEach((id) => mpSelected.delete(id));
+}
+// result: win / loss / push / void (by hand), or "auto": drop any hand result and let the site grade it
+function setResults(ids, result) {
+  if (result !== "auto") return changePlays(ids, (x) => ({ ...x, result, result_source: "manual" }));
+  changePlays(ids, (x) => {
+    const { result: _r, result_source: _rs, ...rest } = x;
+    if (sportOf(x) === "nfl") return rest; // NFL: regradeAllPossiblePlays below
+    const auto = x.sport === "nba" ? gradeNbaPlay(rest) : gradeNhlPlay(rest);
+    return auto ? { ...rest, result: auto, result_source: "auto" } : rest;
+  });
+  if (DATA) regradeAllPossiblePlays(DATA);
+}
 // "+450", "450", "-120": a price typed in for a Line Stack (the books price those, not us).
 function readPrice(text) {
   const n = Math.round(Number(String(text).trim().replace(/^\+/, "")));
@@ -292,15 +315,17 @@ function recordLine(label, list) {
 function renderSummary(list) {
   const picked = list.filter((p) => mpSelected.has(p.id));
   const use = picked.length ? picked : list;
-  const lines = [recordLine(picked.length ? `${picked.length} checked` : "All shown", use)];
+  const lines = [recordLine(picked.length ? `${picked.length} Checked` : "All Shown", use)];
   if (mpView.sport === "all") {
     MP_SPORTS.map(([s]) => s).forEach((s) => {
       const part = use.filter((p) => sportOf(p) === s);
       if (part.length && part.length < use.length) lines.push(recordLine(s.toUpperCase(), part));
     });
   }
-  const clear = picked.length ? `<button type="button" class="results-clear-selection" id="mp-clear">Clear checked</button>` : "";
-  document.getElementById("mp-summary").innerHTML = list.length ? `<div class="results-type-summary mp-summary">${lines.join("")}</div>${clear}` : "";
+  const bulk = picked.length
+    ? `<div class="mp-bulk"><span class="mp-bulk-label">${picked.length} Checked:</span>${["win", "loss", "push", "void"].map((r) => `<button type="button" class="results-clear-selection mp-bulk-result" data-result="${r}" title="Mark every checked play ${RESULT_LABELS[r]}">${RESULT_LABELS[r]}</button>`).join("")}<button type="button" class="results-clear-selection mp-bulk-result" data-result="auto" title="Drop hand-set results: the site grades these itself once the games are final">Auto Grade</button><button type="button" class="results-clear-selection mp-bulk-delete" id="mp-delete-checked">Delete Checked</button><button type="button" class="results-clear-selection" id="mp-clear">Uncheck All</button></div>`
+    : `<div class="mp-bulk"><button type="button" class="results-clear-selection mp-bulk-delete" id="mp-delete-shown" title="Delete every play the filters above show">Delete All Shown (${list.length})</button></div>`;
+  document.getElementById("mp-summary").innerHTML = list.length ? `<div class="results-type-summary mp-summary">${lines.join("")}</div>${bulk}` : "";
 }
 // A member's own price (a member, 2026-11-09: the site showed -130, Novig gave him +105): the pencil
 // beside a price opens a box; what's typed there replaces the price and the record grades on it.
@@ -640,6 +665,18 @@ document.addEventListener("click", (e) => {
   if (col) {
     exportCols = Number(col.dataset.cols);
     return refreshExport();
+  }
+  const bulkResult = e.target.closest(".mp-bulk-result");
+  if (bulkResult) {
+    const ids = new Set(shownPlays().filter((p) => mpSelected.has(p.id)).map((p) => p.id));
+    if (ids.size) setResults(ids, bulkResult.dataset.result);
+    return render();
+  }
+  if (e.target.closest("#mp-delete-checked") || e.target.closest("#mp-delete-shown")) {
+    const checked = !!e.target.closest("#mp-delete-checked");
+    const list = shownPlays().filter((p) => !checked || mpSelected.has(p.id));
+    if (list.length && confirm(`Delete ${list.length === 1 ? "this play" : `these ${list.length} plays`}${checked ? "" : " (every play shown)"}? This can't be undone.`)) deletePlays(new Set(list.map((p) => p.id)));
+    return render();
   }
   if (e.target.closest("#mp-clear")) {
     mpSelected.clear();

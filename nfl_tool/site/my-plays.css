@@ -173,6 +173,10 @@
 .wp-odds { text-align: right; font-weight: 700; }
 .wp-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; }
 .mp-summary { max-width: 520px; margin-bottom: 8px; }
+.mp-bulk { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 10px; }
+.mp-bulk-label { font-size: 0.8rem; font-weight: 700; }
+.mp-bulk .mp-bulk-delete { color: var(--bad-text); border-color: rgba(var(--bad-rgb), 0.55); }
+.mp-bulk .mp-bulk-delete:hover { background: rgba(var(--bad-rgb), 0.12); color: var(--bad-text); }
 .mp-summary .mp-up { background: rgba(var(--good-rgb), 0.12); color: var(--good-text); }
 .mp-summary .mp-down { background: rgba(var(--bad-rgb), 0.11); color: var(--bad-text); }
 .mp-sport-tag { display: inline-block; padding: 1px 6px; border-radius: 5px; background: var(--table-head); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; }
