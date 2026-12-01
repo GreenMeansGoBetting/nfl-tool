@@ -15974,7 +15974,7 @@
    },
    {
     "id": "4433134",
-    "lead": 0.0684,
+    "lead": 0.0683,
     "name": "Scottie Barnes",
     "proj": 37.8,
     "team": "TOR"
@@ -16030,7 +16030,7 @@
    },
    {
     "id": "4431678",
-    "lead": 0.0171,
+    "lead": 0.017,
     "name": "Tyrese Maxey",
     "proj": 32.5,
     "team": "PHI"
@@ -16051,7 +16051,7 @@
    },
    {
     "id": "3059318",
-    "lead": 0.0155,
+    "lead": 0.0154,
     "name": "Joel Embiid",
     "proj": 31.3,
     "team": "PHI"
@@ -16141,18 +16141,18 @@
     "team": "MIN"
    },
    {
+    "id": "4431671",
+    "lead": 0.0018,
+    "name": "Jaden McDaniels",
+    "proj": 27.4,
+    "team": "MIN"
+   },
+   {
     "id": "4395712",
     "lead": 0.0018,
     "name": "Andrew Nembhard",
     "proj": 25.4,
     "team": "IND"
-   },
-   {
-    "id": "4431671",
-    "lead": 0.0016,
-    "name": "Jaden McDaniels",
-    "proj": 27.3,
-    "team": "MIN"
    },
    {
     "id": "4869342",
