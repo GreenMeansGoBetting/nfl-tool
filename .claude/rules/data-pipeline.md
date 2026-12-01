@@ -44,6 +44,15 @@ imported by it (rules in game-previews.md).
   where the code reads it. A new generated file goes in `.gitignore` AND fetch_live_data.py's list.
   Test: `tests/test_data_parts.py`.
 
+## Game-time weather (`nfl_weather.py` -> data.json `weather`; added 2026-12-01)
+
+- The National Weather Service's free hourly forecast (api.weather.gov, no key, US only, ~6.5 days
+  ahead) at each home stadium (`STADIUMS`: nflverse `stadium_id` -> lat / lon / open, dome or roof),
+  kickoff's hour and the three after. Domes and retractable roofs get a Dome / Roof tag, no forecast;
+  games abroad or past the forecast's reach get nothing. A failed fetch leaves that game out.
+- Shown on every NFL page's game buttons (common.js `matchupWeather`; click the tag for the hours,
+  `openWeather`). A new stadium (a team moves) needs a `STADIUMS` row. Test: `tests/test_nfl_weather.py`.
+
 ## Lineup-aware player usage (important)
 
 - Uses `player_snaps` plus injuries.

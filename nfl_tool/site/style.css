@@ -214,6 +214,18 @@ main { max-width: 1600px; margin: 0 auto; padding: 16px 24px 32px; }
 .edge-cell .team-logo-mini { margin-right: 0; }
 .matchup-card .at { color: var(--muted); font-size: 0.75rem; }
 .matchup-date { color: var(--muted); font-size: 0.7rem; white-space: nowrap; }
+/* Game-time weather tag on the button, and its hours (common.js matchupWeather / openWeather) */
+.matchup-wx { font-size: 0.68rem; font-weight: 700; line-height: 1; padding: 3px 6px; border-radius: 5px; border: 1px solid var(--border); white-space: nowrap; color: var(--text); background: var(--panel-2); }
+.matchup-wx[data-wx] { cursor: zoom-in; }
+.matchup-wx[data-wx]:hover { outline: 2px solid var(--accent); outline-offset: 0; }
+.matchup-wx-in { font-weight: 600; }
+.modal-box.wx-box { width: fit-content; max-width: 100%; }
+.wx-title { margin: 0 0 4px; }
+.wx-game { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; font-weight: 600; font-size: 0.85rem; margin-bottom: 10px; }
+.data-table.od-grid.wx-table td { min-width: 58px; }
+.wx-table .wx-sky { text-align: left !important; padding-left: 8px; padding-right: 10px; font-size: 0.8rem; font-weight: 600; }
+.wx-table .wx-kick { display: block; font-size: 0.6rem; font-weight: 700; color: var(--accent); }
+.wx-src { font-size: 0.72rem; margin: 8px 0 0; }
 
 .filter-bar {
   display: flex;

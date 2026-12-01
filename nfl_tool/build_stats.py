@@ -34,6 +34,7 @@ This file is the order of the build (main) and the page split; the work lives in
   nfl_team_stats.py  team splits, opening drives, red zone, build_team_stats
   nfl_players.py     snaps, injury report, game logs, box scores
   nfl_props.py       the prop matchup model, zone splits, build_player_props
+  nfl_weather.py     game-time forecasts for the game buttons (National Weather Service)
 """
 
 import argparse
@@ -46,6 +47,7 @@ from pathlib import Path
 from gmg_model import compute_gmg_model, eastern_now
 from line_grades import compute_line_grades, load_ngs
 from nfl_odds import fetch_nfl_book_odds
+from nfl_weather import compute_weather, stadium_ids
 from nfl_sources import build_position_lookup, build_roster_position_lookup, build_roster_team_lookup, compute_current_week, compute_espn_ratings, compute_player_headshots, compute_roster_out, compute_schedule, load_ftn_charting, load_injuries, load_pbp, load_rosters, load_snap_counts, merge_live_injuries, resolve_season
 from nfl_lines import PLAYER_OU_MARKETS, apply_book_schedule_lines, book_td_odds, canonicalize_odds_names, extract_novig_game_lines, extract_novig_props, fetch_novig_week, fetch_previous_odds_snapshot, first_td_on_book_list, lock_started_game_odds, merge_td_odds, odds_unavailable_names, previous_gmg_model, save_gmg_history
 from nfl_td import KOE_WEEKS_DIR, compute_first_td_per_game, compute_first_td_position_breakdown, compute_games_played, compute_koe, compute_possessions_to_score, compute_pre_first_td_player_usage, compute_pre_first_td_red_zone, compute_td_allowed_log, compute_td_matchup_model, compute_team_game_td_allowed, compute_team_game_td_counts, compute_trailing_possessions, koe_game_results, koe_week_boards, scoring_plays_with_position
@@ -254,6 +256,13 @@ def main():
         prev_site = fetch_previous_odds_snapshot()
         espn_ratings = (prev_site or {}).get("espn_ratings")
 
+    try:
+        weather = compute_weather(schedule, stadium_ids(args.data_dir, args.season))
+    except Exception as e:  # noqa: BLE001 -- weather is a nice-to-have: the build carries on without it
+        print(f"WARNING: game weather failed ({e!r}) -- the buttons show none this run.")
+        weather = {}
+    print(f"Game weather: {sum(1 for w in weather.values() if w.get('kind') == 'open')} forecasts, {sum(1 for w in weather.values() if w.get('kind') != 'open')} under a roof")
+
     blob = {
         "season": season,
         "requested_season": args.season,
@@ -295,6 +304,7 @@ def main():
         "book_odds": book_odds,
         "book_odds_debug": book_odds_debug,
         "espn_ratings": espn_ratings,
+        "weather": weather,
         "player_prop_market_labels": PLAYER_OU_MARKETS,
     }
 

@@ -387,11 +387,94 @@ function renderMatchupRow(rowEl, week, selectedAway, selectedHome) {
           <span class="at">@</span>
           <img src="${teamLogoUrl(g.home)}" class="team-logo" alt="${g.home}" loading="lazy">
         </span>
-        <span class="matchup-date">${dateLabel}</span>
+        <span class="matchup-date">${dateLabel}</span>${matchupWeather(g)}
       </button>`;
     })
     .join("");
 }
+
+// ---- Game-time weather on the game buttons (a member, 2026-11-29: "Weather for game time listed with each
+// game on its button ... option to click on it and get more in depth weather with wind and rain and temps").
+// DATA.weather from nfl_weather.py: the National Weather Service's hourly forecast at the stadium, kickoff
+// and the three hours after; Dome / Roof for indoor games; nothing past the forecast's reach (~6 days) or
+// abroad. Each number is a tile on the 8-step scale (rankScaleStyle): calm, dry, mild = green; wind, rain or
+// snow, cold = red. The button's tag takes its worst number; clicking the tag opens the hours.
+const WX_CUTS = {
+  wind: [4, 8, 11, 14, 17, 20, 25], // mph
+  pop: [10, 20, 30, 40, 55, 70, 85], // rain / snow chance, %
+};
+const wxStep = (v, cuts) => (v === null || v === undefined ? null : 1 + cuts.filter((c) => v >= c).length);
+// cold is worse (90+ hot counts a little)
+const wxTempStep = (t) => (t === null || t === undefined ? null : t >= 90 ? 4 : 1 + [55, 45, 38, 32, 25, 15, 5].filter((c) => t <= c).length);
+const wxSnow = (sky) => /snow|flurr|sleet|ice/i.test(sky || "");
+function wxTile(step, main, sub = "") {
+  return `<div class="od-tile"${step ? rankScaleStyle(step, 8) : ""}><b>${main}</b>${sub ? `<small>${sub}</small>` : ""}</div>`;
+}
+function matchupWeather(g) {
+  const w = (DATA.weather || {})[g.game_id];
+  if (!w) return "";
+  if (w.kind !== "open") {
+    const tip = w.kind === "dome" ? "Indoors: the weather doesn't reach the field" : "Retractable roof: closed when the weather turns";
+    return `<span class="matchup-wx matchup-wx-in" title="${tip}">${w.kind === "dome" ? "Dome" : "Roof"}</span>`;
+  }
+  const step = Math.max(wxTempStep(w.temp) || 1, wxStep(w.wind, WX_CUTS.wind) || 1, wxStep(w.pop, WX_CUTS.pop) || 1);
+  const wet = w.pop >= 20 ? ` ${wxSnow(w.sky) ? "&#10052;" : "&#127783;"}${w.pop}%` : "";
+  const tip = `Kickoff forecast: ${w.temp}°, wind up to ${w.wind ?? "?"} mph, ${w.pop}% chance of rain or snow (${w.sky}). Click for the hours.`;
+  return `<span class="matchup-wx" role="button" tabindex="0" data-wx="${g.game_id}"${rankScaleStyle(step, 8)} title="${tip}">${w.temp}° &#128168;${w.wind ?? "?"}${wet}</span>`;
+}
+function wxHour(t) {
+  const [h] = t.split(":").map(Number);
+  return `${h % 12 || 12} ${h < 12 ? "AM" : "PM"}`;
+}
+function openWeather(gameId) {
+  const w = (DATA.weather || {})[gameId];
+  const g = (DATA.schedule || []).find((x) => x.game_id === gameId);
+  if (!w || !g) return;
+  let overlay = document.getElementById("wx-modal");
+  if (!overlay) {
+    overlay = document.createElement("div");
+    overlay.id = "wx-modal";
+    overlay.className = "modal-overlay";
+    overlay.innerHTML = `<div class="modal-box wx-box"><button type="button" class="modal-close" aria-label="Close">&times;</button><div id="wx-content"></div></div>`;
+    document.body.appendChild(overlay);
+    overlay.addEventListener("click", (e) => { if (e.target === overlay || e.target.closest(".modal-close")) overlay.hidden = true; });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") overlay.hidden = true; });
+  }
+  const day = new Date(`${g.date}T00:00:00`).toLocaleDateString(undefined, { weekday: "short", month: "numeric", day: "numeric" });
+  const kick = g.time ? `, ${wxHour(g.time).replace(" ", ":" + g.time.split(":")[1] + " ")} ET` : "";
+  const rows = (w.hours || []).map((h, i) => `<tr>
+      <td class="od-label od-g3 od-gl">${wxHour(h.time)}${i === 0 ? " <small class=\"wx-kick\">Kickoff</small>" : ""}</td>
+      <td class="od-g0">${wxTile(wxTempStep(h.temp), `${h.temp}°`)}</td>
+      <td class="od-g0">${wxTile(wxStep(h.wind, WX_CUTS.wind), h.wind ?? "--", h.dir ? `MPH ${h.dir}` : "MPH")}</td>
+      <td class="od-g0">${wxTile(wxStep(h.pop, WX_CUTS.pop), `${h.pop}%`, wxSnow(h.sky) ? "Snow" : "Rain")}</td>
+      <td class="od-g1 od-gr wx-sky">${h.sky}</td>
+    </tr>`).join("");
+  const updated = w.at ? new Date(w.at).toLocaleString(undefined, { month: "numeric", day: "numeric", hour: "numeric", minute: "2-digit" }) : "";
+  document.getElementById("wx-content").innerHTML = `<h2 class="section-title wx-title">Game-Time Weather</h2>
+    <div class="wx-game">${teamLogoMini(g.away, 20)} ${g.away} @ ${teamLogoMini(g.home, 20)} ${g.home} &middot; ${w.stadium || ""} &middot; ${day}${kick}</div>
+    <table class="data-table od-grid od-detail wx-table">
+      <thead><tr class="od-ggroups"><th class="od-g3 od-gone" rowspan="2">Time (ET)</th><th class="od-g0" colspan="3">Forecast</th><th class="od-g1 od-gone" rowspan="2">Sky</th></tr>
+      <tr class="od-glabels"><th class="od-gt od-g0">Temp</th><th class="od-gt od-g0">Wind</th><th class="od-gt od-g0">Rain / Snow</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+    <p class="wx-src" title="A forecast, not what will happen: it updates every few hours">National Weather Service forecast${updated ? `, updated ${updated}` : ""}</p>`;
+  overlay.hidden = false;
+}
+// The tag sits inside the game's button: open the hours without picking the game.
+document.addEventListener("click", (e) => {
+  const tag = e.target.closest && e.target.closest(".matchup-wx[data-wx]");
+  if (!tag) return;
+  e.preventDefault();
+  e.stopPropagation();
+  openWeather(tag.dataset.wx);
+}, true);
+document.addEventListener("keydown", (e) => {
+  const tag = (e.key === "Enter" || e.key === " ") && e.target.closest && e.target.closest(".matchup-wx[data-wx]");
+  if (!tag) return;
+  e.preventDefault();
+  e.stopPropagation();
+  openWeather(tag.dataset.wx);
+}, true);
 
 function initScheduleScroller(onPick, options = {}) {
   const getSelected =
