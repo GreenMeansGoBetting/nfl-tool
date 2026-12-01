@@ -15953,7 +15953,7 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.3044,
+    "lead": 0.3045,
     "name": "Giannis Antetokounmpo",
     "proj": 48.3,
     "team": "MIA"
@@ -15974,7 +15974,7 @@
    },
    {
     "id": "4433134",
-    "lead": 0.0656,
+    "lead": 0.0657,
     "name": "Scottie Barnes",
     "proj": 38.0,
     "team": "TOR"
@@ -15995,7 +15995,7 @@
    },
    {
     "id": "4701230",
-    "lead": 0.0502,
+    "lead": 0.0504,
     "name": "Jalen Johnson",
     "proj": 36.1,
     "team": "ATL"
@@ -16023,7 +16023,7 @@
    },
    {
     "id": "4066261",
-    "lead": 0.0206,
+    "lead": 0.0207,
     "name": "Bam Adebayo",
     "proj": 33.4,
     "team": "MIA"
@@ -16072,9 +16072,9 @@
    },
    {
     "id": "1966",
-    "lead": 0.0086,
+    "lead": 0.0084,
     "name": "LeBron James",
-    "proj": 30.1,
+    "proj": 30.0,
     "team": "PHI"
    },
    {
@@ -16127,13 +16127,6 @@
     "team": "HOU"
    },
    {
-    "id": "4871145",
-    "lead": 0.0034,
-    "name": "Josh Giddey",
-    "proj": 26.5,
-    "team": "CHI"
-   },
-   {
     "id": "4395724",
     "lead": 0.0033,
     "name": "Immanuel Quickley",
@@ -16146,6 +16139,13 @@
     "name": "Jaden McDaniels",
     "proj": 27.4,
     "team": "MIN"
+   },
+   {
+    "id": "4871145",
+    "lead": 0.0032,
+    "name": "Josh Giddey",
+    "proj": 26.4,
+    "team": "CHI"
    },
    {
     "id": "4397002",
@@ -16205,7 +16205,7 @@
    },
    {
     "id": "4395712",
-    "lead": 0.0008,
+    "lead": 0.0009,
     "name": "Andrew Nembhard",
     "proj": 25.4,
     "team": "IND"
@@ -16221,7 +16221,7 @@
     "id": "4397189",
     "lead": 0.0006,
     "name": "Jalen Smith",
-    "proj": 23.8,
+    "proj": 23.7,
     "team": "CHI"
    },
    {
@@ -16267,13 +16267,6 @@
     "team": "POR"
    },
    {
-    "id": "4433083",
-    "lead": 0.0003,
-    "name": "Cam Spencer",
-    "proj": 22.3,
-    "team": "MEM"
-   },
-   {
     "id": "4709138",
     "lead": 0.0002,
     "name": "Brandin Podziemski",
@@ -16286,6 +16279,13 @@
     "name": "Rui Hachimura",
     "proj": 22.3,
     "team": "LAC"
+   },
+   {
+    "id": "4433083",
+    "lead": 0.0002,
+    "name": "Cam Spencer",
+    "proj": 22.2,
+    "team": "MEM"
    },
    {
     "id": "3155526",
