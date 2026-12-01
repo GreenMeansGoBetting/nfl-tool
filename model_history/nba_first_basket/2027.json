@@ -26178,13 +26178,6 @@
     false,
     "fanduel"
    ],
-   "3138160": [
-    "Caleb Martin",
-    0.073,
-    null,
-    false,
-    null
-   ],
    "4065648": [
     "Jayson Tatum",
     0.152,
@@ -26201,17 +26194,24 @@
    ],
    "4278049": [
     "Daniel Gafford",
-    0.091,
+    0.086,
     800,
     false,
     "bet365"
    ],
    "4278078": [
     "P.J. Washington",
-    0.091,
+    0.087,
     850,
     false,
     "hard_rock"
+   ],
+   "4278594": [
+    "Naji Marshall",
+    0.091,
+    null,
+    false,
+    null
    ],
    "4397424": [
     "Neemias Queta",
@@ -26229,14 +26229,14 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.108,
+    0.103,
     700,
     false,
     "bet365"
    ],
    "6442": [
     "Kyrie Irving",
-    0.097,
+    0.093,
     950,
     false,
     "fanduel"
@@ -26266,7 +26266,7 @@
    ],
    "3134907": [
     "Kyle Kuzma",
-    0.076,
+    0.079,
     1200,
     false,
     "fanduel"
@@ -26287,21 +26287,14 @@
    ],
    "4395725": [
     "Tyler Herro",
-    0.1,
+    0.108,
     850,
     false,
     "fanduel"
    ],
-   "4432848": [
-    "Jaime Jaquez Jr.",
-    0.122,
-    1000,
-    true,
-    "fanduel"
-   ],
    "4591725": [
     "Ryan Rollins",
-    0.083,
+    0.087,
     1000,
     false,
     "fanduel"
@@ -26322,10 +26315,17 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.099,
+    0.108,
     null,
     false,
     null
+   ],
+   "5105623": [
+    "Kel'el Ware",
+    0.098,
+    750,
+    false,
+    "hard_rock"
    ]
   },
   "tip_home": 0.5
@@ -26978,7 +26978,7 @@
    ],
    "4279888": [
     "Ja Morant",
-    0.113,
+    0.122,
     null,
     false,
     null
@@ -26999,7 +26999,7 @@
    ],
    "4431736": [
     "Toumani Camara",
-    0.076,
+    0.081,
     null,
     false,
     null
@@ -27020,21 +27020,21 @@
    ],
    "4683021": [
     "Deni Avdija",
-    0.129,
+    0.143,
+    null,
+    false,
+    null
+   ],
+   "5081727": [
+    "Sidy Cissoko",
+    0.087,
     null,
     false,
     null
    ],
    "5105565": [
     "Donovan Clingan",
-    0.08,
-    null,
-    false,
-    null
-   ],
-   "6606": [
-    "Damian Lillard",
-    0.12,
+    0.086,
     null,
     false,
     null
@@ -27407,13 +27407,6 @@
    ]
   ],
   "players": {
-   "3138160": [
-    "Caleb Martin",
-    0.068,
-    null,
-    false,
-    null
-   ],
    "4066320": [
     "Desmond Bane",
     0.11,
@@ -27430,13 +27423,20 @@
    ],
    "4278049": [
     "Daniel Gafford",
-    0.085,
+    0.08,
     null,
     false,
     null
    ],
    "4278078": [
     "P.J. Washington",
+    0.081,
+    null,
+    false,
+    null
+   ],
+   "4278594": [
+    "Naji Marshall",
     0.085,
     null,
     false,
@@ -27465,14 +27465,14 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.101,
+    0.096,
     null,
     false,
     null
    ],
    "6442": [
     "Kyrie Irving",
-    0.09,
+    0.086,
     null,
     false,
     null
@@ -27505,7 +27505,7 @@
    ],
    "3134907": [
     "Kyle Kuzma",
-    0.076,
+    0.079,
     null,
     false,
     null
@@ -27540,28 +27540,28 @@
    ],
    "4395725": [
     "Tyler Herro",
-    0.1,
-    null,
-    false,
-    null
-   ],
-   "4432848": [
-    "Jaime Jaquez Jr.",
-    0.122,
+    0.108,
     null,
     false,
     null
    ],
    "4591725": [
     "Ryan Rollins",
-    0.083,
+    0.087,
     null,
     false,
     null
    ],
    "5082206": [
     "Brayden Burries",
-    0.099,
+    0.108,
+    null,
+    false,
+    null
+   ],
+   "5105623": [
+    "Kel'el Ware",
+    0.098,
     null,
     false,
     null
