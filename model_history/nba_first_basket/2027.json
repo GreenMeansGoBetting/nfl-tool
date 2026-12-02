@@ -5779,12 +5779,12 @@
  "401909450": {
   "away": "PHI",
   "date": "2026-12-04",
-  "first_home": 0.453,
+  "first_home": 0.496,
   "home": "ATL",
   "jumpers": [
    [
-    "3059318",
-    "Joel Embiid"
+    "4432446",
+    "Jabari Walker"
    ],
    [
     "4431680",
@@ -5794,76 +5794,76 @@
   "players": {
    "1966": [
     "LeBron James",
-    0.112,
+    0.104,
     null,
     false,
     null
    ],
    "2581018": [
     "Kentavious Caldwell-Pope",
-    0.091,
-    null,
-    false,
-    null
-   ],
-   "3059318": [
-    "Joel Embiid",
-    0.105,
+    0.085,
     null,
     false,
     null
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
-    0.096,
+    0.105,
+    null,
+    false,
+    null
+   ],
+   "4351851": [
+    "Anfernee Simons",
+    0.094,
     null,
     false,
     null
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.129,
+    0.119,
     null,
     false,
     null
    ],
    "4431680": [
     "Onyeka Okongwu",
-    0.075,
+    0.082,
     null,
     false,
     null
    ],
    "4701230": [
     "Jalen Johnson",
-    0.116,
+    0.127,
     null,
     false,
     null
    ],
    "4869342": [
     "Dyson Daniels",
-    0.079,
+    0.087,
     null,
     false,
     null
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.088,
+    0.082,
     null,
     false,
     null
    ],
    "5149077": [
     "Kingston Flemings",
-    0.07,
+    0.076,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.358
+  "tip_home": 0.488
  },
  "401909451": {
   "away": "SA",
@@ -27402,7 +27402,7 @@
   "players": {
    "3157465": [
     "Duncan Robinson",
-    0.077,
+    0.08,
     null,
     false,
     null
@@ -27421,9 +27421,9 @@
     false,
     null
    ],
-   "4432166": [
-    "Cade Cunningham",
-    0.094,
+   "4066372": [
+    "Kevin Huerter",
+    0.091,
     null,
     false,
     null
@@ -27458,7 +27458,7 @@
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.094,
+    0.096,
     null,
     false,
     null
@@ -27476,7 +27476,7 @@
  "401910077": {
   "away": "DEN",
   "date": "2026-12-02",
-  "first_home": 0.525,
+  "first_home": 0.481,
   "home": "PHI",
   "jumpers": [
    [
@@ -27484,83 +27484,83 @@
     "Nikola Jokic"
    ],
    [
-    "3059318",
-    "Joel Embiid"
+    "4432446",
+    "Jabari Walker"
    ]
   ],
   "players": {
    "1966": [
     "LeBron James",
-    0.108,
+    0.099,
     null,
     false,
     null
    ],
    "2581018": [
     "Kentavious Caldwell-Pope",
-    0.087,
-    null,
-    false,
-    null
-   ],
-   "3059318": [
-    "Joel Embiid",
-    0.101,
+    0.081,
     null,
     false,
     null
    ],
    "3064290": [
     "Aaron Gordon",
-    0.086,
+    0.094,
     null,
     false,
     null
    ],
    "3112335": [
     "Nikola Jokic",
-    0.104,
+    0.114,
     null,
     false,
     null
    ],
    "3138196": [
     "Cameron Johnson",
-    0.09,
+    0.098,
     null,
     false,
     null
    ],
    "3936299": [
     "Jamal Murray",
-    0.095,
+    0.104,
+    null,
+    false,
+    null
+   ],
+   "4351851": [
+    "Anfernee Simons",
+    0.089,
     null,
     false,
     null
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.124,
+    0.114,
     null,
     false,
     null
    ],
    "4431767": [
     "Christian Braun",
-    0.081,
+    0.089,
     null,
     false,
     null
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.084,
+    0.079,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.576
+  "tip_home": 0.443
  },
  "401910078": {
   "away": "CHA",
