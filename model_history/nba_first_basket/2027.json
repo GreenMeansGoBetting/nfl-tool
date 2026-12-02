@@ -26541,6 +26541,11 @@
     "bet365"
    ]
   },
+  "result": {
+   "scorer": "4066328",
+   "team": "CLE",
+   "tip": "IND"
+  },
   "tip_home": 0.516
  },
  "401910069": {
@@ -26629,6 +26634,11 @@
     false,
     "fanduel"
    ]
+  },
+  "result": {
+   "scorer": "1966",
+   "team": "PHI",
+   "tip": "PHI"
   },
   "tip_home": 0.746
  },
@@ -27075,7 +27085,7 @@
     null
    ]
   },
-  "tip_home": 0.62
+  "tip_home": 0.621
  },
  "401910075": {
   "away": "UTAH",
@@ -27169,7 +27179,7 @@
  "401910076": {
   "away": "MEM",
   "date": "2026-12-02",
-  "first_home": 0.526,
+  "first_home": 0.534,
   "home": "DET",
   "jumpers": [
    [
@@ -27184,76 +27194,76 @@
   "players": {
    "3157465": [
     "Duncan Robinson",
-    0.091,
+    0.093,
     null,
     false,
     null
    ],
    "3908845": [
     "John Collins",
-    0.106,
+    0.107,
     null,
     false,
     null
    ],
    "4065733": [
     "Ty Jerome",
-    0.099,
+    0.096,
     null,
     false,
     null
    ],
    "4066372": [
     "Kevin Huerter",
-    0.103,
+    0.105,
     null,
     false,
     null
    ],
    "4432810": [
     "Isaiah Stewart",
-    0.092,
+    0.089,
     null,
     false,
     null
    ],
    "4433083": [
     "Cam Spencer",
-    0.079,
+    0.078,
     null,
     false,
     null
    ],
    "4684742": [
     "Ausar Thompson",
-    0.095,
+    0.097,
     null,
     false,
     null
    ],
    "4903027": [
     "Cedric Coward",
-    0.091,
+    0.095,
     null,
     false,
     null
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.109,
+    0.111,
     null,
     false,
     null
    ],
    "5112087": [
     "Jaylen Wells",
-    0.094,
+    0.09,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.579
+  "tip_home": 0.601
  },
  "401910077": {
   "away": "DEN",
@@ -27273,7 +27283,7 @@
   "players": {
    "1966": [
     "LeBron James",
-    0.102,
+    0.108,
     null,
     false,
     null
@@ -27287,7 +27297,7 @@
    ],
    "3059318": [
     "Joel Embiid",
-    0.103,
+    0.101,
     null,
     false,
     null
@@ -27322,7 +27332,7 @@
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.126,
+    0.124,
     null,
     false,
     null
@@ -27336,13 +27346,13 @@
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.086,
+    0.084,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.577
+  "tip_home": 0.576
  },
  "401910078": {
   "away": "CHA",
@@ -27458,7 +27468,7 @@
    ],
    "4066320": [
     "Desmond Bane",
-    0.109,
+    0.108,
     null,
     false,
     null
@@ -27472,7 +27482,7 @@
    ],
    "4278049": [
     "Daniel Gafford",
-    0.083,
+    0.084,
     null,
     false,
     null
@@ -27520,7 +27530,7 @@
     null
    ]
   },
-  "tip_home": 0.358
+  "tip_home": 0.359
  },
  "401910080": {
   "away": "NY",
@@ -27781,18 +27791,18 @@
    ],
    "5175643": [
     "Egor Demin",
-    0.09,
+    0.089,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.521
+  "tip_home": 0.522
  },
  "401910083": {
   "away": "SAC",
   "date": "2026-12-02",
-  "first_home": 0.484,
+  "first_home": 0.485,
   "home": "PHX",
   "jumpers": [
    [
@@ -27876,7 +27886,7 @@
     null
    ]
   },
-  "tip_home": 0.452
+  "tip_home": 0.453
  },
  "401910084": {
   "away": "MIN",
@@ -27965,12 +27975,12 @@
     null
    ]
   },
-  "tip_home": 0.579
+  "tip_home": 0.58
  },
  "401910085": {
   "away": "IND",
   "date": "2026-12-02",
-  "first_home": 0.452,
+  "first_home": 0.446,
   "home": "ATL",
   "jumpers": [
    [
@@ -27985,7 +27995,7 @@
   "players": {
    "3149673": [
     "Pascal Siakam",
-    0.12,
+    0.129,
     null,
     false,
     null
@@ -27999,67 +28009,67 @@
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
-    0.091,
+    0.09,
     null,
     false,
     null
    ],
    "4395712": [
     "Andrew Nembhard",
-    0.109,
+    0.108,
     null,
     false,
     null
    ],
    "4396909": [
     "Aaron Nesmith",
-    0.085,
+    0.086,
     null,
     false,
     null
    ],
    "4396993": [
     "Tyrese Haliburton",
-    0.103,
+    0.1,
     null,
     false,
     null
    ],
    "4431680": [
     "Onyeka Okongwu",
-    0.075,
+    0.074,
     null,
     false,
     null
    ],
    "4701230": [
     "Jalen Johnson",
-    0.116,
+    0.115,
     null,
     false,
     null
    ],
    "4869342": [
     "Dyson Daniels",
-    0.081,
+    0.08,
     null,
     false,
     null
    ],
    "5149077": [
     "Kingston Flemings",
-    0.071,
+    0.07,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.354
+  "tip_home": 0.337
  },
  "401910086": {
   "away": "WSH",
   "date": "2026-12-03",
-  "first_home": 0.513,
+  "first_home": 0.512,
   "home": "MIA",
   "jumpers": [
    [
@@ -28074,7 +28084,7 @@
   "players": {
    "3032977": [
     "Giannis Antetokounmpo",
-    0.127,
+    0.126,
     null,
     false,
     null
@@ -28143,12 +28153,12 @@
     null
    ]
   },
-  "tip_home": 0.538
+  "tip_home": 0.537
  },
  "401910087": {
   "away": "CLE",
   "date": "2026-12-03",
-  "first_home": 0.42,
+  "first_home": 0.425,
   "home": "CHI",
   "jumpers": [
    [
@@ -28163,35 +28173,35 @@
   "players": {
    "3908809": [
     "Donovan Mitchell",
-    0.136,
+    0.133,
     470,
     false,
     "fanduel"
    ],
    "4066328": [
     "Jarrett Allen",
-    0.123,
+    0.127,
     425,
     false,
     "bet365"
    ],
    "4066757": [
     "Sam Merrill",
-    0.091,
+    0.093,
     null,
     false,
     null
    ],
    "4278067": [
     "Nic Claxton",
-    0.073,
+    0.074,
     null,
     false,
     null
    ],
    "4397189": [
     "Jalen Smith",
-    0.101,
+    0.102,
     850,
     false,
     "fanduel"
@@ -28205,14 +28215,14 @@
    ],
    "4576087": [
     "Peyton Watson",
-    0.103,
+    0.101,
     850,
     false,
     "draftkings"
    ],
    "4683747": [
     "Jaylon Tyson",
-    0.103,
+    0.098,
     950,
     false,
     "bet365"
@@ -28226,13 +28236,13 @@
    ],
    "4871145": [
     "Josh Giddey",
-    0.086,
+    0.087,
     1000,
     false,
     "fanduel"
    ]
   },
-  "tip_home": 0.26
+  "tip_home": 0.273
  },
  "401910088": {
   "away": "TOR",
@@ -28266,7 +28276,7 @@
    ],
    "4395630": [
     "Devin Vassell",
-    0.095,
+    0.096,
     null,
     false,
     null
