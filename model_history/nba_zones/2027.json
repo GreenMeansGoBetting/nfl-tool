@@ -38577,5 +38577,574 @@
     "prophetx"
    ]
   ]
+ },
+ "401910076": {
+  "date": "2026-12-02",
+  "points": [],
+  "threes": []
+ },
+ "401910077": {
+  "date": "2026-12-02",
+  "points": [],
+  "threes": []
+ },
+ "401910078": {
+  "date": "2026-12-02",
+  "points": [
+   [
+    "3078576",
+    "Derrick White",
+    "BOS",
+    "CHA",
+    0.1057,
+    "over",
+    false,
+    12.5,
+    -104,
+    "prophetx"
+   ],
+   [
+    "3135045",
+    "Grayson Allen",
+    "CHA",
+    "BOS",
+    -0.0744,
+    "under",
+    false,
+    11.5,
+    -117,
+    "caesars"
+   ],
+   [
+    "4066354",
+    "Payton Pritchard",
+    "BOS",
+    "CHA",
+    0.1044,
+    "over",
+    false,
+    12.5,
+    -127,
+    "caesars"
+   ],
+   [
+    "4395651",
+    "Coby White",
+    "CHA",
+    "BOS",
+    -0.0997,
+    "under",
+    false,
+    16.5,
+    -105,
+    "caesars"
+   ],
+   [
+    "4397424",
+    "Neemias Queta",
+    "BOS",
+    "CHA",
+    -0.0863,
+    "under",
+    false,
+    8.5,
+    -109,
+    "prophetx"
+   ],
+   [
+    "4433249",
+    "Moussa Diabate",
+    "CHA",
+    "BOS",
+    -0.2024,
+    "under",
+    true,
+    6.5,
+    -104,
+    "fanduel"
+   ],
+   [
+    "5060701",
+    "Christian Anderson",
+    "CHA",
+    "BOS",
+    -0.0657,
+    "under",
+    false,
+    6.5,
+    -108,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "3078576",
+    "Derrick White",
+    "BOS",
+    "CHA",
+    0.1811,
+    "over",
+    true,
+    1.5,
+    -176,
+    "prophetx"
+   ],
+   [
+    "4065648",
+    "Jayson Tatum",
+    "BOS",
+    "CHA",
+    0.2237,
+    "over",
+    true,
+    2.5,
+    -117,
+    "prophetx"
+   ],
+   [
+    "4066354",
+    "Payton Pritchard",
+    "BOS",
+    "CHA",
+    0.1959,
+    "over",
+    true,
+    2.5,
+    111,
+    "prophetx"
+   ],
+   [
+    "4251",
+    "Paul George",
+    "BOS",
+    "CHA",
+    0.1158,
+    "over",
+    false,
+    2.5,
+    -117,
+    "prophetx"
+   ],
+   [
+    "4593841",
+    "Baylor Scheierman",
+    "BOS",
+    "CHA",
+    0.0578,
+    "over",
+    false,
+    1.5,
+    159,
+    "4cx"
+   ]
+  ]
+ },
+ "401910079": {
+  "date": "2026-12-02",
+  "points": [
+   [
+    "4277847",
+    "Wendell Carter Jr.",
+    "ORL",
+    "DAL",
+    -0.1367,
+    "under",
+    true,
+    10.5,
+    -112,
+    "caesars"
+   ],
+   [
+    "4278594",
+    "Naji Marshall",
+    "DAL",
+    "ORL",
+    0.1098,
+    "over",
+    false,
+    10.5,
+    -108,
+    "prophetx"
+   ],
+   [
+    "4348700",
+    "Goga Bitadze",
+    "ORL",
+    "DAL",
+    0.1401,
+    "over",
+    true,
+    5.5,
+    -124,
+    "prophetx"
+   ],
+   [
+    "4432582",
+    "Max Christie",
+    "DAL",
+    "ORL",
+    0.1064,
+    "over",
+    false,
+    7.5,
+    100,
+    "prophetx"
+   ],
+   [
+    "5041939",
+    "Cooper Flagg",
+    "DAL",
+    "ORL",
+    0.1433,
+    "over",
+    true,
+    24.5,
+    -117,
+    "prophetx"
+   ]
+  ],
+  "threes": [
+   [
+    "4277847",
+    "Wendell Carter Jr.",
+    "ORL",
+    "DAL",
+    -0.3943,
+    "under",
+    true,
+    0.5,
+    124,
+    "fanduel"
+   ],
+   [
+    "4432582",
+    "Max Christie",
+    "DAL",
+    "ORL",
+    0.2295,
+    "over",
+    true,
+    1.5,
+    -105,
+    "prophetx"
+   ],
+   [
+    "6442",
+    "Kyrie Irving",
+    "DAL",
+    "ORL",
+    0.2095,
+    "over",
+    true,
+    2.5,
+    -159,
+    "prophetx"
+   ]
+  ]
+ },
+ "401910080": {
+  "date": "2026-12-02",
+  "points": [],
+  "threes": []
+ },
+ "401910081": {
+  "date": "2026-12-02",
+  "points": [
+   [
+    "3945274",
+    "Luka Doncic",
+    "LAL",
+    "NO",
+    0.0982,
+    "over",
+    false,
+    33.5,
+    100,
+    "fanduel"
+   ],
+   [
+    "4066457",
+    "Austin Reaves",
+    "LAL",
+    "NO",
+    0.103,
+    "over",
+    false,
+    20.5,
+    -108,
+    "fanduel"
+   ],
+   [
+    "4397014",
+    "Quentin Grimes",
+    "LAL",
+    "NO",
+    0.0888,
+    "over",
+    false,
+    8.5,
+    -130,
+    "fliff"
+   ],
+   [
+    "4397136",
+    "Saddiq Bey",
+    "NO",
+    "LAL",
+    -0.0553,
+    "under",
+    false,
+    13.5,
+    -110,
+    "fliff"
+   ],
+   [
+    "4397688",
+    "Trey Murphy III",
+    "NO",
+    "LAL",
+    -0.0566,
+    "under",
+    false,
+    15.5,
+    -125,
+    "fliff"
+   ],
+   [
+    "4433136",
+    "Walker Kessler",
+    "LAL",
+    "NO",
+    0.0784,
+    "over",
+    false,
+    12.5,
+    -130,
+    "fliff"
+   ],
+   [
+    "5144091",
+    "Jeremiah Fears",
+    "NO",
+    "LAL",
+    -0.1021,
+    "under",
+    false,
+    16.5,
+    -122,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "3945274",
+    "Luka Doncic",
+    "LAL",
+    "NO",
+    0.0648,
+    "over",
+    false,
+    3.5,
+    -175,
+    "fliff"
+   ],
+   [
+    "4066457",
+    "Austin Reaves",
+    "LAL",
+    "NO",
+    0.0612,
+    "over",
+    false,
+    2.5,
+    135,
+    "fliff"
+   ]
+  ]
+ },
+ "401910082": {
+  "date": "2026-12-02",
+  "points": [
+   [
+    "3064514",
+    "Julius Randle",
+    "BKN",
+    "OKC",
+    -0.076,
+    "under",
+    false,
+    19.5,
+    -102,
+    "fanduel"
+   ],
+   [
+    "3133626",
+    "Kenrich Williams",
+    "OKC",
+    "BKN",
+    0.0691,
+    "over",
+    false,
+    8.5,
+    -125,
+    "fliff"
+   ],
+   [
+    "4432194",
+    "Day'Ron Sharpe",
+    "BKN",
+    "OKC",
+    -0.141,
+    "under",
+    true,
+    9.5,
+    -102,
+    "fanduel"
+   ],
+   [
+    "4683778",
+    "Jared McCain",
+    "OKC",
+    "BKN",
+    0.0926,
+    "over",
+    false,
+    13.5,
+    -130,
+    "fliff"
+   ],
+   [
+    "5241364",
+    "Bennett Stirtz",
+    "OKC",
+    "BKN",
+    0.0943,
+    "over",
+    false,
+    7.5,
+    -122,
+    "prophetx"
+   ]
+  ],
+  "threes": [
+   [
+    "3064514",
+    "Julius Randle",
+    "BKN",
+    "OKC",
+    0.2013,
+    "over",
+    true,
+    1.5,
+    -111,
+    "prophetx"
+   ],
+   [
+    "3133626",
+    "Kenrich Williams",
+    "OKC",
+    "BKN",
+    0.0796,
+    "over",
+    false,
+    1.5,
+    126,
+    "prophetx"
+   ],
+   [
+    "4278073",
+    "Shai Gilgeous-Alexander",
+    "OKC",
+    "BKN",
+    0.107,
+    "over",
+    false,
+    2.5,
+    137,
+    "4cx"
+   ],
+   [
+    "4683778",
+    "Jared McCain",
+    "OKC",
+    "BKN",
+    0.1515,
+    "over",
+    true,
+    2.5,
+    120,
+    "prophetx"
+   ],
+   [
+    "4900671",
+    "Ajay Mitchell",
+    "OKC",
+    "BKN",
+    0.0539,
+    "over",
+    false,
+    1.5,
+    149,
+    "4cx"
+   ],
+   [
+    "5241364",
+    "Bennett Stirtz",
+    "OKC",
+    "BKN",
+    0.1301,
+    "over",
+    true,
+    1.5,
+    -114,
+    "prophetx"
+   ]
+  ]
+ },
+ "401910083": {
+  "date": "2026-12-02",
+  "points": [
+   [
+    "3155942",
+    "Domantas Sabonis",
+    "SAC",
+    "PHX",
+    0.0894,
+    "over",
+    false,
+    13.5,
+    -102,
+    "fanduel"
+   ]
+  ],
+  "threes": []
+ },
+ "401910084": {
+  "date": "2026-12-02",
+  "points": [],
+  "threes": []
+ },
+ "401910085": {
+  "date": "2026-12-02",
+  "points": [],
+  "threes": []
+ },
+ "401910088": {
+  "date": "2026-12-02",
+  "points": [
+   [
+    "5104157",
+    "Victor Wembanyama",
+    "SA",
+    "TOR",
+    0.1174,
+    "over",
+    false,
+    31.5,
+    -102,
+    "fanduel"
+   ]
+  ],
+  "threes": []
  }
 }
