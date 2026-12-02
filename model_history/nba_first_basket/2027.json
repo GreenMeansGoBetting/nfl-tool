@@ -27017,72 +27017,72 @@
    "3032976": [
     "Rudy Gobert",
     0.082,
-    null,
+    900,
     false,
-    null
+    "fanduel"
    ],
    "4279888": [
     "Ja Morant",
     0.122,
-    null,
+    750,
     false,
-    null
+    "draftkings"
    ],
    "4397002": [
     "Ayo Dosunmu",
     0.1,
-    null,
+    750,
     false,
-    null
+    "bet365"
    ],
    "4431671": [
     "Jaden McDaniels",
     0.093,
-    null,
+    850,
     false,
-    null
+    "bet365"
    ],
    "4431736": [
     "Toumani Camara",
     0.081,
-    null,
+    1000,
     false,
-    null
+    "fanduel"
    ],
    "4432847": [
     "Terrence Shannon Jr.",
     0.082,
-    null,
+    930,
     false,
-    null
+    "draftkings"
    ],
    "4433247": [
     "Jonathan Kuminga",
     0.084,
-    null,
+    800,
     false,
-    null
+    "fanduel"
    ],
    "4683021": [
     "Deni Avdija",
     0.142,
-    null,
+    600,
     false,
-    null
+    "bet365"
    ],
    "5081727": [
     "Sidy Cissoko",
     0.087,
-    null,
+    1000,
     false,
-    null
+    "bet365"
    ],
    "5105565": [
     "Donovan Clingan",
     0.086,
-    null,
+    820,
     false,
-    null
+    "draftkings"
    ]
   },
   "tip_home": 0.621
@@ -27106,9 +27106,9 @@
    "4066436": [
     "De'Anthony Melton",
     0.081,
-    null,
+    1000,
     false,
-    null
+    "thescore"
    ],
    "4397077": [
     "Jaxson Hayes",
@@ -27120,30 +27120,30 @@
    "4432811": [
     "Josh Green",
     0.08,
-    null,
+    1260,
     false,
-    null
+    "fliff"
    ],
    "4433627": [
     "Keyonte George",
     0.144,
-    null,
+    600,
     false,
-    null
+    "fanduel"
    ],
    "4709138": [
     "Brandin Podziemski",
     0.109,
-    null,
+    850,
     false,
-    null
+    "bet365"
    ],
    "4873138": [
     "Ace Bailey",
     0.109,
-    null,
+    700,
     false,
-    null
+    "thescore"
    ],
    "4897262": [
     "Will Richard",
@@ -27155,23 +27155,23 @@
    "5041955": [
     "Darryn Peterson",
     0.122,
-    null,
+    700,
     false,
-    null
+    "fanduel"
    ],
    "5175737": [
     "Yaxel Lendeborg",
     0.088,
-    null,
+    800,
     false,
-    null
+    "bet365"
    ],
    "6589": [
     "Draymond Green",
     0.062,
-    null,
+    1200,
     false,
-    null
+    "bet365"
    ]
   },
   "tip_home": 0.308
@@ -27373,44 +27373,44 @@
    "3078576": [
     "Derrick White",
     0.085,
-    null,
+    800,
     false,
-    null
+    "fanduel"
    ],
    "4065648": [
     "Jayson Tatum",
     0.138,
-    null,
+    600,
     false,
-    null
+    "fanduel"
    ],
    "4251": [
     "Paul George",
     0.131,
-    null,
+    540,
     false,
-    null
+    "fliff"
    ],
    "4395651": [
     "Coby White",
     0.112,
-    null,
-    false,
-    null
+    950,
+    true,
+    "fanduel"
    ],
    "4396971": [
     "Naz Reid",
     0.112,
-    null,
+    750,
     false,
-    null
+    "fanduel"
    ],
    "4397424": [
     "Neemias Queta",
     0.069,
-    null,
+    645,
     false,
-    null
+    "fliff"
    ],
    "4433249": [
     "Moussa Diabate",
@@ -27422,9 +27422,9 @@
    "4433287": [
     "Brandon Miller",
     0.092,
-    null,
+    750,
     false,
-    null
+    "fanduel"
    ],
    "4602025": [
     "Sion James",
@@ -27469,44 +27469,44 @@
    "4066320": [
     "Desmond Bane",
     0.108,
-    null,
+    800,
     false,
-    null
+    "fanduel"
    ],
    "4277847": [
     "Wendell Carter Jr.",
     0.102,
-    null,
+    850,
     false,
-    null
+    "bet365"
    ],
    "4278049": [
     "Daniel Gafford",
     0.084,
-    null,
+    950,
     false,
-    null
+    "bet365"
    ],
    "4278078": [
     "P.J. Washington",
     0.086,
-    null,
+    850,
     false,
-    null
+    "fliff"
    ],
    "4432165": [
     "Jalen Suggs",
     0.081,
-    null,
+    850,
     false,
-    null
+    "fanduel"
    ],
    "4566434": [
     "Franz Wagner",
     0.149,
-    null,
+    625,
     false,
-    null
+    "bet365"
    ],
    "4712849": [
     "Anthony Black",
@@ -27518,16 +27518,16 @@
    "5041939": [
     "Cooper Flagg",
     0.101,
-    null,
+    650,
     false,
-    null
+    "fanduel"
    ],
    "6442": [
     "Kyrie Irving",
     0.096,
-    null,
+    850,
     false,
-    null
+    "fanduel"
    ]
   },
   "tip_home": 0.359
@@ -27729,9 +27729,9 @@
    "3064514": [
     "Julius Randle",
     0.116,
-    null,
+    650,
     false,
-    null
+    "fanduel"
    ],
    "3133626": [
     "Kenrich Williams",
@@ -27743,30 +27743,30 @@
    "4222252": [
     "Isaiah Hartenstein",
     0.091,
-    null,
+    850,
     false,
-    null
+    "fliff"
    ],
    "4278073": [
     "Shai Gilgeous-Alexander",
     0.113,
-    null,
+    440,
     false,
-    null
+    "fanduel"
    ],
    "4278104": [
     "Michael Porter Jr.",
     0.094,
-    null,
+    600,
     false,
-    null
+    "fanduel"
    ],
    "4432194": [
     "Day'Ron Sharpe",
     0.102,
-    null,
-    false,
-    null
+    1100,
+    true,
+    "fanduel"
    ],
    "4683778": [
     "Jared McCain",
@@ -27778,16 +27778,16 @@
    "4900671": [
     "Ajay Mitchell",
     0.102,
-    null,
+    550,
     false,
-    null
+    "fanduel"
    ],
    "5107173": [
     "Danny Wolf",
     0.072,
-    null,
-    false,
-    null
+    1500,
+    true,
+    "fanduel"
    ],
    "5175643": [
     "Egor Demin",
