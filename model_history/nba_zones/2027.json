@@ -38161,8 +38161,8 @@
     "over",
     true,
     7.5,
-    108,
-    "4cx"
+    101,
+    "prophetx"
    ],
    [
     "5203685",
@@ -38187,8 +38187,8 @@
     "over",
     true,
     0.5,
-    114,
-    "prophetx"
+    112,
+    "caesars"
    ],
    [
     "4278402",
@@ -38211,7 +38211,7 @@
     "over",
     false,
     0.5,
-    -192,
+    -200,
     "prophetx"
    ]
   ]
@@ -38228,7 +38228,7 @@
     "under",
     false,
     9.5,
-    -111,
+    -109,
     "prophetx"
    ],
    [
@@ -38252,8 +38252,8 @@
     "under",
     false,
     15.5,
-    -108,
-    "fanduel"
+    -105,
+    "draftkings"
    ],
    [
     "4397002",
@@ -38264,7 +38264,7 @@
     "under",
     true,
     19.5,
-    -121,
+    -120,
     "prophetx"
    ],
    [
@@ -38336,20 +38336,8 @@
     "under",
     false,
     11.5,
-    108,
+    104,
     "prophetx"
-   ],
-   [
-    "5279133",
-    "Joan Beringer",
-    "MIN",
-    "POR",
-    -0.0934,
-    "under",
-    false,
-    4.5,
-    -259,
-    "4cx"
    ]
   ],
   "threes": [
@@ -38422,8 +38410,8 @@
     "under",
     false,
     2.5,
-    -150,
-    "4cx"
+    -146,
+    "prophetx"
    ],
    [
     "4683021",
@@ -38463,8 +38451,8 @@
     "under",
     false,
     11.5,
-    -103,
-    "caesars"
+    -101,
+    "draftkings"
    ],
    [
     "4432811",
@@ -38475,8 +38463,8 @@
     "over",
     false,
     5.5,
-    103,
-    "prophetx"
+    102,
+    "fanduel"
    ],
    [
     "5105839",
@@ -38501,7 +38489,19 @@
     "under",
     true,
     2.5,
-    -156,
+    -155,
+    "draftkings"
+   ],
+   [
+    "4397040",
+    "Brandon Williams",
+    "GS",
+    "UTAH",
+    -0.1901,
+    "under",
+    true,
+    0.5,
+    -114,
     "draftkings"
    ],
    [
@@ -38513,7 +38513,7 @@
     "over",
     true,
     1.5,
-    192,
+    190,
     "prophetx"
    ],
    [
@@ -38525,8 +38525,8 @@
     "under",
     false,
     2.5,
-    -110,
-    "betmgm"
+    -111,
+    "prophetx"
    ],
    [
     "4873138",
@@ -38573,8 +38573,8 @@
     "over",
     true,
     1.5,
-    109,
-    "draftkings"
+    105,
+    "circa"
    ]
   ]
  }
