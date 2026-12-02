@@ -17179,42 +17179,42 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.5351,
+    "lead": 0.5357,
     "name": "Victor Wembanyama",
     "proj": 48.7,
     "team": "SA"
    },
    {
     "id": "4701230",
-    "lead": 0.1744,
+    "lead": 0.1747,
     "name": "Jalen Johnson",
     "proj": 37.8,
     "team": "ATL"
    },
    {
     "id": "5041939",
-    "lead": 0.122,
+    "lead": 0.1206,
     "name": "Cooper Flagg",
-    "proj": 35.3,
+    "proj": 35.2,
     "team": "DAL"
    },
    {
     "id": "4431678",
-    "lead": 0.0602,
+    "lead": 0.0604,
     "name": "Tyrese Maxey",
     "proj": 31.5,
     "team": "PHI"
    },
    {
     "id": "6442",
-    "lead": 0.0303,
+    "lead": 0.0304,
     "name": "Kyrie Irving",
     "proj": 28.3,
     "team": "DAL"
    },
    {
     "id": "5037871",
-    "lead": 0.0238,
+    "lead": 0.0239,
     "name": "Dylan Harper",
     "proj": 27.9,
     "team": "SA"
@@ -17223,12 +17223,12 @@
     "id": "4278039",
     "lead": 0.0196,
     "name": "Nickeil Alexander-Walker",
-    "proj": 26.7,
+    "proj": 26.6,
     "team": "ATL"
    },
    {
     "id": "5124612",
-    "lead": 0.0104,
+    "lead": 0.0105,
     "name": "VJ Edgecombe",
     "proj": 24.6,
     "team": "PHI"
@@ -17307,7 +17307,7 @@
     "id": "5211175",
     "lead": 0.0,
     "name": "Zaccharie Risacher",
-    "proj": 14.6,
+    "proj": 14.5,
     "team": "DAL"
    },
    {
