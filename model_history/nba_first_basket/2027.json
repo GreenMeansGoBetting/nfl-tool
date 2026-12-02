@@ -27845,6 +27845,13 @@
    ]
   ],
   "players": {
+   "3442": [
+    "DeAndre Jordan",
+    0.054,
+    null,
+    false,
+    null
+   ],
    "3907498": [
     "Matisse Thybulle",
     0.086,
@@ -27866,23 +27873,16 @@
     false,
     null
    ],
-   "4277813": [
-    "Herbert Jones",
-    0.069,
-    null,
-    false,
-    null
-   ],
    "4395628": [
     "Zion Williamson",
-    0.086,
+    0.091,
     null,
     false,
     null
    ],
    "4397688": [
     "Trey Murphy III",
-    0.09,
+    0.094,
     null,
     false,
     null
@@ -27903,14 +27903,14 @@
    ],
    "5061589": [
     "Yves Missi",
-    0.063,
+    0.066,
     null,
     false,
     null
    ],
    "5144091": [
     "Jeremiah Fears",
-    0.078,
+    0.082,
     null,
     false,
     null
