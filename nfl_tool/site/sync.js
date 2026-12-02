@@ -1323,9 +1323,8 @@ const GMG_UPDATES_SEEN_KEY = "nfl-tool.updates-seen.v1";
   const pills = (...items) => ({ row: items.map(([name, file, hue]) => ({ name, file, hue })) });
   const SPORT_PAGES = {
     nfl: { label: "NFL", home: "game-overview.html", items: [
-      // $100 CONTEST: a TD pick contest at the top (the owner, 2026-11-20); every member since 2026-11-21.
-      // Named for this week's contest (the owner, 2026-11-24: "$100 Thanksgiving Contest"); back to "$100 CONTEST" after it.
-      pills(["$100 Thanksgiving Contest", "contest.html", 50]),
+      // $100 CONTEST: off the menu (the owner, 2026-12-02: "remove that contest for now"); the page and its saved
+      // results stay. To bring it back, first in this list: pills(["$100 CONTEST", "contest.html", 50]),
       pills(["Game Previews", "game-overview.html", 140], ["TD Data", "index.html", 20]),
       pills(["Opening Drive Tool", "opening-drives.html", 45]),
       // Vs Position: what each defense allows to QB / RB / WR / TE (the owner, 2026-11-24: its own tool, under Opening Drive).

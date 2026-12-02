@@ -7,7 +7,10 @@ paths:
 
 Split from `plays-and-promos.md` (2026-11-23), which keeps My Plays, Possible Plays storage, the Pick Tracker and the shared common.js logic.
 
-## $100 CONTEST (`contest.html/.js`, `/api/contest`; built 2026-11-20)
+## $100 CONTEST (`contest.html/.js`, `/api/contest`; built 2026-11-20; off the NFL menu since 2026-12-02)
+
+**Off the menu for now** (the owner, 2026-12-02: "remove that contest for now"): the page, API and saved results
+stay. To bring it back, put its row back first in `SPORT_PAGES.nfl` (sync.js) and in `test_header_site.py`.
 
 The owner's free weekly TD contest for members. One player per game (every game left in the week,
 through Monday night), $10 fake money on each, $10 x games bankroll; a hit pays at the locked
