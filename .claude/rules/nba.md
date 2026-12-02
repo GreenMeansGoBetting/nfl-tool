@@ -40,7 +40,7 @@ Chart, Matchup Keys, The Matchup), `nba-player-card.md`, `nba-zones.md`, `nba-pr
   `first-basket.html/.js/.css`;
   `shot-charts.html/.js/.css`; `zones.html/.js/.css`; `nba-card.js` player card (+ `shot-chart.js`);
   `promo-tools.html` + `kotc.js` + `kotc.css` King of the Court; `extremes.js`; `types.html/.js/.css` Player Types
-  (`shot_types.py`); `dunk-digest.html/.js/.css` Dunk Digest (owner only, below).
+  (`shot_types.py`); `dunk-digest.html/.js/.css` Dunk Digest.
 - Records (`model_history/`): `nba_props/sim_<season>.json`, `nba_zones/<season>.json`,
   `nba_first_basket/<season>.json`, `nba_kotc/` (nightly boards, `lines_<season>.json`).
 

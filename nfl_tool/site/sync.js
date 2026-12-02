@@ -397,6 +397,16 @@ window.GMGSettings = { open: openGmgSettings };
 // "only when people click into nhl today").
 const GMG_UPDATES = [
   {
+    id: "2026-12-02",
+    heading: "Wednesday Updates",
+    items: [
+      ["🏀", "<b>New NBA Tool: Dunk Digest</b>: the whole night on one page, game by game. Each game has the Matchup Summary, injuries and team numbers, both teams' edges, Player Types, the Standouts and Tough Spots, then the Narrative: revenge games and players going back to their hometown or college. Click any game in the list to jump to it. It's at the top of the NBA menu."],
+      ["🌧️", "<b>NFL Game Weather</b>: each game's button now shows the kickoff temperature, wind, and rain or snow chance, colored green to red by how rough it looks. Click it for the hour by hour. Games show up about 6 days out, and indoor games say Dome or Roof. (Member request)"],
+      ["✅", "<b>My Plays: Grade Or Delete Together</b>: check as many plays as you want, then mark them all Win, Loss, Push or Void, or delete them all at once. Delete All Shown clears whatever your filters are showing, so you can reset each day. (Member request)"],
+      ["🔎", "<b>NBA Matchup Keys Fix</b>: clicking a team's defensive rebounding or steals now shows what the opponent gives up to each position next to that team's players. (Member request)"],
+    ],
+  },
+  {
     id: "2026-11-24",
     heading: "Tuesday Updates",
     items: [
@@ -1327,8 +1337,8 @@ const GMG_UPDATES_SEEN_KEY = "nfl-tool.updates-seen.v1";
     ] },
     // Matchup Data retired 2026-11-09 (its Matchup is Matchup Keys' Summary tab): /nba/ lands on Matchup Keys.
     nba: { label: "NBA", home: "matchup-keys.html", items: [
-      // Dunk Digest: the night game by game, top to bottom. Owner only for now (the owner, 2026-11-18).
-      { ...pills(["Dunk Digest", "dunk-digest.html", 20]), owner: true },
+      // Dunk Digest: the night game by game, top to bottom (the owner, 2026-11-18); every member since 2026-12-02.
+      pills(["Dunk Digest", "dunk-digest.html", 20]),
       // Slate Standouts: every mismatch of the night in one place, by category (the owner, 2026-11-11)
       pills(["Slate Standouts", "standouts.html", 45]),
       // Matchup Keys: its own page since 2026-11-04 (the owner: the League Stats Chart button was "too hidden").

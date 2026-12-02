@@ -150,6 +150,12 @@
 @media (max-width: 760px) {
   .mk-ov, .mk-inj, .mk-cols, .mh-two, .mk-open { grid-template-columns: 1fr; }
   .mks-card { width: 100%; }
+  /* room for "logo OFF" / "logo DEF" over the rank tiles */
+  .mks-grid { grid-template-columns: 1fr 1fr 152px 1fr 1fr; }
+  .mks-grid .rs-h:not(.mks-note) { gap: 2px; padding: 0; font-size: 0.74rem; }
+  .mks-grid .rs-h img { width: 14px; height: 14px; }
+  .mks-cat b { font-size: 0.8rem; line-height: 1.05; white-space: normal; }
+  .mks-edge { flex-basis: 18px; }
   .mk-tabs.rs-tabs button { font-size: 0.95rem; }
   .mk-cats { overflow-x: auto; }
   .mk-cline { min-width: 760px; }

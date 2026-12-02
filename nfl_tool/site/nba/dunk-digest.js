@@ -1,4 +1,4 @@
-// ---- GMG NBA Suite: Dunk Digest (owner only for now) ----
+// ---- GMG NBA Suite: Dunk Digest ----
 // The night, game by game, top to bottom, so one scroll walks through everything without hopping pages
 // (the owner, 2026-11-18). Each game, in tip order: the Matchup Summary (larger), both teams' Edges side
 // by side, Both Teams, Player Types, that game's Standouts, its Tough Spots under them, then Narrative.
@@ -91,14 +91,15 @@ function ddSpy() {
 
 // ---- sizes: the column fits left of the game list, Player Types grows to fill its row ----
 function ddFit() {
-  const vw = document.documentElement.clientWidth, wide = vw >= 1500;
-  const zoom = Math.min(1, (wide ? vw - DD_RAIL - 64 : vw - 32) / DD_WIDTH);
+  const vw = document.documentElement.clientWidth, wide = vw >= 1500, phone = vw <= 760;
+  const zoom = phone ? 1 : Math.min(1, (wide ? vw - DD_RAIL - 64 : vw - 32) / DD_WIDTH);
   document.documentElement.style.setProperty("--dd-z", zoom.toFixed(4));
   document.documentElement.classList.toggle("dd-stack", !wide);
   document.querySelectorAll(".dd-types").forEach((row) => {
     const box = row.querySelector(".mk-types");
     if (!box) return;
     box.style.zoom = 1;
+    if (phone) return; // full size, the chart scrolls inside its own box
     const r = box.getBoundingClientRect();
     box.style.zoom = Math.min(DD_TYPES_ZOOM, row.getBoundingClientRect().width / r.width, DD_TYPES_HEIGHT / r.height).toFixed(3);
   });

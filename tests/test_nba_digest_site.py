@@ -2,7 +2,7 @@
 
 Pinned (the owner, 2026-11-18): the night game by game in tip order, each game top to bottom: Matchup
 Summary, both Edges side by side, Both Teams, Player Types, its Standouts, its Tough Spots under them, Narrative.
-Owner only for now. Every box stays clickable, and nothing on the Narrative is made up."""
+Every member since 2026-12-02. Every box stays clickable, and nothing on the Narrative is made up."""
 import copy
 import sys
 import unittest
@@ -125,17 +125,24 @@ class DunkDigest(unittest.TestCase):
         PAGE.wait_for_function("() => /draftkings/i.test(document.body.innerText)")
         PAGE.keyboard.press("Escape")
 
-    def test_only_the_owner_sees_it(self):
+    def test_every_member_sees_it(self):
+        # owner only until 2026-12-02
         page = SITE.open("nba/dunk-digest.html")
         page.wait_for_selector("#dd-body .dd-game")
-        seen = "() => [getComputedStyle(document.querySelector('.dd-wrap')).display, getComputedStyle(document.querySelector('.dd-locked')).display]"
-        self.assertNotEqual(page.evaluate(seen)[0], "none")
-        self.assertEqual(page.evaluate(seen)[1], "none")
         page.evaluate("() => document.documentElement.classList.remove('local-dev')")  # a member's view
-        self.assertEqual(page.evaluate(seen)[0], "none")
-        self.assertNotEqual(page.evaluate(seen)[1], "none")
-        pill = page.evaluate("() => getComputedStyle(document.querySelector('a.nav-pill[href$=\"dunk-digest.html\"]')).display")
-        self.assertEqual(pill, "none")
+        self.assertNotEqual(page.evaluate("() => getComputedStyle(document.querySelector('.dd-wrap')).display"), "none")
+        self.assertEqual(page.evaluate("() => { const a = document.querySelector('a.nav-pill[href$=\"dunk-digest.html\"]'); return [getComputedStyle(a).display === 'none', !!a.closest('.owner-only')]; }"), [False, False])
+        page.close()
+
+    def test_a_phone_gets_every_box_full_size(self):
+        # The wide column was shrunk to the screen: about a quarter size on a phone.
+        page = SITE.open("nba/dunk-digest.html")
+        page.set_viewport_size({"width": 390, "height": 844})
+        page.wait_for_selector("#dd-body .dd-game")
+        page.wait_for_function("() => document.documentElement.style.getPropertyValue('--dd-z') === '1.0000'")
+        got = page.evaluate("() => ({ wide: document.documentElement.scrollWidth, card: document.querySelector('.dd-game .mks-card').getBoundingClientRect().width })")
+        self.assertLessEqual(got["wide"], 390)
+        self.assertGreater(got["card"], 300)
         page.close()
 
     def test_no_script_errors(self):

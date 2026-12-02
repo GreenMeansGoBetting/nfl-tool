@@ -7,7 +7,7 @@ paths:
 
 Part of the NBA rules; the shared ones (files, this season only, data, build) are in `nba.md`, which loads with this file.
 
-## Dunk Digest (`dunk-digest.html/.js/.css`, 2026-11-18; owner only for now)
+## Dunk Digest (`dunk-digest.html/.js/.css`, 2026-11-18; every member since 2026-12-02)
 
 The owner's nightly walk-through for videos (an older page of this name was removed 2026-11-11): members want
 the data, sorted by game, on the site so it can be clicked into, without hopping between pages.
@@ -22,8 +22,8 @@ the data, sorted by game, on the site so it can be clicked into, without hopping
   `ssRender` is swapped for `ddRefresh` (a drop-down or saved play redraws only the Standouts boxes).
 - **Camera:** a 1400 px column on the left (`--dd-z` shrinks it to fit) and the game list under the owner's
   camera (`.dd-rail`, sticky at 215 px). Under 1500 px wide the list moves above the column.
-- **Owner only:** an `owner` row in `SPORT_PAGES`, and CSS hides the page unless `html.is-owner` / `.local-dev`
-  (a member with the link sees "This page isn't open yet"). A browser-side block: the data is what members have.
+- **Phones** (760 px and under, 2026-12-02, when it opened to members): nothing shrinks. One column, every box at
+  its own size, the Summary above the two teams' boxes; Player Types scrolls inside its box.
 - **Narrative** (`narrative.py`, data.json `narrative`, own try; the owner approved the rules 2026-11-18): talking
   points, **never a pick** (revenge measured zero in `nba_spots.py`). Rotation players; the page drops Out / Doubtful.
   No saved data or a neutral site = "No Data Yet"; nothing that fits = "None Tonight". Never guessed.
