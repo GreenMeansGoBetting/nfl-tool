@@ -16378,21 +16378,21 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.2078,
+    "lead": 0.2077,
     "name": "Luka Doncic",
     "proj": 48.8,
     "team": "LAL"
    },
    {
     "id": "5104157",
-    "lead": 0.1311,
+    "lead": 0.1309,
     "name": "Victor Wembanyama",
     "proj": 45.0,
     "team": "SA"
    },
    {
     "id": "3112335",
-    "lead": 0.115,
+    "lead": 0.1149,
     "name": "Nikola Jokic",
     "proj": 44.7,
     "team": "DEN"
@@ -16406,14 +16406,14 @@
    },
    {
     "id": "4278073",
-    "lead": 0.0803,
+    "lead": 0.0813,
     "name": "Shai Gilgeous-Alexander",
-    "proj": 42.6,
+    "proj": 42.7,
     "team": "OKC"
    },
    {
     "id": "4566434",
-    "lead": 0.0677,
+    "lead": 0.0678,
     "name": "Franz Wagner",
     "proj": 41.5,
     "team": "ORL"
@@ -16426,13 +16426,6 @@
     "team": "DAL"
    },
    {
-    "id": "4065648",
-    "lead": 0.0303,
-    "name": "Jayson Tatum",
-    "proj": 37.9,
-    "team": "BOS"
-   },
-   {
     "id": "4433134",
     "lead": 0.03,
     "name": "Scottie Barnes",
@@ -16440,22 +16433,29 @@
     "team": "TOR"
    },
    {
-    "id": "4432166",
-    "lead": 0.0265,
-    "name": "Cade Cunningham",
-    "proj": 37.3,
-    "team": "DET"
+    "id": "4065648",
+    "lead": 0.0297,
+    "name": "Jayson Tatum",
+    "proj": 37.8,
+    "team": "BOS"
    },
    {
     "id": "4701230",
-    "lead": 0.0265,
+    "lead": 0.0264,
     "name": "Jalen Johnson",
     "proj": 36.9,
     "team": "ATL"
    },
    {
+    "id": "4432166",
+    "lead": 0.0263,
+    "name": "Cade Cunningham",
+    "proj": 37.3,
+    "team": "DET"
+   },
+   {
     "id": "3936299",
-    "lead": 0.0245,
+    "lead": 0.0244,
     "name": "Jamal Murray",
     "proj": 36.0,
     "team": "DEN"
@@ -16490,14 +16490,14 @@
    },
    {
     "id": "3064514",
-    "lead": 0.0092,
+    "lead": 0.0096,
     "name": "Julius Randle",
-    "proj": 33.3,
+    "proj": 33.4,
     "team": "BKN"
    },
    {
     "id": "4066457",
-    "lead": 0.0081,
+    "lead": 0.008,
     "name": "Austin Reaves",
     "proj": 33.2,
     "team": "LAL"
@@ -16532,7 +16532,7 @@
    },
    {
     "id": "3155942",
-    "lead": 0.0033,
+    "lead": 0.0032,
     "name": "Domantas Sabonis",
     "proj": 30.6,
     "team": "SAC"
@@ -16541,7 +16541,7 @@
     "id": "4396907",
     "lead": 0.0023,
     "name": "Darius Garland",
-    "proj": 28.1,
+    "proj": 28.0,
     "team": "LAC"
    },
    {
@@ -16588,7 +16588,7 @@
    },
    {
     "id": "4903027",
-    "lead": 0.0015,
+    "lead": 0.0014,
     "name": "Cedric Coward",
     "proj": 28.9,
     "team": "MEM"
@@ -16695,7 +16695,7 @@
     "id": "4900671",
     "lead": 0.0002,
     "name": "Ajay Mitchell",
-    "proj": 24.6,
+    "proj": 24.7,
     "team": "OKC"
    },
    {
@@ -16741,18 +16741,18 @@
     "team": "DEN"
    },
    {
-    "id": "3913176",
-    "lead": 0.0,
-    "name": "Brandon Ingram",
-    "proj": 24.5,
-    "team": "LAC"
-   },
-   {
     "id": "4397688",
     "lead": 0.0,
     "name": "Trey Murphy III",
     "proj": 24.4,
     "team": "NO"
+   },
+   {
+    "id": "3913176",
+    "lead": 0.0,
+    "name": "Brandon Ingram",
+    "proj": 24.4,
+    "team": "LAC"
    },
    {
     "id": "3934719",
@@ -16765,7 +16765,7 @@
     "id": "4395651",
     "lead": 0.0,
     "name": "Coby White",
-    "proj": 22.7,
+    "proj": 22.6,
     "team": "CHA"
    },
    {
