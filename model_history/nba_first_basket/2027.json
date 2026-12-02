@@ -5792,16 +5792,9 @@
    ]
   ],
   "players": {
-   "1966": [
-    "LeBron James",
-    0.104,
-    null,
-    false,
-    null
-   ],
    "2581018": [
     "Kentavious Caldwell-Pope",
-    0.085,
+    0.089,
     null,
     false,
     null
@@ -5815,14 +5808,14 @@
    ],
    "4351851": [
     "Anfernee Simons",
-    0.094,
+    0.098,
     null,
     false,
     null
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.119,
+    0.13,
     null,
     false,
     null
@@ -5830,6 +5823,13 @@
    "4431680": [
     "Onyeka Okongwu",
     0.082,
+    null,
+    false,
+    null
+   ],
+   "4432446": [
+    "Jabari Walker",
+    0.079,
     null,
     false,
     null
@@ -5850,7 +5850,7 @@
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.082,
+    0.088,
     null,
     false,
     null
@@ -27489,16 +27489,9 @@
    ]
   ],
   "players": {
-   "1966": [
-    "LeBron James",
-    0.099,
-    null,
-    false,
-    null
-   ],
    "2581018": [
     "Kentavious Caldwell-Pope",
-    0.081,
+    0.085,
     null,
     false,
     null
@@ -27533,14 +27526,14 @@
    ],
    "4351851": [
     "Anfernee Simons",
-    0.089,
+    0.093,
     null,
     false,
     null
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.114,
+    0.124,
     null,
     false,
     null
@@ -27552,9 +27545,16 @@
     false,
     null
    ],
+   "4432446": [
+    "Jabari Walker",
+    0.076,
+    null,
+    false,
+    null
+   ],
    "5124612": [
     "VJ Edgecombe",
-    0.079,
+    0.084,
     null,
     false,
     null
