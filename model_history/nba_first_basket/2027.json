@@ -28470,7 +28470,7 @@
   "players": {
    "3134908": [
     "Jakob Poeltl",
-    0.063,
+    0.061,
     null,
     false,
     null
@@ -28489,16 +28489,23 @@
     false,
     null
    ],
-   "4395724": [
-    "Immanuel Quickley",
-    0.068,
+   "4431893": [
+    "Jamison Battle",
+    0.085,
+    null,
+    false,
+    null
+   ],
+   "4432241": [
+    "Jamal Shead",
+    0.076,
     null,
     false,
     null
    ],
    "4433134": [
     "Scottie Barnes",
-    0.108,
+    0.102,
     null,
     false,
     null
@@ -28512,7 +28519,7 @@
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.071,
+    0.068,
     null,
     false,
     null
@@ -28520,13 +28527,6 @@
    "5037871": [
     "Dylan Harper",
     0.092,
-    null,
-    false,
-    null
-   ],
-   "5093267": [
-    "Collin Murray-Boyles",
-    0.081,
     null,
     false,
     null
