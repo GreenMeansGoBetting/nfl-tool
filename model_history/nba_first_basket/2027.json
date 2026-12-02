@@ -5863,12 +5863,12 @@
     null
    ]
   },
-  "tip_home": 0.359
+  "tip_home": 0.358
  },
  "401909451": {
   "away": "SA",
   "date": "2026-12-04",
-  "first_home": 0.383,
+  "first_home": 0.384,
   "home": "DAL",
   "jumpers": [
    [
@@ -5952,7 +5952,7 @@
     null
    ]
   },
-  "tip_home": 0.148
+  "tip_home": 0.15
  },
  "401909843": {
   "away": "ATL",
@@ -27283,6 +27283,11 @@
     "draftkings"
    ]
   },
+  "result": {
+   "scorer": "4433247",
+   "team": "MIN",
+   "tip": "MIN"
+  },
   "tip_home": 0.62
  },
  "401910075": {
@@ -27371,6 +27376,11 @@
     false,
     "bet365"
    ]
+  },
+  "result": {
+   "scorer": "4873138",
+   "team": "UTAH",
+   "tip": "GS"
   },
   "tip_home": 0.308
  },
@@ -27466,7 +27476,7 @@
  "401910077": {
   "away": "DEN",
   "date": "2026-12-02",
-  "first_home": 0.524,
+  "first_home": 0.525,
   "home": "PHI",
   "jumpers": [
    [
@@ -27481,7 +27491,7 @@
   "players": {
    "1966": [
     "LeBron James",
-    0.107,
+    0.108,
     null,
     false,
     null
@@ -27509,7 +27519,7 @@
    ],
    "3112335": [
     "Nikola Jokic",
-    0.105,
+    0.104,
     null,
     false,
     null
@@ -27550,7 +27560,7 @@
     null
    ]
   },
-  "tip_home": 0.574
+  "tip_home": 0.576
  },
  "401910078": {
   "away": "CHA",
@@ -27639,7 +27649,7 @@
     null
    ]
   },
-  "tip_home": 0.527
+  "tip_home": 0.528
  },
  "401910079": {
   "away": "ORL",
@@ -27783,7 +27793,7 @@
    ],
    "3934719": [
     "OG Anunoby",
-    0.093,
+    0.094,
     null,
     false,
     null
@@ -27817,7 +27827,7 @@
     null
    ]
   },
-  "tip_home": 0.522
+  "tip_home": 0.52
  },
  "401910081": {
   "away": "LAL",
@@ -28057,7 +28067,7 @@
    ],
    "4437244": [
     "Jalen Green",
-    0.108,
+    0.107,
     null,
     false,
     null
@@ -28084,12 +28094,12 @@
     null
    ]
   },
-  "tip_home": 0.483
+  "tip_home": 0.481
  },
  "401910084": {
   "away": "MIN",
   "date": "2026-12-02",
-  "first_home": 0.517,
+  "first_home": 0.512,
   "home": "LAC",
   "jumpers": [
    [
@@ -28118,42 +28128,42 @@
    ],
    "3913176": [
     "Brandon Ingram",
-    0.101,
+    0.1,
     null,
     false,
     null
    ],
    "3936099": [
     "Derrick Jones Jr.",
-    0.087,
+    0.086,
     null,
     false,
     null
    ],
    "4066648": [
     "Rui Hachimura",
-    0.112,
+    0.111,
     null,
     false,
     null
    ],
    "4396907": [
     "Darius Garland",
-    0.123,
+    0.121,
     null,
     false,
     null
    ],
    "4397002": [
     "Ayo Dosunmu",
-    0.105,
+    0.104,
     null,
     false,
     null
    ],
    "4431671": [
     "Jaden McDaniels",
-    0.098,
+    0.097,
     null,
     false,
     null
@@ -28167,13 +28177,13 @@
    ],
    "4433247": [
     "Jonathan Kuminga",
-    0.089,
+    0.095,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.552
+  "tip_home": 0.535
  },
  "401910085": {
   "away": "IND",
@@ -28267,7 +28277,7 @@
  "401910086": {
   "away": "WSH",
   "date": "2026-12-03",
-  "first_home": 0.516,
+  "first_home": 0.517,
   "home": "MIA",
   "jumpers": [
    [
@@ -28296,7 +28306,7 @@
    ],
    "4277905": [
     "Trae Young",
-    0.082,
+    0.081,
     null,
     false,
     null
@@ -28351,7 +28361,7 @@
     null
    ]
   },
-  "tip_home": 0.549
+  "tip_home": 0.55
  },
  "401910087": {
   "away": "CLE",
@@ -28529,12 +28539,12 @@
     null
    ]
   },
-  "tip_home": 0.777
+  "tip_home": 0.776
  },
  "401910089": {
   "away": "UTAH",
   "date": "2026-12-03",
-  "first_home": 0.556,
+  "first_home": 0.551,
   "home": "POR",
   "jumpers": [
    [
@@ -28549,28 +28559,28 @@
   "players": {
    "3102530": [
     "Jusuf Nurkic",
-    0.072,
+    0.07,
     null,
     false,
     null
    ],
    "4279888": [
     "Ja Morant",
-    0.125,
+    0.122,
     null,
     false,
     null
    ],
    "4397077": [
     "Jaxson Hayes",
-    0.067,
+    0.068,
     null,
     false,
     null
    ],
    "4431736": [
     "Toumani Camara",
-    0.084,
+    0.082,
     null,
     false,
     null
@@ -28584,14 +28594,14 @@
    ],
    "4683021": [
     "Deni Avdija",
-    0.147,
+    0.143,
     null,
     false,
     null
    ],
    "4873138": [
     "Ace Bailey",
-    0.084,
+    0.09,
     null,
     false,
     null
@@ -28605,19 +28615,19 @@
    ],
    "5081727": [
     "Sidy Cissoko",
-    0.09,
+    0.087,
     null,
     false,
     null
    ],
    "5105565": [
     "Donovan Clingan",
-    0.089,
+    0.095,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.67
+  "tip_home": 0.653
  }
 }
