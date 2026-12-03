@@ -28096,13 +28096,10 @@
  "401910084": {
   "away": "MIN",
   "date": "2026-12-02",
-  "first_home": 0.512,
+  "first_home": 0.5,
   "home": "LAC",
   "jumpers": [
-   [
-    "3032976",
-    "Rudy Gobert"
-   ],
+   null,
    [
     "3448",
     "Brook Lopez"
@@ -28111,76 +28108,76 @@
   "players": {
    "2991139": [
     "Kris Dunn",
-    0.075,
-    null,
-    false,
-    null
-   ],
-   "3032976": [
-    "Rudy Gobert",
-    0.086,
+    0.073,
     null,
     false,
     null
    ],
    "3448": [
     "Brook Lopez",
-    0.094,
+    0.092,
     null,
     false,
     null
    ],
    "3936099": [
     "Derrick Jones Jr.",
-    0.087,
+    0.085,
     null,
     false,
     null
    ],
    "4066648": [
     "Rui Hachimura",
-    0.112,
+    0.11,
     null,
     false,
     null
    ],
    "4396907": [
     "Darius Garland",
-    0.123,
+    0.12,
     null,
     false,
     null
    ],
    "4397002": [
     "Ayo Dosunmu",
-    0.104,
+    0.107,
     null,
     false,
     null
    ],
    "4431671": [
     "Jaden McDaniels",
-    0.097,
+    0.099,
     null,
     false,
     null
    ],
    "4432847": [
     "Terrence Shannon Jr.",
-    0.086,
+    0.088,
     null,
     false,
     null
    ],
    "4433247": [
     "Jonathan Kuminga",
-    0.095,
+    0.097,
+    null,
+    false,
+    null
+   ],
+   "5279133": [
+    "Joan Beringer",
+    0.089,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.535
+  "tip_home": 0.5
  },
  "401910085": {
   "away": "IND",
