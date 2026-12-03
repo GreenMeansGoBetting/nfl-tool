@@ -16803,35 +16803,35 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.4568,
+    "lead": 0.4591,
     "name": "Giannis Antetokounmpo",
-    "proj": 49.7,
+    "proj": 49.8,
     "team": "MIA"
    },
    {
     "id": "6583",
-    "lead": 0.1509,
+    "lead": 0.1502,
     "name": "Anthony Davis",
     "proj": 39.3,
     "team": "WSH"
    },
    {
     "id": "3908809",
-    "lead": 0.0843,
+    "lead": 0.084,
     "name": "Donovan Mitchell",
     "proj": 36.2,
     "team": "CLE"
    },
    {
     "id": "4683021",
-    "lead": 0.0811,
+    "lead": 0.0807,
     "name": "Deni Avdija",
     "proj": 36.0,
     "team": "POR"
    },
    {
     "id": "3992",
-    "lead": 0.0409,
+    "lead": 0.0406,
     "name": "James Harden",
     "proj": 32.2,
     "team": "CLE"
@@ -16845,7 +16845,7 @@
    },
    {
     "id": "4433627",
-    "lead": 0.0253,
+    "lead": 0.0251,
     "name": "Keyonte George",
     "proj": 30.7,
     "team": "UTAH"
@@ -16859,7 +16859,7 @@
    },
    {
     "id": "3102530",
-    "lead": 0.0164,
+    "lead": 0.0163,
     "name": "Jusuf Nurkic",
     "proj": 28.3,
     "team": "UTAH"
@@ -16873,7 +16873,7 @@
    },
    {
     "id": "5142718",
-    "lead": 0.0128,
+    "lead": 0.0127,
     "name": "AJ Dybantsa",
     "proj": 27.9,
     "team": "WSH"
@@ -16887,9 +16887,9 @@
    },
    {
     "id": "5174563",
-    "lead": 0.0088,
+    "lead": 0.0089,
     "name": "Kyshawn George",
-    "proj": 26.5,
+    "proj": 26.6,
     "team": "WSH"
    },
    {
@@ -16914,18 +16914,18 @@
     "team": "POR"
    },
    {
-    "id": "4066328",
-    "lead": 0.0046,
-    "name": "Jarrett Allen",
-    "proj": 25.3,
-    "team": "CLE"
-   },
-   {
     "id": "4397189",
     "lead": 0.0046,
     "name": "Jalen Smith",
     "proj": 25.3,
     "team": "CHI"
+   },
+   {
+    "id": "4066328",
+    "lead": 0.0045,
+    "name": "Jarrett Allen",
+    "proj": 25.3,
+    "team": "CLE"
    },
    {
     "id": "5041955",
