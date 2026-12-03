@@ -20,6 +20,18 @@ paths:
 
 Part of the NHL rules; the shared ones (files, this season only, data, build) are in `nhl.md`, which loads with this file.
 
+## The lists on a phone (2026-12-03)
+
+- At 760px and under each play on Best Plays, Shots, Goals, Points, Saves and their past days is a
+  **block, not a row** (last block of nhl.css): player and bet on top, labeled tiles, then notes.
+  The table's HTML is the same; `labelPhoneCells` (end of nhl-common.js) copies each header onto its
+  cells as `data-l`, and the CSS places cells by class or `data-l`. **A new column gets a tile by
+  itself** (7 across); renaming "Starter", "Result", "Puck drop" or "Market" means renaming it there.
+- The header row is the search box + sort buttons; the menus fold behind Filters
+  (`foldPhoneFilters`, counts menus off their first choice). Lists start at `PHONE_FIRST` (40) with
+  Show All. The row number (#) isn't shown: the list's own order says it.
+- Tests: `NhlLists` in `tests/test_phone_site.py`.
+
 ## Model Unsure: the safety net
 
 An edge of `UNSURE_EDGE` (25 points) or more is filed **"unsure"** by `shots_play` / `goals_play`

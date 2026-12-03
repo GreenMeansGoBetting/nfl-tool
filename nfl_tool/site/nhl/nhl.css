@@ -566,7 +566,7 @@ html:not(.is-owner):not(.local-dev) .crease-log { display: none; }
 }
 
 @media (max-width: 760px) {
-  #vp-table { order: 2; } /* a phone: the game first, the tall league list under it */
+  #vp-table { order: 2; max-width: 100%; overflow-x: auto; } /* a phone: the game first, the tall league list under it */
   .data-table.od-grid.vp-mgrid th.vp-lanehead { text-align: left; }
   .vp-lanehead span { position: sticky; left: 112px; } /* stays in view while the players scroll */
   .nhl-tiles { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
@@ -629,3 +629,98 @@ html:not(.is-owner):not(.local-dev) .crease-log { display: none; }
 /* Save to My Plays: the box beside a play (nhl-common.js nhlPlayBox). */
 .nhl-save-box { display: inline-flex; align-items: center; margin-left: 6px; vertical-align: middle; cursor: pointer; }
 .nhl-save-box input { width: 15px; height: 15px; margin: 0; cursor: pointer; accent-color: var(--accent); }
+
+/* ---- The prop lists on a phone (2026-12-03): Best Plays, Shots, Goals, Points, Saves and their past days.
+   Each play is a block: the player and the bet on top, then a row of labeled tiles (nhl-common.js
+   labelPhoneCells puts each column's name on its cells), then any notes. Nothing scrolls sideways.
+   The header row becomes the search box and the sort buttons; the menus fold behind "Filters". ---- */
+.phone-filters, .phone-more { display: none; }
+@media (max-width: 760px) {
+  .phone-filters { display: inline-flex; align-items: center; gap: 5px; font-weight: 800; }
+  .phone-filters b { min-width: 18px; padding: 0 5px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-size: 0.74rem; line-height: 18px; text-align: center; }
+  #shots-app, #best-app { padding-left: 10px; padding-right: 10px; }
+  /* the title on one line, then Filters and YTD side by side */
+  .shots-title-row:has(.phone-filters) { gap: 8px; margin-bottom: 10px; }
+  .shots-title-row:has(.phone-filters)::before { content: ""; order: 1; flex: 1 0 100%; height: 0; margin-top: -8px; }
+  .shots-title-row:has(.phone-filters) .section-title { margin: 0; }
+  .shots-title-row .phone-filters, .shots-title-row:has(.phone-filters) .shots-record-open { order: 2; flex: 1 1 40%; justify-content: center; min-height: 36px; padding: 6px 8px; border: 1px solid rgba(var(--accent-rgb), 0.6); color: var(--text); font-size: 0.78rem; letter-spacing: 0.02em; white-space: nowrap; }
+  #shots-toolbar:not(.phone-open), #best-toolbar:not(.phone-open) { display: none; }
+  #shots-toolbar, #best-toolbar { padding: 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--panel-2); }
+  .shots-record-box > .section-title { padding-right: 34px; } /* clear of the close button */
+  .shots-about { margin-bottom: 10px; padding: 7px 10px; }
+  .shots-about summary { font-size: 0.8rem; letter-spacing: 0.02em; }
+
+  .shots-box { border: 0; background: none; box-shadow: none; }
+  .shots-scroll { overflow-x: visible; }
+  .shots-scroll > .shots-table, .shots-scroll > .shots-table > tbody, .shots-scroll > .shots-table > thead { display: block; width: auto; min-width: 0; background: none; }
+  .shots-scroll > .shots-table > * > tr > * { width: auto !important; min-width: 0; border: 0; }
+  .shots-scroll > .shots-table > * > tr > .shots-spacer { display: none; }
+
+  /* search + sort */
+  .shots-scroll > .shots-table > thead > tr { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 8px; }
+  .shots-scroll > .shots-table > thead > tr::before { content: "Sort"; order: 2; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text); }
+  .shots-scroll > .nhl-past-table > thead > tr::before { content: none; }
+  .shots-scroll > .shots-table > thead > tr > th { display: none; position: static; }
+  .shots-scroll > .shots-table > thead > tr > th.shots-th-player { display: flex; align-items: center; gap: 0; flex: 1 1 100%; order: 1; padding: 0; font-size: 0; } /* the search box says what it is */
+  .shots-scroll > .shots-table .nhl-name-search { flex: 1 1 auto; width: auto; max-width: none; height: 36px; box-sizing: border-box; margin: 0 !important; font-size: 16px; } /* 16px: an iPhone zooms the page into anything smaller */
+  .shots-scroll > .shots-table > thead > tr > th.shots-sort { display: inline-flex; align-items: center; order: 3; min-height: 32px; box-sizing: border-box; padding: 5px 9px; border: 1px solid var(--border); border-radius: 8px; background: var(--panel-2); color: var(--text); font-size: 0.74rem; }
+  .shots-scroll > .shots-table > thead > tr > th.shots-sort.active { border-color: var(--accent); color: var(--accent); }
+
+  /* one play */
+  .shots-scroll > .shots-table > tbody > tr.shots-row, .shots-scroll > .shots-table > tbody > tr.nhl-past-row { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin-bottom: 8px; padding: 8px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--panel); }
+  .shots-scroll > .shots-table > tbody > tr > td[data-l] { position: static; order: 4; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 3px 1px 4px; border-radius: 6px; box-shadow: none; font-size: 0.92rem; font-weight: 800; line-height: 1.15; text-align: center; white-space: nowrap; color: var(--text); }
+  .shots-scroll > .shots-table > tbody > tr > td[data-l]:not([class*="tier-"]) { background: var(--panel-2); }
+  .shots-scroll > .shots-table > tbody > tr > td[data-l]::before { content: attr(data-l); margin-bottom: 2px; font-family: var(--font-body); font-size: 0.6rem; font-style: normal; font-weight: 800; letter-spacing: 0; text-transform: uppercase; color: var(--text); }
+  .shots-scroll > .shots-table > tbody > tr > td[data-l] .muted-label, .shots-scroll > .shots-table > tbody > tr > td[data-l].muted-label { font-style: normal; color: var(--text); }
+  .shots-scroll > .shots-table > tbody > tr > td[data-l="#"], .shots-scroll > .shots-table > tbody > tr > td[data-l=""]:not(.best-more) { display: none; } /* the row number: the list's own order says it */
+  .shots-scroll > .shots-table > tbody > tr > td.shots-player { order: 1; grid-column: span 4; position: relative; display: block; min-height: 36px; padding: 0 0 0 42px; text-align: left; white-space: normal; }
+  .shots-scroll > .shots-table > tbody > tr > td.shots-player:not([class*="tier-"]), .shots-scroll > .shots-table > tbody > tr > td.shots-play-cell:not([class*="tier-"]) { background: none; }
+  .shots-scroll > .shots-table > tbody > tr > td.shots-player::before, .shots-scroll > .shots-table > tbody > tr > td.shots-play-cell::before { content: none; }
+  .shots-scroll > .shots-table td.shots-player .nba-player { display: block; padding: 0; }
+  .shots-scroll > .shots-table td.shots-player .player-click { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; font-size: 1rem; line-height: 1.2; text-align: left; white-space: nowrap; }
+  .shots-scroll > .shots-table td.shots-player .nhl-headshot { display: block; position: absolute; left: 0; top: 1px; width: 34px; height: 34px; margin: 0; }
+  .shots-scroll > .shots-table td.shots-player .nba-player > .muted-label, .shots-scroll > .shots-table td.shots-player > .muted-label { display: inline-block; margin: 0 6px 0 0; color: var(--text); vertical-align: middle; }
+  .shots-scroll > .shots-table td.shots-player .shots-vs { display: inline-flex; margin: 0; padding: 0; vertical-align: middle; }
+  .shots-scroll > .shots-table td.shots-player .shots-vs .team-logo { width: 20px; height: 20px; }
+  .shots-scroll > .nhl-past-table > tbody > tr > td.shots-player { padding-left: 2px; }
+  .shots-scroll > .nhl-past-table:not(:has(td[data-l="Market"])) > tbody > tr > td.shots-edge { grid-column: span 2; }
+  .shots-scroll > .shots-table > tbody > tr > td.shots-play-cell { order: 2; grid-column: span 3; flex-direction: row; justify-content: flex-end; padding: 0; }
+  .shots-play-cell .nhl-save-box { margin-left: 4px; padding: 6px 2px 6px 4px; }
+  .shots-play-cell .nhl-save-box input { width: 20px; height: 20px; }
+  .shots-play-cell .shots-play { padding: 3px 7px; gap: 5px; }
+  .shots-scroll > .goals-table:not(.points-table):not(.saves-table) > tbody > tr > td.shots-play-cell { flex-wrap: wrap; gap: 2px 0; } /* Yes over No */
+  .goals-table .shots-play-cell .nhl-save-box { padding-top: 1px; padding-bottom: 1px; }
+  .shots-scroll > .shots-table > tbody > tr > td.shots-edge { font-size: 1.05rem; }
+  .shots-scroll > .shots-table > tbody > tr > td.shots-rating { grid-column: span 2; }
+  .shots-scroll > .shots-table td.shots-rating > span { max-width: 100%; box-sizing: border-box; margin: 1px 0 0; padding: 1px 6px; border-radius: 8px; font-size: 0.64rem; line-height: 1.2; white-space: normal; }
+  .shots-scroll > .points-table > tbody > tr > td.shots-edge, .shots-scroll > .saves-table > tbody > tr > td.shots-edge { grid-column: span 2; }
+  .shots-scroll > .best-table > tbody > tr > td.best-odds { grid-column: span 2; }
+  /* a line of its own under the tiles; nothing in it = no line */
+  .shots-scroll > .shots-table > tbody > tr > :is(td.goals-zone-cell, td[data-l="Starter"], td[data-l="Result"], td.best-notes, td[data-l="Puck drop"], td.best-more) { order: 6; flex-direction: row; gap: 6px; background: none; }
+  .shots-scroll > .shots-table > tbody > tr > :is(td.goals-zone-cell, td[data-l="Starter"], td[data-l="Result"]) { grid-column: 1 / -1; justify-content: flex-start; }
+  .shots-scroll > .shots-table > tbody > tr > :is(td.goals-zone-cell, td[data-l="Starter"], td[data-l="Result"], td.best-notes)::before { margin: 0; }
+  .shots-scroll > .shots-table > tbody > tr > :is(td.goals-zone-cell, td[data-l="Result"], td[data-l="Starter"])[data-none] { display: none; }
+  .shots-scroll > .nhl-past-table > tbody > tr > td[data-l="Result"] { order: 4; grid-column: span 1; flex-direction: column; gap: 0; background: var(--panel-2); }
+  .shots-scroll > .best-table > tbody > tr > td.best-notes { grid-column: span 3; flex-wrap: wrap; justify-content: flex-start; white-space: normal; }
+  .shots-scroll > .best-table > tbody > tr > :is(td.best-notes, td[data-l="Puck drop"], td.best-more)::before { content: none; }
+  .shots-scroll > .best-table > tbody > tr > td.best-notes[data-none] > * { display: none; }
+  .shots-scroll > .best-table > tbody > tr > td.best-more { grid-column: span 2; justify-content: flex-end; }
+  .shots-scroll > .best-table > tbody > tr > td[data-l="Puck drop"] { font-size: 0.82rem; }
+
+  /* headings between groups, and an open row's breakdown */
+  .shots-scroll > .shots-table > tbody > tr:is(.group-row, .group-gap, .shots-detail) { display: block; }
+  .shots-scroll > .shots-table > tbody > tr:is(.group-row, .shots-detail) > td { display: block; position: static; white-space: normal; box-shadow: none; }
+  .shots-scroll > .shots-table > tbody > tr.group-gap > td { display: block; height: 6px; padding: 0; background: none; box-shadow: none; }
+  .shots-scroll > .shots-table > tbody > tr.group-row > td { margin-bottom: 8px; padding: 6px 4px; background: none; color: var(--text); }
+  .shots-scroll > .shots-table > tbody > tr.shots-open { margin-bottom: 0; border-color: var(--accent); border-radius: 10px 10px 0 0; }
+  .shots-scroll > .shots-table > tbody > tr.shots-detail { margin-bottom: 10px; overflow: hidden; border: 1px solid var(--accent); border-top: 0; border-radius: 0 0 10px 10px; }
+  .shots-scroll .shots-detail-grid { position: static; width: auto; }
+  .shots-detail-grid > * { min-width: 0; overflow-x: auto; }
+  .shots-detail-grid .data-table.shots-ladder th, .shots-detail-grid .data-table.shots-ladder td { width: auto; min-width: 0; padding: 4px 2px; font-size: 0.8rem; }
+  .shots-detail-grid .data-table.shots-ladder th { font-size: 0.62rem; letter-spacing: 0; white-space: normal; }
+
+  /* a long list starts at its first 40 (labelPhoneCells) */
+  .shots-scroll:not(.phone-all) .phone-later { display: none !important; }
+  .phone-more { display: block; width: 100%; min-height: 44px; border: 1px solid rgba(var(--accent-rgb), 0.6); color: var(--text); font-weight: 800; }
+  .shots-scroll.phone-all > .phone-more { display: none; }
+}

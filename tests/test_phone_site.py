@@ -87,6 +87,84 @@ class EveryButtonIsOnTheScreen(unittest.TestCase):
             page.close()
 
 
+class NhlLists(unittest.TestCase):
+    """Each play is a block a phone shows whole: the player, the bet, the price and the edge."""
+    LISTS = {"nhl/best.html": "#best-content", "nhl/shots.html": "#shots-content", "nhl/goals.html": "#shots-content", "nhl/points.html": "#shots-content", "nhl/saves.html": "#shots-content"}
+
+    def open_list(self, path, width=390):
+        page = open_phone(path, f"{self.LISTS[path]} > *")
+        page.set_viewport_size({"width": width, "height": 844})
+        return page
+
+    def test_a_play_shows_whole_with_no_swiping(self):
+        seen = 0
+        for path, box in self.LISTS.items():
+            for width in (360, 390):
+                page = self.open_list(path, width)
+                try:
+                    bad = page.evaluate("""(box) => [...document.querySelectorAll(`${box} .shots-row`)].slice(0, 40).flatMap((row) => [...row.cells].filter((td) => {
+                      const r = td.getBoundingClientRect();
+                      return r.width && (r.left < 0 || r.right > innerWidth);
+                    }).map((td) => td.dataset.l))""", box)
+                    self.assertEqual(bad, [], f"{path} at {width}")
+                    self.assertEqual(page.evaluate("() => document.documentElement.scrollWidth <= innerWidth"), True, path)
+                    labels = page.evaluate("(box) => { const row = document.querySelector(`${box} .shots-row`); return row && [...row.cells].filter((td) => td.offsetWidth).map((td) => td.dataset.l); }", box)
+                    if labels:
+                        seen += 1
+                        self.assertIn("Edge", labels, path)
+                        self.assertIn("Rating", labels, path)
+                        self.assertNotIn("#", labels, path)
+                finally:
+                    page.close()
+        self.assertGreaterEqual(seen, 4)  # the sample has plays to look at
+
+    def test_the_menus_fold_behind_one_button_that_counts_them(self):
+        page = self.open_list("nhl/goals.html")
+        try:
+            self.assertTrue(page.locator("#shots-toolbar").is_hidden())
+            page.tap("#phone-filters")
+            self.assertTrue(page.locator("#shots-toolbar").is_visible())
+            page.select_option('#shots-toolbar select[data-filter="pos"]', index=1)
+            page.wait_for_function("() => document.querySelector('#phone-filters b')?.textContent === '1'")
+            self.assertTrue(page.locator("#shots-toolbar").is_visible())  # still open after the redraw
+            page.tap("#phone-filters")
+            self.assertTrue(page.locator("#shots-toolbar").is_hidden())
+        finally:
+            page.close()
+
+    def test_a_long_list_starts_at_forty_and_the_sort_buttons_work(self):
+        page = self.open_list("nhl/goals.html")
+        try:
+            page.wait_for_selector("#shots-content .shots-row")
+            count = "() => [...document.querySelectorAll('#shots-content .shots-row')].filter((r) => r.offsetHeight).length"
+            total = page.evaluate("() => document.querySelectorAll('#shots-content .shots-row').length")
+            self.assertGreater(total, 40)
+            self.assertEqual(page.evaluate(count), 40)
+            page.tap('#shots-content th[data-sort="goals"]')
+            self.assertIn("active", page.get_attribute('#shots-content th[data-sort="goals"]', "class"))
+            self.assertEqual(page.evaluate(count), 40)
+            page.evaluate("() => document.querySelector('.phone-more').click()")
+            self.assertEqual(page.evaluate(count), total)
+            page.tap('#shots-content th[data-sort="xg"]')
+            self.assertEqual(page.evaluate(count), total)  # stays open through a redraw
+        finally:
+            page.close()
+
+    def test_a_computer_keeps_the_table_and_every_row(self):
+        page = SITE.open("nhl/goals.html")
+        try:
+            page.wait_for_selector("#shots-content .shots-row")
+            got = page.evaluate("""() => ({
+              row: getComputedStyle(document.querySelector('#shots-content .shots-row')).display,
+              hidden: [...document.querySelectorAll('#shots-content .shots-row')].filter((r) => !r.offsetHeight).length,
+              extra: ['#phone-filters', '.phone-more'].filter((s) => document.querySelector(s)?.offsetWidth),
+              bar: !!document.getElementById('shots-toolbar').offsetHeight,
+            })""")
+            self.assertEqual(got, {"row": "table-row", "hidden": 0, "extra": [], "bar": True})
+        finally:
+            page.close()
+
+
 class TopBar(unittest.TestCase):
     def test_only_the_menu_row_stays_when_you_scroll(self):
         page = open_phone("game-overview.html", "#matchup-row .matchup-card")

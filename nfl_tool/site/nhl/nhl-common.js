@@ -1300,3 +1300,61 @@ document.addEventListener("change", (e) => {
     if (typeof refreshPlayerCard === "function") refreshPlayerCard();
   }, 0);
 });
+
+// ---- The prop lists on a phone (2026-12-03) ----
+// On a phone each play is a block, not a table row (nhl.css, "The prop lists on a phone"): the header
+// row is gone from over the numbers, so every cell carries its own label, and an empty one says so.
+// A computer draws the same table as ever: nothing there reads these.
+const PHONE_LISTS = ["shots-content", "best-content"];
+const PHONE_FIRST = 40; // a block is taller than a row: Goals' 300+ skaters were 47 screens
+let phoneAll = false; // "Show All" was pressed, or the row being looked at is past the first 40
+function labelPhoneCells(box) {
+  const table = box.querySelector(".shots-scroll > .shots-table");
+  if (!table || !table.tHead) return;
+  const labels = [...table.tHead.rows[0].cells].map((th) => (th.firstChild && th.firstChild.nodeType === 3 ? th.firstChild.textContent.trim() : ""));
+  for (const row of table.tBodies[0].rows) {
+    if (!row.matches(".shots-row, .nhl-past-row")) continue;
+    [...row.cells].forEach((td, i) => {
+      td.dataset.l = labels[i] || "";
+      if (td.textContent.trim() === "--") td.dataset.none = "";
+    });
+  }
+  const rows = [...table.tBodies[0].rows];
+  const plays = rows.filter((row) => row.matches(".shots-row, .nhl-past-row"));
+  if (plays.length <= PHONE_FIRST) return;
+  const later = rows.slice(rows.indexOf(plays[PHONE_FIRST]));
+  later.forEach((row) => row.classList.add("phone-later"));
+  phoneAll = phoneAll || later.some((row) => row.matches(".shots-open"));
+  const scroll = table.parentElement;
+  scroll.classList.toggle("phone-all", phoneAll);
+  scroll.insertAdjacentHTML("beforeend", `<button type="button" class="view-toggle-btn phone-more">Show All ${plays.length}</button>`);
+  scroll.lastElementChild.addEventListener("click", () => {
+    phoneAll = true;
+    scroll.classList.add("phone-all");
+  });
+}
+// The menus over a list fold behind one "Filters" button on a phone; it counts the ones in use
+// (a menu off its first choice).
+function foldPhoneFilters(bar) {
+  const row = document.querySelector(".shots-title-row");
+  if (!bar || !row || document.getElementById("phone-filters")) return;
+  row.insertAdjacentHTML("beforeend", `<button type="button" id="phone-filters" class="view-toggle-btn phone-filters" aria-expanded="false" aria-controls="${bar.id}"></button>`);
+  const btn = document.getElementById("phone-filters");
+  const draw = () => {
+    const on = [...bar.querySelectorAll("select")].filter((s) => s.selectedIndex > 0).length;
+    btn.innerHTML = `Filters${on ? ` <b>${on}</b>` : ""} <span aria-hidden="true">${bar.classList.contains("phone-open") ? "&#9652;" : "&#9662;"}</span>`;
+  };
+  btn.addEventListener("click", () => {
+    btn.setAttribute("aria-expanded", String(bar.classList.toggle("phone-open")));
+    draw();
+  });
+  new MutationObserver(draw).observe(bar, { childList: true });
+  bar.addEventListener("change", draw);
+  draw();
+}
+PHONE_LISTS.forEach((id) => {
+  const box = document.getElementById(id);
+  if (!box) return;
+  new MutationObserver(() => labelPhoneCells(box)).observe(box, { childList: true });
+  foldPhoneFilters(document.getElementById(id.replace("content", "toolbar")));
+});

@@ -397,6 +397,13 @@ window.GMGSettings = { open: openGmgSettings };
 // "only when people click into nhl today").
 const GMG_UPDATES = [
   {
+    id: "2026-12-03b",
+    heading: "NHL On Your Phone",
+    items: [
+      ["🏒", "<b>NHL Props, Built For Your Phone</b>: on Best Plays, Shots, Goals, Points and Saves, each play now shows the player, the bet, the price and the edge together, with no swiping. Tap a play for its full breakdown. The menus are under one Filters button, and you can sort with the buttons over the list. Nothing changes on a computer."],
+    ],
+  },
+  {
     id: "2026-12-03",
     heading: "Thursday Updates",
     items: [
