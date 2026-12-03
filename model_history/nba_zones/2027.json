@@ -39965,6 +39965,78 @@
    ]
   ]
  },
+ "401910086": {
+  "date": "2026-12-03",
+  "points": [],
+  "threes": []
+ },
+ "401910087": {
+  "date": "2026-12-03",
+  "points": [
+   [
+    "2990984",
+    "Buddy Hield",
+    "CHI",
+    "CLE",
+    0.0877,
+    "over",
+    false,
+    13.5,
+    -107,
+    "draftkings"
+   ],
+   [
+    "3908809",
+    "Donovan Mitchell",
+    "CLE",
+    "CHI",
+    0.0681,
+    "over",
+    false,
+    26.5,
+    -102,
+    "prophetx"
+   ],
+   [
+    "4066328",
+    "Jarrett Allen",
+    "CLE",
+    "CHI",
+    0.0964,
+    "over",
+    false,
+    14.5,
+    109,
+    "4cx"
+   ],
+   [
+    "4278067",
+    "Nic Claxton",
+    "CHI",
+    "CLE",
+    -0.1257,
+    "under",
+    true,
+    9.5,
+    -123,
+    "prophetx"
+   ]
+  ],
+  "threes": [
+   [
+    "4397189",
+    "Jalen Smith",
+    "CHI",
+    "CLE",
+    0.3121,
+    "over",
+    true,
+    1.5,
+    -126,
+    "draftkings"
+   ]
+  ]
+ },
  "401910088": {
   "date": "2026-12-02",
   "points": [
@@ -40055,5 +40127,10 @@
     "novig"
    ]
   ]
+ },
+ "401910089": {
+  "date": "2026-12-03",
+  "points": [],
+  "threes": []
  }
 }

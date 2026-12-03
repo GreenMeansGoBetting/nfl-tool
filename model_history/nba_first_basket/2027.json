@@ -5954,6 +5954,184 @@
   },
   "tip_home": 0.14
  },
+ "401909452": {
+  "away": "BOS",
+  "date": "2026-12-05",
+  "first_home": 0.484,
+  "home": "DET",
+  "jumpers": [
+   [
+    "4397424",
+    "Neemias Queta"
+   ],
+   [
+    "3908845",
+    "John Collins"
+   ]
+  ],
+  "players": {
+   "3078576": [
+    "Derrick White",
+    0.092,
+    null,
+    false,
+    null
+   ],
+   "3157465": [
+    "Duncan Robinson",
+    0.083,
+    null,
+    false,
+    null
+   ],
+   "3908845": [
+    "John Collins",
+    0.097,
+    null,
+    false,
+    null
+   ],
+   "4065648": [
+    "Jayson Tatum",
+    0.138,
+    null,
+    false,
+    null
+   ],
+   "4066372": [
+    "Kevin Huerter",
+    0.096,
+    null,
+    false,
+    null
+   ],
+   "4251": [
+    "Paul George",
+    0.132,
+    null,
+    false,
+    null
+   ],
+   "4397424": [
+    "Neemias Queta",
+    0.069,
+    null,
+    false,
+    null
+   ],
+   "4683689": [
+    "Jordan Walsh",
+    0.064,
+    null,
+    false,
+    null
+   ],
+   "4684742": [
+    "Ausar Thompson",
+    0.087,
+    null,
+    false,
+    null
+   ],
+   "5107199": [
+    "Daniss Jenkins",
+    0.101,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.45
+ },
+ "401909453": {
+  "away": "MEM",
+  "date": "2026-12-05",
+  "first_home": 0.548,
+  "home": "POR",
+  "jumpers": [
+   [
+    "4600663",
+    "Zach Edey"
+   ],
+   [
+    "5105565",
+    "Donovan Clingan"
+   ]
+  ],
+  "players": {
+   "4065733": [
+    "Ty Jerome",
+    0.093,
+    null,
+    false,
+    null
+   ],
+   "4279888": [
+    "Ja Morant",
+    0.121,
+    null,
+    false,
+    null
+   ],
+   "4431736": [
+    "Toumani Camara",
+    0.082,
+    null,
+    false,
+    null
+   ],
+   "4433083": [
+    "Cam Spencer",
+    0.077,
+    null,
+    false,
+    null
+   ],
+   "4600663": [
+    "Zach Edey",
+    0.088,
+    null,
+    false,
+    null
+   ],
+   "4683021": [
+    "Deni Avdija",
+    0.142,
+    null,
+    false,
+    null
+   ],
+   "4903027": [
+    "Cedric Coward",
+    0.091,
+    null,
+    false,
+    null
+   ],
+   "5081727": [
+    "Sidy Cissoko",
+    0.087,
+    null,
+    false,
+    null
+   ],
+   "5105565": [
+    "Donovan Clingan",
+    0.094,
+    null,
+    false,
+    null
+   ],
+   "5112087": [
+    "Jaylen Wells",
+    0.085,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.645
+ },
  "401909843": {
   "away": "ATL",
   "date": "2026-10-23",
