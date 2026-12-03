@@ -28022,14 +28022,14 @@
   "players": {
    "3136193": [
     "Devin Booker",
-    0.12,
+    0.13,
     null,
     false,
     null
    ],
    "3155526": [
     "Dillon Brooks",
-    0.085,
+    0.09,
     null,
     false,
     null
@@ -28050,7 +28050,7 @@
    ],
    "4066383": [
     "Miles Bridges",
-    0.089,
+    0.095,
     null,
     false,
     null
@@ -28058,13 +28058,6 @@
    "4431679": [
     "Precious Achiuwa",
     0.089,
-    null,
-    false,
-    null
-   ],
-   "4437244": [
-    "Jalen Green",
-    0.107,
     null,
     false,
     null
@@ -28078,7 +28071,7 @@
    ],
    "4601023": [
     "Oso Ighodaro",
-    0.073,
+    0.077,
     null,
     false,
     null
@@ -28086,6 +28079,13 @@
    "5142620": [
     "Darius Acuff Jr.",
     0.113,
+    null,
+    false,
+    null
+   ],
+   "5203685": [
+    "Khaman Maluach",
+    0.082,
     null,
     false,
     null
