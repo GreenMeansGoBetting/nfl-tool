@@ -16803,7 +16803,7 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.4591,
+    "lead": 0.4589,
     "name": "Giannis Antetokounmpo",
     "proj": 49.8,
     "team": "MIA"
@@ -16845,23 +16845,23 @@
    },
    {
     "id": "4433627",
-    "lead": 0.0251,
+    "lead": 0.025,
     "name": "Keyonte George",
     "proj": 30.7,
     "team": "UTAH"
    },
    {
     "id": "4277905",
-    "lead": 0.0224,
+    "lead": 0.0223,
     "name": "Trae Young",
     "proj": 29.8,
     "team": "WSH"
    },
    {
     "id": "3102530",
-    "lead": 0.0163,
+    "lead": 0.0166,
     "name": "Jusuf Nurkic",
-    "proj": 28.3,
+    "proj": 28.4,
     "team": "UTAH"
    },
    {
@@ -16873,14 +16873,14 @@
    },
    {
     "id": "5142718",
-    "lead": 0.0127,
+    "lead": 0.0126,
     "name": "AJ Dybantsa",
     "proj": 27.9,
     "team": "WSH"
    },
    {
     "id": "4871145",
-    "lead": 0.0111,
+    "lead": 0.011,
     "name": "Josh Giddey",
     "proj": 27.8,
     "team": "CHI"
@@ -16922,7 +16922,7 @@
    },
    {
     "id": "4066328",
-    "lead": 0.0045,
+    "lead": 0.0044,
     "name": "Jarrett Allen",
     "proj": 25.3,
     "team": "CLE"
@@ -16936,9 +16936,9 @@
    },
    {
     "id": "3995",
-    "lead": 0.0022,
+    "lead": 0.0024,
     "name": "Jrue Holiday",
-    "proj": 23.9,
+    "proj": 24.0,
     "team": "POR"
    },
    {
