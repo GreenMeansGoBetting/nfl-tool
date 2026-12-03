@@ -27743,13 +27743,10 @@
  "401910080": {
   "away": "NY",
   "date": "2026-12-02",
-  "first_home": 0.507,
+  "first_home": 0.5,
   "home": "MIL",
   "jumpers": [
-   [
-    "3136195",
-    "Karl-Anthony Towns"
-   ],
+   null,
    [
     "5105623",
     "Kel'el Ware"
@@ -27758,76 +27755,76 @@
   "players": {
    "3062679": [
     "Josh Hart",
-    0.063,
+    0.066,
     null,
     false,
     null
    ],
    "3134907": [
     "Kyle Kuzma",
-    0.076,
-    null,
-    false,
-    null
-   ],
-   "3136195": [
-    "Karl-Anthony Towns",
-    0.097,
+    0.075,
     null,
     false,
     null
    ],
    "3147657": [
     "Mikal Bridges",
-    0.082,
+    0.08,
+    null,
+    false,
+    null
+   ],
+   "3914044": [
+    "Landry Shamet",
+    0.111,
     null,
     false,
     null
    ],
    "3934672": [
     "Jalen Brunson",
-    0.127,
+    0.123,
     null,
     false,
     null
    ],
    "3934719": [
     "OG Anunoby",
-    0.104,
+    0.101,
     null,
     false,
     null
    ],
    "4395725": [
     "Tyler Herro",
-    0.105,
+    0.104,
     null,
     false,
     null
    ],
    "4432848": [
     "Jaime Jaquez Jr.",
-    0.122,
+    0.121,
     null,
     false,
     null
    ],
    "4591725": [
     "Ryan Rollins",
-    0.084,
+    0.083,
     null,
     false,
     null
    ],
    "5082206": [
     "Brayden Burries",
-    0.099,
+    0.098,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.52
+  "tip_home": 0.5
  },
  "401910081": {
   "away": "LAL",
