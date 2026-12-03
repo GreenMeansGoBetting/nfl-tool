@@ -5881,13 +5881,6 @@
    ]
   ],
   "players": {
-   "3138160": [
-    "Caleb Martin",
-    0.059,
-    null,
-    false,
-    null
-   ],
    "4066259": [
     "De'Aaron Fox",
     0.12,
@@ -5897,14 +5890,21 @@
    ],
    "4278049": [
     "Daniel Gafford",
-    0.071,
+    0.067,
     null,
     false,
     null
    ],
    "4278078": [
     "P.J. Washington",
-    0.072,
+    0.069,
+    null,
+    false,
+    null
+   ],
+   "4278594": [
+    "Naji Marshall",
+    0.073,
     null,
     false,
     null
@@ -5932,7 +5932,7 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.085,
+    0.081,
     null,
     false,
     null
@@ -5946,7 +5946,7 @@
    ],
    "6442": [
     "Kyrie Irving",
-    0.081,
+    0.077,
     null,
     false,
     null
@@ -27667,13 +27667,6 @@
    ]
   ],
   "players": {
-   "3138160": [
-    "Caleb Martin",
-    0.069,
-    null,
-    false,
-    null
-   ],
    "4066320": [
     "Desmond Bane",
     0.108,
@@ -27690,17 +27683,24 @@
    ],
    "4278049": [
     "Daniel Gafford",
-    0.084,
+    0.08,
     950,
     false,
     "bet365"
    ],
    "4278078": [
     "P.J. Washington",
-    0.086,
+    0.082,
     850,
     false,
     "fliff"
+   ],
+   "4278594": [
+    "Naji Marshall",
+    0.086,
+    null,
+    false,
+    null
    ],
    "4432165": [
     "Jalen Suggs",
@@ -27725,14 +27725,14 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.101,
+    0.096,
     650,
     false,
     "fanduel"
    ],
    "6442": [
     "Kyrie Irving",
-    0.096,
+    0.092,
     850,
     false,
     "fanduel"
@@ -28470,7 +28470,7 @@
   "players": {
    "3134908": [
     "Jakob Poeltl",
-    0.061,
+    0.071,
     null,
     false,
     null
@@ -28491,21 +28491,14 @@
    ],
    "4431893": [
     "Jamison Battle",
-    0.085,
+    0.095,
     null,
     false,
     null
    ],
    "4432241": [
     "Jamal Shead",
-    0.076,
-    null,
-    false,
-    null
-   ],
-   "4433134": [
-    "Scottie Barnes",
-    0.102,
+    0.081,
     null,
     false,
     null
@@ -28519,7 +28512,7 @@
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.068,
+    0.081,
     null,
     false,
     null
@@ -28534,6 +28527,13 @@
    "5104157": [
     "Victor Wembanyama",
     0.145,
+    null,
+    false,
+    null
+   ],
+   "5149115": [
+    "Allen Graves",
+    0.064,
     null,
     false,
     null
