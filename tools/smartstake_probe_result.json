@@ -7639,13 +7639,13 @@
   }
  },
  "bad_request": {
-  "generated_at": "2026-12-03T13:12:31Z",
+  "generated_at": "2026-12-03T13:18:35Z",
   "nba": {
    "listed": 173,
    "not_listed": [],
    "pages": [
     {
-     "quotes": 2841,
+     "quotes": 2832,
      "events": 1,
      "next_cursor": "2026-12-04T00:30:00Z|evt_01M58S08GFDGFYJVS4GBZ9QZ28"
     },
@@ -7684,7 +7684,7 @@
      "body": "{\"error\":\"cursor is not one this API returned\"}"
     },
     "no_cursor": {
-     "quotes": 2848,
+     "quotes": 2837,
      "next_cursor": "2026-12-04T00:30:00Z|evt_01M58S08GFDGFYJVS4GBZ9QZ28"
     }
    }
@@ -7699,32 +7699,32 @@
      "next_cursor": "2026-11-29T19:00:00Z|evt_01M3Q3NFBE48SNX0ARJCPB7JGK"
     },
     {
-     "quotes": 1799,
+     "quotes": 1867,
      "events": 1,
      "next_cursor": "2026-12-04T00:00:00Z|evt_01M3X00X9HDHX5RTCAZF4PD8ZJ"
     },
     {
-     "quotes": 1498,
+     "quotes": 1523,
      "events": 1,
      "next_cursor": "2026-12-04T00:00:00Z|evt_01M3X00XCT00WCDKBKRX0A3TGP"
     },
     {
-     "quotes": 1516,
+     "quotes": 1679,
      "events": 1,
      "next_cursor": "2026-12-04T00:00:00Z|evt_01M4AA58HVYXBB1JFJSFD8F8GW"
     },
     {
-     "quotes": 1676,
+     "quotes": 1643,
      "events": 1,
      "next_cursor": "2026-12-04T00:00:00Z|evt_01M4BQKNPTZR904RM0090PA51X"
     },
     {
-     "quotes": 1734,
+     "quotes": 1747,
      "events": 1,
      "next_cursor": "2026-12-04T00:00:00Z|evt_01M4BR93Q2M823RNYDP41V9JEP"
     },
     {
-     "quotes": 1711,
+     "quotes": 1719,
      "events": 1,
      "next_cursor": "2026-12-04T00:30:00Z|evt_01M4BR93QNB8T9KA8RXB3FCTNT"
     },
@@ -7778,12 +7778,12 @@
      "next_cursor": "2026-11-29T18:00:00Z|evt_01M3QT5E3D26TTARRGVFE9K6NZ"
     },
     {
-     "quotes": 410,
+     "quotes": 407,
      "events": 1,
      "next_cursor": "2026-12-04T01:15:00Z|evt_01M4AA58PQTSSQ5M546EBYWEM2"
     },
     {
-     "quotes": 398,
+     "quotes": 400,
      "events": 1,
      "next_cursor": "2026-12-06T18:00:00Z|evt_01M49XZHTJV62WCREZ2PQV7M2B"
     },
@@ -7798,12 +7798,12 @@
      "next_cursor": "2026-12-06T18:00:00Z|evt_01M49XZHZCN7WY7SAH5YH4BBJH"
     },
     {
-     "quotes": 411,
+     "quotes": 407,
      "events": 1,
      "next_cursor": "2026-12-06T18:00:00Z|evt_01M49XZHZDC86MG865NRNRCBV9"
     },
     {
-     "quotes": 404,
+     "quotes": 400,
      "events": 1,
      "next_cursor": "2026-12-06T18:00:00Z|evt_01M49XZHZDG32VBBFRD3HG7425"
     },
@@ -7813,7 +7813,7 @@
      "next_cursor": "2026-12-06T18:00:00Z|evt_01M49XZHZDGKV30XMAESEWNCTW"
     },
     {
-     "quotes": 402,
+     "quotes": 398,
      "events": 1,
      "next_cursor": "2026-12-06T18:00:00Z|evt_01M49XZHZDXSV399G2VN8GX3ZD"
     },
@@ -7848,6 +7848,1023 @@
      "next_cursor": "2026-12-08T01:15:00Z|evt_01M4CFVJDTPNFJPC79XPWWBMHZ"
     }
    ]
+  },
+  "by_event": {
+   "nba": {
+    "answer": null,
+    "fields": {
+     "id": "str",
+     "sport": "str",
+     "league": "str",
+     "starts_at": "str",
+     "home": "str",
+     "away": "str",
+     "home_team_id": "int",
+     "away_team_id": "int",
+     "home_team_logo_url": "str",
+     "away_team_logo_url": "str",
+     "live": "bool"
+    },
+    "events": [
+     [
+      "evt_01M58S08GFDGFYJVS4GBZ9QZ28",
+      "2026-12-04T00:30:00Z",
+      "washington wizards",
+      "miami heat",
+      false
+     ],
+     [
+      "evt_01M58S08GG69PY3Q8WDNTA35AW",
+      "2026-12-04T01:00:00Z",
+      "cleveland cavaliers",
+      "chicago bulls",
+      false
+     ],
+     [
+      "evt_01M58S08JNQNHC6BKR81WVY6RV",
+      "2026-12-04T03:00:00Z",
+      "utah jazz",
+      "portland trail blazers",
+      false
+     ],
+     [
+      "evt_01M8GAVDV2V1ATB7QZWMDMJ5ME",
+      "2026-12-05T00:00:00Z",
+      "philadelphia 76ers",
+      "atlanta hawks",
+      false
+     ],
+     [
+      "evt_01M8GAVDV2XJTJJQ22TJJT6ED5",
+      "2026-12-05T02:30:00Z",
+      "san antonio spurs",
+      "dallas mavericks",
+      false
+     ],
+     [
+      "evt_01M8GAVEM37NGG5Y900F79DK57",
+      "2026-12-06T00:30:00Z",
+      "boston celtics",
+      "detroit pistons",
+      false
+     ],
+     [
+      "evt_01M8GAVEGZQZSSB5RH9Z86E9QG",
+      "2026-12-06T03:00:00Z",
+      "memphis grizzlies",
+      "portland trail blazers",
+      false
+     ],
+     [
+      "evt_01M8GHQ6HVGN6SZAEW5EHCA08A",
+      "2026-12-06T20:30:00Z",
+      "phoenix suns",
+      "houston rockets",
+      false
+     ],
+     [
+      "evt_01M8GHQ6HVA876VKV5W113AV6R",
+      "2026-12-06T22:00:00Z",
+      "milwaukee bucks",
+      "utah jazz",
+      false
+     ],
+     [
+      "evt_01M8GHQ6EQN0H824HP8VDQ9WM8",
+      "2026-12-06T23:00:00Z",
+      "orlando magic",
+      "cleveland cavaliers",
+      false
+     ],
+     [
+      "evt_01M8GHQ6BKH1485XX5RAY5TQMJ",
+      "2026-12-06T23:00:00Z",
+      "washington wizards",
+      "new york knicks",
+      false
+     ],
+     [
+      "evt_01M8GHQ6BJRB5QTC3S1RTVTQKH",
+      "2026-12-07T00:00:00Z",
+      "los angeles lakers",
+      "oklahoma city thunder",
+      false
+     ],
+     [
+      "evt_01M8GHQ6EQ3D3X97DXB2K4HWW1",
+      "2026-12-07T00:00:00Z",
+      "los angeles clippers",
+      "minnesota timberwolves",
+      false
+     ],
+     [
+      "evt_01M8GHQ6EQHPN3AY3SJSVKVRS2",
+      "2026-12-07T02:00:00Z",
+      "sacramento kings",
+      "denver nuggets",
+      false
+     ],
+     [
+      "evt_01M8GE9AV0K4PNDFJFS6K9Q04B",
+      "2026-12-08T00:00:00Z",
+      "miami heat",
+      "indiana pacers",
+      false
+     ],
+     [
+      "evt_01M8GE9AY1CY19PZK6XYMHGH9V",
+      "2026-12-08T00:30:00Z",
+      "charlotte hornets",
+      "toronto raptors",
+      false
+     ],
+     [
+      "evt_01M8GE9ATZXNYTW3CCNCEVQ5E9",
+      "2026-12-08T01:00:00Z",
+      "brooklyn nets",
+      "chicago bulls",
+      false
+     ],
+     [
+      "evt_01M8GE9AY1G6ATDHM5HRA2PW15",
+      "2026-12-08T01:00:00Z",
+      "golden state warriors",
+      "new orleans pelicans",
+      false
+     ],
+     [
+      "evt_01M8GHQA2MEPBPYHGCPFBH14MX",
+      "2026-12-11T00:00:00Z",
+      "chicago bulls",
+      "orlando magic",
+      false
+     ],
+     [
+      "evt_01M8GHQA8WR3QYK0M56YRJF5AT",
+      "2026-12-11T00:00:00Z",
+      "new york knicks",
+      "charlotte hornets",
+      false
+     ],
+     [
+      "evt_01M8GHQA2KANW7M0Q2PDB536CR",
+      "2026-12-11T00:00:00Z",
+      "indiana pacers",
+      "washington wizards",
+      false
+     ],
+     [
+      "evt_01M8GHQA8W26Y00144W7FY5M9R",
+      "2026-12-11T00:30:00Z",
+      "new orleans pelicans",
+      "brooklyn nets",
+      false
+     ],
+     [
+      "evt_01M8GHQA8WJ36516KQPGMVE8HM",
+      "2026-12-11T00:30:00Z",
+      "cleveland cavaliers",
+      "miami heat",
+      false
+     ],
+     [
+      "evt_01M8GHQA8WKJS5F984HG7HX638",
+      "2026-12-11T01:00:00Z",
+      "toronto raptors",
+      "milwaukee bucks",
+      false
+     ],
+     [
+      "evt_01M8GHQA8WAEF4H37N4QC14A1A",
+      "2026-12-11T02:00:00Z",
+      "oklahoma city thunder",
+      "phoenix suns",
+      false
+     ],
+     [
+      "evt_01M8GHQA2MX6VYX43963Z6450A",
+      "2026-12-11T03:00:00Z",
+      "utah jazz",
+      "los angeles lakers",
+      false
+     ],
+     [
+      "evt_01M8GHQA2MJ85Y8AYPRF3W6RQ0",
+      "2026-12-11T03:00:00Z",
+      "denver nuggets",
+      "golden state warriors",
+      false
+     ],
+     [
+      "evt_01M8GHQA2M9B9J2BB5WM0NJX7Y",
+      "2026-12-11T03:00:00Z",
+      "minnesota timberwolves",
+      "sacramento kings",
+      false
+     ],
+     [
+      "evt_01M8GHQA2MZKCDMPK4AGEHDV41",
+      "2026-12-11T03:30:00Z",
+      "houston rockets",
+      "los angeles clippers",
+      false
+     ],
+     [
+      "evt_01M5ZQ3JHXJP955YP37AKH73XC",
+      "2026-12-12T22:00:00Z",
+      "milwaukee bucks",
+      "memphis grizzlies",
+      false
+     ],
+     [
+      "evt_01M5ZQ3JHXMCD2081QMT3RAY2V",
+      "2026-12-13T00:00:00Z",
+      "charlotte hornets",
+      "washington wizards",
+      false
+     ],
+     [
+      "evt_01M5ZQ3JHXBS84KGPZP4W73G87",
+      "2026-12-13T00:30:00Z",
+      "orlando magic",
+      "philadelphia 76ers",
+      false
+     ],
+     [
+      "evt_01M5ZQ3JHXENMB8N18JHQTH67S",
+      "2026-12-13T01:00:00Z",
+      "golden state warriors",
+      "cleveland cavaliers",
+      false
+     ],
+     [
+      "evt_01M5ZQ3JHXSKAJGSMWCTRX6RXM",
+      "2026-12-13T01:30:00Z",
+      "new york knicks",
+      "miami heat",
+      false
+     ],
+     [
+      "evt_01M5ZQ3JHXHSKA5S9A6YS85EFK",
+      "2026-12-13T02:00:00Z",
+      "minnesota timberwolves",
+      "phoenix suns",
+      false
+     ],
+     [
+      "evt_01M5ZQ3JHX3B1J2NPQP3Q9RY33",
+      "2026-12-13T02:30:00Z",
+      "denver nuggets",
+      "utah jazz",
+      false
+     ],
+     [
+      "evt_01M5ZQ3JHYYS6AGQTD71HM8Y1P",
+      "2026-12-13T03:00:00Z",
+      "atlanta hawks",
+      "portland trail blazers",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KAYFHRTV1B58TC0Z1X4",
+      "2026-12-13T20:00:00Z",
+      "boston celtics",
+      "brooklyn nets",
+      false
+     ],
+     [
+      "evt_01M5ZQ3K7TN7SX5BP4S4E0Y9TY",
+      "2026-12-13T20:30:00Z",
+      "toronto raptors",
+      "oklahoma city thunder",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KAYSEV6P9F6K09GPD79",
+      "2026-12-13T22:00:00Z",
+      "detroit pistons",
+      "indiana pacers",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KAY6MMNX2SQZCCPS3GA",
+      "2026-12-13T23:00:00Z",
+      "houston rockets",
+      "chicago bulls",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KAYZHEPNN5JQNRXKEMB",
+      "2026-12-14T00:00:00Z",
+      "los angeles clippers",
+      "san antonio spurs",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KAYYYEE3TETGAQBBM89",
+      "2026-12-14T02:00:00Z",
+      "new orleans pelicans",
+      "sacramento kings",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KTJHNX0TRA02JBBYSS9",
+      "2026-12-15T00:00:00Z",
+      "philadelphia 76ers",
+      "orlando magic",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KTJG9XX0CGJ073H207Q",
+      "2026-12-15T00:00:00Z",
+      "brooklyn nets",
+      "detroit pistons",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KTJ5C2Y1X9PJ4SQ05MG",
+      "2026-12-15T00:00:00Z",
+      "toronto raptors",
+      "charlotte hornets",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KTJS6RBCT54DAS4NFV2",
+      "2026-12-15T00:30:00Z",
+      "washington wizards",
+      "boston celtics",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KTJSQPS1M0916YEJ175",
+      "2026-12-15T01:00:00Z",
+      "golden state warriors",
+      "memphis grizzlies",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KXPWFBF9BGW2JKZ921B",
+      "2026-12-15T01:00:00Z",
+      "miami heat",
+      "chicago bulls",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KXP9BAYXDGAKP2CV5YT",
+      "2026-12-15T01:00:00Z",
+      "milwaukee bucks",
+      "dallas mavericks",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KTJYBQXN0XHY3NXM6KP",
+      "2026-12-15T01:30:00Z",
+      "new york knicks",
+      "houston rockets",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KXPJCWAEVJETR8M3A6R",
+      "2026-12-15T02:00:00Z",
+      "minnesota timberwolves",
+      "utah jazz",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KXPTWKK9FDY0BFEM7BK",
+      "2026-12-15T02:00:00Z",
+      "atlanta hawks",
+      "phoenix suns",
+      false
+     ],
+     [
+      "evt_01M5ZQ3KXPHKD8EFH2EAREY4VW",
+      "2026-12-15T03:00:00Z",
+      "new orleans pelicans",
+      "los angeles lakers",
+      false
+     ],
+     [
+      "evt_01M5ZQ3MPQEK7PNZN9TXT2BQT0",
+      "2026-12-16T01:00:00Z",
+      "san antonio spurs",
+      "cleveland cavaliers",
+      false
+     ],
+     [
+      "evt_01M5ZQ3MPQD2H9EPHS2K7M8VJZ",
+      "2026-12-16T04:00:00Z",
+      "denver nuggets",
+      "portland trail blazers",
+      false
+     ],
+     [
+      "evt_01M5ZQ3SG8HJVNQBPF5G04YTKY",
+      "2026-12-17T00:00:00Z",
+      "los angeles clippers",
+      "charlotte hornets",
+      false
+     ],
+     [
+      "evt_01M5ZQ3SG8H018JFC3RT8Q70XC",
+      "2026-12-17T00:00:00Z",
+      "washington wizards",
+      "boston celtics",
+      false
+     ],
+     [
+      "evt_01M5ZQ3SG8V64J4HXEZ1FTBP0G",
+      "2026-12-17T00:00:00Z",
+      "phoenix suns",
+      "detroit pistons",
+      false
+     ],
+     [
+      "evt_01M5ZQ3SG8P14JTY72Z1R6X7R7",
+      "2026-12-17T00:00:00Z",
+      "cleveland cavaliers",
+      "orlando magic",
+      false
+     ],
+     [
+      "evt_01M5ZQ3SG82CG565EXWEDVPMGQ",
+      "2026-12-17T00:00:00Z",
+      "golden state warriors",
+      "indiana pacers",
+      false
+     ],
+     [
+      "evt_01M5ZQ3SG8H535QH911VX3ZRY0",
+      "2026-12-17T00:30:00Z",
+      "dallas mavericks",
+      "brooklyn nets",
+      false
+     ],
+     [
+      "evt_01M5ZQ3SG8VWS9KGAACGRZGM8T",
+      "2026-12-17T00:30:00Z",
+      "san antonio spurs",
+      "toronto raptors",
+      false
+     ],
+     [
+      "evt_01M5ZQ3SG89ZFW24Z49MW9ZSVP",
+      "2026-12-17T01:00:00Z",
+      "sacramento kings",
+      "oklahoma city thunder",
+      false
+     ],
+     [
+      "evt_01M5ZQ3SG8E9R5K3488N47NYR2",
+      "2026-12-17T01:00:00Z",
+      "miami heat",
+      "memphis grizzlies",
+      false
+     ],
+     [
+      "evt_01M5ZQ3SG83N2JB2RG23GZ0ZBN",
+      "2026-12-17T01:00:00Z",
+      "utah jazz",
+      "chicago bulls",
+      false
+     ],
+     [
+      "evt_01M5ZQ3SG8F1G9275W8MY9FCXR",
+      "2026-12-17T01:00:00Z",
+      "new york knicks",
+      "new orleans pelicans",
+      false
+     ],
+     [
+      "evt_01M5ZQ3SG8T9XEG1ABB6VQPMMM",
+      "2026-12-17T01:30:00Z",
+      "milwaukee bucks",
+      "houston rockets",
+      false
+     ],
+     [
+      "evt_01M5ZQ3SG8A23B5QWV1C4TZDFR",
+      "2026-12-17T02:30:00Z",
+      "los angeles lakers",
+      "minnesota timberwolves",
+      false
+     ],
+     [
+      "evt_01M5ZQ3T98CQMY21JF8Z3JFXCK",
+      "2026-12-18T00:00:00Z",
+      "dallas mavericks",
+      "philadelphia 76ers",
+      false
+     ],
+     [
+      "evt_01M5ZQ3T98YD5H48Z8D6WQ7QXM",
+      "2026-12-18T00:00:00Z",
+      "portland trail blazers",
+      "indiana pacers",
+      false
+     ],
+     [
+      "evt_01M5ZQ3T98RZ7504KHK2F8P9Q0",
+      "2026-12-18T02:00:00Z",
+      "atlanta hawks",
+      "denver nuggets",
+      false
+     ],
+     [
+      "evt_01M5ZQ41AE6CSXN0WSP5VQRPN9",
+      "2026-12-25T17:00:00Z",
+      "san antonio spurs",
+      "new york knicks",
+      false
+     ],
+     [
+      "evt_01M5ZQ41AFFZ5DBGE4XN3C6Z92",
+      "2026-12-25T19:30:00Z",
+      "miami heat",
+      "boston celtics",
+      false
+     ],
+     [
+      "evt_01M5ZQ41AFVSJE2J730200TRPT",
+      "2026-12-25T22:00:00Z",
+      "philadelphia 76ers",
+      "los angeles lakers",
+      false
+     ],
+     [
+      "evt_01M5ZQ41AF5J6E73356GAJM1ZX",
+      "2026-12-26T01:00:00Z",
+      "oklahoma city thunder",
+      "minnesota timberwolves",
+      false
+     ],
+     [
+      "evt_01M5ZQ4167A80TG06ZA8SGEWP3",
+      "2026-12-26T03:30:00Z",
+      "denver nuggets",
+      "golden state warriors",
+      false
+     ],
+     [
+      "",
+      "2027-05-01T00:00:00.000000Z",
+      "",
+      "",
+      false
+     ]
+    ],
+    "asks": {
+     "first5": {
+      "keys": [
+       "data"
+      ],
+      "quotes": 810,
+      "next_cursor": null,
+      "per_event": {
+       "evt_01M58S08GFDGFYJVS4GBZ9QZ28": 190,
+       "evt_01M8GAVDV2V1ATB7QZWMDMJ5ME": 111,
+       "evt_01M58S08GG69PY3Q8WDNTA35AW": 222,
+       "evt_01M58S08JNQNHC6BKR81WVY6RV": 186,
+       "evt_01M8GAVDV2XJTJJQ22TJJT6ED5": 101
+      }
+     },
+     "last5": {
+      "keys": [
+       "data"
+      ],
+      "quotes": 0,
+      "next_cursor": null,
+      "per_event": {}
+     }
+    }
+   },
+   "nhl": {
+    "answer": null,
+    "fields": {
+     "id": "str",
+     "sport": "str",
+     "league": "str",
+     "starts_at": "str",
+     "home": "str",
+     "away": "str",
+     "home_team_id": "int",
+     "away_team_id": "int",
+     "home_team_logo_url": "str",
+     "away_team_logo_url": "str",
+     "live": "bool"
+    },
+    "events": [
+     [
+      "evt_01M3Q3NFBE48SNX0ARJCPB7JGK",
+      "2026-11-29T19:00:00Z",
+      "minnesota wild",
+      "chicago blackhawks",
+      false
+     ],
+     [
+      "evt_01M4AA58HVYXBB1JFJSFD8F8GW",
+      "2026-12-04T00:00:00Z",
+      "colorado avalanche",
+      "detroit red wings",
+      false
+     ],
+     [
+      "evt_01M4BQKNPTZR904RM0090PA51X",
+      "2026-12-04T00:00:00Z",
+      "columbus blue jackets",
+      "carolina hurricanes",
+      false
+     ],
+     [
+      "evt_01M4BR93Q2M823RNYDP41V9JEP",
+      "2026-12-04T00:00:00Z",
+      "new jersey devils",
+      "ottawa senators",
+      false
+     ],
+     [
+      "evt_01M3X00X9HDHX5RTCAZF4PD8ZJ",
+      "2026-12-04T00:00:00Z",
+      "florida panthers",
+      "toronto maple leafs",
+      false
+     ],
+     [
+      "evt_01M3X00XCT00WCDKBKRX0A3TGP",
+      "2026-12-04T00:00:00Z",
+      "san jose sharks",
+      "new york rangers",
+      false
+     ],
+     [
+      "evt_01M4BR93QNB8T9KA8RXB3FCTNT",
+      "2026-12-04T00:30:00Z",
+      "new york islanders",
+      "philadelphia flyers",
+      false
+     ],
+     [
+      "evt_01M3X00XCTV1M98H811GSQ843C",
+      "2026-12-04T01:00:00Z",
+      "chicago blackhawks",
+      "nashville predators",
+      false
+     ],
+     [
+      "evt_01M3X00XCT15NZAWTV5BM1P5R9",
+      "2026-12-04T01:00:00Z",
+      "buffalo sabres",
+      "calgary flames",
+      false
+     ],
+     [
+      "evt_01M3X00X9JRDBYCXRZETTPBXR0",
+      "2026-12-04T01:00:00Z",
+      "washington capitals",
+      "edmonton oilers",
+      false
+     ],
+     [
+      "evt_01M4BQKQPGP7XEBGVQB344TYNQ",
+      "2026-12-04T03:00:00Z",
+      "dallas stars",
+      "seattle kraken",
+      false
+     ],
+     [
+      "evt_01M3X00XCTERCG5EX82824MNX7",
+      "2026-12-04T03:00:00Z",
+      "minnesota wild",
+      "los angeles kings",
+      false
+     ],
+     [
+      "evt_01M4BR93QNYQAZW2JYCWAH2JT8",
+      "2026-12-04T03:00:00Z",
+      "utah mammoth",
+      "vegas golden knights",
+      false
+     ],
+     [
+      "evt_01M4AA59FR6DK4H14C05JV8PCP",
+      "2026-12-05T00:00:00Z",
+      "san jose sharks",
+      "new york islanders",
+      false
+     ],
+     [
+      "evt_01M4AA59Z9ZNEBK7FZMVC5Z8JF",
+      "2026-12-05T01:00:00Z",
+      "chicago blackhawks",
+      "st. louis blues",
+      false
+     ],
+     [
+      "evt_01M3ZJ7NJ41H8YJXR29C9GCH76",
+      "2026-12-05T02:00:00Z",
+      "buffalo sabres",
+      "vancouver canucks",
+      false
+     ],
+     [
+      "evt_01M4BR93Q15VRBKDTWBGPC44D4",
+      "2026-12-05T03:00:00Z",
+      "seattle kraken",
+      "anaheim ducks",
+      false
+     ],
+     [
+      "evt_01M4BR93QNCCXEFA5YD909D3J2",
+      "2026-12-05T18:00:00Z",
+      "detroit red wings",
+      "boston bruins",
+      false
+     ],
+     [
+      "evt_01M424MC89B2HGG1JNN225RP51",
+      "2026-12-05T18:00:00Z",
+      "florida panthers",
+      "montreal canadiens",
+      false
+     ],
+     [
+      "evt_01M424MC55KWGGMPWMWSWANBVJ",
+      "2026-12-05T19:00:00Z",
+      "columbus blue jackets",
+      "nashville predators",
+      false
+     ],
+     [
+      "evt_01M424MC89BQMCV7TQ4EA4X9PN",
+      "2026-12-05T20:00:00Z",
+      "new jersey devils",
+      "pittsburgh penguins",
+      false
+     ],
+     [
+      "evt_01M424MCBCTK34G949HV7W35J6",
+      "2026-12-05T20:30:00Z",
+      "washington capitals",
+      "calgary flames",
+      false
+     ],
+     [
+      "evt_01M424MC55X5K18FPTPNTQ3HX4",
+      "2026-12-06T00:00:00Z",
+      "toronto maple leafs",
+      "carolina hurricanes",
+      false
+     ],
+     [
+      "evt_01M4BQKNMWH7TY3N83YP3KN9M0",
+      "2026-12-06T00:00:00Z",
+      "winnipeg jets",
+      "vegas golden knights",
+      false
+     ],
+     [
+      "evt_01M4AA57XP5W5X5J3C1GDW9CV2",
+      "2026-12-06T00:00:00Z",
+      "tampa bay lightning",
+      "ottawa senators",
+      false
+     ],
+     [
+      "evt_01M424MC89SG9HGG36JX4PFQRA",
+      "2026-12-06T00:00:00Z",
+      "colorado avalanche",
+      "new york rangers",
+      false
+     ],
+     [
+      "evt_01M4BR93QN8TB89D552YJRQV0F",
+      "2026-12-06T01:00:00Z",
+      "philadelphia flyers",
+      "minnesota wild",
+      false
+     ],
+     [
+      "evt_01M424MC886RZ1RERD3M4HWKKA",
+      "2026-12-06T03:00:00Z",
+      "dallas stars",
+      "vancouver canucks",
+      false
+     ],
+     [
+      "evt_01M4BR93Q11SE9MQ9TFG3SG7E3",
+      "2026-12-06T03:00:00Z",
+      "utah mammoth",
+      "los angeles kings",
+      false
+     ],
+     [
+      "evt_01M4BR93Q2MX2CS1H0F4SWCPQH",
+      "2026-12-06T20:00:00Z",
+      "san jose sharks",
+      "pittsburgh penguins",
+      false
+     ],
+     [
+      "evt_01M4BQKRJG2WFJRGK2E20B8A94",
+      "2026-12-06T22:00:00Z",
+      "nashville predators",
+      "st. louis blues",
+      false
+     ],
+     [
+      "evt_01M44PS70YP93ZHTPMVWN59CGM",
+      "2026-12-07T00:00:00Z",
+      "edmonton oilers",
+      "chicago blackhawks",
+      false
+     ],
+     [
+      "evt_01M4BR93QND2DSNEFJ2AQG3AFS",
+      "2026-12-07T00:00:00Z",
+      "ottawa senators",
+      "montreal canadiens",
+      false
+     ],
+     [
+      "evt_01M44PS6XMB8Z7VQ7QWHYGCVW1",
+      "2026-12-07T01:00:00Z",
+      "buffalo sabres",
+      "seattle kraken",
+      false
+     ],
+     [
+      "evt_01M4BQKPTCPTXM19Q23XPS6GER",
+      "2026-12-07T01:00:00Z",
+      "winnipeg jets",
+      "anaheim ducks",
+      false
+     ],
+     [
+      "evt_01M4791KDYAVXBX62N3EM339C2",
+      "2026-12-07T18:00:00Z",
+      "colorado avalanche",
+      "new york islanders",
+      false
+     ],
+     [
+      "evt_01M4AA55FGBH96HMS79GMEY9HE",
+      "2026-12-08T00:00:00Z",
+      "columbus blue jackets",
+      "tampa bay lightning",
+      false
+     ],
+     [
+      "evt_01M4AA5AA5ZJS5KGWQXBKV4MBP",
+      "2026-12-08T00:00:00Z",
+      "new jersey devils",
+      "new york rangers",
+      false
+     ],
+     [
+      "evt_01M4AA5APQG3ENMNCVBS9K7CDG",
+      "2026-12-08T02:00:00Z",
+      "washington capitals",
+      "vancouver canucks",
+      false
+     ],
+     [
+      "evt_01M4BR93Q1YYTTTJNQK4J96578",
+      "2026-12-09T00:00:00Z",
+      "boston bruins",
+      "florida panthers",
+      false
+     ],
+     [
+      "evt_01M4AA5AA582TEP45GDNEZVZMG",
+      "2026-12-09T00:00:00Z",
+      "new york rangers",
+      "carolina hurricanes",
+      false
+     ],
+     [
+      "evt_01M4BR93QNPG9CJKYZMFWX7DWC",
+      "2026-12-09T00:00:00Z",
+      "anaheim ducks",
+      "ottawa senators",
+      false
+     ],
+     [
+      "evt_01M4BQKNA1XT2N91GFWTC3BV4M",
+      "2026-12-09T00:00:00Z",
+      "vegas golden knights",
+      "montreal canadiens",
+      false
+     ],
+     [
+      "evt_01M49XYXCNQJM2PKWPEQ4RS4ND",
+      "2026-12-09T00:00:00Z",
+      "philadelphia flyers",
+      "winnipeg jets",
+      false
+     ],
+     [
+      "evt_01M4BR93Q1ZKRBK7GN25YADC48",
+      "2026-12-09T00:30:00Z",
+      "chicago blackhawks",
+      "pittsburgh penguins",
+      false
+     ],
+     [
+      "evt_01M49XYXCNSSDHSN9YGJC6EVRS",
+      "2026-12-09T01:00:00Z",
+      "nashville predators",
+      "calgary flames",
+      false
+     ],
+     [
+      "evt_01M4AA599G65DNFT022XR6H15B",
+      "2026-12-09T01:00:00Z",
+      "colorado avalanche",
+      "st. louis blues",
+      false
+     ],
+     [
+      "evt_01M4BQKQ9YX7PJ1TH65CSRCXZ3",
+      "2026-12-09T01:00:00Z",
+      "edmonton oilers",
+      "minnesota wild",
+      false
+     ],
+     [
+      "evt_01M4BQKSVA4SZ89FYS1WRD2CY2",
+      "2026-12-09T03:00:00Z",
+      "seattle kraken",
+      "san jose sharks",
+      false
+     ],
+     [
+      "evt_01M4CFN41EX0BWR0VE871H1V07",
+      "2026-12-10T00:00:00Z",
+      "detroit red wings",
+      "new jersey devils",
+      false
+     ],
+     [
+      "evt_01M4CFN41E06KE3E7HHGCT2ZDG",
+      "2026-12-10T00:30:00Z",
+      "toronto maple leafs",
+      "dallas stars",
+      false
+     ],
+     [
+      "evt_01M4CFN44JT8WVHE1ZVQ5F5C16",
+      "2026-12-10T02:30:00Z",
+      "san jose sharks",
+      "los angeles kings",
+      false
+     ],
+     [
+      "evt_01M61Q2H9H7JJJCN05H2NZ4SEM",
+      "2026-12-31T23:00:00Z",
+      "colorado avalanche",
+      "utah mammoth",
+      false
+     ],
+     [
+      "evt_01M61Q2MGX9C7QVCHEF74038XD",
+      "2027-02-21T01:00:00Z",
+      "vegas golden knights",
+      "dallas stars",
+      false
+     ],
+     [
+      "",
+      "2027-06-12T23:00:00Z",
+      "",
+      "",
+      false
+     ]
+    ],
+    "asks": {
+     "first5": {
+      "keys": [
+       "data"
+      ],
+      "quotes": 667,
+      "next_cursor": null,
+      "per_event": {
+       "evt_01M4BQKNPTZR904RM0090PA51X": 163,
+       "evt_01M4AA58HVYXBB1JFJSFD8F8GW": 147,
+       "evt_01M3X00X9HDHX5RTCAZF4PD8ZJ": 187,
+       "evt_01M4BR93Q2M823RNYDP41V9JEP": 170
+      }
+     },
+     "last5": {
+      "keys": [
+       "data"
+      ],
+      "quotes": 0,
+      "next_cursor": null,
+      "per_event": {}
+     }
+    }
+   },
+   "books_not_on_key": []
   }
  }
 }
