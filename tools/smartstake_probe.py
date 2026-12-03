@@ -221,12 +221,36 @@ def bad_request_look():
     return out
 
 
+def by_event_look():
+    """2026-12-03: the league pages break off at one board entry with no id (the cursor after it is
+    refused). Does asking by event (up to 5 events and 5 books a request) reach the games past it?"""
+    out = {}
+    asks = {"nba": "basketball_player_points,basketball_player_assists", "nhl": "hockey_player_shots_on_goal,hockey_player_points"}
+    for league, markets in asks.items():
+        listed = get("/v1/events", league=league)
+        events = listed.get("data") or []
+        ids = [e.get("id") for e in sorted(events, key=lambda e: str(e.get("starts_at"))) if e.get("id") and not e.get("live")]
+        look = {"answer": listed if "http_error" in listed else None, "fields": shape(events[0]) if events else None,
+                "events": [[e.get("id"), e.get("starts_at"), e.get("away"), e.get("home"), e.get("live")] for e in events], "asks": {}}
+        for name, chunk in {"first5": ids[:5], "last5": ids[-5:]}.items():
+            got = get("/v1/odds", event_id=",".join(chunk), book="draftkings,fanduel,betmgm,novig,underdog_dfs", market=markets,
+                      alternate="false", live="false", state="NJ")
+            look["asks"][name] = got if "http_error" in got else {
+                "keys": sorted(got), "quotes": len(got.get("data") or []), "next_cursor": got.get("next_cursor"),
+                "per_event": dict(collections.Counter(q.get("event_id") for q in got.get("data") or []))}
+        out[league] = look
+    mine = {"draftkings", "fanduel", "betmgm", "caesars", "fanatics", "bet365", "thescore", "betrivers", "hard_rock", "bally_bet", "circa",
+            "pinnacle", "novig", "prophetx", "kalshi", "polymarket_us", "fliff", "4cx", "underdog_dfs"}
+    out["books_not_on_key"] = sorted(mine - {b.get("id") for b in get("/v1/books").get("data") or []})
+    return out
+
+
 def main():
     if not os.environ.get("SMARTSTAKE_API_KEY"):
         sys.exit("SMARTSTAKE_API_KEY is not set")
     if os.environ.get("PROBE") == "bad_request":
         result = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
-        result["bad_request"] = {"generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), **bad_request_look()}
+        result["bad_request"] = {"generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), **bad_request_look(), "by_event": by_event_look()}
         OUT.write_text(json.dumps(result, indent=1, default=str), encoding="utf-8")
         print(f"wrote {OUT.name}: bad request look")
         return
