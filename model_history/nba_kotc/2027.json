@@ -16803,37 +16803,37 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.4563,
+    "lead": 0.4568,
     "name": "Giannis Antetokounmpo",
     "proj": 49.7,
     "team": "MIA"
    },
    {
     "id": "6583",
-    "lead": 0.1505,
+    "lead": 0.1509,
     "name": "Anthony Davis",
     "proj": 39.3,
     "team": "WSH"
    },
    {
     "id": "3908809",
-    "lead": 0.0841,
+    "lead": 0.0843,
     "name": "Donovan Mitchell",
     "proj": 36.2,
     "team": "CLE"
    },
    {
     "id": "4683021",
-    "lead": 0.0809,
+    "lead": 0.0811,
     "name": "Deni Avdija",
     "proj": 36.0,
     "team": "POR"
    },
    {
     "id": "3992",
-    "lead": 0.0419,
+    "lead": 0.0409,
     "name": "James Harden",
-    "proj": 32.3,
+    "proj": 32.2,
     "team": "CLE"
    },
    {
@@ -16880,9 +16880,9 @@
    },
    {
     "id": "4871145",
-    "lead": 0.0115,
+    "lead": 0.0111,
     "name": "Josh Giddey",
-    "proj": 27.9,
+    "proj": 27.8,
     "team": "CHI"
    },
    {
@@ -16929,7 +16929,7 @@
    },
    {
     "id": "5041955",
-    "lead": 0.0026,
+    "lead": 0.0027,
     "name": "Darryn Peterson",
     "proj": 24.4,
     "team": "UTAH"
