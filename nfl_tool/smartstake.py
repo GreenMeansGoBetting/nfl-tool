@@ -38,6 +38,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime, timedelta, timezone
 
 BASE = "https://api.server.smartstake.ca"
 STATE = "NJ"
@@ -125,8 +126,50 @@ def _send(api_key: str, path: str, params: dict) -> dict:
             if e.code in (429, 502, 503, 504) and attempt < 2:  # 504: 2026-11-06's NBA build lost every price to one
                 time.sleep(min(int(e.headers.get("Retry-After") or 10), 30))
                 continue
+            why = _error_text(e)
+            if why:
+                e.msg = f"{e.msg} ({why})"  # what SmartStake says is wrong, in the log and version.json (_get hides the key)
             raise
     raise RuntimeError("SmartStake kept asking to slow down")
+
+
+def _error_text(e) -> str:
+    """SmartStake's own words for a failed call ({"error": "..."}), or ""."""
+    try:
+        raw = e.read()
+        if raw[:2] == b"\x1f\x8b":
+            raw = gzip.decompress(raw)
+        return str(json.loads(raw).get("error") or "")[:150]
+    except Exception:
+        return ""
+
+
+EVENT_DAYS = 8        # how far ahead the by-event fetch looks (a football week; player props post a day or two out)
+EVENTS_PER_ASK = 5    # SmartStake's limit on events, and on books, in one request
+EVENT_PAUSE = 0.6     # seconds between them: 120 requests a minute allowed
+
+
+def fetch_event_quotes(api_key: str, league: str, markets, alternate: bool, seen) -> list:
+    """The quotes of every game the league pages didn't reach, asked for by
+    event id (2026-12-03: one board entry with no id made SmartStake's page
+    cursor "2026-12-04T01:00:00.000Z|", which it then refused, "cursor is not
+    one this API returned": every NBA and NHL game after it lost its prices)."""
+    now = datetime.now(timezone.utc)
+    first, last = (t.strftime("%Y-%m-%dT%H:%M:%S") for t in (now, now + timedelta(days=EVENT_DAYS)))
+    events = _get(api_key, "/v1/events", {"league": league}).get("data") or []
+    ids = [e["id"] for e in sorted(events, key=lambda e: str(e.get("starts_at")))
+           if e.get("id") and e["id"] not in seen and not e.get("live") and first < str(e.get("starts_at"))[:19] <= last]
+    mine = {b.get("id") for b in _get(api_key, "/v1/books", {}).get("data") or []}
+    books = [b for b in US_BOOKS if b in mine]  # a book not on the key would fail the whole request
+    quotes = []
+    for i in range(0, len(ids), EVENTS_PER_ASK):
+        for j in range(0, len(books), EVENTS_PER_ASK):
+            quotes += _get(api_key, "/v1/odds", {
+                "event_id": ",".join(ids[i:i + EVENTS_PER_ASK]), "book": ",".join(books[j:j + EVENTS_PER_ASK]), "market": ",".join(markets),
+                "alternate": None if alternate else "false", "live": "false", "state": STATE,
+            }).get("data") or []
+            time.sleep(EVENT_PAUSE)
+    return quotes
 
 
 def fetch_quotes(api_key: str, league: str, markets, max_pages: int = 30, alternate: bool = False) -> list:
@@ -134,13 +177,23 @@ def fetch_quotes(api_key: str, league: str, markets, max_pages: int = 30, altern
     markets; alternate=True keeps the books' alternate quotes too (a
     many-player market such as 1st Points Scorer: the sportsbooks list it as
     alternate, Yes only; the exchanges as a main Yes / No)."""
-    quotes, cursor = [], None
+    def wanted(rows):
+        return [q for q in rows or [] if q.get("book") in US_BOOKS and not q.get("live") and (alternate or not q.get("alternate"))]
+
+    quotes, cursor, seen = [], None, set()
     for page in range(max_pages):
-        body = _get(api_key, "/v1/odds", {
-            "league": league, "market": ",".join(markets), "alternate": None if alternate else "false", "live": "false",
-            "state": STATE, "cursor": cursor,
-        })
-        quotes += [q for q in body.get("data") or [] if q.get("book") in US_BOOKS and not q.get("live") and (alternate or not q.get("alternate"))]
+        try:
+            body = _get(api_key, "/v1/odds", {
+                "league": league, "market": ",".join(markets), "alternate": None if alternate else "false", "live": "false",
+                "state": STATE, "cursor": cursor,
+            })
+        except urllib.error.HTTPError as e:
+            if e.code != 400 or not cursor:
+                raise
+            print(f"NOTE: SmartStake {league} refused its own page cursor ({e}); asking for the other games by id.", file=sys.stderr)
+            return quotes + wanted(fetch_event_quotes(api_key, league, markets, alternate, seen))
+        quotes += wanted(body.get("data"))
+        seen.update(body.get("event_ids") or [])
         cursor = body.get("next_cursor")
         if not cursor:
             return quotes

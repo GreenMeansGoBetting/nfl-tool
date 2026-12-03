@@ -82,7 +82,9 @@ Split from `data-pipeline.md` (2026-11-23), which keeps building locally, rating
   `[book, side, line, odds, url]`. Players are grouped by the API's `player_id` (books spell names
   differently) and take the roster spelling. `book_odds_debug` says what came back.
 - Odds lock: a started game keeps the previous build's pregame copy or shows no book prices.
-  No key or a failed fetch = no book prices; the site falls back to Novig.
+  No key = no book prices; the site falls back to Novig. A failed fetch keeps the live build's prices
+  (every sport since 2026-12-03). A page cursor SmartStake refuses (a 400 after page one) = the other
+  games are asked for by event id (`fetch_event_quotes`, the next `EVENT_DAYS` days).
 - The site (`book-odds.js`): **tags only against OUR model, never a market "fair" price** (the
   owner, 2026-10-14: "we aren't top down betting ... we are trying to find an edge from our own
   number"; a Pinnacle + Novig no-vig yardstick shipped first and was removed). A caller passes

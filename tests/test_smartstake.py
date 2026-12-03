@@ -7,12 +7,17 @@ Anytime TD keeps only the 0.5 line; spread / moneyline sides are away / home;
 a started game keeps the previous build's pregame copy or shows nothing (odds
 lock at kickoff); and no key or a failed fetch never breaks the build.
 """
+import io
 import sys
 import unittest
+import urllib.error
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "nfl_tool"))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "nfl_tool" / "nba"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "nfl_tool" / "nhl"))
 import smartstake  # noqa: E402
 import nfl_odds  # noqa: E402
 import nba_odds  # noqa: E402
@@ -199,6 +204,64 @@ class BookOdds(unittest.TestCase):
         self.assertEqual(odds, {})
         self.assertNotIn(key, debug["error"])
         self.assertIn("key hidden", debug["error"])
+
+    def test_a_failed_fetch_keeps_the_live_prices(self):
+        # 2026-12-03: the NHL's failed fetch emptied every unstarted game's book prices (the NBA's rule, 2026-11-06, now everywhere)
+        import nhl_odds
+        before = {"A_B": {"kickoff": "2026-12-04T00:00:00Z", "props": {"x": 1}, "td": {}, "lines": {}}, "OLD": {"kickoff": "2026-11-01T00:00:00Z"}}
+        with mock.patch.object(smartstake, "fetch_quotes", side_effect=OSError("boom")), mock.patch.object(smartstake, "fetch_markets", return_value=[]):
+            for odds, debug in (nfl_odds.fetch_nfl_book_odds("key", [], before, "2026-12-03T12:00:00Z", keep={"A_B"}),
+                                nhl_odds.fetch_nhl_book_odds("key", None, None, before, "2026-12-03T12:00:00Z", keep={"A_B"})):
+                self.assertEqual(odds, {"A_B": before["A_B"]})
+                self.assertIn("boom", debug["error"])
+
+
+class RefusedCursor(unittest.TestCase):
+    """2026-12-03: after a board entry with no id SmartStake's page cursor was "2026-12-04T01:00:00.000Z|", which
+    it then refused (400): every NBA and NHL game past it lost its prices. The rest are asked for by event id."""
+
+    def run_fetch(self, refuse_first=False):
+        at = lambda hours: (datetime.now(timezone.utc) + timedelta(hours=hours)).strftime("%Y-%m-%dT%H:%M:%SZ")  # noqa: E731
+        events = [{"id": f"evt_{n}", "starts_at": at(n + 1), "live": False} for n in range(8)]
+        events += [{"id": "", "starts_at": at(5)}, {"id": "evt_far", "starts_at": at(24 * 30)},
+                   {"id": "evt_begun", "starts_at": at(-1)}, {"id": "evt_live", "starts_at": at(1), "live": True}]
+        asked = []
+
+        def get(key, path, params):
+            asked.append((path, params))
+            if path == "/v1/events":
+                return {"data": events}
+            if path == "/v1/books":
+                return {"data": [{"id": b} for b in smartstake.US_BOOKS if b != "circa"] + [{"id": "bodog"}]}
+            if "event_id" in params:
+                return {"data": [{"event_id": e, "book": b} for e in params["event_id"].split(",") for b in params["book"].split(",")]}
+            if params["cursor"] == "bad|" or refuse_first:
+                raise urllib.error.HTTPError("u", 400, "Bad Request", {}, None)
+            return {"data": [{"event_id": "evt_0", "book": "fanduel"}], "event_ids": ["evt_0"], "next_cursor": "bad|"}
+
+        with mock.patch.object(smartstake, "_get", get), mock.patch.object(smartstake.time, "sleep"), mock.patch("sys.stderr"):
+            return smartstake.fetch_quotes("k", "nba", ["points"]), asked
+
+    def test_the_games_past_it_are_asked_for_by_id(self):
+        quotes, asked = self.run_fetch()
+        self.assertEqual({q["event_id"] for q in quotes}, {f"evt_{n}" for n in range(8)})  # no blank, far, begun or live game
+        self.assertEqual(len([q for q in quotes if q["event_id"] == "evt_0"]), 1)  # the page's own game isn't asked for twice
+        self.assertEqual({q["book"] for q in quotes if q["event_id"] == "evt_7"}, set(smartstake.US_BOOKS) - {"circa"})
+        for _, p in asked:
+            if "event_id" in p:  # SmartStake's limits: 5 events, 5 books a request
+                self.assertLessEqual(max(len(p["event_id"].split(",")), len(p["book"].split(","))), 5)
+                self.assertEqual((p["market"], p["alternate"], p["live"], p["state"]), ("points", "false", "false", "NJ"))
+
+    def test_a_400_on_the_first_page_is_still_an_error(self):
+        with self.assertRaises(urllib.error.HTTPError):
+            self.run_fetch(refuse_first=True)
+
+    def test_smartstakes_own_words_are_in_the_error(self):
+        def refused(req, timeout=None):
+            raise urllib.error.HTTPError("u", 400, "Bad Request", {}, io.BytesIO(b'{"error":"cursor is not one this API returned"}'))
+        with mock.patch.object(smartstake.urllib.request, "urlopen", refused), self.assertRaises(urllib.error.HTTPError) as got:
+            smartstake._get("k", "/v1/odds", {})
+        self.assertIn("cursor is not one this API returned", str(got.exception))
 
 
 if __name__ == "__main__":

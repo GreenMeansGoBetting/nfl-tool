@@ -48,8 +48,8 @@ def build_nfl_book_odds(quotes: list, roster_names=()) -> dict:
 
 
 def fetch_nfl_book_odds(api_key: str | None, roster_names, previous: dict | None, now_iso: str, keep=None) -> tuple:
-    """(book_odds, debug). Never raises: no key or any error = ({}, reason),
-    and the previous build's started games still carry over."""
+    """(book_odds, debug). Never raises: no key = only the previous build's
+    started games; an error = the previous build's prices, kept."""
     if not api_key:
         return ss.only_games(ss.lock_started({}, previous, now_iso), keep), {"skipped": "no SMARTSTAKE_API_KEY"}
     try:
@@ -84,5 +84,6 @@ def fetch_nfl_book_odds(api_key: str | None, roster_names, previous: dict | None
             debug["first_td_error"] = first_debug
         return ss.only_games(ss.lock_started(games, previous, now_iso), keep), debug
     except Exception as e:
-        print(f"WARNING: SmartStake fetch failed ({e}) -- book odds left out this run.", file=sys.stderr)
-        return ss.only_games(ss.lock_started({}, previous, now_iso), keep), {"error": str(e)[:200]}
+        # As the NBA's (2026-11-06) and NHL's (2026-12-03): one bad answer never empties the board.
+        print(f"WARNING: SmartStake fetch failed ({e}) -- the live build's prices kept.", file=sys.stderr)
+        return ss.only_games(dict(previous or {}), keep), {"error": str(e)[:200], "kept": len(previous or {})}

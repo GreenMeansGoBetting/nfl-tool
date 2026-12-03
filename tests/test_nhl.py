@@ -280,6 +280,17 @@ class Schedule(unittest.TestCase):
         self.assertEqual((games[0]["away_rest"], games[0]["home_rest"]), (None, None))
 
 
+class Injuries(unittest.TestCase):
+    def test_a_team_with_nobody_hurt_doesnt_empty_the_list(self):
+        # 2026-12-03: ESPN listed Philadelphia with no injuries and every team's list went blank.
+        feed = {"injuries": [{"displayName": "Philadelphia Flyers", "injuries": []},
+                             {"displayName": "Boston Bruins", "injuries": [{"athlete": {"displayName": "A B"}, "status": "Out"}]}]}
+        with mock.patch.object(nhl_games, "_request", return_value=feed):
+            out, error = nhl_games.fetch_injuries({"PHI": {"name": "Philadelphia Flyers"}, "BOS": {"name": "Boston Bruins"}}, {}, {})
+        self.assertIsNone(error)
+        self.assertEqual([p["name"] for p in out["BOS"]], ["A B"])
+
+
 class SeasonGames(unittest.TestCase):
     """2026-12-02: the NHL's season list answered 400 to everything for a day and no refresh could publish."""
 

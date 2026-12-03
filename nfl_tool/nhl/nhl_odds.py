@@ -82,8 +82,9 @@ def fetch_nhl_book_odds(api_key: str | None, team_of, player_key, previous: dict
         debug["ladders"] = ss.add_ladder(api_key, games, team_of, player_key, {k: f"{v}_alt" for k, v in markets.items()}, league="nhl")
         return ss.only_games(ss.lock_started(games, previous, now_iso), keep), debug
     except Exception as e:
-        print(f"WARNING: SmartStake NHL fetch failed ({e}) -- book odds left out this run.", file=sys.stderr)
-        return ss.only_games(ss.lock_started({}, previous, now_iso), keep), {"error": str(e)[:200]}
+        # As the NBA's (2026-11-06): 2026-12-03 a 400 here took every unstarted NHL game's book prices off the site.
+        print(f"WARNING: SmartStake NHL fetch failed ({e}) -- the live build's prices kept.", file=sys.stderr)
+        return ss.only_games(dict(previous or {}), keep), {"error": str(e)[:200], "kept": len(previous or {})}
 
 
 def add_first_goal(api_key: str, games: dict, team_of, player_key, listed=None) -> dict:

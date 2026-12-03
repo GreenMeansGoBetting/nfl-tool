@@ -664,7 +664,7 @@ def fetch_injuries(teams: dict, skaters: dict, goalies: dict) -> tuple:
                     "return_date": details.get("returnDate"),
                     "note": row.get("shortComment"),
                 })
-            out[team].sort(key=lambda p: (order.get(p["status"], 3), p["name"] or ""))
+            out.get(team, []).sort(key=lambda p: (order.get(p["status"], 3), p["name"] or ""))
         return out, None
     except Exception as e:
         print(f"WARNING: ESPN NHL injuries failed ({e}).", file=sys.stderr)
