@@ -16824,7 +16824,7 @@
    },
    {
     "id": "3908809",
-    "lead": 0.0812,
+    "lead": 0.0811,
     "name": "Donovan Mitchell",
     "proj": 35.9,
     "team": "CLE"
@@ -16915,9 +16915,9 @@
    },
    {
     "id": "4397189",
-    "lead": 0.0041,
+    "lead": 0.0042,
     "name": "Jalen Smith",
-    "proj": 25.0,
+    "proj": 25.1,
     "team": "CHI"
    },
    {
@@ -17165,63 +17165,63 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.5282,
+    "lead": 0.5305,
     "name": "Victor Wembanyama",
-    "proj": 48.7,
+    "proj": 48.8,
     "team": "SA"
    },
    {
     "id": "4701230",
-    "lead": 0.1663,
+    "lead": 0.1649,
     "name": "Jalen Johnson",
     "proj": 37.4,
     "team": "ATL"
    },
    {
     "id": "5041939",
-    "lead": 0.1198,
+    "lead": 0.1212,
     "name": "Cooper Flagg",
-    "proj": 35.2,
+    "proj": 35.3,
     "team": "DAL"
    },
    {
     "id": "4431678",
-    "lead": 0.0741,
+    "lead": 0.0732,
     "name": "Tyrese Maxey",
     "proj": 32.5,
     "team": "PHI"
    },
    {
     "id": "6442",
-    "lead": 0.0317,
+    "lead": 0.0313,
     "name": "Kyrie Irving",
     "proj": 28.3,
     "team": "DAL"
    },
    {
     "id": "5037871",
-    "lead": 0.0261,
+    "lead": 0.0259,
     "name": "Dylan Harper",
     "proj": 27.9,
     "team": "SA"
    },
    {
     "id": "4278039",
-    "lead": 0.0166,
+    "lead": 0.0164,
     "name": "Nickeil Alexander-Walker",
     "proj": 26.6,
     "team": "ATL"
    },
    {
     "id": "4431680",
-    "lead": 0.0128,
+    "lead": 0.0125,
     "name": "Onyeka Okongwu",
     "proj": 24.9,
     "team": "ATL"
    },
    {
     "id": "5124612",
-    "lead": 0.0116,
+    "lead": 0.0113,
     "name": "VJ Edgecombe",
     "proj": 24.9,
     "team": "PHI"
@@ -17242,14 +17242,14 @@
    },
    {
     "id": "4592479",
-    "lead": 0.0019,
+    "lead": 0.0018,
     "name": "Julian Champagnie",
     "proj": 19.9,
     "team": "SA"
    },
    {
     "id": "4066259",
-    "lead": 0.0009,
+    "lead": 0.0008,
     "name": "De'Aaron Fox",
     "proj": 19.9,
     "team": "SA"
@@ -17258,7 +17258,7 @@
     "id": "4278078",
     "lead": 0.0008,
     "name": "P.J. Washington",
-    "proj": 19.1,
+    "proj": 19.2,
     "team": "DAL"
    },
    {
@@ -17272,14 +17272,14 @@
     "id": "4395723",
     "lead": 0.0003,
     "name": "Keldon Johnson",
-    "proj": 17.1,
+    "proj": 17.2,
     "team": "SA"
    },
    {
     "id": "4278049",
     "lead": 0.0002,
     "name": "Daniel Gafford",
-    "proj": 14.2,
+    "proj": 14.3,
     "team": "DAL"
    },
    {
@@ -17290,17 +17290,17 @@
     "team": "ATL"
    },
    {
-    "id": "5211175",
-    "lead": 0.0001,
-    "name": "Zaccharie Risacher",
-    "proj": 14.5,
-    "team": "DAL"
-   },
-   {
     "id": "4278594",
     "lead": 0.0,
     "name": "Naji Marshall",
     "proj": 15.2,
+    "team": "DAL"
+   },
+   {
+    "id": "5211175",
+    "lead": 0.0,
+    "name": "Zaccharie Risacher",
+    "proj": 14.6,
     "team": "DAL"
    },
    {

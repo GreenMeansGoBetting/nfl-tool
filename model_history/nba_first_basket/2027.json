@@ -5863,7 +5863,7 @@
     null
    ]
   },
-  "tip_home": 0.488
+  "tip_home": 0.487
  },
  "401909451": {
   "away": "SA",
@@ -27470,6 +27470,11 @@
     false,
     null
    ]
+  },
+  "result": {
+   "scorer": "4600663",
+   "team": "MEM",
+   "tip": "MEM"
   },
   "tip_home": 0.381
  },
