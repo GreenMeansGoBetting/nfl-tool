@@ -5779,7 +5779,7 @@
  "401909450": {
   "away": "PHI",
   "date": "2026-12-04",
-  "first_home": 0.496,
+  "first_home": 0.493,
   "home": "ATL",
   "jumpers": [
    [
@@ -5794,21 +5794,21 @@
   "players": {
    "2581018": [
     "Kentavious Caldwell-Pope",
-    0.086,
+    0.087,
     null,
     false,
     null
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
-    0.105,
+    0.103,
     null,
     false,
     null
    ],
    "4351851": [
     "Anfernee Simons",
-    0.096,
+    0.097,
     null,
     false,
     null
@@ -5822,53 +5822,53 @@
    ],
    "4431680": [
     "Onyeka Okongwu",
-    0.082,
+    0.08,
     null,
     false,
     null
    ],
    "4432446": [
     "Jabari Walker",
-    0.089,
+    0.09,
     null,
     false,
     null
    ],
    "4701230": [
     "Jalen Johnson",
-    0.127,
+    0.124,
     null,
     false,
     null
    ],
    "4869342": [
     "Dyson Daniels",
-    0.087,
+    0.091,
     null,
     false,
     null
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.086,
+    0.087,
     null,
     false,
     null
    ],
    "5149077": [
     "Kingston Flemings",
-    0.076,
+    0.075,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.487
+  "tip_home": 0.478
  },
  "401909451": {
   "away": "SA",
   "date": "2026-12-04",
-  "first_home": 0.384,
+  "first_home": 0.38,
   "home": "DAL",
   "jumpers": [
    [
@@ -5883,28 +5883,21 @@
   "players": {
    "4066259": [
     "De'Aaron Fox",
-    0.12,
+    0.119,
     null,
     false,
     null
    ],
    "4278049": [
     "Daniel Gafford",
-    0.067,
+    0.068,
     null,
     false,
     null
    ],
    "4278078": [
     "P.J. Washington",
-    0.069,
-    null,
-    false,
-    null
-   ],
-   "4278594": [
-    "Naji Marshall",
-    0.073,
+    0.07,
     null,
     false,
     null
@@ -5918,21 +5911,21 @@
    ],
    "4592479": [
     "Julian Champagnie",
-    0.124,
+    0.122,
     null,
     false,
     null
    ],
    "5037871": [
     "Dylan Harper",
-    0.096,
+    0.103,
     null,
     false,
     null
    ],
    "5041939": [
     "Cooper Flagg",
-    0.081,
+    0.087,
     null,
     false,
     null
@@ -5944,15 +5937,22 @@
     false,
     null
    ],
+   "5211175": [
+    "Zaccharie Risacher",
+    0.063,
+    null,
+    false,
+    null
+   ],
    "6442": [
     "Kyrie Irving",
-    0.077,
+    0.078,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.15
+  "tip_home": 0.14
  },
  "401909843": {
   "away": "ATL",
@@ -27659,6 +27659,11 @@
     null
    ]
   },
+  "result": {
+   "scorer": "3135045",
+   "team": "CHA",
+   "tip": "CHA"
+  },
   "tip_home": 0.528
  },
  "401910079": {
@@ -27748,6 +27753,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "4066320",
+   "team": "ORL",
+   "tip": "ORL"
+  },
   "tip_home": 0.361
  },
  "401910080": {
@@ -27833,6 +27843,11 @@
     false,
     null
    ]
+  },
+  "result": {
+   "scorer": "3934672",
+   "team": "NY",
+   "tip": "NY"
   },
   "tip_home": 0.5
  },
@@ -27923,6 +27938,11 @@
     null
    ]
   },
+  "result": {
+   "scorer": "3907498",
+   "team": "LAL",
+   "tip": "LAL"
+  },
   "tip_home": 0.207
  },
  "401910082": {
@@ -28012,6 +28032,11 @@
     null
    ]
   },
+  "result": {
+   "scorer": "5101761",
+   "team": "BKN",
+   "tip": "BKN"
+  },
   "tip_home": 0.524
  },
  "401910083": {
@@ -28100,6 +28125,11 @@
     false,
     null
    ]
+  },
+  "result": {
+   "scorer": "4066383",
+   "team": "PHX",
+   "tip": "PHX"
   },
   "tip_home": 0.481
  },
@@ -28276,12 +28306,17 @@
     null
    ]
   },
+  "result": {
+   "scorer": "4017837",
+   "team": "IND",
+   "tip": "IND"
+  },
   "tip_home": 0.327
  },
  "401910086": {
   "away": "WSH",
   "date": "2026-12-03",
-  "first_home": 0.517,
+  "first_home": 0.516,
   "home": "MIA",
   "jumpers": [
    [
@@ -28296,7 +28331,7 @@
   "players": {
    "3032977": [
     "Giannis Antetokounmpo",
-    0.126,
+    0.125,
     null,
     false,
     null
@@ -28310,7 +28345,7 @@
    ],
    "4277905": [
     "Trae Young",
-    0.081,
+    0.082,
     null,
     false,
     null
@@ -28365,7 +28400,7 @@
     null
    ]
   },
-  "tip_home": 0.55
+  "tip_home": 0.548
  },
  "401910087": {
   "away": "CLE",
@@ -28543,6 +28578,11 @@
     null
    ]
   },
+  "result": {
+   "scorer": "5037871",
+   "team": "SA",
+   "tip": "SA"
+  },
   "tip_home": 0.776
  },
  "401910089": {
@@ -28632,6 +28672,6 @@
     null
    ]
   },
-  "tip_home": 0.654
+  "tip_home": 0.653
  }
 }
