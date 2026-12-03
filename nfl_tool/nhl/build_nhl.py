@@ -38,6 +38,7 @@ This file is the order of the build (main); the work lives in (split by job
   line_matchups_page.py  Line Matchups               (model: lines_model.py)
   goalie_pages.py        King of the Crease + Saves  (model: saves_model.py)
   promo_pages.py         Icebreaker and Hat Trick
+  late_games.py          finished games an outage kept off the records
   past_days.py           each prop page's past days
 """
 
@@ -61,6 +62,7 @@ from points_page import POINTS_RECORD_COLS, POINTS_RECORD_DIR, points_file
 from line_matchups_page import lines_file
 from goalie_pages import CREASE_RECORD_DIR, SAVES_RECORD_COLS, SAVES_RECORD_DIR, crease_file, saves_file
 from promo_pages import ICEBREAKER_RECORD_DIR, hattrick_file, icebreaker_file
+from late_games import grade_missed, grade_old_copies
 from past_days import write_past_files
 
 sys.path.insert(1, str(Path(__file__).resolve().parent.parent))  # nfl_tool/, for smartstake.py
@@ -162,7 +164,16 @@ def main():
         json.dump(blob, f, indent=1)
     write_player_files(args.out.parent / "players", teams, stats, generated_at)
     model = shots_model_for(stats["records"])
-    board = shots_board(model, games, lineups, injuries, stats["records"], fetch_previous(LIVE_SHOTS_URL), now_utc, tonight, stats["skaters"], player_odds)
+    last = {"data": previous, "shots": fetch_previous(LIVE_SHOTS_URL), "crease": fetch_previous(LIVE_CREASE_URL), "saves": fetch_previous(LIVE_SAVES_URL),
+            "goals": fetch_previous(LIVE_GOALS_URL), "points": fetch_previous(LIVE_POINTS_URL), "icebreaker": fetch_previous(LIVE_ICEBREAKER_URL)}
+    record_dirs = {"shots": args.record_dir, "goals": args.goals_record_dir, "points": args.points_record_dir, "crease": args.crease_record_dir,
+                   "saves": args.saves_record_dir, "icebreaker": args.icebreaker_record_dir}
+    try:  # before the pages, so their records count these games too
+        grade_old_copies(stats, model, record_dirs, now_utc)
+        grade_missed(last, games, stats, model, record_dirs, now_utc)
+    except Exception as e:
+        print(f"WARNING: missed games couldn't be graded ({e}).", file=sys.stderr)
+    board = shots_board(model, games, lineups, injuries, stats["records"], last["shots"], now_utc, tonight, stats["skaters"], player_odds)
     try:
         record_finished_games(args.record_dir, board, player_odds, games)
         record = shots_record_summary(args.record_dir)
@@ -177,7 +188,7 @@ def main():
         json.dump(shots, f, separators=(",", ":"))
     crease = None
     try:
-        crease = crease_file(args.season, generated_at, stats["records"], games, tonight, novig_saves, goalies, fetch_previous(LIVE_CREASE_URL), now_utc, args.crease_record_dir)
+        crease = crease_file(args.season, generated_at, stats["records"], games, tonight, novig_saves, goalies, last["crease"], now_utc, args.crease_record_dir)
         with open(args.out.parent / "crease.json", "w") as f:
             json.dump(crease, f, separators=(",", ":"))
     except Exception as e:  # King of the Crease must never cost the other NHL pages their data
@@ -185,7 +196,7 @@ def main():
     try:
         if crease is None:
             raise RuntimeError("King of the Crease's board couldn't be built")
-        saves = saves_file(args.season, generated_at, crease, stats["records"], games, fetch_previous(LIVE_SAVES_URL), args.saves_record_dir)
+        saves = saves_file(args.season, generated_at, crease, stats["records"], games, last["saves"], args.saves_record_dir)
     except Exception as e:  # Saves must never cost the other NHL pages their data
         print(f"WARNING: the Saves page couldn't be built ({e}).", file=sys.stderr)
         saves = {"season": args.season, "generated_at": generated_at, "games": {}, "record": None, "error": str(e)[:200]}
@@ -194,7 +205,7 @@ def main():
     gmodel = None
     try:
         gmodel = goals_model_for(stats["records"], model, goals_hand(stats["skaters"]))
-        goals = goals_file(args.season, generated_at, stats["records"], model, games, lineups, injuries, fetch_previous(LIVE_GOALS_URL), now_utc,
+        goals = goals_file(args.season, generated_at, stats["records"], model, games, lineups, injuries, last["goals"], now_utc,
                            tonight, stats["skaters"], goalies, player_odds, args.goals_record_dir, model=gmodel)
     except Exception as e:  # Goals must never cost the other NHL pages their data
         print(f"WARNING: the Goals page couldn't be built ({e}).", file=sys.stderr)
@@ -204,7 +215,7 @@ def main():
     try:
         if gmodel is None:
             raise RuntimeError("the goals model couldn't be built")
-        points = points_file(args.season, generated_at, stats["records"], gmodel, games, lineups, injuries, fetch_previous(LIVE_POINTS_URL), now_utc,
+        points = points_file(args.season, generated_at, stats["records"], gmodel, games, lineups, injuries, last["points"], now_utc,
                              tonight, stats["skaters"], goalies, player_odds, args.points_record_dir)
     except Exception as e:  # Points must never cost the other NHL pages their data
         print(f"WARNING: the Points page couldn't be built ({e}).", file=sys.stderr)
@@ -222,7 +233,7 @@ def main():
         json.dump(lines, f, separators=(",", ":"))
     try:
         icebreaker = icebreaker_file(args.season, generated_at, stats["records"], goals.get("games") or {}, games, player_odds, book_odds,
-                                     fetch_previous(LIVE_ICEBREAKER_URL), now_utc, args.icebreaker_record_dir)
+                                     last["icebreaker"], now_utc, args.icebreaker_record_dir)
     except Exception as e:  # Icebreaker must never cost the other NHL pages their data
         print(f"WARNING: Icebreaker couldn't be built ({e}).", file=sys.stderr)
         icebreaker = {"season": args.season, "generated_at": generated_at, "days": {}, "fast": {}, "history": None, "error": str(e)[:200]}

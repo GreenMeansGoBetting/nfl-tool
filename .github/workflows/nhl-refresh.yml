@@ -50,7 +50,7 @@ on:
       - ".github/workflows/nhl-refresh.yml"
 
 permissions:
-  contents: read
+  contents: write  # the NHL records (model_history/nhl_*)
   actions: read  # to ask whether a full rebuild is queued or running
 
 concurrency:
@@ -138,6 +138,27 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           REFRESH_SOURCE: ${{ inputs.source }}
         run: python3 tools/ci_steps.py refresh-check --again
+
+      # 2026-12-03: the first build after an outage grades the games it missed
+      # (nhl/late_games.py); when that build is this job, not a full rebuild, the
+      # next one can't see them any more, so the records are saved here too. In a
+      # folder of its own: newer code on main must never land in what is about to
+      # be published, and nothing may come between the publish and the live check.
+      # Never fails the run.
+      - name: Save the NHL records
+        if: steps.check.outputs.go == 'yes' && steps.still.outputs.go == 'yes'
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add model_history/nhl_*
+          if ! git diff --cached --quiet; then
+            git commit -m "Model records: NHL refresh"
+            git fetch origin main
+            git worktree add --detach "$RUNNER_TEMP/records" FETCH_HEAD
+            git -C "$RUNNER_TEMP/records" cherry-pick "$(git rev-parse HEAD)"
+            git -C "$RUNNER_TEMP/records" push origin HEAD:main
+          fi
 
       # Same publish as deploy.yml: from nfl_tool/ so the login gate
       # (nfl_tool/functions) is bundled with the site folder.

@@ -25,7 +25,7 @@ them: read the one for the part you are changing.
   in job files (2026-11-23, each imports only files above it, list in its opening note): `nhl_games`
   (NHL feed, play-by-play, schedule, injuries), `nhl_stats`, `nhl_prices` (Novig, locks, best prices,
   CLV), `nhl_lineups`, `nhl_records`, `shots_page`, `goals_page`, `points_page`, `line_matchups_page`,
-  `goalie_pages` (Crease + Saves), `promo_pages` (Icebreaker, Hat Trick), `past_days`. Models: `shots_model.py` (shots on goal),
+  `goalie_pages` (Crease + Saves), `promo_pages` (Icebreaker, Hat Trick), `late_games`, `past_days`. Models: `shots_model.py` (shots on goal),
   `saves_model.py` (King of the Crease + Saves, `nhl/saves.json`), `goals_model.py` (anytime,
   `nhl/goals.json`), `points_model.py` (1+ point on top of goals, `nhl/points.json`),
   `lines_model.py` (Line Matchups, `nhl/lines.json`). `stacks_model.py` (retired Line Stacks) stays
@@ -35,7 +35,9 @@ them: read the one for the part you are changing.
   `promo-tools.html/.js` King of the Crease + `icebreaker.js` + `hattrick.js`; `nhl-common.js` shared by every page;
   `nhl.css`.
 - Records (`model_history/`): `nhl_shots/<month>.json`, `nhl_goals/`, `nhl_points/`, `nhl_saves/`,
-  `nhl_stacks/` (retired), `nhl_crease/`, `nhl_icebreaker/`.
+  `nhl_stacks/` (retired), `nhl_crease/`, `nhl_icebreaker/`. Committed by the deploy and the hockey refresh.
+  **Games an outage missed** (final, off the schedule, never graded) are graded from the last copy's
+  locked rows (`late_games.py`, 2026-12-03); `OLD_COPIES` restores a day from an older published copy.
 - Replays: `tools/backtest/nhl_*.py` (shots, saves, goals, goals_ideas, goals_check, points,
   points_check, stacks, icebreaker, pp_units); `tools/nhl_factor_report.py`.
 - Hockey refresh: `.github/workflows/nhl-refresh.yml` every half hour, pressed by the Cloudflare
