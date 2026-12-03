@@ -39973,35 +39973,35 @@
     "Trae Young",
     "WSH",
     "MIA",
-    0.0986,
+    0.1005,
     "over",
     false,
     16.5,
-    -105,
-    "novig"
+    101,
+    "prophetx"
    ],
    [
     "5104155",
     "Bilal Coulibaly",
     "WSH",
     "MIA",
-    -0.1022,
-    "under",
+    0.1082,
+    "over",
     false,
     6.5,
-    -101,
-    "novig"
+    -114,
+    "prophetx"
    ],
    [
     "5160992",
     "Alex Sarr",
     "WSH",
     "MIA",
-    0.1503,
+    0.151,
     "over",
     true,
     8.5,
-    -110,
+    -114,
     "pinnacle"
    ],
    [
@@ -40009,11 +40009,11 @@
     "Kyshawn George",
     "WSH",
     "MIA",
-    0.1088,
+    0.1085,
     "over",
     false,
     15.5,
-    -114,
+    -115,
     "pinnacle"
    ],
    [
@@ -40021,24 +40021,24 @@
     "Tre Johnson",
     "WSH",
     "MIA",
-    0.127,
+    0.128,
     "over",
     true,
     6.5,
-    -103,
-    "prophetx"
+    -101,
+    "novig"
    ],
    [
     "6475",
     "Klay Thompson",
     "MIA",
     "WSH",
-    -0.0629,
+    -0.0627,
     "under",
     false,
     13.5,
-    -113,
-    "draftkings"
+    -112,
+    "fanduel"
    ]
   ],
   "threes": [
@@ -40047,35 +40047,35 @@
     "Trae Young",
     "WSH",
     "MIA",
-    0.1429,
+    0.1454,
     "over",
     true,
     2.5,
-    157,
-    "prophetx"
+    162,
+    "fanduel"
    ],
    [
     "4278053",
     "Davion Mitchell",
     "MIA",
     "WSH",
-    -0.1147,
+    -0.1132,
     "under",
     false,
     1.5,
-    121,
-    "novig"
+    118,
+    "draftkings"
    ],
    [
     "5104155",
     "Bilal Coulibaly",
     "WSH",
     "MIA",
-    -0.1255,
-    "under",
+    0.1879,
+    "over",
     true,
     0.5,
-    124,
+    -158,
     "novig"
    ],
    [
@@ -40083,11 +40083,11 @@
     "Alex Sarr",
     "WSH",
     "MIA",
-    0.2801,
+    0.2815,
     "over",
     true,
     1.5,
-    206,
+    202,
     "novig"
    ],
    [
@@ -40095,11 +40095,11 @@
     "Kyshawn George",
     "WSH",
     "MIA",
-    0.1711,
+    0.1715,
     "over",
     true,
     2.5,
-    140,
+    149,
     "novig"
    ],
    [
@@ -40107,7 +40107,7 @@
     "Tre Johnson",
     "WSH",
     "MIA",
-    0.1588,
+    0.1589,
     "over",
     true,
     1.5,
@@ -40119,24 +40119,24 @@
     "Klay Thompson",
     "MIA",
     "WSH",
-    -0.0764,
+    -0.0765,
     "under",
     false,
     3.5,
-    -135,
-    "betmgm"
+    -144,
+    "draftkings"
    ],
    [
     "6583",
     "Anthony Davis",
     "WSH",
     "MIA",
-    -0.0816,
+    -0.0835,
     "under",
     false,
     0.5,
-    -104,
-    "prophetx"
+    -103,
+    "novig"
    ]
   ]
  },
@@ -40148,7 +40148,7 @@
     "Buddy Hield",
     "CHI",
     "CLE",
-    0.0816,
+    0.0878,
     "over",
     false,
     13.5,
@@ -40156,15 +40156,27 @@
     "prophetx"
    ],
    [
+    "3908809",
+    "Donovan Mitchell",
+    "CLE",
+    "CHI",
+    0.0651,
+    "over",
+    false,
+    27.5,
+    -111,
+    "betmgm"
+   ],
+   [
     "4066328",
     "Jarrett Allen",
     "CLE",
     "CHI",
-    0.0921,
+    0.0964,
     "over",
     false,
     15.5,
-    -107,
+    105,
     "novig"
    ],
    [
@@ -40172,12 +40184,12 @@
     "Nic Claxton",
     "CHI",
     "CLE",
-    -0.1253,
+    -0.1254,
     "under",
     true,
     7.5,
-    100,
-    "betmgm"
+    -105,
+    "novig"
    ]
   ],
   "threes": [
@@ -40186,11 +40198,11 @@
     "Jalen Smith",
     "CHI",
     "CLE",
-    0.3072,
+    0.3076,
     "over",
     true,
     2.5,
-    155,
+    152,
     "novig"
    ],
    [
@@ -40198,7 +40210,7 @@
     "Patrick Williams",
     "CHI",
     "CLE",
-    -0.0819,
+    -0.0797,
     "under",
     false,
     0.5,
@@ -40210,11 +40222,11 @@
     "Matas Buzelis",
     "CHI",
     "CLE",
-    -0.0735,
+    -0.0696,
     "under",
     false,
     2.5,
-    -137,
+    -134,
     "novig"
    ]
   ]
@@ -40318,7 +40330,7 @@
     "Scoot Henderson",
     "POR",
     "UTAH",
-    -0.0678,
+    -0.0671,
     "under",
     false,
     13.5,
@@ -40330,19 +40342,19 @@
     "Darryn Peterson",
     "UTAH",
     "POR",
-    -0.062,
+    -0.0605,
     "under",
     false,
     17.5,
     -122,
-    "pinnacle"
+    "draftkings"
    ],
    [
     "5081727",
     "Sidy Cissoko",
     "POR",
     "UTAH",
-    -0.2358,
+    -0.2371,
     "under",
     true,
     7.5,
@@ -40356,7 +40368,7 @@
     "Jrue Holiday",
     "POR",
     "UTAH",
-    0.1528,
+    0.1514,
     "over",
     true,
     2.5,
@@ -40368,7 +40380,7 @@
     "Ja Morant",
     "POR",
     "UTAH",
-    -0.146,
+    -0.1434,
     "under",
     true,
     1.5,
@@ -40380,7 +40392,7 @@
     "Keyonte George",
     "UTAH",
     "POR",
-    -0.073,
+    -0.0709,
     "under",
     false,
     2.5,
@@ -40392,7 +40404,7 @@
     "Deni Avdija",
     "POR",
     "UTAH",
-    0.2235,
+    0.2201,
     "over",
     true,
     1.5,
@@ -40404,11 +40416,11 @@
     "Scoot Henderson",
     "POR",
     "UTAH",
-    -0.1939,
+    -0.1927,
     "under",
     true,
     1.5,
-    110,
+    105,
     "betmgm"
    ],
    [
@@ -40416,23 +40428,23 @@
     "Darryn Peterson",
     "UTAH",
     "POR",
-    -0.0709,
+    -0.0693,
     "under",
     false,
     2.5,
-    -183,
-    "novig"
+    -186,
+    "draftkings"
    ],
    [
     "5081727",
     "Sidy Cissoko",
     "POR",
     "UTAH",
-    -0.3189,
+    -0.3195,
     "under",
     true,
     1.5,
-    -165,
+    -172,
     "novig"
    ],
    [
@@ -40440,7 +40452,7 @@
     "Brice Sensabaugh",
     "UTAH",
     "POR",
-    -0.1109,
+    -0.1117,
     "under",
     false,
     2.5,

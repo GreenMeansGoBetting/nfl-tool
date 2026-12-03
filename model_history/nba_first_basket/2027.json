@@ -5891,14 +5891,14 @@
    "4066259": [
     "De'Aaron Fox",
     0.13,
-    850,
+    800,
     true,
     "hard_rock"
    ],
    "4278049": [
     "Daniel Gafford",
     0.069,
-    1250,
+    1200,
     false,
     "bet365"
    ],
@@ -28522,14 +28522,14 @@
    "4066261": [
     "Bam Adebayo",
     0.106,
-    550,
+    525,
     false,
     "hard_rock"
    ],
    "4277905": [
     "Trae Young",
     0.082,
-    1300,
+    1250,
     true,
     "bet365"
    ],
@@ -28571,7 +28571,7 @@
    "6475": [
     "Klay Thompson",
     0.09,
-    930,
+    940,
     false,
     "draftkings"
    ],
@@ -28604,9 +28604,9 @@
    "3908809": [
     "Donovan Mitchell",
     0.13,
-    485,
+    500,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "3992": [
     "James Harden",
@@ -28620,7 +28620,7 @@
     0.126,
     500,
     false,
-    "fanduel"
+    "bet365"
    ],
    "4278067": [
     "Nic Claxton",
@@ -28634,14 +28634,14 @@
     0.1,
     800,
     false,
-    "fanduel"
+    "bet365"
    ],
    "4432822": [
     "Isaac Okoro",
     0.068,
-    1500,
-    false,
-    "hard_rock"
+    1600,
+    true,
+    "fanduel"
    ],
    "4576087": [
     "Peyton Watson",
@@ -28667,7 +28667,7 @@
    "4871145": [
     "Josh Giddey",
     0.085,
-    1400,
+    1300,
     true,
     "bet365"
    ]
@@ -28831,7 +28831,7 @@
     0.09,
     800,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "5041955": [
     "Darryn Peterson",
