@@ -146,3 +146,24 @@
   .mb-stat { white-space: normal; min-width: 96px; }
   .mb-fitbox { overflow-x: auto; }
 }
+/* A phone: The Matchup's Summary table whole on the screen: the number under its rank, the Edge tag its logo */
+@media (max-width: 760px) {
+  .nba-box.mb-fitbox > .mb-scroll { padding: 0; }
+  .mb-matchup { width: 100%; border-spacing: 2px; }
+  .mb-matchup .mb-call { width: 28px; min-width: 0; padding: 0; }
+  .mb-matchup .mb-edge { gap: 0; padding: 2px 4px; font-size: 0; }
+  .mb-matchup .mb-v { width: 48px; min-width: 0; height: 36px; padding: 0; line-height: 1.05; }
+  .mb-matchup .mb-v b { display: block; font-size: 0.94rem; }
+  .mb-matchup .mb-v small { display: block; margin: 0; font-size: 0.64rem; opacity: 1; }
+  .mb-matchup td.mb-mid { min-width: 0; max-width: none; padding: 0 2px; font-size: 0.74rem; }
+  .mb-matchup td.mb-who::after { margin-left: 2px; }
+  /* Who's behind the number (the pop-up) */
+  .mb-who-table .mb-v { min-width: 40px; padding: 0 2px; }
+  .mb-who-table .mb-v.mb-plain { min-width: 28px; }
+  .mb-who-table .mb-v small { display: block; margin: 0; font-size: 0.6rem; opacity: 1; }
+  .mb-who-table .mb-v { height: 34px; line-height: 1.05; }
+  .mb-who-table .mb-v b { font-size: 0.9rem; }
+  .mb-who-table .mb-heads th { padding: 3px 1px; font-size: 0.6rem; white-space: normal; }
+  .mb-who-table .mb-who-name { position: sticky; left: 0; z-index: 1; width: 96px; padding-right: 3px; font-size: 0.78rem; background: var(--panel); }
+  .mb-matchup th { padding: 4px 0 2px; font-size: 0.62rem; white-space: normal; }
+}

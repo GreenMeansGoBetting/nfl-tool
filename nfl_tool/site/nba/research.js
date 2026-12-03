@@ -1787,7 +1787,7 @@ function renderToolbar() {
   el("rs-toolbar").innerHTML = menu("pos", "Position", [["", "All"], ["PG", "PG"], ["SG", "SG"], ["SF", "SF"], ["PF", "PF"], ["C", "C"]], "Only players at this position")
     + `<span class="sim-seg">${[[false, "With A Line", "Only players the books have a line for"], [true, "Every Player", `Every rotation player (${ROTATION_MIN}+ minutes a game), with a line or not`]]
       .map(([v, label, tip]) => `<button type="button" class="view-toggle-btn${LIST.every === v ? " active" : ""}" data-list-every="${v}" title="${tip}">${label}</button>`).join("")}</span>`
-    + (LIST.game ? `<button type="button" class="view-toggle-btn" data-list-game="" title="Show every game again">${(() => { const g = gamesOn(days()[dayIndex]).find((x) => String(x.game_id) === String(LIST.game)); return g ? `${g.away} @ ${g.home}` : ""; })()} &times;</button>` : "");
+    + (LIST.game ? `<button type="button" class="view-toggle-btn" data-list-game="" title="Show every game again">${(() => { const g = gamesOn(days()[dayIndex]).find((x) => String(x.game_id) === String(LIST.game)); return g ? `${g.away} @ ${g.home}` : ""; })()} &times;</button>` : "") + phoneSort();
 }
 function renderList() {
   const date = days()[dayIndex];
@@ -1820,7 +1820,51 @@ function renderList() {
     return head + row(x) + (PANEL && !x.past && OPEN === openKey(x) ? `<tr class="rs-panel-row"><td colspan="${C.length}">${panel(x)}</td></tr>` : ""); // row() set its market
   }).join("");
   el("rs-list").innerHTML = `<div class="nba-box sim-listbox"><div class="sim-scroll"><table class="data-table sim-list rs-list">${listHead()}<tbody>${body}</tbody></table></div></div>`;
+  phoneList();
   fitTags();
+}
+// ---- The lists on a phone (2026-12-03) ----
+// At 760px and under each row is a block (sim.css, "The prop lists on a phone"): the header row is gone
+// from over the numbers, so every cell carries its own label (data-l) and the first cell of each group the
+// group's name (data-band), over as many cells as it has (--n). A computer draws the same table as ever.
+const PHONE_FIRST = 40; // a block is taller than a row: All Props' 1,000+ would be 200 screens
+const PHONE_LABEL = { "Opp Allows": "Allows", "Type Matchup": "Type", "Last Game": "Last" }; // a tile is 40 px wide
+const PHONE_DEF = ["Allows", "Type"];
+let phoneAll = false; // "Show All" was pressed, or the open row is past the first 40
+const plainLabel = (c) => c.label.replace("<br>", " ");
+function phoneSort() {
+  const cols = shownCols().filter((c) => c.key);
+  return `<span class="phone-only rs-phone-sort"><label class="sim-menu"><span>Sort By</span><select id="rs-phone-sort">${cols.map((c) => `<option value="${c.key}"${c.key === LIST.sort ? " selected" : ""}>${c.hit ? `${plainLabel(c)} Hit Rate` : c.key === "ro" ? "Over Reads" : c.key === "ru" ? "Under Reads" : plainLabel(c)}</option>`).join("")}</select></label>`
+    + `<button type="button" class="view-toggle-btn" id="rs-phone-dir" aria-label="Turn the order around">${LIST.dir < 0 ? "High To Low &#9662;" : "Low To High &#9652;"}</button></span>`;
+}
+function phoneList() {
+  const scroll = document.querySelector("#rs-list .sim-scroll");
+  const rows = [...scroll.querySelector("tbody").rows];
+  const plays = rows.filter((tr) => tr.matches(".sim-row"));
+  const band = (c, l) => (c.hit ? "Hit Rate - Over The Line" : c.game ? (PAST ? "That Game" : "Tonight's Game") : c.read ? "Reads"
+    : PHONE_DEF.includes(l) ? "Defense" : c.cls || ["Stat", "Line", "Over", "Under"].includes(l) ? "" : "His Numbers");
+  const cells = shownCols().map((c) => { const l = PHONE_LABEL[plainLabel(c)] || plainLabel(c); return { l, band: band(c, l) }; });
+  cells.forEach((c, i) => { c.n = c.band && (!i || cells[i - 1].band !== c.band) ? cells.slice(i).findIndex((q) => q.band !== c.band) : 0; if (c.n < 0) c.n = cells.length - i; });
+  for (const tr of plays) {
+    cells.forEach((c, i) => {
+      const td = tr.cells[i];
+      td.dataset.l = c.l;
+      if (c.band) td.dataset.in = c.band.split(" ")[0];
+      if (!c.n) return;
+      td.dataset.band = c.n < 4 ? c.band.split(" - ")[0] : c.band;
+      td.style.setProperty("--n", c.n);
+    });
+  }
+  if (plays.length <= PHONE_FIRST) return;
+  const later = rows.slice(rows.indexOf(plays[PHONE_FIRST]));
+  later.forEach((tr) => tr.classList.add("phone-later"));
+  phoneAll = phoneAll || later.some((tr) => tr.matches(".open"));
+  scroll.classList.toggle("phone-all", phoneAll);
+  scroll.insertAdjacentHTML("beforeend", `<button type="button" class="view-toggle-btn phone-more">Show All ${plays.length}</button>`);
+  scroll.lastElementChild.addEventListener("click", () => {
+    phoneAll = true;
+    scroll.classList.add("phone-all");
+  });
 }
 // Tags fill at most two lines, the same box on every row: the ones that don't fit fold into a
 // "+N" pill naming them on hover (the site's table rule).
@@ -1906,6 +1950,10 @@ function render() {
 }
 
 document.addEventListener("change", (e) => {
+  if (e.target.id === "rs-phone-sort") {
+    Object.assign(LIST, { sort: e.target.value, dir: -1 });
+    return renderList();
+  }
   const sel = e.target.closest("[data-list]");
   if (sel) {
     LIST[sel.dataset.list] = sel.value;
@@ -1922,6 +1970,10 @@ document.addEventListener("click", (e) => {
   if (e.target.closest("[data-list-game]")) {
     LIST.game = "";
     renderGamePicker();
+    return renderList();
+  }
+  if (e.target.closest("#rs-phone-dir")) {
+    LIST.dir = -LIST.dir;
     return renderList();
   }
   const every = e.target.closest("[data-list-every]");

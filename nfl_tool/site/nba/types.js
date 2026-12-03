@@ -17,7 +17,11 @@ const ptRgb = (abbr) => [0, 2, 4].map((i) => parseInt((ptTeam(abbr).color || "55
 const ptEsc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
 const PT_LETTERS = "ABCDEFGHIJKL".split("");
-const PT_COL_W = 50;
+const PT_PHONE = window.matchMedia("(max-width: 760px)"); // a phone: tighter columns (types.css)
+const ptColW = () => (PT_PHONE.matches ? 38 : 50);
+const PT_LEAD_PHONE = { 170: 108, 84: 54, 58: 36, 52: 34, 50: 36 }; // a lead column's width on a computer -> on a phone
+const ptLead = (widths) => (PT_PHONE.matches ? widths.map((w) => PT_LEAD_PHONE[w]) : widths);
+const ptBand = (name) => (PT_PHONE.matches ? `<span class="pt-band">${name}</span>` : name); // stays in view while its columns go by
 const PT_GAP_W = 6;
 // [field, label, full name]; the mix arrives in shot_types.F order
 const PT_GROUPS = [
@@ -63,16 +67,16 @@ function ptHead(lead, groups, sortKey, dir) {
     return `<th class="${classes}${key ? " pt-sort" : ""}${on ? " pt-sorted" : ""}"${span ? ' rowspan="2"' : ""}${key ? ` data-sort="${key}" title="${ptEsc(name || label)}: click to sort"` : ""}>${label}${on ? `<i class="pt-arrow">${dir > 0 ? "&#9660;" : "&#9650;"}</i>` : ""}</th>`;
   };
   const groupRow = `<tr class="od-ggroups">${lead.map((l) => sortTh(l.sort, l.label, l.label, `pt-lead${l.stick ? " pt-stick" : ""}`, true)).join("")}${groups.map(([name, g, cols], gi) =>
-    `${gi ? gap("th") : ""}${cols.length === 1 ? sortTh(cols[0][0], cols[0][1], cols[0][2], `${g} od-gone`, true) : `<th class="${g}" colspan="${cols.length}">${name}</th>`}`).join("")}</tr>`;
+    `${gi ? gap("th") : ""}${cols.length === 1 ? sortTh(cols[0][0], cols[0][1], cols[0][2], `${g} od-gone`, true) : `<th class="${g}" colspan="${cols.length}">${ptBand(name)}</th>`}`).join("")}</tr>`;
   const labelRow = `<tr class="od-glabels">${groups.filter(([, , cols]) => cols.length > 1).map(([, g, cols]) =>
     cols.map(([key, label, name], i) => sortTh(key, label, name, cls(g, i, cols.length))).join("")).join("")}</tr>`;
   return groupRow + labelRow;
 }
 function ptColgroup(leadWidths, groups) {
   return `<colgroup>${leadWidths.map((w) => `<col style="width:${w}px">`).join("")}${groups.map(([, , c], gi) =>
-    `${gi ? `<col style="width:${PT_GAP_W}px">` : ""}${c.map(() => `<col style="width:${PT_COL_W}px">`).join("")}`).join("")}</colgroup>`;
+    `${gi ? `<col style="width:${PT_GAP_W}px">` : ""}${c.map(() => `<col style="width:${ptColW()}px">`).join("")}`).join("")}</colgroup>`;
 }
-const ptWidth = (leadWidths, groups) => leadWidths.reduce((a, b) => a + b, 0) + groups.reduce((a, g) => a + g[2].length, 0) * PT_COL_W + (groups.length - 1) * PT_GAP_W;
+const ptWidth = (leadWidths, groups) => leadWidths.reduce((a, b) => a + b, 0) + groups.reduce((a, g) => a + g[2].length, 0) * ptColW() + (groups.length - 1) * PT_GAP_W;
 function ptMixCells(row, ranks, total, groups) {
   const cls = (g, i, n) => `${g} od-gt${i === 0 ? " od-gl" : ""}${i === n - 1 ? " od-gr" : ""}`;
   return groups.map(([, g, cols], gi) => `${gi ? '<td class="od-ggap"></td>' : ""}${cols.map(([key, , name], i) => {
@@ -93,8 +97,8 @@ function ptTypesTab() {
   }).filter((r) => r.n);
   const ranks = Object.fromEntries(PT_COLS.map(([k]) => [k, ptRanks(rows.map((r) => r[k]))]));
   const lead = [{ label: "Type", stick: true }, { label: "Players" }];
-  const widths = [58, 52];
-  const NAMES_W = 330;
+  const widths = ptLead([58, 52]);
+  const NAMES_W = PT_PHONE.matches ? 260 : 330;
   const body = rows.map((r, ri) => `<tr class="pt-pick" data-type="${r.L}" title="Every ${r.L} player"><td class="pt-stick">${ptBadge(r.L)}</td><td><div class="od-tile pt-tile"><b>${r.n}</b></div></td>${ptMixCells(r, Object.fromEntries(PT_COLS.map(([k]) => [k, ranks[k][ri]])), rows.length, PT_GROUPS)}<td class="od-ggap"></td><td class="pt-names od-g3 od-gt od-gl od-gr">${r.top.map((p) => playerClick(p.id, ptEsc(p.name))).join(", ")}</td></tr>`).join("");
   // the shared header plus one more band: who shoots the most in each type
   const [groupRow, labelRow] = ptHead(lead, PT_GROUPS, null, 1).split("</tr>");
@@ -128,7 +132,7 @@ function ptPlayersTab() {
     <input type="search" id="pt-q" placeholder="Find A Player" aria-label="Find a player" value="${ptEsc(ptView.q)}">
     <span class="pt-count">${rows.length} of ${all.length} players</span>`;
   const lead = [{ label: "Player", stick: true, sort: "name" }, { label: "Team" }, { label: "Type", sort: "type" }, { label: "Shots", sort: "n" }];
-  const widths = [170, 52, 84, 50];
+  const widths = ptLead([170, 52, 84, 50]);
   const nRanks = ptRanks(all.map((p) => p.n));
   const nRank = Object.fromEntries(all.map((p, i) => [p.id, nRanks[i]]));
   const body = rows.map((p) => {
@@ -177,7 +181,7 @@ function ptDefenseTab() {
   const lg = def.team_games;
   const leagueVal = (L) => (stat === "fg" ? (100 * def.league[L][1]) / def.league[L][0] : ({ pts: def.league[L][2], m3: def.league[L][3], shots: def.league[L][0] })[stat] / lg);
   const cls = (i, n) => `od-g1 od-gt${i === 0 ? " od-gl" : ""}${i === n - 1 ? " od-gr" : ""}`;
-  const head = `<tr class="od-ggroups"><th class="pt-lead pt-stick" rowspan="2">Team</th><th class="od-g1" colspan="${letters.length}">${stat === "fg" ? "FG% Allowed" : `${statName} Allowed A Game`} To Each Type</th></tr>
+  const head = `<tr class="od-ggroups"><th class="pt-lead pt-stick" rowspan="2">Team</th><th class="od-g1" colspan="${letters.length}">${ptBand(`${stat === "fg" ? "FG% Allowed" : `${statName} Allowed A Game`} To Each Type`)}</th></tr>
     <tr class="od-glabels">${letters.map((L, i) => `<th class="${cls(i, letters.length)} pt-sort${sortL === L ? " pt-sorted" : ""}" data-dsort="${L}" title="Sort by what each defense allows type ${L}">${ptBadge(L)}</th>`).join("")}</tr>`;
   const leagueRow = `<tr><td class="pt-stick pt-name">League<small>a team-game</small></td>${letters.map((L, i) => `<td class="${cls(i, letters.length)}"><div class="od-tile pt-tile" title="League: ${fmt(leagueVal(L))}"><b>${fmt(leagueVal(L))}</b></div></td>`).join("")}</tr>`;
   const body = order.map((t) => {
@@ -191,8 +195,9 @@ function ptDefenseTab() {
       return `<td class="${cls(i, letters.length)}"><div class="od-tile pt-tile${thin ? " pt-thin" : ""}" style="${rk && !thin ? ptRankStyle(rk, ranks[L].n) : ""}" title="${ptEsc(tip)}"><b>${fmt(v)}</b></div></td>`;
     }).join("")}</tr>`;
   }).join("");
-  const width = 84 + letters.length * PT_COL_W;
-  ptEl("pt-body").innerHTML = `<table class="data-table od-grid pt-grid" style="width:${width}px"><colgroup><col style="width:84px">${letters.map(() => `<col style="width:${PT_COL_W}px">`).join("")}</colgroup><thead>${head}</thead><tbody>${leagueRow}${body}</tbody></table>`;
+  const teamW = PT_PHONE.matches ? 46 : 84;
+  const width = teamW + letters.length * ptColW();
+  ptEl("pt-body").innerHTML = `<table class="data-table od-grid pt-grid" style="width:${width}px"><colgroup><col style="width:${teamW}px">${letters.map(() => `<col style="width:${ptColW()}px">`).join("")}</colgroup><thead>${head}</thead><tbody>${leagueRow}${body}</tbody></table>`;
 }
 
 function ptFoot() {
@@ -266,7 +271,7 @@ function ptTonightTab() {
     ["Defense Vs His Type", "od-g2", [["m3", "+/- Avg", "Players of his type against tonight's defense: threes over / under their own averages"], ["m3_hit", "Beat Avg", "How many of those games they beat their own average"]]],
   ];
   const lead = [{ label: "Player", stick: true }, { label: "Team" }, { label: "Type" }, { label: "Vs" }];
-  const widths = [170, 52, 84, 52];
+  const widths = ptLead([170, 52, 84, 52]);
   const fmt = (v) => `${v > 0 ? "+" : ""}${v.toFixed(1)}`;
   const cls = (g, i, n) => `${g} od-gt${i === 0 ? " od-gl" : ""}${i === n - 1 ? " od-gr" : ""}`;
   const tile = (style, text, tip, thin) => `<div class="od-tile pt-tile${thin ? " pt-thin" : ""}" style="${style}" title="${ptEsc(tip)}"><b>${text}</b></div>`;
@@ -308,6 +313,7 @@ function ptTonightTab() {
     : `<p class="no-data-note">No games this day.</p>`;
 }
 
+PT_PHONE.addEventListener("change", () => DATA && ptRender());
 function ptRender() {
   document.querySelectorAll(".pt-tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === ptView.tab));
   if (ptView.tab === "tonight") ptTonightTab();

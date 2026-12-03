@@ -154,3 +154,17 @@
   .ss-cread { grid-column: 1 / 2; }
   .ss-crow .ss-tiles { grid-column: 2 / 3; justify-self: end; }
 }
+/* A phone: a row is two lines, who and his game, then the read and its three tiles (it was two screens wide) */
+@media (max-width: 760px) {
+  .section-wrap:has(.ss-box) { padding-left: 8px; padding-right: 8px; }
+  .data-table.ss-grid.ss-list, .ss-list > thead, .ss-list > tbody { display: block; width: auto; }
+  .ss-list > thead > tr, .ss-list > tbody > tr, .ss-list > thead > tr > th, .ss-list > tbody > tr > td[colspan] { display: block; }
+  .ss-list > tbody > tr[data-game] { display: grid; grid-template-columns: minmax(0, 1fr) repeat(3, 62px); align-items: center; gap: 2px 3px; margin-bottom: 5px; padding: 5px; border-radius: 9px; background: var(--panel-2); }
+  .ss-list > tbody > tr[data-game] > td { width: auto; padding: 0; background: none; }
+  .ss-list > tbody > tr[data-game] > td.pt-name { order: 1; grid-column: 1 / 4; }
+  .ss-list > tbody > tr[data-game] > td.ss-game { order: 2; grid-column: 4 / 5; text-align: right; color: var(--text); white-space: nowrap; font-size: 0.68rem; }
+  .ss-list > tbody > tr[data-game] > td.ss-read { order: 3; font-size: 0.82rem; }
+  .ss-list > tbody > tr[data-game] > td:not(.pt-name, .ss-game, .ss-read) { order: 4; }
+  .ss-list > tbody > tr[data-game] > td small { color: var(--text); }
+  .ss-list .ss-tile small { font-size: 0.57rem; letter-spacing: -0.02em; }
+}

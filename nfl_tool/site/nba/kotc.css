@@ -142,3 +142,16 @@ html:not(.is-owner):not(.local-dev) .kotc-log { display: none; }
   .kotc-player { min-width: 170px; }
   .kotc-face { display: none; }
 }
+/* A phone: tighter columns (never in a saved image, .kotc-capturing) */
+@media (max-width: 760px) {
+  .kotc-capture:not(.kotc-capturing) .kotc-table th, .kotc-capture:not(.kotc-capturing) .kotc-table td { padding-left: 3px; padding-right: 3px; }
+  .kotc-capture:not(.kotc-capturing) .kotc-table th { font-size: 0.6rem; letter-spacing: 0; color: var(--text); }
+  .kotc-capture:not(.kotc-capturing) .kotc-table { font-size: 0.8rem; }
+  .kotc-capture:not(.kotc-capturing) .kotc-player { box-sizing: border-box; min-width: 124px; max-width: 124px; gap: 4px; }
+  .kotc-capture:not(.kotc-capturing) .kotc-who { min-width: 0; }
+  .kotc-capture:not(.kotc-capturing) .kotc-who b { overflow: hidden; text-overflow: ellipsis; letter-spacing: -0.02em; }
+  /* his name stays in view while the columns go by, not his place */
+  .kotc-capture:not(.kotc-capturing) .data-table.kotc-table:has(.kotc-rank) :is(th, td):first-child:not([colspan]) { position: static; box-shadow: none; }
+  .kotc-capture:not(.kotc-capturing) .data-table.kotc-table:has(.kotc-rank) :is(thead th:nth-child(2), td.kotc-player) { position: sticky; left: 0; z-index: 2; background-color: var(--panel-2); box-shadow: 4px 0 6px -4px rgba(0, 0, 0, 0.6); }
+  .kotc-capture:not(.kotc-capturing) .kotc-sub { color: var(--text); }
+}

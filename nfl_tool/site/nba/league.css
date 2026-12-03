@@ -32,3 +32,21 @@
 .lsc-grid tr.lsc-dim .lsc-tile { filter: grayscale(1); opacity: 0.5; }
 .lsc-grid tr.lsc-dim .lsc-logo { filter: grayscale(1); opacity: 0.6; }
 .lsc-grid tr.lsc-spacer td { height: 8px; padding: 0; background: transparent !important; box-shadow: none; }
+/* A phone: eight columns to a screen instead of six, a button a group, and a group's name that stays in
+   view while its columns go by (league.js PHONE) */
+.lsc-jump { display: none; }
+@media (max-width: 760px) {
+  .section-wrap:has(> .lsc-wrap) { padding-left: 8px; padding-right: 8px; }
+  .lsc-jump { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 8px; }
+  .lsc-jump button { --zg: var(--accent-rgb); flex: 1 0 auto; min-height: 34px; padding: 4px 9px; border: 0; border-radius: 8px; background: rgba(var(--zg), 0.3); color: var(--text); font: 700 0.84rem var(--font-display); letter-spacing: 0.02em; text-transform: uppercase; }
+  .lsc-jump .od-g1 { --zg: 70, 130, 220; }
+  .lsc-jump .od-g2 { --zg: 150, 100, 220; }
+  .lsc-jump .od-g3 { --zg: 128, 128, 128; }
+  .data-table.lsc-grid th, .data-table.lsc-grid td { padding-left: 1px; padding-right: 1px; }
+  .data-table.lsc-grid .od-ggroups th { padding: 5px 0 2px; text-align: left; }
+  .lsc-band { position: sticky; left: 50px; padding: 0 4px; }
+  .lsc-grid .od-glabels th { font-size: 0.62rem; color: var(--text); overflow: hidden; }
+  .lsc-tile b { font-size: 0.86rem; letter-spacing: -0.02em; }
+  .lsc-ranks .lsc-tile b { font-size: 0.78rem; }
+  .lsc-logo { border-left-width: 3px; }
+}

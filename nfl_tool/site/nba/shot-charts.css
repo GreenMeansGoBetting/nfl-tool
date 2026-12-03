@@ -34,3 +34,10 @@
   .shc-pick select { max-width: 100%; }
   .shc-table { min-width: 640px; }
 }
+/* A phone: the zone table tighter, its zone names pinned */
+@media (max-width: 760px) {
+  .shc-table { min-width: 0; font-size: 0.78rem; }
+  .shc-table th, .shc-table td { padding-left: 3px; padding-right: 3px; }
+  .data-table.shc-table thead th { font-size: 0.6rem; letter-spacing: 0; color: var(--text); }
+  .data-table.shc-table tbody td:first-child:not([colspan]) { width: 62px; white-space: normal; line-height: 1.1; }
+}

@@ -60,3 +60,20 @@ tr.pt-pick:hover td.pt-stick { background: var(--panel-2); }
   padding: 10px 6px 3px; color: var(--muted); border-bottom: 1px solid var(--border); background: var(--panel); }
 /* a group header longer than its columns wraps (Tonight: "Defense Vs His Type" over two columns) */
 .pt-grid .od-ggroups th[colspan] { white-space: normal; line-height: 1.1; }
+/* A phone: tighter columns (types.js PT_PHONE), the name column slimmer and still pinned */
+@media (max-width: 760px) {
+  .section-wrap:has(.pt-wrap) { padding-left: 8px; padding-right: 8px; }
+  .data-table.pt-grid th, .data-table.pt-grid td { padding-left: 1px; padding-right: 1px; }
+  .pt-grid .od-ggroups th[colspan] { text-align: left; }
+  .pt-band { position: sticky; left: 50px; display: inline-block; padding: 0 4px; }
+  .pt-grid:has(td.pt-name .player-click) .pt-band { left: 112px; }
+  .pt-grid .od-glabels th { font-size: 0.6rem; color: var(--text); overflow: hidden; }
+  .pt-grid .od-ggroups th.pt-lead, .pt-grid .od-ggroups th.od-gone { font-size: 0.6rem; color: var(--text); }
+  .pt-tile b { font-size: 0.84rem; }
+  .pt-grid td.pt-name { font-size: 0.78rem; padding-left: 3px; }
+  .pt-grid td.pt-name small, .pt-grid td.pt-names { color: var(--text); }
+  .pt-grid .pt-type-cell .pt-letter { zoom: 0.72; }
+  .pt-grid .od-glabels .pt-letter { zoom: 0.85; }
+  .pt-grid td.pt-stick:has(+ td.od-g1) small { display: none; } /* "League": the header says a game */
+  .pt-count, .pt-foot { color: var(--text); }
+}

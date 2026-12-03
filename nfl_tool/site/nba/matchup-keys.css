@@ -199,3 +199,43 @@
 .mk-tp-out .player-click { text-decoration: line-through; }
 /* the note never widens the box: it wraps to the tables' width */
 .mk-tnote { margin: 6px 4px 0; font-size: 0.78rem; color: var(--text); width: 0; min-width: calc(100% - 8px); }
+/* A phone (2026-12-03): the two-team tables show both teams at once, no swiping */
+@media (max-width: 760px) {
+  /* Categories: the category's name on its own line, then each team's three tiles under it */
+  .mk-cats { overflow-x: visible; }
+  .mk-cline { min-width: 0; grid-template-columns: 1fr 1fr 1.15fr 1fr 1fr 1.15fr; grid-auto-rows: 32px; }
+  .mk-cline > span:empty { display: none; }
+  .mk-cline > .mk-cname, .mk-cline > .mks-note { grid-column: 1 / -1; }
+  .mk-cline .rs-t { gap: 3px; min-width: 0; font-size: 0.92rem; }
+  .mk-cline .rs-t:has(.mk-cap) { flex-direction: column; gap: 0; line-height: 1; }
+  .mk-cline .rs-t:has(.mk-cap) img { display: none; } /* the team is in the heads above */
+  .mk-cline .mk-cap { font-size: 0.56rem; opacity: 1; }
+  .mk-cline .rs-t.rs-h { font-size: 0.66rem; }
+  .mk-cline .rs-t.rs-h img { width: 14px !important; height: 14px !important; }
+  .mk-chead { padding: 0 7px; }
+  .mk-chead .mk-cline { grid-auto-rows: 26px; }
+  .mk-cline .rs-read img, .mk-open .rs-read img { display: none; } /* "MIA Edge" names its team */
+  .mk-open .mk-sb { min-height: 0; }
+  .mk-sb .rs-g.rs-wide { --rs-lw: 78px; column-gap: 3px; }
+  .mk-sb .rs-t { font-size: 0.8rem; letter-spacing: -0.02em; }
+  .mk-sb .rs-t.rs-h { flex-direction: column; gap: 1px; padding: 2px 0; font-size: 0.58rem; }
+  .mk-sb .rs-t.rs-corner { flex-direction: row; align-items: center; gap: 3px; }
+  .mk-bh { font-size: 0.98rem; text-align: center; white-space: normal; }
+  /* Player Types: the players wrap in a slim column beside their team's numbers */
+  .mk-types { width: auto; }
+  .data-table.mk-tgrid { border-spacing: 2px; width: 100%; table-layout: fixed; }
+  .mk-tgrid th, .mk-tgrid td { width: 11%; }
+  .mk-tgrid .mk-trl { width: 7%; padding: 0; }
+  .mk-tgrid th.mk-trl { font-size: 0.5rem; letter-spacing: 0; color: var(--text); }
+  .mk-tgrid th.mk-trh, .mk-tgrid td.mk-tpl { width: 24.5%; min-width: 0; }
+  .mk-tgrid td.mk-tpl { white-space: normal; font-size: 0.66rem; line-height: 1.3; }
+  .mk-tp { max-width: calc(100% - 2px); padding: 0 5px; margin: 1px; }
+  .mk-tp .player-click { overflow: hidden; text-overflow: ellipsis; }
+  .mk-trh > div { flex-direction: column; justify-content: center !important; gap: 1px; padding: 0 2px; font-size: 0.62rem; letter-spacing: 0; text-align: center; }
+  .mk-trh > div img { display: none; }
+  .mk-trh small { font-size: 0.54rem; white-space: nowrap; }
+  .mk-tch > div { flex-direction: column; gap: 0; padding: 0; font-size: 0.64rem; text-align: center; }
+  .mk-tch > div img { display: none; }
+  .mk-tch small { font-size: 0.5rem; white-space: normal; }
+  .mk-tt b { font-size: 0.8rem; }
+}

@@ -397,6 +397,14 @@ window.GMGSettings = { open: openGmgSettings };
 // "only when people click into nhl today").
 const GMG_UPDATES = [
   {
+    id: "2026-12-03c",
+    heading: "NBA On Your Phone",
+    items: [
+      ["🏀", "<b>NBA Props, Built For Your Phone</b>: on All Props, Points, Threes, Rebounds and Assists, each play now shows the player, the line, the prices and his numbers together, with no swiping. Tap a play for the full breakdown, and use Sort By over the list to change the order."],
+      ["📊", "<b>The Big NBA Tables Fit Better</b>: Matchup Keys and Slate Standouts show whole on your screen, the League Stats Chart has buttons that jump to Offense, Defense and Game &amp; Betting, and names stay in view when you swipe. Nothing changes on a computer."],
+    ],
+  },
+  {
     id: "2026-12-03b",
     heading: "NHL On Your Phone",
     items: [

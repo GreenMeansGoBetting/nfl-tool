@@ -224,6 +224,14 @@ automatically." It was NHL Best Plays' popup; now `site/ytd.js` draws it for eve
   thing needs `cursor: pointer`, or a tap on it also pops its note.
 - The phone top bar's logo row scrolls away and only the menu row stays (`.topbar` `top: -44px`,
   the 36px row + 8px padding). Test for all of these: `tests/test_phone_site.py`.
+- **Wide NBA tables on a phone** (2026-12-03): a table stays a table where comparing columns is the
+  point, with slimmer columns and its name pinned (League Stats Chart, Player Types, First Basket, King of
+  the Court, Zone Matchup Targets, the player card's game log); a two-team table or a read list shows
+  whole, no swiping (Matchup Keys' Categories, Summary and Player Types; Slate Standouts; the card's Odds
+  and Shot Chart). Column widths set in JS come from a `matchMedia` check (`COL_W()` in league.js,
+  `ptColW()` / `ptLead()` in types.js), so a computer's HTML never changes. League's three buttons slide
+  to a group (`phoneJump`). King of the Court's saved image keeps the computer look
+  (`:not(.kotc-capturing)`). Tests: `NbaTables` in `tests/test_phone_site.py`.
 - Test phone layout with a signed-in account (`SiteBrowser.user`), or the topbar overflow won't
   show up locally. The Settings gear in the top bar is local only: remove it before judging widths.
 

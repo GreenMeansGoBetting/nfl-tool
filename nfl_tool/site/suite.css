@@ -118,6 +118,24 @@ html:not(.is-owner):not(.local-dev):not(.suite-public) .nba-soon { display: bloc
   .nba-shot-chart, .nba-shot-table { flex: none; width: 100%; }
   .nba-shot-seg { flex-wrap: wrap; }
   .nba-shot-opt { padding: 4px 8px; }
+  /* The card's tables on a phone: the zone table and the odds whole on the screen, the game log tighter */
+  .nba-shot-match { font-size: 0.74rem; }
+  .data-table.nba-shot-match th, .data-table.nba-shot-match td { padding-left: 1px; padding-right: 1px; text-align: center; }
+  .data-table.nba-shot-match thead th { font-size: 0.54rem; letter-spacing: -0.02em; color: var(--text); }
+  .data-table.nba-shot-match tbody td:first-child:not([colspan]) { width: 48px; min-width: 48px; padding-left: 2px; text-align: left; white-space: normal; line-height: 1.1; }
+  .data-table.nba-shot-match { border-spacing: 2px; }
+  .data-table.nba-shot-match tbody td.num { font-size: 0.74rem; letter-spacing: -0.03em; }
+  .data-table.nba-shot-match .nba-shot-group td { text-align: left; }
+  .nba-shot-match .nba-shot-read { padding: 1px 3px; font-size: 0.64rem; letter-spacing: -0.02em; }
+  .data-table.nba-pc-odds th, .data-table.nba-pc-odds td { padding-left: 3px; padding-right: 3px; font-size: 0.78rem; }
+  .data-table.nba-pc-odds thead th { font-size: 0.6rem; letter-spacing: 0; color: var(--text); white-space: normal; }
+  .nba-pc-odds .bo-pill { vertical-align: middle; flex-direction: column; gap: 0; padding: 2px 5px; line-height: 1.15; }
+  .nba-pc-odds .bo-pill small { font-size: 0.62rem; color: var(--text); }
+  .nba-pc-odds .nba-pc-save { margin-left: 3px; }
+  .data-table.nba-pc-log th, .data-table.nba-pc-log td { padding-left: 3px; padding-right: 3px; font-size: 0.76rem; letter-spacing: -0.01em; }
+  .data-table.nba-pc-log thead th { font-size: 0.58rem; color: var(--text); }
+  .nba-pc-log td:nth-child(2) .team-logo, .nba-pc-log td:nth-child(2) img { display: none; } /* the team's letters stay */
+  .nba-pc-log .pick-result { padding: 1px 4px; margin-right: 2px; font-size: 0.6rem; }
 }
 
 /* The NBA testing banner (Points, Threes, First Basket; moved here from points.css 2026-10-23 when

@@ -7,11 +7,15 @@
 * scrolled down, only the top bar's menu row stays on a phone's screen;
 * a tap on a plain cell shows its title note; where a tap already does something it
   still does only that, and press-and-hold shows the note; a mouse never sees one."""
+import copy
 import unittest
 
 from helpers import SAMPLE_BUILT_UTC  # first: puts tools/ on the import path  # noqa: F401
 
 from site_browser import SiteBrowser
+import test_nba_kotc_site as kotc_site
+import test_nba_research_site as research_site
+import test_nba_standouts_site as standouts_site
 
 SITE = None
 PHONE = None
@@ -163,6 +167,156 @@ class NhlLists(unittest.TestCase):
             self.assertEqual(got, {"row": "table-row", "hidden": 0, "extra": [], "bar": True})
         finally:
             page.close()
+
+
+class NbaLists(unittest.TestCase):
+    """The prop lists: each play a block a phone shows whole, and its opened panel too."""
+    PAGES = ("all-props", "points", "threes", "rebounds", "assists")
+    CUT = """(sel) => [...document.querySelectorAll(sel)].filter((e) => { const r = e.getBoundingClientRect(); return r.width && (r.left < -1 || r.right > innerWidth + 1); })
+      .map((e) => `${e.className}: ${e.textContent.trim().slice(0, 30)}`)"""
+
+    @classmethod
+    def setUpClass(cls):
+        SITE.nba, SITE.nba_props = copy.deepcopy(research_site.DATA), research_site.PROPS
+        quotes = SITE.nba["book_odds"]["AAA_BBB"]["props"]
+        quotes["threes"], quotes["assists"] = ({"1": {"name": "Player One", "q": research_site.quotes(n)}} for n in (1.5, 6.5))
+
+    @classmethod
+    def tearDownClass(cls):
+        SITE.nba = SITE.nba_props = None
+
+    def open_list(self, name, width=390, lines=0):
+        if lines:
+            props = copy.deepcopy(research_site.PROPS)
+            people = props["seasons"]["2027"]["players"]
+            for i in range(lines):
+                people[str(100 + i)] = {**people["1"], "name": f"Extra {i}", "log": [g[:5] + [5 + i] + g[6:] for g in people["1"]["log"]]}
+            SITE.nba_props = props
+        page = open_phone(f"nba/{name}.html", "#rs-list .sim-row")
+        page.set_viewport_size({"width": width, "height": 844})
+        return page
+
+    def test_a_play_shows_whole_with_no_swiping(self):
+        for name in self.PAGES:
+            for width in (360, 390):
+                page = self.open_list(name, width)
+                try:
+                    self.assertEqual(page.evaluate(self.CUT, "#rs-list .sim-row > td"), [], f"{name} at {width}")
+                    self.assertTrue(page.evaluate("() => { const b = document.querySelector('#rs-list .sim-scroll'); return b.scrollWidth <= b.clientWidth + 1 && document.documentElement.scrollWidth <= innerWidth; }"), f"{name} at {width}")
+                    got = page.evaluate("() => { const tr = document.querySelector('#rs-list .sim-row'); return { l: [...tr.cells].filter((td) => td.offsetWidth).map((td) => td.dataset.l), row: getComputedStyle(tr).display }; }")
+                    self.assertEqual(got["row"], "grid", name)
+                    self.assertNotIn(None, got["l"], name)
+                    self.assertTrue({"Line", "Over", "Under"} <= set(got["l"]), f"{name}: {got['l']}")
+                finally:
+                    page.close()
+
+    def test_every_tab_of_the_open_panel_fits(self):
+        for name in ("points", "rebounds", "assists"):
+            page = self.open_list(name, 360)
+            try:
+                page.evaluate("() => document.querySelector('#rs-list .sim-row').click()")
+                page.wait_for_selector(".rs-panel")
+                count = page.evaluate("() => document.querySelectorAll('.rs-panel .rs-tabs button').length")
+                self.assertGreater(count, 3)
+                for i in range(count):
+                    page.evaluate("(i) => document.querySelectorAll('.rs-panel .rs-tabs button')[i]?.click()", i)
+                    self.assertEqual(page.evaluate(self.CUT, ".rs-panel .rs-t, .rs-panel button"), [], f"{name}, tab {i}")
+            finally:
+                page.close()
+
+    def test_the_sort_menu_and_a_long_list_starts_at_forty(self):
+        page = self.open_list("points", lines=50)
+        try:
+            page.evaluate("() => document.querySelector('[data-list-every=\"true\"]').click()")  # no line on the extras
+            count = "() => [...document.querySelectorAll('#rs-list .sim-row')].filter((r) => r.offsetHeight).length"
+            total = page.evaluate("() => document.querySelectorAll('#rs-list .sim-row').length")
+            self.assertGreater(total, 50)
+            self.assertEqual(page.evaluate(count), 40)
+            page.evaluate("() => document.querySelector('.phone-more').click()")
+            self.assertEqual(page.evaluate(count), total)
+            first = "() => document.querySelectorAll('#rs-list .sim-row')[1].textContent"  # the one with a line leads either way
+            page.evaluate("() => { const s = document.getElementById('rs-phone-sort'); s.value = [...s.options].find((o) => /^Avg/.test(o.textContent)).value; s.dispatchEvent(new Event('change', { bubbles: true })); }")
+            high = page.evaluate(first)
+            self.assertIn("High To Low", page.text_content("#rs-phone-dir"))
+            page.evaluate("() => document.getElementById('rs-phone-dir').click()")
+            self.assertIn("Low To High", page.text_content("#rs-phone-dir"))
+            self.assertNotEqual(page.evaluate(first), high)
+            self.assertEqual(page.evaluate(count), total)  # stays open through a redraw
+        finally:
+            page.close()
+            SITE.nba_props = research_site.PROPS
+
+    def test_a_computer_keeps_the_table(self):
+        page = SITE.open("nba/points.html")
+        try:
+            page.wait_for_selector("#rs-list .sim-row")
+            got = page.evaluate("""() => ({ row: getComputedStyle(document.querySelector('#rs-list .sim-row')).display, head: !!document.querySelector('#rs-list thead').offsetHeight,
+              extra: ['.phone-only', '.phone-more'].filter((s) => document.querySelector(s)?.offsetWidth) })""")
+            self.assertEqual(got, {"row": "table-row", "head": True, "extra": []})
+        finally:
+            page.close()
+
+
+class NbaTables(unittest.TestCase):
+    """The wide tables: two teams on one screen, or a pinned name column and slimmer columns."""
+    @classmethod
+    def setUpClass(cls):
+        SITE.nba, SITE.nba_props = standouts_site.DATA, {"default": "2027", "seasons": {}}
+
+    @classmethod
+    def tearDownClass(cls):
+        SITE.nba = SITE.nba_props = None
+
+    def fits(self, page, sel):
+        self.assertEqual(page.evaluate("""(sel) => [...document.querySelectorAll(sel)].filter((e) => { const r = e.getBoundingClientRect(); return r.width && (r.left < -1 || r.right > innerWidth + 1); }).map((e) => e.className + e.textContent.trim().slice(0, 30))""", sel), [], sel)
+
+    def test_matchup_keys_shows_both_teams(self):
+        page = open_phone("nba/matchup-keys.html", "[data-mk-tab]")
+        try:
+            page.set_viewport_size({"width": 360, "height": 844})
+            for tab in page.evaluate("() => [...document.querySelectorAll('[data-mk-tab]')].map((b) => b.dataset.mkTab)"):
+                page.evaluate("(t) => document.querySelector(`[data-mk-tab=\"${t}\"]`).click()", tab)
+                page.evaluate("() => document.querySelectorAll('.mk-cats .mk-crow:first-of-type .mk-cline').forEach((e) => e.click())")
+                self.fits(page, ".mb-matchup td, .mk-cline > *, .mk-open .rs-t, .mk-tgrid td, .mk-tgrid th")
+        finally:
+            page.close()
+
+    def test_slate_standouts_rows_fit(self):
+        page = open_phone("nba/standouts.html", "#ss-body .ss-list tr[data-game]")
+        try:
+            page.set_viewport_size({"width": 360, "height": 844})
+            self.fits(page, "#ss-body .ss-list td")
+        finally:
+            page.close()
+
+    def test_the_league_chart_jumps_to_a_group(self):
+        page = open_phone("nba/league.html", "#lsc-body table")
+        try:
+            names = page.evaluate("() => [...document.querySelectorAll('.lsc-jump button')].map((b) => b.textContent)")
+            self.assertEqual(len(names), 3)
+            self.assertEqual(page.evaluate("() => COL_W()"), 38)
+            page.click(".lsc-jump button:last-child")
+            page.wait_for_function("() => { const box = document.getElementById('lsc-body'), h = [...box.querySelectorAll('.lsc-band')].pop().closest('th').getBoundingClientRect(); return box.scrollLeft > 300 && h.left < innerWidth / 2; }")
+            self.assertTrue(page.evaluate("() => { const td = document.querySelector('#lsc-body tbody td'); return td.getBoundingClientRect().left >= 0; }"))  # the team stays
+        finally:
+            page.close()
+        page = SITE.open("nba/league.html")
+        try:
+            page.wait_for_selector("#lsc-body table")
+            self.assertEqual(page.evaluate("() => [COL_W(), !!document.querySelector('.lsc-jump, .lsc-band')]"), [46, False])
+        finally:
+            page.close()
+
+    def test_king_of_the_court_keeps_the_name_in_view(self):
+        SITE.nba = kotc_site.nba_data()
+        page = open_phone("nba/promo-tools.html", ".kotc-table td.kotc-player")
+        try:
+            page.evaluate("() => { const t = document.querySelector('.kotc-table'); let b = t.parentElement; while (b.scrollWidth <= b.clientWidth + 1) b = b.parentElement; b.scrollLeft = 9999; }")
+            left = page.evaluate("() => document.querySelector('.kotc-table td.kotc-player').getBoundingClientRect().left")
+            self.assertTrue(0 <= left < 40, left)
+        finally:
+            page.close()
+            SITE.nba = standouts_site.DATA
 
 
 class TopBar(unittest.TestCase):

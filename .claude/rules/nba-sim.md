@@ -40,6 +40,20 @@ Part of the NBA rules; the shared ones (files, this season only, data, build) ar
   `tools/backtest/nba_points.py` (last-5 minutes overshoot is real; referees added nothing).
 - Tests: `tests/test_nba_props.py`.
 
+## The prop lists on a phone (2026-12-03)
+
+- At 760px and under each play on All Props, Points, Threes, Rebounds, Assists (and past nights) is a
+  **block, not a row** (last phone block of sim.css): player, line, prices, then labeled tiles under a
+  strip naming their group. The table's HTML is the same on a computer; `phoneList` (research.js) adds
+  each cell's label (`data-l`), its group (`data-band`, `--n` tiles wide, `data-in`). The block is 24
+  columns, so a group is 8, 6 or 4 tiles a row: **a new column lands in "His Numbers" by itself**; give it
+  a group in `band()` and a short name in `PHONE_LABEL` if it's wide.
+- The header row is gone there, so sorting is the Sort By menu + High To Low button (`phoneSort`).
+  Lists start at `PHONE_FIRST` (40) with Show All. Every teammate tag shows (no "+N" fold).
+- The opened panel shows a whole tab on the screen with no swiping. Its rules sit under
+  `:where(.rs-panel, .mk-open)` because Matchup Keys, Standouts and Dunk Digest load sim.css too.
+- Tests: `NbaLists` in `tests/test_phone_site.py` (every cell and every panel tab at 360 px).
+
 ## The game sim (`sim.py`): Points, Threes, Rebounds, Assists
 
 Every game played 10,000 times, possession by possession.

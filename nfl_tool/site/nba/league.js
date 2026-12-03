@@ -18,8 +18,9 @@ const el = (id) => document.getElementById(id);
 const team = (abbr) => DATA.teams[abbr] || { name: abbr, color: "555555", logo: "" };
 const teamRgb = (abbr) => [0, 2, 4].map((i) => parseInt((team(abbr).color || "555555").slice(i, i + 2), 16)).join(",");
 
-const COL_W = 46; // every stat column the same width (the owner: "I JUST WANT COLUMNS ALL equal")
-const TEAM_W = 58;
+const PHONE = window.matchMedia("(max-width: 760px)"); // a phone: tighter columns, and buttons that jump to a group (league.css)
+const COL_W = () => (PHONE.matches ? 38 : 46); // every stat column the same width (the owner: "I JUST WANT COLUMNS ALL equal")
+const TEAM_W = () => (PHONE.matches ? 42 : 58);
 const GAP_W = 6;
 
 // ---- schedule ----
@@ -71,7 +72,7 @@ function renderChart() {
   const gap = (tag) => `<${tag} class="od-ggap"></${tag}>`;
   const cls = (group, i, n) => `${group} od-gt${i === 0 ? " od-gl" : ""}${i === n - 1 ? " od-gr" : ""}`;
   const groupRow = `<tr class="od-ggroups"><th class="lsc-corner"></th>${GROUPS.map(([name, cols, g], gi) =>
-    `${gi ? gap("th") : ""}<th class="${g}" colspan="${cols.length}">${name}</th>`).join("")}</tr>`;
+    `${gi ? gap("th") : ""}<th class="${g}" colspan="${cols.length}">${PHONE.matches ? `<span class="lsc-band">${name}</span>` : name}</th>`).join("")}</tr>`;
   const labelRow = `<tr class="od-glabels"><th class="lsc-corner lsc-team-h">Team</th>${GROUPS.map(([, cols, g], gi) =>
     `${gi ? gap("th") : ""}${cols.map(([key, label, name], i) => {
       const on = key === view.sort;
@@ -89,13 +90,21 @@ function renderChart() {
     }).join("")}`).join("");
     return `<tr class="${isTop ? "lsc-top" : top.length ? "lsc-dim" : ""}"><td class="lsc-team"><button type="button" class="lsc-logo" data-team="${abbr}" style="--team:${teamRgb(abbr)}" title="${team(abbr).name} (${r.games} game${r.games === 1 ? "" : "s"}): open its game in Matchup Data"><img src="${team(abbr).logo}" alt="${abbr}" loading="lazy"></button></td>${cells}</tr>`;
   };
-  const width = TEAM_W + COLS.length * COL_W + (GROUPS.length - 1) * GAP_W;
-  const cols = `<colgroup><col style="width:${TEAM_W}px">${GROUPS.map(([, c], gi) => `${gi ? `<col style="width:${GAP_W}px">` : ""}${c.map(() => `<col style="width:${COL_W}px">`).join("")}`).join("")}</colgroup>`;
+  const width = TEAM_W() + COLS.length * COL_W() + (GROUPS.length - 1) * GAP_W;
+  const cols = `<colgroup><col style="width:${TEAM_W()}px">${GROUPS.map(([, c], gi) => `${gi ? `<col style="width:${GAP_W}px">` : ""}${c.map(() => `<col style="width:${COL_W()}px">`).join("")}`).join("")}</colgroup>`;
   const spacer = top.length && rest.length ? `<tr class="lsc-spacer"><td colspan="${1 + COLS.length + GROUPS.length - 1}"></td></tr>` : "";
   el("lsc-body").innerHTML = `<table class="data-table od-grid lsc-grid${view.rank ? " lsc-ranks" : ""}" style="width:${width}px">${cols}
     <thead>${groupRow}${labelRow}</thead>
     <tbody>${top.map((t) => row(t, true)).join("")}${spacer}${rest.map((t) => row(t, false)).join("")}</tbody></table>`;
+  phoneJump();
 }
+// On a phone the chart is three screens wide: a button a group slides it to that group's first column.
+function phoneJump() {
+  document.querySelector(".lsc-jump")?.remove();
+  if (!PHONE.matches) return;
+  el("lsc-body").insertAdjacentHTML("beforebegin", `<div class="lsc-jump">${GROUPS.map(([name, , g], gi) => `<button type="button" class="${g}" data-jump="${gi}">${name}</button>`).join("")}</div>`);
+}
+PHONE.addEventListener("change", () => DATA && renderChart());
 function renderControls() {
   document.querySelectorAll("#lsc-window .view-toggle-btn").forEach((b) => b.classList.toggle("active", b.dataset.window === view.window));
   [["lsc-rank", view.rank], ["lsc-today", view.today]].forEach(([id, on]) => {
@@ -144,6 +153,12 @@ document.addEventListener("click", (e) => {
   if (e.target.closest("#lsc-today")) {
     view.today = !view.today;
     return render();
+  }
+  const jump = e.target.closest("[data-jump]");
+  if (jump) {
+    const before = GROUPS.slice(0, Number(jump.dataset.jump));
+    el("lsc-body").scrollTo({ left: before.reduce((x, [, cols]) => x + cols.length * COL_W() + GAP_W, 0), behavior: "smooth" });
+    return;
   }
   const sort = e.target.closest("th.lsc-sort");
   if (sort) {

@@ -117,3 +117,16 @@
 .zm-type-yes { background: rgba(var(--good-rgb), 0.28); }
 .zm-type-no { background: rgba(var(--bad-rgb), 0.28); }
 .zm-type-few, .zm-type-none { color: var(--muted); }
+@media (max-width: 760px) {
+  .zm-table th, .zm-table td, .zm-why th, .zm-why td { padding-left: 3px; padding-right: 3px; }
+  .data-table.zm-table thead th { font-size: 0.62rem; letter-spacing: 0; color: var(--text); }
+  .zm-table { font-size: 0.8rem; }
+  .zm-table td.zm-name { width: 116px; min-width: 116px; white-space: normal; line-height: 1.35; }
+  .zm-name .team-logo { width: 15px !important; height: 15px !important; vertical-align: -3px; }
+  .zm-name .player-click { font-size: 0.8rem; }
+  .zm-name small, .zm-n { color: var(--text); }
+  .zm-name .pt-letter { zoom: 0.85; }
+  .zm-table .zm-diet { min-width: 150px; }
+  .zm-inner { padding: 0 4px 6px; }
+  .zm-table .zm-type, .zm-table .zm-read { padding: 2px 4px; font-size: 0.68rem; letter-spacing: -0.01em; color: var(--text); }
+}

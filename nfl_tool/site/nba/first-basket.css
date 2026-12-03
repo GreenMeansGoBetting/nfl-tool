@@ -152,3 +152,23 @@ td.fbt-off .fbt-tile { opacity: 0.35; }
 .fbt-list td, .fbt-list th { padding: 4px 8px; text-align: center; }
 .fbt-list .fbt-l { text-align: left; }
 .fbt-list img { vertical-align: -3px; }
+/* A phone: the starters' names and the number tiles tighter, so most of the table shows at once */
+@media (max-width: 760px) {
+  .section-wrap:has(.fb-starters-box) { padding-left: 8px; padding-right: 8px; }
+  .fb-starters-box { padding-left: 4px; padding-right: 4px; }
+  .fb-starters .fb-name { width: 118px; min-width: 118px; max-width: 118px; padding-left: 4px; padding-right: 2px; }
+  .fb-starters .fb-name .nba-headshot { display: none; }
+  .fb-starters .fb-name .nba-player { flex-wrap: wrap; gap: 0 4px; font-size: 0.82rem; }
+  .fb-starters .fb-name .player-click { flex: 1 0 100%; }
+  .fb-starters .fb-name .muted-label { color: var(--text); font-style: normal; font-size: 0.7rem; }
+  .fb-starters th { padding-left: 2px; padding-right: 2px; font-size: 0.6rem; letter-spacing: 0; color: var(--text); white-space: normal; }
+  .fb-table td.fb-cell { width: 42px; padding-left: 2px; padding-right: 2px; }
+  .fb-table td.fb-cell small, .fbt-tile small { color: var(--text); letter-spacing: -0.02em; }
+  .fb-starters td.fbt-in { padding: 2px 1px; }
+  .fbt-tile { width: 38px; }
+  .data-table.fbt-cgrid { border-spacing: 1px; }
+  .data-table.fbt-cgrid th, .data-table.fbt-cgrid td { padding-left: 1px; padding-right: 1px; }
+  .fbt-cgrid col { width: 39px !important; }
+  .fbt-cgrid col:first-child { width: 46px !important; }
+  .fbt-rl { font-size: 0.68rem; white-space: normal; line-height: 1.1; }
+}

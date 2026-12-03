@@ -516,3 +516,159 @@ table.rf-grid td.rf-pair .rf-unit { display: inline-block; width: 12px; }
 .sp-more:hover b, .sp-more:hover { color: var(--accent); }
 .rs-h .sp-more { margin-left: auto; padding: 1px 6px; border-radius: 5px; background: rgba(var(--accent-rgb), 0.35); font: 800 0.62rem var(--font-display); text-transform: uppercase; }
 .sp-st { flex: none; padding: 1px 4px; border-radius: 4px; background: rgba(var(--bad-rgb), 0.3); font: 800 0.6rem var(--font-display); text-transform: uppercase; }
+
+/* ---- The prop lists on a phone (2026-12-03, the hockey lists' way: nhl.css) ----
+   Each play is a block: the player, his line and the two prices on top, then labeled tiles in named
+   groups, then his teammates on the report. research.js phoneList puts each column's name on its cells.
+   Nothing scrolls sideways. The sort menu stands in for the header row. ---- */
+.phone-only, .phone-more { display: none; }
+@media (max-width: 760px) {
+  .nba-app:has(#rs-list) { padding-left: 0; padding-right: 0; }
+  .rs-intro { padding: 8px 12px 10px; }
+  .rs-sub { color: var(--text); font-size: 0.82rem; line-height: 1.35; }
+  #rs-app .sim-noplay { color: var(--text); font-size: 0.76rem; }
+  /* the menus: every box on the same two edges */
+  #rs-toolbar { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px; }
+  #rs-toolbar > .view-toggle-btn { grid-column: 1 / -1; min-height: 36px; }
+  #rs-toolbar .sim-menu { color: var(--text); min-height: 36px; box-sizing: border-box; }
+  #rs-toolbar .sim-seg { display: grid; grid-template-columns: 1fr 1fr; }
+  #rs-toolbar select { font-size: 16px; } /* 16px: an iPhone zooms the page into anything smaller */
+  .phone-only.rs-phone-sort { display: grid; grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) auto; gap: 6px; }
+  .rs-phone-sort select { flex: 1 1 auto; min-width: 0; }
+  .rs-phone-sort .sim-menu span { white-space: nowrap; }
+
+  .sim-listbox:has(.rs-list) { border: 0; background: none; box-shadow: none; overflow: visible; }
+  .sim-scroll:has(> .rs-list) { overflow-x: visible; }
+  .sim-scroll > table.rs-list, .sim-scroll > .rs-list > tbody { display: block; width: auto; min-width: 0; background: none; }
+  .sim-scroll > .rs-list > thead { display: none; }
+
+  /* one play: 24 thin columns, so 8 tiles, 6 tiles or 4 fill a row to the same edges */
+  .sim-scroll > .rs-list > tbody > tr.sim-row { display: grid; grid-template-columns: repeat(24, minmax(0, 1fr)); gap: 3px; margin-bottom: 8px; padding: 7px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--panel); }
+  table.data-table.rs-list > tbody > tr.sim-row > td { position: relative; order: 5; grid-column: span 3; display: flex; flex-direction: column; align-items: center; justify-content: center; width: auto; min-width: 0; max-width: none; margin-top: 14px; padding: 2px 0 3px; border: 0; border-radius: 6px; box-shadow: none; background-color: var(--panel-2); line-height: 1.08; text-align: center; white-space: nowrap; color: var(--text); }
+  table.data-table.rs-list > tbody > tr.sim-row > td::before { content: attr(data-l); margin-bottom: 1px; font: 800 0.56rem var(--font-body); letter-spacing: 0; text-transform: uppercase; color: var(--text); }
+  table.data-table.rs-list > tbody > tr.sim-row > td.num b, table.data-table.rs-list > tbody > tr.sim-row > td.sim-hit { font-size: 0.96rem; }
+  table.data-table.rs-list > tbody > tr.sim-row > td small { font: 600 0.62rem var(--font-body); letter-spacing: -0.02em; color: var(--text); opacity: 1; }
+  table.data-table.rs-list > tbody > tr.sim-row > td.rs-allow small .pt-badge { display: none; } /* his letters are under his name, right above */
+  .rs-list .muted-label { color: var(--text); font-style: normal; }
+  /* a group's name over its tiles */
+  table.data-table.rs-list > tbody > tr.sim-row > td[data-band]::after { content: attr(data-band); position: absolute; left: 0; top: -13px; width: calc(100% * var(--n) + 3px * (var(--n) - 1)); height: 12px; border-radius: 4px; overflow: hidden; font: 800 0.56rem/12px var(--font-body); letter-spacing: 0.05em; text-align: center; text-transform: uppercase; color: var(--text); background: rgba(70, 130, 220, 0.4); }
+  table.data-table.rs-list > tbody > tr.sim-row > td[data-in="Defense"]::after { background: rgba(150, 100, 220, 0.45); }
+  table.data-table.rs-list > tbody > tr.sim-row > td[data-in="Hit"]::after { background: rgba(var(--accent-rgb), 0.35); }
+  table.data-table.rs-list > tbody > tr.sim-row > td[data-in="Reads"]::after { background: rgba(var(--good-rgb), 0.3); }
+  table.data-table.rs-list > tbody > tr.sim-row > td:is([data-in="Tonight's"], [data-in="That"])::after { background: rgba(150, 100, 220, 0.35); }
+  /* his row: numbers, defense, reads; then the hit rates and the game */
+  table.data-table.rs-list > tbody > tr.sim-row > td:is([data-in="His"], [data-in="Defense"]) { order: 3; }
+  table.data-table.rs-list > tbody > tr.sim-row > td[data-in="Reads"] { order: 4; }
+  table.data-table.rs-list > tbody > tr.sim-row:not(:has(> td[data-l="Type"])) > td[data-l="Allows"] { grid-column: span 6; }
+  table.data-table.rs-list > tbody > tr.sim-row:has(> .rs-stat) > td:is([data-in="His"], [data-in="Defense"], [data-in="Reads"]) { grid-column: span 4; }
+  /* Assist Spots: six tiles, then its four reads */
+  table.data-table.rs-list > tbody > tr.sim-row:has(> .sp-call) > td[data-in] { grid-column: span 4; }
+  table.data-table.rs-list > tbody > tr.sim-row:has(> .sp-call) > td[data-in="Reads"] { order: 6; grid-column: span 6; }
+  .rs-list td.sp-call b { min-width: 0; }
+
+  /* the top: who, his line, the prices */
+  table.data-table.rs-list > tbody > tr.sim-row > td:is(.sim-plcell, .rs-line, .rs-price, .rs-stat, .rs-result) { margin-top: 0; }
+  table.data-table.rs-list > tbody > tr.sim-row > td.sim-plcell { order: 1; grid-column: span 13; align-items: flex-start; padding: 0; background: none; text-align: left; }
+  table.data-table.rs-list > tbody > tr.sim-row > td:is(.sim-plcell, .rs-stat, .sim-tagc)::before { content: none; }
+  .rs-list .sim-pl-in { max-width: 100%; gap: 6px; }
+  .rs-list .sim-pl-in .nba-headshot { flex: none; width: 36px; height: 32px; }
+  .rs-list .rs-pl-txt { min-width: 0; }
+  .rs-list .rs-pl-txt .player-click { max-width: 100%; }
+  .rs-list .rs-pl-sub { gap: 4px; }
+  .rs-list .sim-vs { color: var(--text); }
+  table.data-table.rs-list > tbody > tr.sim-row > td.rs-line { order: 1; }
+  table.data-table.rs-list > tbody > tr.sim-row > td.rs-line b { font-size: 1.12rem; }
+  table.data-table.rs-list > tbody > tr.sim-row > td.rs-price { order: 1; grid-column: span 4; padding: 2px 0 0; }
+  .rs-list td.rs-price .bo-pill { align-items: baseline; justify-content: center; gap: 3px; width: 100%; box-sizing: border-box; min-height: 26px; padding: 4px 0 3px; font-size: 0.92rem; }
+  .rs-list td.rs-price .bo-pill small { color: var(--text); }
+  .rs-list td.rs-price .rs-saved { position: absolute; right: 3px; top: 0; margin: 0; font-size: 0.8rem; }
+  /* All Props: the stat is a strip over his line and prices */
+  table.data-table.rs-list > tbody > tr.sim-row:has(> .rs-stat) > td.sim-plcell { grid-row: span 2; }
+  table.data-table.rs-list > tbody > tr.sim-row > td.rs-stat { order: 1; grid-column: span 11; padding: 0; background: none; }
+  .rs-list .rs-stat-pill { width: 100%; box-sizing: border-box; padding: 2px 0; border-radius: 6px; font-size: 0.74rem; }
+  /* a past night: how he did, where the prices were */
+  table.data-table.rs-list > tbody > tr.sim-row > td.rs-result { order: 1; grid-column: span 8; background: none; }
+  table.data-table.rs-list > tbody > tr.sim-row > td.rs-result::before { content: none; }
+  .rs-res { width: 100%; }
+  .rs-res-call { flex: 1 1 auto; width: auto; }
+  /* teammates on the report: their own line, every tag (nobody on it = no line) */
+  table.data-table.rs-list > tbody > tr.sim-row > td.sim-tagc:not(.rs-result) { order: 8; grid-column: 1 / -1; margin-top: 1px; align-items: flex-start; background: none; }
+  table.data-table.rs-list > tbody > tr.sim-row > td.sim-tagc:has(.sim-rtags > .muted-label) { display: none; }
+  .rs-list .sim-rtags { height: auto; }
+  .rs-list .sim-rtag { color: var(--text); }
+
+  /* a heading, and an open row's panel under its block */
+  .sim-scroll > .rs-list > tbody > tr:is(.sim-group, .rs-panel-row) { display: block; }
+  .sim-scroll > .rs-list > tbody > tr:is(.sim-group, .rs-panel-row) > td { display: block; }
+  .sim-scroll > .rs-list > tbody > tr.sim-group > td { margin-bottom: 8px; border-radius: 8px; color: var(--text); }
+  .sim-scroll > .rs-list > tbody > tr.sim-row.open { margin-bottom: 0; border-color: var(--accent); border-radius: 10px 10px 0 0; }
+  .sim-scroll > .rs-list > tbody > tr.rs-panel-row { margin-bottom: 10px; overflow: hidden; border: 1px solid var(--accent); border-top: 0; border-radius: 0 0 10px 10px; }
+  table.data-table.sim-list tr.rs-panel-row > td { padding: 8px 6px; }
+
+  /* a long list starts at its first 40 */
+  .sim-scroll:not(.phone-all) .phone-later { display: none !important; }
+  .phone-more { display: block; width: 100%; min-height: 44px; border: 1px solid rgba(var(--accent-rgb), 0.6); color: var(--text); font-weight: 800; }
+  .sim-scroll.phone-all > .phone-more { display: none; }
+
+  /* the research panel: all of a tab on the screen, the tabs on as many rows as they need.
+     :where() keeps these off Matchup Keys, Slate Standouts and Dunk Digest, which load this file too */
+  .rs-panel { grid-template-columns: minmax(0, 1fr); position: static; width: auto; gap: 8px; }
+  :where(.rs-panel, .mk-open) .rs-sb { height: auto; min-height: 290px; }
+  :where(.rs-panel, .mk-open) .rs-tabs { grid-auto-flow: row; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; padding: 6px 6px 0; }
+  :where(.rs-panel, .mk-open) .rs-tabs:has(button:nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  :where(.rs-panel, .mk-open) .rs-tabs:has(button:nth-child(5)) { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  :where(.rs-panel, .mk-open) .rs-tabs:has(button:nth-child(5)) button { grid-column: span 2; }
+  :where(.rs-panel, .mk-open) .rs-tabs:has(button:nth-child(5):last-child) button:nth-child(n + 4) { grid-column: span 3; }
+  :where(.rs-panel, .mk-open) .rs-tabs button { height: 34px; padding: 0 2px; font-size: 0.84rem; white-space: nowrap; }
+  :where(.rs-panel, .mk-open) .rs-sbody { overflow-x: visible; padding: 8px 6px 6px; }
+  :where(.rs-panel, .mk-open) .rs-gw, :where(.rs-panel, .mk-open) .rs-vl, :where(.rs-panel, .mk-open) .rs-map { min-width: 0; }
+  :where(.rs-panel, .mk-open) .rs-vl { height: 210px; }
+  :where(.rs-panel, .mk-open) .rs-g, :where(.rs-panel, .mk-open) .rs-g.rs-wide { --rs-lw: 76px; grid-template-rows: 38px; column-gap: 4px; }
+  :where(.rs-panel, .mk-open) .rs-g.rs-wide { --rs-lw: 92px; }
+  :where(.rs-panel, .mk-open) .rs-g.rs-fill { grid-template-rows: 38px repeat(var(--rs-n), minmax(34px, 1fr)); }
+  :where(.rs-panel, .mk-open) .rs-t { font-size: 0.86rem; line-height: 1.02; text-align: center; white-space: normal; } /* "11 of 19" takes two lines */
+  :where(.rs-panel, .mk-open) .rs-t.rs-l { text-align: left; }
+  :where(.rs-panel, .mk-open) .rs-t.rs-l { gap: 3px; padding: 0 5px; font-size: 0.74rem; line-height: 1.05; white-space: normal; }
+  :where(.rs-panel, .mk-open) .rs-t.rs-l .rs-face { display: none; } /* the names need the room */
+  :where(.rs-panel, .mk-open) .rs-t.rs-l .rs-gn { padding: 1px 3px; font-size: 0.62rem; white-space: nowrap; }
+  :where(.rs-panel, .mk-open) .rs-t.rs-h { font-size: 0.58rem; letter-spacing: -0.01em; overflow: visible; }
+  :where(.rs-panel, .mk-open) .rs-g.sp-who { --rs-lw: 92px; grid-template-columns: var(--rs-lw) repeat(7, minmax(0, 1fr)); column-gap: 3px; }
+  :where(.rs-panel, .mk-open) .rs-g.sp-who .rs-t.rs-h.sp-kind { font-size: 0.54rem; padding: 0; }
+  :where(.rs-panel, .mk-open) .rs-g.sp-who .rs-t.rs-h.sp-corner { flex-wrap: wrap; gap: 2px; padding: 0 2px; }
+  :where(.rs-panel, .mk-open) .rs-g.sp-who .rs-t .pt-badge { margin: 0; }
+  :where(.rs-panel, .mk-open) .rs-g.sp-who .rs-t:not(.rs-l, .rs-h) { flex-direction: column; gap: 0; }
+  :where(.rs-panel, .mk-open) .rs-g.sp-who .rs-t:not(.rs-l, .rs-h) .pt-letter { zoom: 0.75; }
+  :where(.rs-panel, .mk-open) .rs-g.sp-who .rs-t.rs-l { flex-wrap: wrap; align-content: center; row-gap: 1px; }
+  :where(.rs-panel, .mk-open) .rs-g.sp-who .rs-t.rs-l .player-click { flex: 1 0 100%; white-space: nowrap; }
+  :where(.rs-panel, .mk-open) .rs-g.sp-who .rs-t.rs-l .pt-letter { zoom: 0.8; }
+  :where(.rs-panel, .mk-open) .rs-t.sp-txt { font-size: 0.76rem; }
+  :where(.rs-panel, .mk-open) .rs-t.rs-corner { flex-direction: column; align-items: stretch; justify-content: center; gap: 2px; padding: 0; font-size: 0.6rem; }
+  :where(.rs-panel, .mk-open) .rs-corner .rs-key { justify-content: center; height: 18px; padding: 0 2px; }
+  :where(.rs-panel, .mk-open) .rs-corner .rs-key.rs-def { font-size: 0.66rem; }
+  :where(.rs-panel, .mk-open) .rs-corner .rs-jersey { width: 20px; height: 16px; font-size: 0.6rem; }
+  :where(.rs-panel, .mk-open) .rs-strip, :where(.rs-panel, .mk-open) .rs-qh { gap: 5px; }
+  :where(.rs-panel, .mk-open) .rs-strip span { gap: 1px; padding: 2px; }
+  :where(.rs-panel, .mk-open) .rs-t.rs-qt b { font-size: 0.8rem; white-space: normal; }
+  :where(.rs-panel, .mk-open) .rs-vx span, :where(.rs-panel, .mk-open) .rs-vx span b { font-size: 0.52rem; letter-spacing: -0.03em; color: var(--text); }
+  :where(.rs-panel, .mk-open) .rs-vday.off span { color: var(--text); }
+  :where(.rs-panel, .mk-open) .rs-vday span { width: calc(100% - 2px); font-size: 0.5rem; letter-spacing: 0; }
+  :where(.rs-panel, .mk-open) .rs-vbar { clip-path: inset(0 2px round 3px 3px 0 0); }
+  :where(.rs-panel, .mk-open) .rs-vbar b { font-size: 0.8rem; }
+  :where(.rs-panel, .mk-open) .rs-vdot em { font-size: 0.62rem; }
+  :where(.rs-panel, .mk-open) .rs-map { grid-template-columns: minmax(0, 1fr); }
+  :where(.rs-panel, .mk-open) .rs-map .nba-shot-svg { width: 100%; height: auto; }
+
+  /* Filters: one column, each panel row's four pairs of boxes under its name */
+  .rf-add { min-height: 34px; }
+  .rf-panel { flex-direction: column; overflow-x: visible; }
+  .rf-line { grid-template-columns: minmax(0, 1fr) 72px 72px 30px; gap: 5px; padding: 3px 8px; }
+  .rf-l { font-size: 0.84rem; }
+  .rf-in { width: 100%; min-height: 32px; font-size: 16px; text-align: center; }
+  table.rf-grid, table.rf-grid tbody, table.rf-grid thead { display: block; }
+  table.rf-grid tr { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; padding: 2px 5px; }
+  table.rf-grid th:first-child { display: none; }
+  table.rf-grid td.rf-l { grid-column: 1 / -1; padding: 4px 2px 0; }
+  table.rf-grid td.rf-pair { display: flex; align-items: center; gap: 2px; padding: 1px; }
+  table.rf-grid td.rf-pair .rf-in { flex: 1 1 0; min-width: 0; margin: 0; padding: 2px 0; }
+  table.rf-grid td.rf-pair .rf-unit:empty { display: none; }
+}
