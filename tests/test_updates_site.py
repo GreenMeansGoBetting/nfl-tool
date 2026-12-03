@@ -95,6 +95,28 @@ class Updates(unittest.TestCase):
         }""")
         self.assertEqual(out, {"slides": 3, "wide": True, "after2": ["2", "translateX(-200%)", 1], "wrapped": "0", "dot": "1", "open": True})
 
+    def test_an_announcement_shows_the_status_and_its_phones(self):
+        # The owner, 2026-12-03: "a big alert about the MASSIVE Mobile overhaul" (NHL and NBA live, NFL soon).
+        from pathlib import Path
+        site = Path(__file__).resolve().parent.parent / "nfl_tool" / "site"
+        for u in PAGE.evaluate("GMG_UPDATES.filter((u) => u.big)"):
+            for src, alt in u["big"]["phones"]:
+                self.assertTrue(src.startswith("/brand/updates/") and (site / src.lstrip("/")).exists(), src)
+                self.assertTrue(alt)
+        out = PAGE.evaluate("""() => {
+            const saved = GMG_UPDATES.slice();
+            localStorage.setItem('nfl-tool.updates-seen.v1', JSON.stringify(saved[0].id));
+            GMG_UPDATES.unshift({ id: '2999-01-01', big: { title: 'Big News', text: 'Words', status: [['NHL', 'Live Now', true], ['NFL', 'Coming Soon', false]], phones: [['/brand/gmg-logo.png', 'x']] }, items: [['x', 'y']] });
+            GMGUpdates.open();
+            const big = document.querySelector('#updates-modal .upd-big');
+            const r = [big.querySelector('.upd-big-title').textContent, [...big.querySelectorAll('.upd-big-status span')].map((e) => e.className), big.querySelectorAll('.upd-phone img').length];
+            document.querySelector('#updates-modal .upd-done').click();
+            GMG_UPDATES.length = 0; GMG_UPDATES.push(...saved);
+            localStorage.removeItem('nfl-tool.updates-seen.v1');
+            return r;
+        }""")
+        self.assertEqual(out, ["Big News", ["live", "soon"], 1])
+
     def test_before_you_go_note_follows_a_new_update_once(self):
         # The owner, 2026-10-20: a "Before you go..." thank-you after the update popup.
         out = PAGE.evaluate(f"""() => {{

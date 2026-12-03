@@ -395,27 +395,22 @@ window.GMGSettings = { open: openGmgSettings };
 // pages, and `until` (an Eastern date) is the last day it opens on its own;
 // after that it sits folded under "Earlier updates" (the owner, 2026-11-11:
 // "only when people click into nhl today").
+// An optional `big` ({title, text, status: [[name, words, live]], phones: [[image, alt]]}) turns it into a
+// big announcement: a banner with the sports' status and phone screenshots in frames (the owner, 2026-12-03).
 const GMG_UPDATES = [
   {
-    id: "2026-12-03c",
-    heading: "NBA On Your Phone",
+    id: "2026-12-03d", // takes in the day's three phone notes (2026-12-03, b, c), so it opens as one announcement
+    big: {
+      title: "MASSIVE Mobile Overhaul",
+      text: "NHL and NBA are rebuilt for your phone. Every play shows whole on your screen: no more swiping sideways to find the line, the price or the numbers.",
+      status: [["NHL", "Live Now", true], ["NBA", "Live Now", true], ["NFL", "Coming Soon", false]],
+      phones: [["/brand/updates/2026-12-03-phone-nhl.jpg", "NHL Best Plays on a phone"], ["/brand/updates/2026-12-03-phone-nba.jpg", "NBA Points on a phone"]],
+    },
     items: [
-      ["🏀", "<b>NBA Props, Built For Your Phone</b>: on All Props, Points, Threes, Rebounds and Assists, each play now shows the player, the line, the prices and his numbers together, with no swiping. Tap a play for the full breakdown, and use Sort By over the list to change the order."],
-      ["📊", "<b>The Big NBA Tables Fit Better</b>: Matchup Keys and Slate Standouts show whole on your screen, the League Stats Chart has buttons that jump to Offense, Defense and Game &amp; Betting, and names stay in view when you swipe. Nothing changes on a computer."],
-    ],
-  },
-  {
-    id: "2026-12-03b",
-    heading: "NHL On Your Phone",
-    items: [
-      ["🏒", "<b>NHL Props, Built For Your Phone</b>: on Best Plays, Shots, Goals, Points and Saves, each play now shows the player, the bet, the price and the edge together, with no swiping. Tap a play for its full breakdown. The menus are under one Filters button, and you can sort with the buttons over the list. Nothing changes on a computer."],
-    ],
-  },
-  {
-    id: "2026-12-03",
-    heading: "Thursday Updates",
-    items: [
-      ["📱", "<b>Better On Your Phone</b>: tap a number or tag to see its note, the same one you get with a mouse on a computer. If tapping it already does something, press and hold instead. The top bar also takes up less of the screen when you scroll, and the buttons that were cut off on the NBA prop pages, Slate Standouts and NHL Best Plays are all there now. More phone updates are coming."],
+      ["🏒", "<b>NHL</b>: on Best Plays, Shots, Goals, Points and Saves, each play shows the player, the bet, the price and the edge together. The menus are under one Filters button, and you sort with the buttons over the list."],
+      ["🏀", "<b>NBA</b>: All Props, Points, Threes, Rebounds and Assists show the player, the line, the prices and his numbers together. Matchup Keys and Slate Standouts fit your screen, and the League Stats Chart has buttons that jump to each group."],
+      ["👆", "<b>Tap For Details</b>: tap a play for its full breakdown, or tap a number or tag to see its note. If tapping it already does something, press and hold instead."],
+      ["🏈", "<b>NFL Is Next</b>: the same overhaul is coming soon. Nothing changes on a computer."],
     ],
   },
   {
@@ -1246,9 +1241,13 @@ const GMG_UPDATES_SEEN_KEY = "nfl-tool.updates-seen.v1";
       <div class="upd-car-view"><div class="upd-car-track">${u.slides.map(([src, cap]) => `<figure class="upd-slide"><a href="${src}" target="_blank" rel="noopener" title="Open full size"><img src="${src}" alt="" loading="lazy"></a><figcaption>${cap}</figcaption></figure>`).join("")}</div>
       <button type="button" class="upd-car-btn prev" data-car="-1" aria-label="Previous photo">&#8249;</button><button type="button" class="upd-car-btn next" data-car="1" aria-label="Next photo">&#8250;</button></div>
       <div class="upd-car-dots">${u.slides.map((s, i) => `<button type="button" class="${i ? "" : "on"}" data-car-to="${i}" aria-label="Photo ${i + 1}"></button>`).join("")}</div></div>`);
+    const hero = (u) => (!u.big ? "" : `<div class="upd-big">
+      <div class="upd-big-title">${u.big.title}</div><p class="upd-big-text">${u.big.text}</p>
+      <div class="upd-big-status">${u.big.status.map(([name, words, live]) => `<span class="${live ? "live" : "soon"}"><b>${name}</b>${words}</span>`).join("")}</div>
+      <div class="upd-big-phones">${u.big.phones.map(([src, alt]) => `<span class="upd-phone"><img src="${src}" alt="${alt}"></span>`).join("")}</div></div>`);
     const block = (u, isNew) => `<section class="upd-day">
       <div class="upd-date">${u.heading ? `<span>${u.heading}</span><span class="upd-when">${updateDate(u.id)}</span>` : updateDate(u.id)}${isNew ? '<span class="upd-new">New</span>' : ""}</div>
-      ${carousel(u)}
+      ${hero(u)}${carousel(u)}
       <ul class="upd-list">${u.items.map(([icon, text]) => `<li><span class="upd-icon" aria-hidden="true">${icon}</span><span>${text}</span></li>`).join("")}</ul>
     </section>`;
     overlay.querySelector(".upd-content").innerHTML = `<h3 class="upd-title"><span class="upd-dot" aria-hidden="true"></span>What's new</h3>
