@@ -16803,23 +16803,23 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.4609,
+    "lead": 0.4603,
     "name": "Giannis Antetokounmpo",
     "proj": 49.8,
     "team": "MIA"
    },
    {
     "id": "6583",
-    "lead": 0.1519,
+    "lead": 0.1512,
     "name": "Anthony Davis",
     "proj": 39.3,
     "team": "WSH"
    },
    {
     "id": "4683021",
-    "lead": 0.0816,
+    "lead": 0.0834,
     "name": "Deni Avdija",
-    "proj": 36.0,
+    "proj": 36.1,
     "team": "POR"
    },
    {
@@ -16838,14 +16838,14 @@
    },
    {
     "id": "3992",
-    "lead": 0.0389,
+    "lead": 0.0387,
     "name": "James Harden",
     "proj": 31.9,
     "team": "CLE"
    },
    {
     "id": "4433627",
-    "lead": 0.0256,
+    "lead": 0.0253,
     "name": "Keyonte George",
     "proj": 30.7,
     "team": "UTAH"
@@ -16866,21 +16866,21 @@
    },
    {
     "id": "4278053",
-    "lead": 0.0158,
+    "lead": 0.0157,
     "name": "Davion Mitchell",
     "proj": 29.0,
     "team": "MIA"
    },
    {
     "id": "5142718",
-    "lead": 0.0126,
+    "lead": 0.0129,
     "name": "AJ Dybantsa",
-    "proj": 27.8,
+    "proj": 27.9,
     "team": "WSH"
    },
    {
     "id": "4871145",
-    "lead": 0.0109,
+    "lead": 0.0106,
     "name": "Josh Giddey",
     "proj": 27.6,
     "team": "CHI"
@@ -16889,7 +16889,7 @@
     "id": "5174563",
     "lead": 0.0089,
     "name": "Kyshawn George",
-    "proj": 26.5,
+    "proj": 26.6,
     "team": "WSH"
    },
    {
@@ -17029,7 +17029,7 @@
     "id": "4431736",
     "lead": 0.0,
     "name": "Toumani Camara",
-    "proj": 17.1,
+    "proj": 17.2,
     "team": "POR"
    },
    {
@@ -17165,35 +17165,35 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.5299,
+    "lead": 0.5282,
     "name": "Victor Wembanyama",
     "proj": 48.7,
     "team": "SA"
    },
    {
     "id": "4701230",
-    "lead": 0.1762,
+    "lead": 0.1663,
     "name": "Jalen Johnson",
-    "proj": 37.8,
+    "proj": 37.4,
     "team": "ATL"
    },
    {
     "id": "5041939",
-    "lead": 0.1214,
+    "lead": 0.1198,
     "name": "Cooper Flagg",
     "proj": 35.2,
     "team": "DAL"
    },
    {
     "id": "4431678",
-    "lead": 0.061,
+    "lead": 0.0741,
     "name": "Tyrese Maxey",
-    "proj": 31.5,
+    "proj": 32.5,
     "team": "PHI"
    },
    {
     "id": "6442",
-    "lead": 0.0319,
+    "lead": 0.0317,
     "name": "Kyrie Irving",
     "proj": 28.3,
     "team": "DAL"
@@ -17207,37 +17207,37 @@
    },
    {
     "id": "4278039",
-    "lead": 0.0168,
+    "lead": 0.0166,
     "name": "Nickeil Alexander-Walker",
     "proj": 26.6,
     "team": "ATL"
    },
    {
     "id": "4431680",
-    "lead": 0.0131,
+    "lead": 0.0128,
     "name": "Onyeka Okongwu",
-    "proj": 25.2,
+    "proj": 24.9,
     "team": "ATL"
    },
    {
     "id": "5124612",
-    "lead": 0.0109,
+    "lead": 0.0116,
     "name": "VJ Edgecombe",
-    "proj": 24.6,
+    "proj": 24.9,
     "team": "PHI"
    },
    {
     "id": "4869342",
-    "lead": 0.0059,
+    "lead": 0.0061,
     "name": "Dyson Daniels",
     "proj": 23.2,
     "team": "ATL"
    },
    {
     "id": "4397183",
-    "lead": 0.0022,
+    "lead": 0.0021,
     "name": "Aaron Wiggins",
-    "proj": 19.0,
+    "proj": 18.9,
     "team": "ATL"
    },
    {
@@ -17283,13 +17283,6 @@
     "team": "DAL"
    },
    {
-    "id": "4278594",
-    "lead": 0.0001,
-    "name": "Naji Marshall",
-    "proj": 15.2,
-    "team": "DAL"
-   },
-   {
     "id": "4397020",
     "lead": 0.0001,
     "name": "Luguentz Dort",
@@ -17304,6 +17297,13 @@
     "team": "DAL"
    },
    {
+    "id": "4278594",
+    "lead": 0.0,
+    "name": "Naji Marshall",
+    "proj": 15.2,
+    "team": "DAL"
+   },
+   {
     "id": "5149077",
     "lead": 0.0,
     "name": "Kingston Flemings",
@@ -17311,18 +17311,18 @@
     "team": "ATL"
    },
    {
-    "id": "4432446",
-    "lead": 0.0,
-    "name": "Jabari Walker",
-    "proj": 13.5,
-    "team": "PHI"
-   },
-   {
     "id": "3146557",
     "lead": 0.0,
     "name": "Jock Landale",
-    "proj": 13.3,
+    "proj": 13.4,
     "team": "ATL"
+   },
+   {
+    "id": "4432446",
+    "lead": 0.0,
+    "name": "Jabari Walker",
+    "proj": 13.3,
+    "team": "PHI"
    },
    {
     "id": "4896372",
@@ -17335,7 +17335,7 @@
     "id": "4351851",
     "lead": 0.0,
     "name": "Anfernee Simons",
-    "proj": 12.9,
+    "proj": 12.5,
     "team": "PHI"
    },
    {
@@ -17349,7 +17349,7 @@
     "id": "2581018",
     "lead": 0.0,
     "name": "Kentavious Caldwell-Pope",
-    "proj": 11.3,
+    "proj": 10.8,
     "team": "PHI"
    },
    {

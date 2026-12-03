@@ -5794,7 +5794,7 @@
   "players": {
    "2581018": [
     "Kentavious Caldwell-Pope",
-    0.089,
+    0.086,
     null,
     false,
     null
@@ -5808,14 +5808,14 @@
    ],
    "4351851": [
     "Anfernee Simons",
-    0.098,
+    0.096,
     null,
     false,
     null
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.13,
+    0.126,
     null,
     false,
     null
@@ -5829,7 +5829,7 @@
    ],
    "4432446": [
     "Jabari Walker",
-    0.079,
+    0.089,
     null,
     false,
     null
@@ -5850,7 +5850,7 @@
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.088,
+    0.086,
     null,
     false,
     null
@@ -27560,6 +27560,11 @@
     null
    ]
   },
+  "result": {
+   "scorer": "4432446",
+   "team": "PHI",
+   "tip": "DEN"
+  },
   "tip_home": 0.443
  },
  "401910078": {
@@ -28622,6 +28627,6 @@
     null
    ]
   },
-  "tip_home": 0.653
+  "tip_home": 0.654
  }
 }
