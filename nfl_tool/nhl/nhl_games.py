@@ -722,6 +722,31 @@ def fetch_schedule(now_utc: datetime) -> list:
     return out
 
 
+def fetch_season_games(season: int, teams) -> list:
+    """Every regular-season game of a season: id, gameDate, homeTeamId,
+    visitingTeamId, gameStateId (FINISHED_STATES = over). From the league's one
+    season list; when that fails or comes back empty, the same rows from each
+    team's own schedule (2026-12-02: the list answered 400 "Invalid filter" to
+    every request for a day and no NHL refresh could publish)."""
+    try:
+        listing = _request(f"{REST}/game?cayenneExp=season={season_id(season)}%20and%20gameType={REGULAR_SEASON}").get("data") or []
+        if listing:
+            return listing
+        problem = "it came back empty"
+    except (OSError, ValueError) as e:  # URLError, HTTPError and timeouts are OSErrors; bad JSON is a ValueError
+        problem = str(e)
+    print(f"NOTE: the NHL's season game list failed ({problem}); using the {len(teams)} team schedules.", file=sys.stderr)
+    games = {}
+    for team in teams:  # a team that can't be read stops the build: a list with holes would drop its games from every number
+        for g in _request(f"{API}/club-schedule-season/{team}/{season_id(season)}").get("games") or []:
+            if g.get("gameType") == REGULAR_SEASON and g.get("gameScheduleState") == "OK":
+                games[g["id"]] = {
+                    "id": g["id"], "gameDate": g["gameDate"], "gameStateId": {"FINAL": 6, "OFF": 7}.get(g.get("gameState"), 1),
+                    "homeTeamId": g["homeTeam"]["id"], "visitingTeamId": g["awayTeam"]["id"],
+                }
+    return list(games.values())
+
+
 def add_rest(games: list, season_games: list, abbr_by_id: dict) -> None:
     """Days since each team's last game (1 = played yesterday, the second
     night of a back-to-back). None for a team's first game."""

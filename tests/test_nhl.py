@@ -11,9 +11,11 @@ import copy
 import json
 import tempfile
 import unittest
+import urllib.error
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
+from unittest import mock
 
 import helpers  # first: puts nfl_tool/nhl on the import path
 
@@ -276,6 +278,43 @@ class Schedule(unittest.TestCase):
         games = [{"date": "2026-10-13", "away": "NJD", "home": "DET"}]
         nhl_games.add_rest(games, [], {})
         self.assertEqual((games[0]["away_rest"], games[0]["home_rest"]), (None, None))
+
+
+class SeasonGames(unittest.TestCase):
+    """2026-12-02: the NHL's season list answered 400 to everything for a day and no refresh could publish."""
+
+    LIST_ROW = {"id": 1, "gameDate": "2026-10-12", "gameStateId": 7, "homeTeamId": 1, "visitingTeamId": 17}
+
+    @staticmethod
+    def game(gid, state, kind=2, schedule="OK"):
+        return {"id": gid, "gameType": kind, "gameDate": "2026-10-12", "gameState": state, "gameScheduleState": schedule,
+                "homeTeam": {"id": 1, "abbrev": "NJD"}, "awayTeam": {"id": 17, "abbrev": "DET"}}
+
+    def fetch(self, season_list, schedules=None):
+        def request(url, **kw):
+            if "/game?" in url:
+                if isinstance(season_list, Exception):
+                    raise season_list
+                return {"data": season_list}
+            return {"games": schedules[url.split("/")[-2]]}
+        with mock.patch.object(nhl_games, "_request", request), mock.patch("sys.stderr"):
+            return nhl_games.fetch_season_games(2027, ["DET", "NJD"])
+
+    def test_the_season_list_is_used_while_it_works(self):
+        self.assertEqual(self.fetch([self.LIST_ROW]), [self.LIST_ROW])
+
+    def test_a_broken_or_empty_list_falls_back_to_the_team_schedules(self):
+        shared = [self.game(1, "OFF"), self.game(2, "FINAL"), self.game(3, "FUT"), self.game(4, "LIVE")]
+        schedules = {"NJD": shared + [self.game(5, "FINAL", kind=1)], "DET": shared + [self.game(6, "FUT", schedule="PPD")]}
+        for broken in (urllib.error.HTTPError("u", 400, "Bad Request", {}, None), []):
+            rows = self.fetch(broken, schedules)
+            self.assertEqual(rows[0], self.LIST_ROW)  # the same row the list gives
+            self.assertEqual([r["id"] for r in rows], [1, 2, 3, 4])  # once each; no preseason, no postponed game
+            self.assertEqual([r["id"] for r in rows if r["gameStateId"] in nhl_games.FINISHED_STATES], [1, 2])
+
+    def test_a_missing_team_schedule_stops_the_build(self):
+        with self.assertRaises(KeyError):
+            self.fetch([], {"DET": []})
 
 
 class NovigLines(unittest.TestCase):

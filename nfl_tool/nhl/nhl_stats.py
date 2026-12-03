@@ -6,7 +6,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from nhl_games import AREAS, FINISHED_STATES, GOALIE_LOG_COLS, REGULAR_SEASON, REST, SKATER_LOG_COLS, _request, fetch_report, load_games, season_id
+from nhl_games import AREAS, FINISHED_STATES, GOALIE_LOG_COLS, SKATER_LOG_COLS, fetch_report, fetch_season_games, load_games
 RECENT_GAMES = 10
 FORWARDS_SHOWN = 12
 DEFENSE_SHOWN = 6
@@ -325,7 +325,7 @@ def compute_vs_position(records: list, positions: dict | None = None) -> dict:
 
 def season_stats(season: int, data_dir: Path, standings: dict, team_ids: dict) -> dict:
     """Everything worked out from one season's finished games."""
-    listing = _request(f"{REST}/game?cayenneExp=season={season_id(season)}%20and%20gameType={REGULAR_SEASON}").get("data") or []
+    listing = fetch_season_games(season, sorted(team_ids))
     finished = sorted(g["id"] for g in listing if g.get("gameStateId") in FINISHED_STATES)
     records, debug = load_games(finished, season, data_dir)
     reports = {"powerplay": fetch_report("team/powerplay", season), "penaltykill": fetch_report("team/penaltykill", season)}

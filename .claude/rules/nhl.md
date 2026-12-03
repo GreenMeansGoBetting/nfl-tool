@@ -60,7 +60,8 @@ them: read the one for the part you are changing.
 - `api-web.nhle.com/v1`: `schedule/{date}`, `standings/now` / `{date}`,
   `gamecenter/{id}/play-by-play`, `/boxscore`. Unused: `/landing`, the EDGE tracking pages.
 - `api.nhle.com/stats/rest/en`: `game?cayenneExp=season=20262027 and gameType=2` (`gameStateId`
-  6 / 7 = finished), `team`, `team/powerplay`, `team/penaltykill`, `skater/timeonice`
+  6 / 7 = finished; when it fails, `fetch_season_games` builds the same list from each team's
+  `api-web` `club-schedule-season/{TEAM}/{season}`), `team`, `team/powerplay`, `team/penaltykill`, `skater/timeonice`
   (`limit=-1`), `shiftcharts?cayenneExp=gameId=...` (who is on the ice).
 - **Play-by-play:** every event with `xCoord` / `yCoord` (goal lines at x = ±89), shot type,
   shooter, goalie, `situationCode` (away goalie, away skaters, home skaters, home goalie; `1551` =
