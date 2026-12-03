@@ -7637,5 +7637,217 @@
     }
    }
   }
+ },
+ "bad_request": {
+  "generated_at": "2026-12-03T13:12:31Z",
+  "nba": {
+   "listed": 173,
+   "not_listed": [],
+   "pages": [
+    {
+     "quotes": 2841,
+     "events": 1,
+     "next_cursor": "2026-12-04T00:30:00Z|evt_01M58S08GFDGFYJVS4GBZ9QZ28"
+    },
+    {
+     "quotes": 0,
+     "events": 1,
+     "next_cursor": "2026-12-04T01:00:00.000Z|"
+    }
+   ],
+   "failed": {
+    "cursor": "2026-12-04T01:00:00.000Z|",
+    "answer": {
+     "http_error": 400,
+     "body": "{\"error\":\"cursor is not one this API returned\"}"
+    }
+   },
+   "variants": {
+    "same_again": {
+     "http_error": 400,
+     "body": "{\"error\":\"cursor is not one this API returned\"}"
+    },
+    "no_state": {
+     "http_error": 400,
+     "body": "{\"error\":\"cursor is not one this API returned\"}"
+    },
+    "no_alternate": {
+     "http_error": 400,
+     "body": "{\"error\":\"cursor is not one this API returned\"}"
+    },
+    "no_live": {
+     "http_error": 400,
+     "body": "{\"error\":\"cursor is not one this API returned\"}"
+    },
+    "no_market": {
+     "http_error": 400,
+     "body": "{\"error\":\"cursor is not one this API returned\"}"
+    },
+    "no_cursor": {
+     "quotes": 2848,
+     "next_cursor": "2026-12-04T00:30:00Z|evt_01M58S08GFDGFYJVS4GBZ9QZ28"
+    }
+   }
+  },
+  "nhl": {
+   "listed": 121,
+   "not_listed": [],
+   "pages": [
+    {
+     "quotes": 0,
+     "events": 1,
+     "next_cursor": "2026-11-29T19:00:00Z|evt_01M3Q3NFBE48SNX0ARJCPB7JGK"
+    },
+    {
+     "quotes": 1799,
+     "events": 1,
+     "next_cursor": "2026-12-04T00:00:00Z|evt_01M3X00X9HDHX5RTCAZF4PD8ZJ"
+    },
+    {
+     "quotes": 1498,
+     "events": 1,
+     "next_cursor": "2026-12-04T00:00:00Z|evt_01M3X00XCT00WCDKBKRX0A3TGP"
+    },
+    {
+     "quotes": 1516,
+     "events": 1,
+     "next_cursor": "2026-12-04T00:00:00Z|evt_01M4AA58HVYXBB1JFJSFD8F8GW"
+    },
+    {
+     "quotes": 1676,
+     "events": 1,
+     "next_cursor": "2026-12-04T00:00:00Z|evt_01M4BQKNPTZR904RM0090PA51X"
+    },
+    {
+     "quotes": 1734,
+     "events": 1,
+     "next_cursor": "2026-12-04T00:00:00Z|evt_01M4BR93Q2M823RNYDP41V9JEP"
+    },
+    {
+     "quotes": 1711,
+     "events": 1,
+     "next_cursor": "2026-12-04T00:30:00Z|evt_01M4BR93QNB8T9KA8RXB3FCTNT"
+    },
+    {
+     "quotes": 0,
+     "events": 1,
+     "next_cursor": "2026-12-04T01:00:00.000Z|"
+    }
+   ],
+   "failed": {
+    "cursor": "2026-12-04T01:00:00.000Z|",
+    "answer": {
+     "http_error": 400,
+     "body": "{\"error\":\"cursor is not one this API returned\"}"
+    }
+   },
+   "variants": {
+    "same_again": {
+     "http_error": 400,
+     "body": "{\"error\":\"cursor is not one this API returned\"}"
+    },
+    "no_state": {
+     "http_error": 400,
+     "body": "{\"error\":\"cursor is not one this API returned\"}"
+    },
+    "no_alternate": {
+     "http_error": 400,
+     "body": "{\"error\":\"cursor is not one this API returned\"}"
+    },
+    "no_live": {
+     "http_error": 400,
+     "body": "{\"error\":\"cursor is not one this API returned\"}"
+    },
+    "no_market": {
+     "http_error": 400,
+     "body": "{\"error\":\"cursor is not one this API returned\"}"
+    },
+    "no_cursor": {
+     "quotes": 0,
+     "next_cursor": "2026-11-29T19:00:00Z|evt_01M3Q3NFBE48SNX0ARJCPB7JGK"
+    }
+   }
+  },
+  "nfl": {
+   "listed": 333,
+   "not_listed": [],
+   "pages": [
+    {
+     "quotes": 0,
+     "events": 1,
+     "next_cursor": "2026-11-29T18:00:00Z|evt_01M3QT5E3D26TTARRGVFE9K6NZ"
+    },
+    {
+     "quotes": 410,
+     "events": 1,
+     "next_cursor": "2026-12-04T01:15:00Z|evt_01M4AA58PQTSSQ5M546EBYWEM2"
+    },
+    {
+     "quotes": 398,
+     "events": 1,
+     "next_cursor": "2026-12-06T18:00:00Z|evt_01M49XZHTJV62WCREZ2PQV7M2B"
+    },
+    {
+     "quotes": 403,
+     "events": 1,
+     "next_cursor": "2026-12-06T18:00:00Z|evt_01M49XZHTJYZPJBY2D3X3HATV3"
+    },
+    {
+     "quotes": 398,
+     "events": 1,
+     "next_cursor": "2026-12-06T18:00:00Z|evt_01M49XZHZCN7WY7SAH5YH4BBJH"
+    },
+    {
+     "quotes": 411,
+     "events": 1,
+     "next_cursor": "2026-12-06T18:00:00Z|evt_01M49XZHZDC86MG865NRNRCBV9"
+    },
+    {
+     "quotes": 404,
+     "events": 1,
+     "next_cursor": "2026-12-06T18:00:00Z|evt_01M49XZHZDG32VBBFRD3HG7425"
+    },
+    {
+     "quotes": 402,
+     "events": 1,
+     "next_cursor": "2026-12-06T18:00:00Z|evt_01M49XZHZDGKV30XMAESEWNCTW"
+    },
+    {
+     "quotes": 402,
+     "events": 1,
+     "next_cursor": "2026-12-06T18:00:00Z|evt_01M49XZHZDXSV399G2VN8GX3ZD"
+    },
+    {
+     "quotes": 398,
+     "events": 1,
+     "next_cursor": "2026-12-06T21:05:00Z|evt_01M49XZHTJDZVKARBFVPJCJKKX"
+    },
+    {
+     "quotes": 389,
+     "events": 1,
+     "next_cursor": "2026-12-06T21:05:00Z|evt_01M49XZHZD8X5CB5ERJ11421NV"
+    },
+    {
+     "quotes": 403,
+     "events": 1,
+     "next_cursor": "2026-12-06T21:25:00Z|evt_01M49XZHTJWRA77DHT77C7VN82"
+    },
+    {
+     "quotes": 396,
+     "events": 1,
+     "next_cursor": "2026-12-06T21:25:00Z|evt_01M4AA58KGJVSMEYVQR22EGAGC"
+    },
+    {
+     "quotes": 401,
+     "events": 1,
+     "next_cursor": "2026-12-07T01:20:00Z|evt_01M49XZHTJHV4052Q8R2Q2R62Q"
+    },
+    {
+     "quotes": 395,
+     "events": 1,
+     "next_cursor": "2026-12-08T01:15:00Z|evt_01M4CFVJDTPNFJPC79XPWWBMHZ"
+    }
+   ]
+  }
  }
 }
