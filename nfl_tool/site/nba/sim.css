@@ -127,6 +127,9 @@ html:not(.is-owner):not(.local-dev) .sim-markout { display: none; }
   .sim-teams { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 760px) {
+  /* The prop pages' tabs: three across on two rows (the last two used to sit off the screen). */
+  .sim-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .sim-tabs a { padding: 8px 4px; font-size: 0.88rem; letter-spacing: 0.02em; text-align: center; white-space: nowrap; }
   .sim-gbar > div { font-size: 1rem; padding: 8px 10px; }
   .sim-gbar img { width: 24px !important; height: 24px !important; }
 }

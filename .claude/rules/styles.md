@@ -216,8 +216,16 @@ automatically." It was NHL Best Plays' popup; now `site/ytd.js` draws it for eve
   its initials), since the live logged-in topbar is wider than the local copy's; and
   `wrapWideTablesForPhone` (common.js), which wraps any table wider than its box in `.m-scroll` so
   only that table scrolls, not its whole section.
+- **No button past the edge of a phone** (2026-12-03): the page can't scroll sideways, so a button
+  row that doesn't wrap hides its last buttons for good. Wrap it or make it a grid.
+- **Hover notes by touch** (sync.js `addTouchNotes`, 2026-12-03): any `title="..."` opens on a phone
+  by itself: a tap on a plain cell, press-and-hold where a tap already does something (a control or
+  `cursor: pointer`), both on a column header. A new note needs only its `title`; a new clickable
+  thing needs `cursor: pointer`, or a tap on it also pops its note.
+- The phone top bar's logo row scrolls away and only the menu row stays (`.topbar` `top: -44px`,
+  the 36px row + 8px padding). Test for all of these: `tests/test_phone_site.py`.
 - Test phone layout with a signed-in account (`SiteBrowser.user`), or the topbar overflow won't
-  show up locally.
+  show up locally. The Settings gear in the top bar is local only: remove it before judging widths.
 
 ## Summary cards (shared helpers in common.js)
 

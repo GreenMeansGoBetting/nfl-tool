@@ -397,6 +397,13 @@ window.GMGSettings = { open: openGmgSettings };
 // "only when people click into nhl today").
 const GMG_UPDATES = [
   {
+    id: "2026-12-03",
+    heading: "Thursday Updates",
+    items: [
+      ["📱", "<b>Better On Your Phone</b>: tap a number or tag to see its note, the same one you get with a mouse on a computer. If tapping it already does something, press and hold instead. The top bar also takes up less of the screen when you scroll, and the buttons that were cut off on the NBA prop pages, Slate Standouts and NHL Best Plays are all there now. More phone updates are coming."],
+    ],
+  },
+  {
     id: "2026-12-02",
     heading: "Wednesday Updates",
     items: [
@@ -1544,6 +1551,90 @@ const GMG_UPDATES_SEEN_KEY = "nfl-tool.updates-seen.v1";
     note.hidden = !note.hidden;
     button.setAttribute("aria-expanded", String(!note.hidden));
   }, true);
+
+  // ---- Touch notes (2026-12-03) ----
+  // Every hover note on the site is a title="..."; a phone has no hover, so nobody on one could
+  // read them. On a touch screen a tap on a plain cell shows its note. Where a tap already does
+  // something (a button, a player, a row that opens) the tap stays that, and pressing and holding
+  // shows the note. A column header does both: it sorts and says what it is. A mouse never gets here.
+  function addTouchNotes() {
+    const HOLD_MS = 450;
+    const MOVED = 10; // px: past this it's a scroll, not a tap
+    const CONTROLS = "a, button, label, select, input, textarea, summary";
+    let box = null;
+    let press = null; // { el, text, x, y, timer, held }
+    let swallow = false; // the click a press-and-hold ends in
+    const hide = () => { if (box) box.hidden = true; };
+    const noteAt = (target) => {
+      const el = target instanceof Element ? target.closest("[title]") : null;
+      const text = el ? el.getAttribute("title").trim() : "";
+      return text ? { el, text } : null;
+    };
+    function show(text, x, y) {
+      if (!box) {
+        box = document.createElement("div");
+        box.className = "touch-note";
+        box.setAttribute("role", "status");
+        document.body.appendChild(box);
+      }
+      box.textContent = text;
+      box.hidden = false;
+      const w = box.offsetWidth;
+      const h = box.offsetHeight;
+      box.style.left = `${Math.max(8, Math.min(x - w / 2, document.documentElement.clientWidth - w - 8))}px`;
+      // Above the finger, or under it when there's no room.
+      box.style.top = `${y - h - 18 >= 8 ? y - h - 18 : Math.min(y + 22, window.innerHeight - h - 8)}px`;
+    }
+    const drop = () => {
+      if (press) clearTimeout(press.timer);
+      press = null;
+    };
+    document.addEventListener("pointerdown", (e) => {
+      if (box && box.contains(e.target)) return;
+      hide();
+      drop();
+      swallow = false;
+      if (e.pointerType !== "touch" || !e.isPrimary) return;
+      const note = noteAt(e.target);
+      if (!note) return;
+      const mine = { ...note, target: e.target, x: e.clientX, y: e.clientY, held: false };
+      mine.timer = setTimeout(() => {
+        mine.held = true;
+        show(mine.text, mine.x, mine.y);
+      }, HOLD_MS);
+      press = mine;
+    }, true);
+    document.addEventListener("pointermove", (e) => {
+      if (press && !press.held && Math.hypot(e.clientX - press.x, e.clientY - press.y) > MOVED) drop();
+    }, true);
+    document.addEventListener("pointercancel", drop, true); // the finger started a scroll
+    document.addEventListener("pointerup", () => {
+      const was = press;
+      drop();
+      if (!was) return;
+      if (was.held) {
+        swallow = true;
+        setTimeout(() => { swallow = false; }, 400);
+        return;
+      }
+      const tapActs = was.target.closest(CONTROLS) || getComputedStyle(was.target).cursor === "pointer";
+      if (!tapActs || (was.el.tagName === "TH" && !was.target.closest(CONTROLS))) show(was.text, was.x, was.y);
+    }, true);
+    document.addEventListener("click", (e) => {
+      if (!swallow) return;
+      swallow = false;
+      e.preventDefault();
+      e.stopPropagation();
+    }, true);
+    // A long press's own menu (copy link, save image) would cover the note.
+    document.addEventListener("contextmenu", (e) => {
+      if (press && press.target.closest("[title]")) e.preventDefault();
+    }, true);
+    window.addEventListener("scroll", (e) => { if (e.target !== box) hide(); }, { capture: true, passive: true });
+    window.addEventListener("resize", hide);
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") hide(); });
+  }
+  addTouchNotes();
 
   window.NFLSync = {
     push(key, value) {

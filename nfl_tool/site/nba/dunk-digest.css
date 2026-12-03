@@ -110,7 +110,7 @@ html.dd-stack .dd-rsteps { display: none; }
   .dd-col { width: auto; }
   html.dd-stack .dd-rgames { grid-template-columns: 1fr 1fr; }
   .dd-rg small { white-space: nowrap; }
-  .dd-step { scroll-margin-top: 108px; } /* the phone top bar is two rows */
+  .dd-step { scroll-margin-top: 66px; } /* only the top bar's menu row stays on screen on a phone */
   .dd-game { padding: 8px; gap: 10px; }
   .dd-gh { flex-wrap: wrap; gap: 6px; font-size: 1.15rem; }
   .dd-gn { margin-right: 4px; }

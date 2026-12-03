@@ -141,6 +141,9 @@
 
 /* phone: headliners one per line, a game card's rows on two lines (chip + who, then the read + tiles) */
 @media (max-width: 760px) {
+  /* The category buttons: four across on two rows (the last three used to sit off the screen). */
+  #ss-bar .pt-seg:first-child { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; width: 100%; }
+  #ss-bar .pt-seg:first-child .view-toggle-btn { padding: 6px 3px; border: 1px solid var(--border); border-radius: 8px; line-height: 1.15; }
   .ss-tally { margin-left: 0; }
   .ss-hero-cards { grid-template-columns: 1fr; }
   .ss-ghead { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 4px; padding: 6px; }

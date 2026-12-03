@@ -2751,6 +2751,19 @@ main { max-width: 1840px; }
   .bp-game-pick { margin-left: 0; }
   .acct-chip { padding: 3px; }
   .acct-chip .acct-name { display: none; }
-  .brand-name { font-size: 1.05rem; }
   .ytd-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* The logo row is one fixed height and scrolls away; only the menu row stays on screen
+     (2026-12-03: both rows stuck took 115px of every phone screen). */
+  .topbar { grid-template-rows: 36px auto; top: -44px; }
+  .brand { gap: 7px; }
+  .brand-name { font-size: 0.82rem; line-height: 1; }
+  .topbar-actions { gap: 5px; }
+  .refund-btn { padding: 0 9px; font-size: 0.76rem; }
+}
+
+/* A hover note on a touch screen (sync.js touch notes): tap, or press and hold, shows it here. */
+.touch-note { position: fixed; z-index: 6000; box-sizing: border-box; max-width: min(320px, calc(100vw - 16px)); max-height: 50vh; overflow-y: auto; padding: 9px 12px; border-radius: 10px; background: var(--panel-2); border: 1px solid var(--border-strong); box-shadow: var(--shadow); color: var(--text); font-size: 0.88rem; line-height: 1.4; white-space: pre-line; overflow-wrap: anywhere; }
+@media (hover: none) {
+  /* Holding a cell shows its note, not the phone's text-select bubble. */
+  main [title]:not(input):not(textarea) { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
 }
