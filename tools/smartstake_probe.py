@@ -180,9 +180,56 @@ def first_td_look():
     return out
 
 
+def bad_request_look():
+    """2026-12-03: the NBA and NHL builds' price requests started answering "400 Bad Request"
+    partway through the pages. Walks the builds' own request page by page, and at the page that
+    fails keeps SmartStake's message and asks again with one thing changed at a time. Counts,
+    cursors and error messages only, never prices."""
+    asks = {
+        "nba": ["basketball_player_points", "basketball_player_made_threes", "basketball_player_rebounds", "basketball_player_assists"],
+        "nhl": ["hockey_player_shots_on_goal", "hockey_player_goals", "hockey_player_points"],
+        "nfl": ["football_moneyline", "football_points_handicap", "football_points"],
+    }
+    out = {}
+    for league, markets in asks.items():
+        listed = get("/v1/markets", league=league)
+        keys = {m.get("key") for m in listed.get("data") or [] if isinstance(m, dict)}
+        look = {"listed": len(keys), "not_listed": [m for m in markets if m not in keys], "pages": []}
+        if "http_error" in listed:
+            look["market_list_error"] = listed
+        base = {"league": league, "market": ",".join(markets), "alternate": "false", "live": "false", "state": "NJ"}
+        cursor = None
+        for _ in range(15):
+            page = get("/v1/odds", cursor=cursor, **base)
+            if "http_error" in page:
+                look["failed"] = {"cursor": cursor, "answer": page}
+                tries = {"same_again": {}, "no_state": {"state": None}, "no_alternate": {"alternate": None}, "no_live": {"live": None},
+                         "no_market": {"market": None}, "no_cursor": {"cursor": None}}
+                look["variants"] = {}
+                for name, change in tries.items():
+                    time.sleep(7)
+                    got = get("/v1/odds", **{**base, "cursor": cursor, **change})
+                    look["variants"][name] = got if "http_error" in got else {"quotes": len(got.get("data") or []), "next_cursor": got.get("next_cursor")}
+                break
+            look["pages"].append({"quotes": len(page.get("data") or []), "events": len(page.get("event_ids") or []), "next_cursor": page.get("next_cursor")})
+            cursor = page.get("next_cursor")
+            if not cursor:
+                break
+            time.sleep(7)
+        out[league] = look
+        time.sleep(7)
+    return out
+
+
 def main():
     if not os.environ.get("SMARTSTAKE_API_KEY"):
         sys.exit("SMARTSTAKE_API_KEY is not set")
+    if os.environ.get("PROBE") == "bad_request":
+        result = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+        result["bad_request"] = {"generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), **bad_request_look()}
+        OUT.write_text(json.dumps(result, indent=1, default=str), encoding="utf-8")
+        print(f"wrote {OUT.name}: bad request look")
+        return
     if os.environ.get("PROBE") == "first_td":
         result = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
         result["nfl_first_td"] = {"generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), **first_td_look()}
