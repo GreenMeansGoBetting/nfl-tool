@@ -5779,12 +5779,12 @@
  "401909450": {
   "away": "PHI",
   "date": "2026-12-04",
-  "first_home": 0.493,
+  "first_home": 0.45,
   "home": "ATL",
   "jumpers": [
    [
-    "4432446",
-    "Jabari Walker"
+    "3059318",
+    "Joel Embiid"
    ],
    [
     "4431680",
@@ -5792,83 +5792,83 @@
    ]
   ],
   "players": {
+   "1966": [
+    "LeBron James",
+    0.114,
+    null,
+    false,
+    null
+   ],
    "2581018": [
     "Kentavious Caldwell-Pope",
-    0.087,
+    0.09,
+    null,
+    false,
+    null
+   ],
+   "3059318": [
+    "Joel Embiid",
+    0.106,
     null,
     false,
     null
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
-    0.103,
-    null,
-    false,
-    null
-   ],
-   "4351851": [
-    "Anfernee Simons",
-    0.097,
+    0.094,
     null,
     false,
     null
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.126,
+    0.13,
     null,
     false,
     null
    ],
    "4431680": [
     "Onyeka Okongwu",
-    0.08,
-    null,
-    false,
-    null
-   ],
-   "4432446": [
-    "Jabari Walker",
-    0.09,
+    0.073,
     null,
     false,
     null
    ],
    "4701230": [
     "Jalen Johnson",
-    0.124,
+    0.114,
     null,
     false,
     null
    ],
    "4869342": [
     "Dyson Daniels",
-    0.091,
+    0.083,
     null,
     false,
     null
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.087,
+    0.089,
     null,
     false,
     null
    ],
    "5149077": [
     "Kingston Flemings",
-    0.075,
+    0.069,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.478
+  "tip_home": 0.35
  },
  "401909451": {
   "away": "SA",
   "date": "2026-12-04",
-  "first_home": 0.38,
+  "first_home": 0.381,
   "home": "DAL",
   "jumpers": [
    [
@@ -5881,37 +5881,44 @@
    ]
   ],
   "players": {
+   "3138160": [
+    "Caleb Martin",
+    0.058,
+    null,
+    false,
+    null
+   ],
    "4066259": [
     "De'Aaron Fox",
-    0.119,
+    0.13,
     null,
     false,
     null
    ],
    "4278049": [
     "Daniel Gafford",
-    0.068,
+    0.069,
     null,
     false,
     null
    ],
    "4278078": [
     "P.J. Washington",
-    0.07,
+    0.071,
     null,
     false,
     null
    ],
    "4395630": [
     "Devin Vassell",
-    0.1,
+    0.104,
     null,
     false,
     null
    ],
-   "4592479": [
-    "Julian Champagnie",
-    0.122,
+   "4845367": [
+    "Stephon Castle",
+    0.097,
     null,
     false,
     null
@@ -5925,28 +5932,21 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.087,
+    0.088,
     null,
     false,
     null
    ],
    "5104157": [
     "Victor Wembanyama",
-    0.151,
-    null,
-    false,
-    null
-   ],
-   "5211175": [
-    "Zaccharie Risacher",
-    0.063,
+    0.161,
     null,
     false,
     null
    ],
    "6442": [
     "Kyrie Irving",
-    0.078,
+    0.079,
     null,
     false,
     null
@@ -6130,7 +6130,7 @@
     null
    ]
   },
-  "tip_home": 0.645
+  "tip_home": 0.644
  },
  "401909843": {
   "away": "ATL",
@@ -28394,6 +28394,11 @@
     false,
     null
    ]
+  },
+  "result": {
+   "scorer": "4702352",
+   "team": "LAC",
+   "tip": "LAC"
   },
   "tip_home": 0.5
  },
