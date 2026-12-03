@@ -28554,6 +28554,13 @@
    ]
   ],
   "players": {
+   "3102530": [
+    "Jusuf Nurkic",
+    0.07,
+    null,
+    false,
+    null
+   ],
    "4279888": [
     "Ja Morant",
     0.122,
@@ -28563,7 +28570,7 @@
    ],
    "4397077": [
     "Jaxson Hayes",
-    0.069,
+    0.068,
     null,
     false,
     null
@@ -28575,16 +28582,9 @@
     false,
     null
    ],
-   "4432811": [
-    "Josh Green",
-    0.062,
-    null,
-    false,
-    null
-   ],
    "4433627": [
     "Keyonte George",
-    0.113,
+    0.11,
     null,
     false,
     null
@@ -28598,14 +28598,14 @@
    ],
    "4873138": [
     "Ace Bailey",
-    0.092,
+    0.09,
     null,
     false,
     null
    ],
    "5041955": [
     "Darryn Peterson",
-    0.096,
+    0.094,
     null,
     false,
     null
