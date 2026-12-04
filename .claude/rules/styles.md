@@ -232,6 +232,16 @@ automatically." It was NHL Best Plays' popup; now `site/ytd.js` draws it for eve
   `ptColW()` / `ptLead()` in types.js), so a computer's HTML never changes. League's three buttons slide
   to a group (`phoneJump`). King of the Court's saved image keeps the computer look
   (`:not(.kotc-capturing)`). Tests: `NbaTables` in `tests/test_phone_site.py`.
+- **NFL on a phone** (2026-12-04): Best Plays is blocks (`data-l` on each cell names its tile; first
+  `BP_PHONE_FIRST` 40 + Show All, as in NHL). Receiving keeps columns lined up: the name on its own line,
+  his 11 numbers under it. Build Your Model and the GMG record fold each game to two lines, the header row
+  the same way. Opening Drive's fair table reads its short headers from `data-s`, and its week boxes sit
+  six across under their label. Only the two league-wide tables (Opening Drive's All Teams, King of the
+  Endzone) still swipe, name pinned; King of the Endzone's saved image keeps the computer look
+  (`:not(.koe-capturing)`). NFL-only rules in style.css use `body:not([class*="-suite"])`.
+- **Tap a Summary card to enlarge it** (common.js `openCardZoom`): the card itself moves into `#card-zoom`
+  (not a copy, so its checkboxes and pick buttons work) and goes back on Close; small, any tap on it opens
+  it. `zoomSummaryCardForPhone` sizes both. Tests: `NflPages` in `tests/test_phone_site.py`.
 - Test phone layout with a signed-in account (`SiteBrowser.user`), or the topbar overflow won't
   show up locally. The Settings gear in the top bar is local only: remove it before judging widths.
 

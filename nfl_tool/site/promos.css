@@ -211,3 +211,13 @@ table.ct-track { width: auto; }
   .ct-three .ct-pickbtn { width: 140px; }
   .ct-picks-grid.three { grid-template-columns: repeat(3, 120px); }
 }
+
+@media (max-width: 760px) {
+  /* King of the Endzone on a phone (2026-12-04): the team and position go under the name, so the
+     pinned column leaves room for the numbers. The saved image keeps the computer look. */
+  #koe-players:not(.koe-capturing) .koe-table col.koe-c-player, .koe-dst col.koe-c-player { width: 138px !important; }
+  #koe-players:not(.koe-capturing) .koe-table col.koe-c-stat { width: 38px; }
+  #koe-players:not(.koe-capturing) .koe-who { display: block; }
+  #koe-players:not(.koe-capturing) .koe-player .koe-name { max-width: 102px; font-size: 0.8rem; letter-spacing: -0.01em; line-height: 1.15; white-space: normal; }
+  #koe-players:not(.koe-capturing) .koe-meta { margin-left: 30px; }
+}

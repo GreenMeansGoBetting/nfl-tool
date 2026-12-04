@@ -16,6 +16,7 @@ from site_browser import SiteBrowser
 import test_nba_kotc_site as kotc_site
 import test_nba_research_site as research_site
 import test_nba_standouts_site as standouts_site
+import test_opening_drives_site as drives_site
 
 SITE = None
 PHONE = None
@@ -317,6 +318,119 @@ class NbaTables(unittest.TestCase):
         finally:
             page.close()
             SITE.nba = standouts_site.DATA
+
+
+class NflPages(unittest.TestCase):
+    """The NFL pages show their numbers with no swiping, and a Summary card opens big (2026-12-04)."""
+    PAST = """(sel) => [...document.querySelectorAll(sel)].filter((e) => {
+      const r = e.getBoundingClientRect();
+      return r.width && r.height && (r.right > innerWidth || r.left < 0);
+    }).length"""
+
+    def test_every_column_is_on_the_screen(self):
+        views = [
+            ("player-props.html", '[data-view="receiving"]', ".props-rec-table", ".props-rec-table :is(td, th), .pass-zone-grid-mini td"),
+            ("player-props.html", '[data-view="rushing"]', ".props-rush-table", ".props-rush-table :is(td, th), .rush-lane-off-success"),
+            ("player-props.html", '[data-view="passing"]', "#section-passing .pc-log-table", "#section-passing .pc-log-table :is(td, th), .pzm-table :is(td, th)"),
+            ("game-overview.html", '[data-view="full"]', ".recent-games-table", ".recent-games-table :is(td, th)"),
+            ("game-overview.html", '[data-view="model"]', ".mw-table", ".mw-table :is(td, th), .gm-table :is(td, th)"),
+            ("opening-drives.html", None, ".od-fair-table", ".od-fair-table :is(td, th), .od-detail :is(td, th), .od-pick-btn"),
+            ("nfl-vs-position.html", None, ".nvp-side", ".nvp-side :is(td, th), .nvp-all :is(td, th)"),
+        ]
+        for path, view, ready, cells in views:
+            page = open_phone(path, "#matchup-row .matchup-card")
+            try:
+                page.evaluate("() => document.querySelector('#matchup-row .matchup-card').click()")
+                if view:
+                    page.evaluate("(s) => document.querySelector(`.view-toggle ${s}, ${s}`).click()", view)
+                if path == "opening-drives.html":  # the sample is older than this page's data
+                    page.evaluate("(d) => { DATA.opening_drives = d; renderOd(); }", drives_site.drives())
+                page.wait_for_selector(ready)
+                for width in (360, 390):
+                    page.set_viewport_size({"width": width, "height": 844})
+                    page.wait_for_timeout(200)
+                    self.assertEqual(page.evaluate(self.PAST, cells), 0, f"{path} {view} at {width}")
+            finally:
+                page.close()
+
+    def test_the_weather_popup_stays_a_table_on_the_opening_drive_page(self):
+        # It wears the Opening Drive table's class (od-detail), whose phone layout is that page's only.
+        page = open_phone("opening-drives.html", "#matchup-row .matchup-card")
+        try:
+            got = page.evaluate("""() => {
+              document.body.insertAdjacentHTML('beforeend', '<table id="t-wx" class="data-table od-grid od-detail wx-table"><tbody><tr><td>1 PM</td><td>54</td></tr></tbody></table>');
+              return getComputedStyle(document.querySelector('#t-wx tr')).display;
+            }""")
+            self.assertEqual(got, "table-row")
+        finally:
+            page.close()
+
+    def test_best_plays_are_blocks_and_start_at_forty(self):
+        page = open_phone("best-plays.html", "#bp-content > *")
+        try:
+            page.wait_for_selector("#bp-content tbody tr")
+            shown = "() => [...document.querySelectorAll('#bp-content tbody tr')].filter((r) => r.offsetHeight).length"
+            total = page.evaluate("() => document.querySelectorAll('#bp-content tbody tr').length")
+            self.assertEqual(page.evaluate(shown), min(40, total))
+            self.assertEqual(page.evaluate(self.PAST, "#bp-content :is(td, th, button)"), 0)
+            tiles = page.evaluate("() => [...document.querySelector('#bp-content tbody tr').cells].filter((td) => td.offsetWidth).map((td) => td.dataset.l || td.className)")
+            self.assertEqual(tiles, ["Rating", "bp-player", "bp-bet", "GMG", "Chance", "Fair", "num bp-price", "Edge", "Hit", "bp-why"])
+            if total > 40:
+                page.evaluate("() => document.querySelector('#bp-content .phone-more').click()")
+                self.assertEqual(page.evaluate(shown), total)
+                page.tap('#bp-content th[data-sort="chance"]')
+                self.assertEqual(page.evaluate(shown), total)  # stays open through a redraw
+        finally:
+            page.close()
+
+    def test_a_computer_keeps_the_best_plays_table(self):
+        page = SITE.open("best-plays.html")
+        try:
+            page.wait_for_selector("#bp-content tbody tr")
+            got = page.evaluate("() => [getComputedStyle(document.querySelector('#bp-content tbody tr')).display, [...document.querySelectorAll('#bp-content tbody tr')].filter((r) => !r.offsetHeight).length, document.querySelector('.phone-more')?.offsetWidth || 0]")
+            self.assertEqual(got, ["table-row", 0, 0])
+        finally:
+            page.close()
+
+    def test_a_tap_opens_the_summary_card_big_and_its_buttons_work_there(self):
+        for path in ("game-overview.html", "index.html", "player-props.html"):
+            page = open_phone(path, "#matchup-row .matchup-card")
+            try:
+                page.evaluate("() => document.querySelector('#matchup-row .matchup-card').click()")
+                page.evaluate("() => document.querySelector('[data-view=\"summary\"]').click()")
+                page.wait_for_selector("#summary-card .sc-inner")
+                page.wait_for_timeout(300)
+                state = "() => { const c = document.getElementById('summary-card'); return [!!c.closest('#card-zoom'), Number(c.style.zoom), document.querySelectorAll('#summary-card').length]; }"
+                inside, small, _ = page.evaluate(state)
+                self.assertFalse(inside)
+                self.assertLess(small, 0.35)
+                page.locator("#summary-card").scroll_into_view_if_needed()
+                page.tap("#summary-card")
+                inside, big, cards = page.evaluate(state)
+                self.assertTrue(inside, path)
+                self.assertGreater(big, 0.7)
+                self.assertEqual(cards, 1)
+                if path == "game-overview.html" and page.locator("#summary-card .gs-pick-side").count():
+                    page.evaluate("() => document.querySelector('#summary-card .gs-pick-side').click()")
+                    self.assertTrue(page.evaluate(state)[0])  # its own click, not another "bigger"
+                page.tap(".card-zoom-close")
+                inside, again, cards = page.evaluate(state)
+                self.assertFalse(inside)
+                self.assertAlmostEqual(again, small, places=2)
+                self.assertEqual(cards, 1)
+            finally:
+                page.close()
+
+    def test_a_computer_never_opens_the_viewer(self):
+        page = SITE.open("game-overview.html")
+        try:
+            page.wait_for_selector("#matchup-row .matchup-card")
+            page.evaluate("() => { document.querySelector('#matchup-row .matchup-card').click(); document.querySelector('[data-view=\"summary\"]').click(); }")
+            page.wait_for_selector("#summary-card .sc-inner")
+            page.evaluate("() => document.querySelector('#summary-card .sc-inner').click()")
+            self.assertEqual(page.locator("#card-zoom").count(), 0)
+        finally:
+            page.close()
 
 
 class TopBar(unittest.TestCase):

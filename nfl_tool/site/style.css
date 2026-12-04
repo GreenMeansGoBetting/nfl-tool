@@ -2780,6 +2780,36 @@ main { max-width: 1840px; }
   .brand-name { font-size: 0.82rem; line-height: 1; }
   .topbar-actions { gap: 5px; }
   .refund-btn { padding: 0 9px; font-size: 0.76rem; }
+  /* The NFL pages (no suite class on the body): less padding around the numbers, the two team
+     pickers side by side, a one-line team banner (2026-12-04). */
+  body:not([class*="-suite"]) .section-wrap { padding: 14px 10px 14px; }
+  body:not([class*="-suite"]) .ytd-slider { flex-wrap: wrap; justify-content: center; } /* the slider gets its own line */
+  body:not([class*="-suite"]) .ytd-slider input { flex: 1 1 100%; order: 3; }
+  .filter-bar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .filter-bar label { display: flex; flex-direction: column; gap: 3px; }
+  .filter-bar select { width: 100%; margin: 0; }
+  /* Shared by several NFL pages: the yellow note, the rush lanes (seven across, every number inside
+     its tile) and the red zone usage table */
+  body:not([class*="-suite"]) .bp-warning { padding: 8px 10px; font-size: 0.8rem; line-height: 1.35; }
+  .rush-lanes { width: 100%; }
+  .rush-lanes-cols { gap: 3px; }
+  .rush-lane-pct { font-size: 1.02rem; }
+  .rush-lane-label { font-size: 0.7rem; letter-spacing: 0.04em; }
+  .rush-lane-ypc { font-size: 0.6rem; white-space: nowrap; }
+  .rush-lane-freq-pct { font-size: 0.88rem; }
+  .rzusage-table { width: 100%; }
+  .rzusage-table th:nth-child(n), .rzusage-table td:nth-child(n) { width: auto; }
+  .rzusage-table th:first-child, .rzusage-table td:first-child { width: 38%; }
+  #bp-toolbar .bp-game-pick { flex: 1 1 calc(50% - 4px); display: flex; align-items: center; gap: 6px; margin: 0; }
+  #bp-toolbar .bp-game-pick select { flex: 1; min-width: 0; margin: 0; }
+  /* A Summary card opened big (common.js openCardZoom). Under the popups (1000), over the page. */
+  #card-zoom { position: fixed; inset: 0; z-index: 900; display: flex; flex-direction: column; background: var(--bg); }
+  #card-zoom[hidden] { display: none; }
+  .card-zoom-bar { flex: none; display: flex; align-items: center; justify-content: space-between; padding: 6px 10px; font-size: 0.82rem; font-weight: 700; color: var(--text); }
+  .card-zoom-scroll { flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+  .card-zoom-scroll > .summary-card { margin: 0 6px; }
+  html.card-zoom-on { overflow: hidden; }
+  .summary-toolbar::after { content: "Tap The Card To Make It Bigger"; flex: 1 1 100%; font-size: 0.82rem; font-weight: 800; color: var(--accent); }
 }
 
 /* A hover note on a touch screen (sync.js touch notes): tap, or press and hold, shows it here. */

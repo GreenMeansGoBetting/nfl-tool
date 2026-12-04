@@ -47,3 +47,33 @@
 .od-all th.bp-sort { cursor: pointer; }
 .od-sub-title { margin-top: 6px; }
 .od-prime { display: block; margin-top: 2px; padding: 0 5px; border-radius: 4px; font-size: 0.6rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--on-accent); background: var(--accent); }
+
+@media (max-width: 760px) {
+  /* Opening Drive Tool on a phone (2026-12-04): both teams' fair table fits side by side, and the
+     week-by-week boxes sit under their own label, six across for each team. */
+  .od-match { display: block; overflow: visible; }
+  .od-match > * { margin-bottom: 12px; }
+  .od-fair-table { width: 100%; }
+  .od-fair-table .od-lab-col { width: 52px; }
+  .od-fair-table .od-ggap-col { width: 4px; }
+  .data-table.od-fair-table th, .data-table.od-fair-table td, .data-table.od-fair-table td.od-gl, .data-table.od-fair-table td.od-gr, .data-table.od-fair-table .od-glabels th:is(.od-gl, .od-gr) { padding: 2px 1px; }
+  .od-fair-table .od-lab { min-width: 0; width: 48px; box-sizing: border-box; padding: 4px 1px; font-size: 0.72rem; }
+  .data-table.od-fair-table .od-glabels th[data-s] { padding: 5px 0 4px; font-size: 0; white-space: normal; }
+  .od-fair-table .od-glabels th[data-s]::after { content: attr(data-s); display: block; font-size: 0.6rem; line-height: 1.2; }
+  .od-fair-table .od-tile.od-fair { padding: 9px 0; font-size: 0.88rem; }
+  .od-pick-row { flex-wrap: nowrap; gap: 4px; }
+  .od-pick-row .od-team { min-width: 48px; }
+  .od-pick-btn { flex: 1 1 auto; min-height: 34px; padding: 4px 2px; }
+  .od-pick-fair { min-width: 40px; text-align: right; color: var(--text); }
+  .od-match .data-table.od-grid.od-detail, .od-match .od-detail > thead, .od-match .od-detail > tbody { display: block; width: auto; }
+  .od-match .od-detail tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 4px; }
+  .od-match .od-detail .od-ggap, .od-match .od-detail thead th:empty { display: none; }
+  .od-match .od-detail .od-gtitle { grid-column: 1 / -1; }
+  .od-match .data-table.od-grid.od-detail .od-label { position: static; grid-column: 1 / -1; padding: 8px 2px 3px; background: none; box-shadow: none; font-size: 0.8rem; font-weight: 800; }
+  .od-match .data-table.od-grid.od-detail td.od-wk { padding: 5px 4px; border-radius: 8px; }
+  .od-match .od-detail .od-log { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 3px; }
+  .od-match .od-detail .od-chip { min-width: 0; padding: 3px 0; }
+  .od-all { min-width: 0; width: 1000px; }
+  .od-all .od-rate-col { width: 50px; }
+  .od-all .od-team-col { width: 62px; }
+}

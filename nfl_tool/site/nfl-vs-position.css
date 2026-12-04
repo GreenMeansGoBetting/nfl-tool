@@ -24,3 +24,15 @@
   .nvp-side { margin-bottom: 12px; }
   .nvp-side .nvp-player-col { width: 84px; }
 }
+
+@media (max-width: 760px) {
+  /* All three receivers fit (2026-12-04) */
+  .data-table.od-grid.nvp-side { width: 100%; }
+  .nvp-side .nvp-pos-col { width: 30px; }
+  .nvp-side .nvp-def-col { width: 52px; }
+  .nvp-side .nvp-player-col { width: auto; }
+  .nvp-side .od-tile { padding: 4px 1px; }
+  .nvp-player small { font-size: 0.66rem; }
+  .nvp-all .nvp-team-col { width: 64px; }
+  .nvp-side .od-glabels th { font-size: 0.54rem; letter-spacing: 0; white-space: normal; }
+}

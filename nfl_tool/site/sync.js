@@ -399,18 +399,26 @@ window.GMGSettings = { open: openGmgSettings };
 // big announcement: a banner with the sports' status and phone screenshots in frames (the owner, 2026-12-03).
 const GMG_UPDATES = [
   {
+    id: "2026-12-04",
+    items: [
+      ["🏈", "<b>NFL On Your Phone</b>: the NFL pages now fit your screen too. On Best Plays, each play shows the player, the bet, the price, the edge and the reasons together, with buttons to sort the list."],
+      ["🔍", "<b>Tap A Summary Card To Make It Bigger</b>: the TD, Game and Props Summary cards open full size on a phone. Swipe to move around, and the checkboxes and pick buttons work there."],
+      ["📱", "<b>No More Swiping For Numbers</b>: Player Props, Recent Games, Vs Position and the Opening Drive matchup show every column at once."],
+    ],
+  },
+  {
     id: "2026-12-03d", // takes in the day's three phone notes (2026-12-03, b, c), so it opens as one announcement
     big: {
       title: "MASSIVE Mobile Overhaul",
-      text: "NHL and NBA are rebuilt for your phone. Every play shows whole on your screen: no more swiping sideways to find the line, the price or the numbers.",
-      status: [["NHL", "Live Now", true], ["NBA", "Live Now", true], ["NFL", "Coming Soon", false]],
+      text: "NHL, NBA and NFL are rebuilt for your phone. Every play shows whole on your screen: no more swiping sideways to find the line, the price or the numbers.",
+      status: [["NHL", "Live Now", true], ["NBA", "Live Now", true], ["NFL", "Live Now", true]],
       phones: [["/brand/updates/2026-12-03-phone-nhl.jpg", "NHL Best Plays on a phone"], ["/brand/updates/2026-12-03-phone-nba.jpg", "NBA Points on a phone"]],
     },
     items: [
       ["🏒", "<b>NHL</b>: on Best Plays, Shots, Goals, Points and Saves, each play shows the player, the bet, the price and the edge together. The menus are under one Filters button, and you sort with the buttons over the list."],
       ["🏀", "<b>NBA</b>: All Props, Points, Threes, Rebounds and Assists show the player, the line, the prices and his numbers together. Matchup Keys and Slate Standouts fit your screen, and the League Stats Chart has buttons that jump to each group."],
       ["👆", "<b>Tap For Details</b>: tap a play for its full breakdown, or tap a number or tag to see its note. If tapping it already does something, press and hold instead."],
-      ["🏈", "<b>NFL Is Next</b>: the same overhaul is coming soon. Nothing changes on a computer."],
+      ["💻", "<b>On A Computer</b>: nothing changes."],
     ],
   },
   {

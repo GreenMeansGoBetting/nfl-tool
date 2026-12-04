@@ -42,7 +42,19 @@ def page_code(page: str) -> str:
 def selectors(css: str) -> list:
     css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
     css = re.sub(r"@media[^{]*\{", "", css)
-    return [s.strip() for block in re.findall(r"([^{}]+)\{[^{}]*\}", css) for s in block.split(",") if s.strip()]
+    return [s.strip() for block in re.findall(r"([^{}]+)\{[^{}]*\}", css) for s in split_list(block) if s.strip()]
+
+
+def split_list(block: str) -> list:
+    """A selector list at its own commas, not the ones inside :is(a, b)."""
+    depth, parts = 0, [""]
+    for ch in block:
+        depth += (ch == "(") - (ch == ")")
+        if ch == "," and not depth:
+            parts.append("")
+        else:
+            parts[-1] += ch
+    return parts
 
 
 def names(selector: str) -> list:

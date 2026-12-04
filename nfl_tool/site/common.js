@@ -1332,6 +1332,12 @@ function zoomSummaryCardForPhone() {
   const card = document.getElementById("summary-card");
   if (!card) return;
   if (!PHONE_QUERY.matches) { card.style.zoom = ""; return; }
+  // Enlarged: it fills the phone's height (or its width, held sideways) and you swipe across it.
+  if (card.closest("#card-zoom")) {
+    const bar = document.querySelector("#card-zoom .card-zoom-bar").offsetHeight;
+    card.style.zoom = String(Math.min(1, Math.max((window.innerHeight - bar - 8) / card.offsetHeight, (window.innerWidth - 12) / card.offsetWidth)));
+    return;
+  }
   // Width of whatever box the card sits in (it can be nested in padded
   // panels); if that box is hidden right now, fall back to the page width.
   const box = card.parentElement;
@@ -1345,6 +1351,48 @@ function zoomSummaryCardForPhone() {
     new ResizeObserver(() => zoomSummaryCardForPhone()).observe(box);
   }
 }
+// Tap a Summary card on a phone and it opens big (2026-12-04: at the width of a phone its numbers
+// are about a quarter size). The card itself moves into the viewer, not a copy, so its odds boxes
+// and pick buttons work there; closing puts it back where it was.
+let cardZoomHome = null;
+function openCardZoom(card) {
+  let box = document.getElementById("card-zoom");
+  if (!box) {
+    document.body.insertAdjacentHTML("beforeend", `<div id="card-zoom" hidden><div class="card-zoom-bar"><span>Swipe To Move Around</span><button type="button" class="view-toggle-btn card-zoom-close">Close &times;</button></div><div class="card-zoom-scroll"></div></div>`);
+    box = document.getElementById("card-zoom");
+    box.querySelector(".card-zoom-close").addEventListener("click", closeCardZoom);
+  }
+  cardZoomHome = document.createElement("div");
+  cardZoomHome.style.height = `${card.getBoundingClientRect().height}px`; // the page behind keeps its place
+  card.replaceWith(cardZoomHome);
+  box.hidden = false;
+  document.documentElement.classList.add("card-zoom-on");
+  const scroll = box.querySelector(".card-zoom-scroll");
+  scroll.append(card);
+  scroll.scrollTo(0, 0);
+  zoomSummaryCardForPhone();
+}
+function closeCardZoom() {
+  const box = document.getElementById("card-zoom");
+  if (!box || box.hidden) return;
+  cardZoomHome.replaceWith(box.querySelector("#summary-card"));
+  box.hidden = true;
+  document.documentElement.classList.remove("card-zoom-on");
+  zoomSummaryCardForPhone();
+}
+document.addEventListener("click", (e) => {
+  const card = e.target.closest("#summary-card");
+  if (!card || !PHONE_QUERY.matches || card.closest("#card-zoom")) return;
+  // Small, every tap on it means "bigger": its own buttons are a few pixels wide until then.
+  e.preventDefault();
+  e.stopPropagation();
+  openCardZoom(card);
+}, true);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") closeCardZoom();
+});
+PHONE_QUERY.addEventListener("change", () => { if (!PHONE_QUERY.matches) closeCardZoom(); });
+
 window.addEventListener("resize", zoomSummaryCardForPhone);
 PHONE_QUERY.addEventListener("change", zoomSummaryCardForPhone);
 

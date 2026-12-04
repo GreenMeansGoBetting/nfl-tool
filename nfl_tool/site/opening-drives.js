@@ -179,7 +179,8 @@ function renderOdMatchup(pools) {
     </tr>`;
   }).join("");
   const labels = (off, def) => [`${teamLogoMini(off, 16)} ${off} Offense`, `${teamLogoMini(def, 16)} ${def} Defense`, "Fair"];
-  const labelRow = (off, def) => labels(off, def).map((l, i) => `<th class="num${grp(off, i, 3)}">${l}</th>`).join("");
+  // data-s: what a phone shows, so both teams fit side by side.
+  const labelRow = (off, def) => labels(off, def).map((l, i) => `<th class="num${grp(off, i, 3)}" data-s="${[`${off} Off`, `${def} Def`, "Fair"][i]}">${l}</th>`).join("");
 
   // Fair parlay: one outcome per team, chances multiplied (no correlation).
   const pick = (which, team, s) => `<div class="od-pick-row"><span class="od-team">${teamLogoMini(team, 18)}<b>${team}</b></span>${OD_OUTCOMES.map(([k, name]) =>

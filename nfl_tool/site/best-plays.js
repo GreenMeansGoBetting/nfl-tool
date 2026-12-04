@@ -328,22 +328,25 @@ const BP_SORTS = {
 function bpFairPrice(p) {
   return p <= 0 || p >= 1 ? "--" : showOdds(probToAmerican(p));
 }
-function bpRow(r) {
+const BP_PHONE_FIRST = 40; // a phone's list starts here, with a Show All button (the NHL and NBA lists' rule)
+let bpPhoneAll = false;
+function bpRow(r, i) {
   const rgb = teamAccentRgb(r.team).join(",");
   const tier = r.rating === "Strong" ? "tier-good" : r.rating === "Lean" ? "tier-good bp-lean" : "tier-mid";
   const ratingTitle = r.rating === "Check" ? "The model is far from every book: usually news it doesn't know. Look before you bet." : `${r.rating}: edge of ${(r.edge * 100).toFixed(1)} points`;
   const notes = r.notes.map(([t, title]) => `<span class="bp-note" title="${title}">${t}</span>`).join("");
   const stars = r.stars ? `<span class="bp-stars" title="TD Summary Key Player: fits ${r.stars} of the team's TD targets / tags">${"★".repeat(r.stars)}</span>` : "";
-  return `<tr style="border-left:4px solid rgb(${rgb});background:rgba(${rgb},0.06)">
-    <td><span class="bp-rating ${tier}" title="${ratingTitle}">${r.rating}</span></td>
+  // data-l: the column's name, drawn over the number when a phone shows each play as a block.
+  return `<tr${i >= BP_PHONE_FIRST ? ' class="phone-later"' : ""} style="border-left:4px solid rgb(${rgb});background:rgba(${rgb},0.06)">
+    <td data-l="Rating"><span class="bp-rating ${tier}" title="${ratingTitle}">${r.rating}</span></td>
     <td class="bp-player">${teamLogoMini(r.team)} ${playerClick(r.team, r.name, r.name, r.opp)} <span class="muted-label">${r.position || ""}</span>${stars}<div class="bp-sub">${r.team === r.game.away ? "@" : "vs"} ${r.opp} &middot; ${r.game.weekday ? r.game.weekday.slice(0, 3) : ""}</div></td>
     <td class="bp-bet"><b>${r.bet}</b>${notes}</td>
-    <td class="num">${r.gmg}</td>
-    <td class="num">${(r.chance * 100).toFixed(r.chance < 0.1 ? 1 : 0)}%</td>
-    <td class="num">${bpFairPrice(r.chance)}</td>
+    <td class="num" data-l="GMG">${r.gmg}</td>
+    <td class="num" data-l="Chance">${(r.chance * 100).toFixed(r.chance < 0.1 ? 1 : 0)}%</td>
+    <td class="num" data-l="Fair">${bpFairPrice(r.chance)}</td>
     <td class="num bp-price">${ouCheckboxCell(r.priceText, r.entry)}</td>
-    <td class="num"><span class="bp-edge ${tier}">+${(r.edge * 100).toFixed(1)}</span></td>
-    <td class="num">${r.hits || "--"}</td>
+    <td class="num" data-l="Edge"><span class="bp-edge ${tier}">+${(r.edge * 100).toFixed(1)}</span></td>
+    <td class="num" data-l="Hit">${r.hits || "--"}</td>
     <td class="bp-why">${r.reasons.join(" &middot; ")}</td>
   </tr>`;
 }
@@ -363,10 +366,10 @@ function bpRender() {
     return;
   }
   content.innerHTML = `<p class="bp-count">${rows.length} play${rows.length === 1 ? "" : "s"}</p>
-    <div class="bp-table-wrap"><table class="data-table bp-table">
+    <div class="bp-table-wrap${bpPhoneAll ? " phone-all" : ""}"><table class="data-table bp-table">
       <thead><tr>${th("rating", "Rating", "")}<th>Player</th><th>Bet</th><th class="num">GMG</th>${th("chance", "Chance")}<th class="num">Fair</th>${th("odds", "Best price")}${th("edge", "Edge")}<th class="num" title="Games he cleared this line (props)">Hit</th><th>Why</th></tr></thead>
       <tbody>${rows.map(bpRow).join("")}</tbody>
-    </table></div>`;
+    </table>${rows.length > BP_PHONE_FIRST ? `<button type="button" class="view-toggle-btn phone-more">Show All ${rows.length}</button>` : ""}</div>`;
 }
 function bpToolbar(games) {
   const bar = document.getElementById("bp-toolbar");
@@ -378,6 +381,12 @@ function bpToolbar(games) {
 }
 
 document.addEventListener("click", (e) => {
+  const more = e.target.closest("#bp-content .phone-more");
+  if (more) {
+    bpPhoneAll = true;
+    more.parentElement.classList.add("phone-all");
+    return;
+  }
   const group = e.target.closest(".bp-group");
   const sort = e.target.closest(".bp-sort");
   if (group) {

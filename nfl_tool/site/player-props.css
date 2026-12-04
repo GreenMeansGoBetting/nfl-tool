@@ -567,3 +567,89 @@
 .bp-ytd-btn { margin-left: 10px; }
 #bp-ytd-modal .modal-box { max-width: 1000px; max-height: 92vh; overflow-y: auto; }
 .bp-ytd-list { margin-top: 14px; }
+
+/* The Show All button under a phone's long list; a computer shows every row and never sees it. */
+#bp-content .phone-more { display: none; }
+
+@media (max-width: 760px) {
+  /* ---- Best Plays on a phone (2026-12-04): each play is a block that shows whole, no swiping (the
+     NHL and NBA lists' look). Player on the left, the bet and its price on the right, the numbers
+     as labeled tiles, the reasons under them. The header row becomes the sort buttons. ---- */
+  #bp-content > .bp-table-wrap { overflow-x: visible; }
+  #bp-content .bp-table, #bp-content .bp-table > tbody { display: block; width: auto; min-width: 0; background: none; }
+  #bp-content .bp-table > thead { display: block; }
+  #bp-content .bp-table > thead > tr { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 8px; }
+  #bp-content .bp-table > thead > tr::before { content: "Sort"; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text); }
+  #bp-content .bp-table > thead > tr > th { display: none; position: static; }
+  #bp-content .bp-table > thead > tr > th.bp-sort { display: inline-flex; align-items: center; min-width: 0; min-height: 32px; box-sizing: border-box; padding: 5px 9px; border: 1px solid var(--border); border-radius: 8px; background: var(--panel-2); color: var(--text); font-size: 0.74rem; }
+  #bp-content .bp-table > thead > tr > th.bp-sort-on { border-color: var(--accent); color: var(--accent); }
+  #bp-content .bp-table > tbody > tr { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; margin-bottom: 8px; padding: 8px; border: 1px solid var(--border-strong); border-radius: 10px; }
+  #bp-content .bp-table > tbody > tr > td { position: static; width: auto; min-width: 0; height: auto; border: 0; box-shadow: none; }
+  #bp-content td.bp-player { order: 1; grid-column: 1 / span 3; grid-row: span 2; padding: 0; background: none; white-space: normal; }
+  #bp-content td.bp-player .player-click { font-size: 1rem; line-height: 1.2; }
+  #bp-content td.bp-player .bp-sub { color: var(--text); }
+  #bp-content td.bp-bet { order: 2; grid-column: span 3; padding: 0; background: none; text-align: right; white-space: normal; font-size: 0.95rem; }
+  #bp-content td.bp-price { order: 3; grid-column: span 3; display: flex; align-items: center; justify-content: flex-end; padding: 0; background: none; font-size: 1.05rem; font-weight: 800; }
+  #bp-content td[data-l] { order: 4; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 3px 1px 4px; border-radius: 6px; background: var(--panel-2); font-size: 0.9rem; text-align: center; }
+  #bp-content td[data-l]::before { content: attr(data-l); margin-bottom: 2px; font-family: var(--font-body); font-size: 0.6rem; font-weight: 800; text-transform: uppercase; color: var(--text); }
+  #bp-content td[data-l] > span { min-width: 0; max-width: 100%; box-sizing: border-box; padding: 1px 5px; font-size: 0.82rem; }
+  #bp-content td.bp-why { order: 5; grid-column: 1 / -1; min-width: 0; padding: 2px 2px 0; background: none; color: var(--text); font-size: 0.78rem; line-height: 1.35; }
+  #bp-content .bp-table-wrap:not(.phone-all) .phone-later { display: none !important; }
+  #bp-content .phone-more { display: block; width: 100%; min-height: 42px; margin-top: 4px; }
+  #bp-content .phone-all > .phone-more { display: none; }
+  /* Its record's list in the popup */
+  .bp-ytd-table { width: 100%; }
+  .bp-ytd-table th, .bp-ytd-table td { padding: 4px 3px; font-size: 0.74rem; }
+  .bp-ytd-table .bp-player, .bp-ytd-table .bp-bet { white-space: normal; }
+  .bp-ytd-table .bp-rating { min-width: 0; padding: 2px 5px; }
+
+  /* ---- Player Props on a phone (2026-12-04) ---- */
+  .pass-zone-pair, .rush-pair { padding: 8px 5px; }
+  .pass-zone-team-banner { gap: 7px; padding: 7px 9px; }
+  .pass-zone-team-name { font-size: 1.02rem; line-height: 1.1; }
+  .pass-zone-team-banner .team-logo { width: 24px; height: 24px; }
+  .pass-zone-team-side { padding: 2px 7px; font-size: 0.58rem; letter-spacing: 0.03em; }
+  /* Receiving: 13 columns. The name takes its own line and his 11 numbers line up under it, so
+     columns still compare down the page and nothing is past the edge. */
+  .props-rec-table { display: block; width: 100%; }
+  .props-rec-table > thead, .props-rec-table > tbody { display: block; }
+  .props-rec-table tr { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)) 3px repeat(4, minmax(0, 0.9fr)); gap: 3px 2px; margin-bottom: 5px; }
+  .props-rec-table tr > *, .props-rec-table tr > *:nth-child(n) { position: static; width: auto; min-width: 0; box-sizing: border-box; padding: 5px 0; border: 0; text-align: center; font-size: 0.78rem; letter-spacing: -0.02em; overflow: hidden; }
+  .props-rec-table tr > td.rec-depth.rec-depth:nth-child(n) { font-size: 0.7rem; letter-spacing: -0.04em; }
+  .props-rec-table tr > *:nth-child(10) { grid-column: 9; }
+  .props-rec-table td:first-child { grid-column: 1 / span 9; padding: 2px 4px 0; background: none !important; box-shadow: none; text-align: left; font-size: 0.92rem; font-weight: 700; }
+  .props-rec-table td:nth-child(2) { grid-column: span 3; padding: 2px 4px 0; background: none; box-shadow: none; text-align: right; }
+  .props-rec-table thead th, .props-rec-table thead th:nth-child(n) { padding: 4px 0; font-size: 0.54rem; letter-spacing: 0; white-space: normal; overflow-wrap: anywhere; }
+  .props-rec-table thead th.lb-player { grid-column: 1 / span 9; justify-self: start; padding: 3px 10px; border-radius: 6px; }
+  .props-rec-table thead th.lb-pos { grid-column: span 3; justify-self: end; padding: 3px 10px; border-radius: 6px; }
+  .props-rec-table tr.rec-group-row { display: none; }
+  .props-rush-table { width: 100%; }
+  .props-rush-table th, .props-rush-table td { padding-left: 1px !important; padding-right: 1px !important; font-size: 0.76rem; letter-spacing: -0.01em; }
+  .props-rush-table th { font-size: 0.58rem; }
+  .props-rush-table th:first-child, .props-rush-table td:first-child { width: 30%; padding-left: 4px !important; white-space: normal; line-height: 1.15; }
+  .props-rush-table th:nth-child(n+2), .props-rush-table td:nth-child(n+2) { width: auto; }
+  .props-rush-table th:nth-child(2), .props-rush-table td:nth-child(2) { width: 24px; text-align: center; }
+  /* Target Zones: "10/14" inside its tile, the depth label clear of it */
+  .pass-zone-player-mini-card .pass-zone-grid-mini { width: 100%; border-spacing: 3px; }
+  .pass-zone-player-mini-card .pass-zone-grid-mini th, .pass-zone-player-mini-card .pass-zone-grid-mini td { padding: 0; }
+  .pass-zone-player-mini-card .pass-zone-grid-mini th:first-child { width: 29px; font-size: 0.6rem; letter-spacing: 0; }
+  .pass-zone-player-mini-card .data-table td.pass-zone-heat-cell { font-size: 0.78rem; letter-spacing: -0.04em; }
+  /* Zone Targets: the tags go under the name instead of over it */
+  .zt-row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .zt-tags { justify-content: flex-start; max-width: none; }
+  .qb-box { padding-left: 6px; padding-right: 6px; }
+  /* A quarterback's recent weeks and the zone matchup table: every column on the screen */
+  #section-passing .pc-log-table, .pzm-table { width: 100%; border-spacing: 2px; }
+  #section-passing .pc-log-table th, #section-passing .pc-log-table td, .pzm-table th, .pzm-table td { position: static; min-width: 0; padding: 5px 1px !important; font-size: 0.76rem; }
+  #section-passing .pc-log-table th, .pzm-table th { font-size: 0.56rem; letter-spacing: 0; }
+  .pzm-table td .pzm-v { min-width: 0; padding: 4px 2px; font-size: 0.7rem; letter-spacing: -0.02em; }
+  /* (the verdict sits under the zone's name) */
+  .pzm-table, .pzm-table > thead, .pzm-table > tbody { display: block; }
+  .pzm-table tr { display: grid; grid-template-columns: 34px 28px 1fr 1fr 0.9fr 1.2fr; gap: 0 2px; margin-bottom: 4px; }
+  .pzm-table tr > * { display: flex; align-items: center; justify-content: center; grid-row: 1 / span 2; box-sizing: border-box; }
+  .pzm-table tr > :is(:nth-child(1), :nth-child(2)) { grid-row: 1; background: none; box-shadow: none; }
+  .pzm-table tr > :last-child { grid-row: 2; grid-column: 1 / span 2; padding: 0 !important; background: none; box-shadow: none; }
+  .pzm-table th:last-child { display: none; }
+  .pzm-table td.pzm-label { font-size: 0.8rem; }
+  .pzm-table .pzm-chip { padding: 1px 6px; font-size: 0.56rem; letter-spacing: 0; }
+}
