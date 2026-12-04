@@ -8662,6 +8662,176 @@
    ]
   ]
  },
+ "401909450": {
+  "date": "2026-12-04",
+  "points": [
+   [
+    "3059318",
+    "Joel Embiid",
+    "PHI",
+    "ATL",
+    -0.1222,
+    "under",
+    true,
+    23.5,
+    -103,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "2581018",
+    "Kentavious Caldwell-Pope",
+    "PHI",
+    "ATL",
+    -0.1361,
+    "under",
+    true,
+    0.5,
+    188,
+    "novig"
+   ],
+   [
+    "3059318",
+    "Joel Embiid",
+    "PHI",
+    "ATL",
+    -0.2,
+    "under",
+    true,
+    0.5,
+    162,
+    "novig"
+   ],
+   [
+    "4351851",
+    "Anfernee Simons",
+    "PHI",
+    "ATL",
+    -0.1327,
+    "under",
+    true,
+    1.5,
+    143,
+    "novig"
+   ],
+   [
+    "4431678",
+    "Tyrese Maxey",
+    "PHI",
+    "ATL",
+    -0.1234,
+    "under",
+    true,
+    2.5,
+    106,
+    "prophetx"
+   ],
+   [
+    "4431680",
+    "Onyeka Okongwu",
+    "ATL",
+    "PHI",
+    0.154,
+    "over",
+    true,
+    1.5,
+    -134,
+    "novig"
+   ],
+   [
+    "5124612",
+    "VJ Edgecombe",
+    "PHI",
+    "ATL",
+    -0.1299,
+    "under",
+    true,
+    1.5,
+    100,
+    "betmgm"
+   ]
+  ]
+ },
+ "401909451": {
+  "date": "2026-12-04",
+  "points": [
+   [
+    "4432582",
+    "Max Christie",
+    "DAL",
+    "SA",
+    -0.0889,
+    "under",
+    false,
+    6.5,
+    -111,
+    "betmgm"
+   ],
+   [
+    "5104157",
+    "Victor Wembanyama",
+    "SA",
+    "DAL",
+    -0.1464,
+    "under",
+    true,
+    30.5,
+    -107,
+    "novig"
+   ],
+   [
+    "5211175",
+    "Zaccharie Risacher",
+    "DAL",
+    "SA",
+    -0.0747,
+    "under",
+    false,
+    8.5,
+    -106,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "4395630",
+    "Devin Vassell",
+    "SA",
+    "DAL",
+    0.0829,
+    "over",
+    false,
+    1.5,
+    -131,
+    "novig"
+   ],
+   [
+    "5104157",
+    "Victor Wembanyama",
+    "SA",
+    "DAL",
+    -0.4494,
+    "under",
+    true,
+    2.5,
+    -175,
+    "betmgm"
+   ],
+   [
+    "6442",
+    "Kyrie Irving",
+    "DAL",
+    "SA",
+    -0.0826,
+    "under",
+    false,
+    3.5,
+    -155,
+    "betmgm"
+   ]
+  ]
+ },
  "401909877": {
   "date": "2026-10-27",
   "points": [
