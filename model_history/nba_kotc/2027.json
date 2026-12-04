@@ -16817,7 +16817,7 @@
    },
    {
     "id": "3908809",
-    "lead": 0.0894,
+    "lead": 0.0893,
     "name": "Donovan Mitchell",
     "proj": 36.2,
     "team": "CLE"
@@ -16908,23 +16908,23 @@
    },
    {
     "id": "4066328",
-    "lead": 0.0046,
+    "lead": 0.0047,
     "name": "Jarrett Allen",
-    "proj": 25.2,
+    "proj": 25.3,
     "team": "CLE"
+   },
+   {
+    "id": "4397189",
+    "lead": 0.004,
+    "name": "Jalen Smith",
+    "proj": 25.3,
+    "team": "CHI"
    },
    {
     "id": "4711294",
     "lead": 0.004,
     "name": "Matas Buzelis",
     "proj": 25.3,
-    "team": "CHI"
-   },
-   {
-    "id": "4397189",
-    "lead": 0.004,
-    "name": "Jalen Smith",
-    "proj": 25.2,
     "team": "CHI"
    },
    {
@@ -16952,7 +16952,7 @@
     "id": "4395626",
     "lead": 0.0006,
     "name": "Tre Jones",
-    "proj": 20.5,
+    "proj": 20.6,
     "team": "CHI"
    },
    {
