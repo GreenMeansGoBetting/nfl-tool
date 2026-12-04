@@ -8670,12 +8670,12 @@
     "Dominick Barlow",
     "PHI",
     "ATL",
-    0.1523,
+    0.1514,
     "over",
     true,
     9.5,
-    -105,
-    "prophetx"
+    -103,
+    "pinnacle"
    ]
   ],
   "threes": [
@@ -8684,7 +8684,7 @@
     "Kentavious Caldwell-Pope",
     "PHI",
     "ATL",
-    -0.1194,
+    -0.1183,
     "under",
     false,
     0.5,
@@ -8696,19 +8696,19 @@
     "Joel Embiid",
     "PHI",
     "ATL",
-    -0.0835,
+    -0.0815,
     "under",
     false,
     0.5,
-    169,
-    "novig"
+    164,
+    "fanduel"
    ],
    [
     "4278039",
     "Nickeil Alexander-Walker",
     "ATL",
     "PHI",
-    -0.1225,
+    -0.1218,
     "under",
     true,
     3.5,
@@ -8720,7 +8720,7 @@
     "Anfernee Simons",
     "PHI",
     "ATL",
-    -0.12,
+    -0.1192,
     "under",
     false,
     1.5,
@@ -8732,11 +8732,11 @@
     "Aaron Wiggins",
     "ATL",
     "PHI",
-    -0.137,
+    -0.1366,
     "under",
     true,
     1.5,
-    152,
+    155,
     "novig"
    ],
    [
@@ -8744,7 +8744,7 @@
     "Tyrese Maxey",
     "PHI",
     "ATL",
-    -0.1121,
+    -0.1118,
     "under",
     false,
     2.5,
@@ -8756,7 +8756,7 @@
     "VJ Edgecombe",
     "PHI",
     "ATL",
-    -0.1157,
+    -0.1149,
     "under",
     false,
     1.5,
@@ -8768,11 +8768,11 @@
     "Kingston Flemings",
     "ATL",
     "PHI",
-    -0.0993,
+    -0.0987,
     "under",
     false,
     0.5,
-    -109,
+    -107,
     "novig"
    ]
   ]
@@ -8785,36 +8785,36 @@
     "Max Christie",
     "DAL",
     "SA",
-    -0.0839,
+    -0.0835,
     "under",
     false,
     6.5,
-    -118,
-    "caesars"
+    -129,
+    "draftkings"
    ],
    [
     "5104157",
     "Victor Wembanyama",
     "SA",
     "DAL",
-    -0.1461,
+    -0.1459,
     "under",
     true,
     30.5,
-    -108,
-    "draftkings"
+    -109,
+    "novig"
    ],
    [
     "5211175",
     "Zaccharie Risacher",
     "DAL",
     "SA",
-    -0.0759,
+    -0.0758,
     "under",
     false,
     8.5,
-    -106,
-    "fanduel"
+    -104,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -8823,11 +8823,11 @@
     "Devin Vassell",
     "SA",
     "DAL",
-    0.0768,
+    0.0759,
     "over",
     false,
     1.5,
-    -129,
+    -134,
     "novig"
    ],
    [
@@ -8835,7 +8835,7 @@
     "Victor Wembanyama",
     "SA",
     "DAL",
-    -0.4584,
+    -0.4575,
     "under",
     true,
     2.5,
@@ -8847,11 +8847,11 @@
     "Kyrie Irving",
     "DAL",
     "SA",
-    -0.0696,
+    -0.069,
     "under",
     false,
     3.5,
-    -155,
+    -150,
     "betmgm"
    ]
   ]

@@ -3199,5 +3199,67 @@
   "total_result": "win",
   "updated": "2026-11-28T20:18Z",
   "week": 12
+ },
+ "2026_13_KC_LA": {
+  "away": "KC",
+  "away_pts": 22.3,
+  "date": "2026-12-03",
+  "final": [
+   17,
+   10
+  ],
+  "frozen": true,
+  "home": "LA",
+  "home_pts": 23.3,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": -0.392,
+     "explosive": 0.922,
+     "passing": -0.164,
+     "penalties": 1.207,
+     "redzone": -0.334,
+     "rushing": 0.539,
+     "sacks": 2.532,
+     "scheme": -0.036,
+     "third": -1.74,
+     "trenches": 1.18,
+     "turnovers": 1.423
+    },
+    "r": 0.06,
+    "s": -2.196,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": -0.316,
+     "explosive": -0.986,
+     "passing": -0.665,
+     "penalties": 0.591,
+     "redzone": -0.218,
+     "rushing": 0.265,
+     "sacks": 2.025,
+     "scheme": 0.428,
+     "third": 0.627,
+     "trenches": 1.54,
+     "turnovers": -0.467
+    },
+    "r": 0.26,
+    "s": -3.554,
+    "t": 1.0
+   },
+   "league": 23.115
+  },
+  "qb_out": [],
+  "spread": 1.5,
+  "spread_edge": 2.5,
+  "spread_pick": "home",
+  "spread_result": "loss",
+  "total": 42.5,
+  "total_edge": 3.1,
+  "total_pick": "over",
+  "total_result": "loss",
+  "updated": "2026-12-03T15:00Z",
+  "week": 13
  }
 }
