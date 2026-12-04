@@ -8670,12 +8670,12 @@
     "Dominick Barlow",
     "PHI",
     "ATL",
-    0.1514,
+    0.1046,
     "over",
-    true,
-    9.5,
-    -102,
-    "pinnacle"
+    false,
+    8.5,
+    -103,
+    "novig"
    ]
   ],
   "threes": [
@@ -8688,19 +8688,19 @@
     "under",
     false,
     0.5,
-    188,
-    "novig"
+    170,
+    "draftkings"
    ],
    [
     "3059318",
     "Joel Embiid",
     "PHI",
     "ATL",
-    -0.0815,
+    -0.0847,
     "under",
     false,
     0.5,
-    168,
+    151,
     "draftkings"
    ],
    [
@@ -8712,8 +8712,8 @@
     "under",
     true,
     3.5,
-    -138,
-    "pinnacle"
+    -139,
+    "novig"
    ],
    [
     "4351851",
@@ -8724,7 +8724,7 @@
     "under",
     false,
     1.5,
-    149,
+    152,
     "novig"
    ],
    [
@@ -8736,8 +8736,8 @@
     "under",
     true,
     1.5,
-    155,
-    "novig"
+    145,
+    "draftkings"
    ],
    [
     "4431678",
@@ -8748,8 +8748,8 @@
     "under",
     false,
     2.5,
-    100,
-    "fanduel"
+    -139,
+    "novig"
    ],
    [
     "5124612",
@@ -8760,8 +8760,8 @@
     "under",
     false,
     1.5,
-    100,
-    "draftkings"
+    103,
+    "novig"
    ],
    [
     "5149077",
@@ -8772,8 +8772,8 @@
     "under",
     false,
     0.5,
-    -107,
-    "novig"
+    -121,
+    "draftkings"
    ]
   ]
  },
@@ -8788,58 +8788,70 @@
     -0.0835,
     "under",
     false,
-    6.5,
-    -130,
-    "caesars"
+    5.5,
+    105,
+    "prophetx"
    ],
    [
     "5104157",
     "Victor Wembanyama",
     "SA",
     "DAL",
-    -0.1459,
+    -0.1464,
     "under",
     true,
     30.5,
-    -112,
-    "novig"
+    -113,
+    "draftkings"
    ],
    [
     "5211175",
     "Zaccharie Risacher",
     "DAL",
     "SA",
-    -0.0758,
+    -0.0764,
     "under",
     false,
-    8.5,
-    -104,
+    7.5,
+    100,
     "draftkings"
    ]
   ],
   "threes": [
    [
+    "4278594",
+    "Naji Marshall",
+    "DAL",
+    "SA",
+    -0.1067,
+    "under",
+    false,
+    0.5,
+    129,
+    "novig"
+   ],
+   [
     "4395630",
     "Devin Vassell",
     "SA",
     "DAL",
-    0.0759,
+    0.0774,
     "over",
     false,
     1.5,
-    -134,
-    "novig"
+    -137,
+    "prophetx"
    ],
    [
     "5104157",
     "Victor Wembanyama",
     "SA",
     "DAL",
-    -0.4575,
+    -0.4603,
     "under",
     true,
     2.5,
-    -175,
+    -179,
     "novig"
    ],
    [
@@ -8851,8 +8863,8 @@
     "under",
     false,
     3.5,
-    -150,
-    "betmgm"
+    -145,
+    "novig"
    ]
   ]
  },

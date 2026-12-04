@@ -17158,56 +17158,56 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.4949,
+    "lead": 0.4954,
     "name": "Victor Wembanyama",
     "proj": 49.2,
     "team": "SA"
    },
    {
     "id": "4701230",
-    "lead": 0.1203,
+    "lead": 0.1206,
     "name": "Jalen Johnson",
     "proj": 37.1,
     "team": "ATL"
    },
    {
     "id": "5041939",
-    "lead": 0.081,
+    "lead": 0.0812,
     "name": "Cooper Flagg",
     "proj": 34.9,
     "team": "DAL"
    },
    {
     "id": "3059318",
-    "lead": 0.0807,
+    "lead": 0.081,
     "name": "Joel Embiid",
     "proj": 35.0,
     "team": "PHI"
    },
    {
     "id": "1966",
-    "lead": 0.0539,
+    "lead": 0.0523,
     "name": "LeBron James",
-    "proj": 32.5,
+    "proj": 32.4,
     "team": "PHI"
    },
    {
     "id": "4845367",
-    "lead": 0.0508,
+    "lead": 0.0509,
     "name": "Stephon Castle",
     "proj": 33.0,
     "team": "SA"
    },
    {
     "id": "4431678",
-    "lead": 0.0482,
+    "lead": 0.0483,
     "name": "Tyrese Maxey",
     "proj": 32.6,
     "team": "PHI"
    },
    {
     "id": "5037871",
-    "lead": 0.0238,
+    "lead": 0.0239,
     "name": "Dylan Harper",
     "proj": 28.8,
     "team": "SA"
@@ -17235,7 +17235,7 @@
    },
    {
     "id": "4431680",
-    "lead": 0.0054,
+    "lead": 0.0055,
     "name": "Onyeka Okongwu",
     "proj": 24.2,
     "team": "ATL"
@@ -17339,18 +17339,18 @@
     "team": "ATL"
    },
    {
-    "id": "3146557",
-    "lead": 0.0,
-    "name": "Jock Landale",
-    "proj": 13.5,
-    "team": "ATL"
-   },
-   {
     "id": "4432446",
     "lead": 0.0,
     "name": "Jabari Walker",
     "proj": 13.4,
     "team": "PHI"
+   },
+   {
+    "id": "3146557",
+    "lead": 0.0,
+    "name": "Jock Landale",
+    "proj": 13.4,
+    "team": "ATL"
    },
    {
     "id": "3138160",
@@ -17363,7 +17363,7 @@
     "id": "4351851",
     "lead": 0.0,
     "name": "Anfernee Simons",
-    "proj": 12.6,
+    "proj": 12.5,
     "team": "PHI"
    },
    {

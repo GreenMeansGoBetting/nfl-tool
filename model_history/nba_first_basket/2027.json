@@ -5795,7 +5795,7 @@
    "1966": [
     "LeBron James",
     0.114,
-    700,
+    650,
     false,
     "fanduel"
    ],
@@ -5809,30 +5809,30 @@
    "3059318": [
     "Joel Embiid",
     0.106,
-    553,
+    590,
     false,
     "draftkings"
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
     0.094,
-    830,
+    820,
     false,
     "draftkings"
    ],
    "4431678": [
     "Tyrese Maxey",
     0.13,
-    625,
+    500,
     false,
-    "bet365"
+    "fanduel"
    ],
    "4431680": [
     "Onyeka Okongwu",
     0.073,
-    920,
+    950,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "4701230": [
     "Jalen Johnson",
@@ -5844,9 +5844,9 @@
    "4869342": [
     "Dyson Daniels",
     0.083,
-    1200,
+    1220,
     false,
-    "bet365"
+    "draftkings"
    ],
    "5124612": [
     "VJ Edgecombe",
@@ -5858,9 +5858,9 @@
    "5149077": [
     "Kingston Flemings",
     0.069,
-    1600,
-    true,
-    "bet365"
+    1200,
+    false,
+    "hard_rock"
    ]
   },
   "tip_home": 0.35
@@ -5891,16 +5891,16 @@
    "4066259": [
     "De'Aaron Fox",
     0.129,
-    750,
+    580,
     false,
-    "bet365"
+    "fliff"
    ],
    "4278049": [
     "Daniel Gafford",
     0.069,
-    1300,
+    1160,
     false,
-    "bet365"
+    "draftkings"
    ],
    "4278078": [
     "P.J. Washington",
@@ -5919,7 +5919,7 @@
    "4845367": [
     "Stephon Castle",
     0.097,
-    670,
+    740,
     false,
     "draftkings"
    ],
@@ -5928,27 +5928,27 @@
     0.103,
     700,
     false,
-    "thescore"
+    "fanduel"
    ],
    "5041939": [
     "Cooper Flagg",
     0.088,
     900,
     false,
-    "thescore"
+    "fanduel"
    ],
    "5104157": [
     "Victor Wembanyama",
     0.161,
-    351,
+    330,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "6442": [
     "Kyrie Irving",
     0.079,
-    1300,
-    true,
+    1100,
+    false,
     "fanduel"
    ]
   },
@@ -5980,23 +5980,23 @@
    "3157465": [
     "Duncan Robinson",
     0.083,
-    1000,
+    850,
     false,
-    "bet365"
+    "fanduel"
    ],
    "3908845": [
     "John Collins",
     0.097,
-    800,
+    700,
     false,
-    "bet365"
+    "fanduel"
    ],
    "4065648": [
     "Jayson Tatum",
     0.138,
-    625,
+    600,
     false,
-    "bet365"
+    "fanduel"
    ],
    "4066372": [
     "Kevin Huerter",
@@ -6008,16 +6008,16 @@
    "4251": [
     "Paul George",
     0.132,
-    575,
+    550,
     false,
-    "hard_rock"
+    "fanduel"
    ],
    "4397424": [
     "Neemias Queta",
     0.069,
-    750,
+    690,
     false,
-    "hard_rock"
+    "fliff"
    ],
    "4683689": [
     "Jordan Walsh",
@@ -6036,9 +6036,9 @@
    "5107199": [
     "Daniss Jenkins",
     0.101,
-    1100,
-    true,
-    "bet365"
+    800,
+    false,
+    "fanduel"
    ]
   },
   "tip_home": 0.45
@@ -6069,9 +6069,9 @@
    "4279888": [
     "Ja Morant",
     0.118,
-    700,
+    750,
     false,
-    "bet365"
+    "fanduel"
    ],
    "4431736": [
     "Toumani Camara",
@@ -6083,14 +6083,14 @@
    "4433083": [
     "Cam Spencer",
     0.078,
-    800,
+    null,
     false,
-    "hard_rock"
+    null
    ],
    "4600663": [
     "Zach Edey",
     0.089,
-    700,
+    750,
     false,
     "fanduel"
    ],
@@ -6118,9 +6118,9 @@
    "5105565": [
     "Donovan Clingan",
     0.092,
-    800,
+    845,
     false,
-    "bet365"
+    "fliff"
    ],
    "5112087": [
     "Jaylen Wells",
