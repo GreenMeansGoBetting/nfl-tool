@@ -5881,13 +5881,6 @@
    ]
   ],
   "players": {
-   "3138160": [
-    "Caleb Martin",
-    0.058,
-    null,
-    false,
-    null
-   ],
    "4066259": [
     "De'Aaron Fox",
     0.129,
@@ -5897,14 +5890,14 @@
    ],
    "4278049": [
     "Daniel Gafford",
-    0.069,
+    0.068,
     1160,
     false,
     "draftkings"
    ],
    "4278078": [
     "P.J. Washington",
-    0.071,
+    0.07,
     1100,
     false,
     "fanduel"
@@ -5932,7 +5925,7 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.088,
+    0.087,
     900,
     false,
     "fanduel"
@@ -5944,9 +5937,16 @@
     false,
     "fanduel"
    ],
+   "5211175": [
+    "Zaccharie Risacher",
+    0.063,
+    1600,
+    false,
+    "fanduel"
+   ],
    "6442": [
     "Kyrie Irving",
-    0.079,
+    0.078,
     1100,
     false,
     "fanduel"
