@@ -8785,11 +8785,11 @@
     "Max Christie",
     "DAL",
     "SA",
-    -0.0835,
+    -0.0963,
     "under",
     false,
     5.5,
-    106,
+    105,
     "draftkings"
    ],
    [
@@ -8801,7 +8801,7 @@
     "under",
     true,
     29.5,
-    -101,
+    -105,
     "novig"
    ],
    [
@@ -8809,11 +8809,11 @@
     "Zaccharie Risacher",
     "DAL",
     "SA",
-    -0.0764,
+    -0.0697,
     "under",
     false,
     7.5,
-    105,
+    101,
     "prophetx"
    ]
   ],
@@ -8823,11 +8823,11 @@
     "Naji Marshall",
     "DAL",
     "SA",
-    -0.1067,
+    -0.1017,
     "under",
     false,
     0.5,
-    121,
+    124,
     "novig"
    ],
    [
@@ -8835,12 +8835,24 @@
     "Devin Vassell",
     "SA",
     "DAL",
-    0.0774,
+    0.0802,
     "over",
     false,
     1.5,
     -140,
     "betmgm"
+   ],
+   [
+    "5041939",
+    "Cooper Flagg",
+    "DAL",
+    "SA",
+    -0.0594,
+    "under",
+    false,
+    1.5,
+    -109,
+    "caesars"
    ],
    [
     "5104157",
@@ -8859,7 +8871,7 @@
     "Kyrie Irving",
     "DAL",
     "SA",
-    -0.069,
+    -0.0744,
     "under",
     false,
     3.5,
