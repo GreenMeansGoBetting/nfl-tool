@@ -17401,30 +17401,30 @@
   "board": [
    {
     "id": "4065648",
-    "lead": 0.3897,
+    "lead": 0.3898,
     "name": "Jayson Tatum",
     "proj": 39.5,
     "team": "BOS"
    },
    {
     "id": "4683021",
-    "lead": 0.2748,
+    "lead": 0.2752,
     "name": "Deni Avdija",
     "proj": 36.2,
     "team": "POR"
    },
    {
     "id": "4065733",
-    "lead": 0.0697,
+    "lead": 0.0699,
     "name": "Ty Jerome",
     "proj": 28.0,
     "team": "MEM"
    },
    {
     "id": "4251",
-    "lead": 0.0603,
+    "lead": 0.0593,
     "name": "Paul George",
-    "proj": 27.4,
+    "proj": 27.3,
     "team": "BOS"
    },
    {
@@ -17436,7 +17436,7 @@
    },
    {
     "id": "5105565",
-    "lead": 0.0359,
+    "lead": 0.0361,
     "name": "Donovan Clingan",
     "proj": 25.0,
     "team": "POR"
@@ -17450,7 +17450,7 @@
    },
    {
     "id": "3995",
-    "lead": 0.0184,
+    "lead": 0.0185,
     "name": "Jrue Holiday",
     "proj": 23.1,
     "team": "POR"
@@ -17533,13 +17533,6 @@
     "team": "MEM"
    },
    {
-    "id": "4066372",
-    "lead": 0.0014,
-    "name": "Kevin Huerter",
-    "proj": 16.1,
-    "team": "DET"
-   },
-   {
     "id": "4431736",
     "lead": 0.0013,
     "name": "Toumani Camara",
@@ -17551,6 +17544,13 @@
     "lead": 0.0013,
     "name": "John Collins",
     "proj": 17.6,
+    "team": "DET"
+   },
+   {
+    "id": "4066372",
+    "lead": 0.0013,
+    "name": "Kevin Huerter",
+    "proj": 16.0,
     "team": "DET"
    },
    {
@@ -17606,7 +17606,7 @@
     "id": "4683771",
     "lead": 0.0,
     "name": "Ronald Holland II",
-    "proj": 11.3,
+    "proj": 11.2,
     "team": "DET"
    },
    {
@@ -17644,7 +17644,7 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.2143,
+    "lead": 0.2144,
     "name": "Luka Doncic",
     "proj": 47.2,
     "team": "LAL"
@@ -17735,9 +17735,9 @@
    },
    {
     "id": "4395725",
-    "lead": 0.0095,
+    "lead": 0.0094,
     "name": "Tyler Herro",
-    "proj": 32.0,
+    "proj": 31.9,
     "team": "MIL"
    },
    {
@@ -17821,7 +17821,7 @@
     "id": "3102530",
     "lead": 0.0015,
     "name": "Jusuf Nurkic",
-    "proj": 25.7,
+    "proj": 25.6,
     "team": "UTAH"
    },
    {
@@ -17842,7 +17842,7 @@
     "id": "5041955",
     "lead": 0.0009,
     "name": "Darryn Peterson",
-    "proj": 25.3,
+    "proj": 25.2,
     "team": "UTAH"
    },
    {
@@ -17989,7 +17989,7 @@
     "id": "4591725",
     "lead": 0.0,
     "name": "Ryan Rollins",
-    "proj": 21.4,
+    "proj": 21.3,
     "team": "MIL"
    },
    {
