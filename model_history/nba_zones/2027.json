@@ -8868,6 +8868,332 @@
    ]
   ]
  },
+ "401909452": {
+  "date": "2026-12-05",
+  "points": [
+   [
+    "3078576",
+    "Derrick White",
+    "BOS",
+    "DET",
+    -0.0727,
+    "under",
+    false,
+    11.5,
+    -101,
+    "draftkings"
+   ],
+   [
+    "4065648",
+    "Jayson Tatum",
+    "BOS",
+    "DET",
+    -0.0667,
+    "under",
+    false,
+    25.5,
+    101,
+    "prophetx"
+   ],
+   [
+    "4065804",
+    "Sam Hauser",
+    "BOS",
+    "DET",
+    -0.1417,
+    "under",
+    true,
+    6.5,
+    -125,
+    "caesars"
+   ],
+   [
+    "4066354",
+    "Payton Pritchard",
+    "BOS",
+    "DET",
+    -0.1104,
+    "under",
+    false,
+    12.5,
+    -119,
+    "draftkings"
+   ],
+   [
+    "4251",
+    "Paul George",
+    "BOS",
+    "DET",
+    -0.0671,
+    "under",
+    false,
+    17.5,
+    -107,
+    "novig"
+   ],
+   [
+    "4395702",
+    "Isaiah Joe",
+    "DET",
+    "BOS",
+    -0.0634,
+    "under",
+    false,
+    15.5,
+    -104,
+    "caesars"
+   ],
+   [
+    "4397424",
+    "Neemias Queta",
+    "BOS",
+    "DET",
+    0.0594,
+    "over",
+    false,
+    9.5,
+    105,
+    "novig"
+   ],
+   [
+    "4684742",
+    "Ausar Thompson",
+    "DET",
+    "BOS",
+    -0.1298,
+    "under",
+    true,
+    11.5,
+    -108,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "3157465",
+    "Duncan Robinson",
+    "DET",
+    "BOS",
+    0.1555,
+    "over",
+    true,
+    2.5,
+    105,
+    "novig"
+   ],
+   [
+    "4065648",
+    "Jayson Tatum",
+    "BOS",
+    "DET",
+    -0.2322,
+    "under",
+    true,
+    2.5,
+    113,
+    "draftkings"
+   ],
+   [
+    "4065804",
+    "Sam Hauser",
+    "BOS",
+    "DET",
+    -0.1688,
+    "under",
+    true,
+    1.5,
+    121,
+    "novig"
+   ],
+   [
+    "4066354",
+    "Payton Pritchard",
+    "BOS",
+    "DET",
+    -0.0993,
+    "under",
+    false,
+    2.5,
+    -154,
+    "fanduel"
+   ],
+   [
+    "4066372",
+    "Kevin Huerter",
+    "DET",
+    "BOS",
+    0.1856,
+    "over",
+    true,
+    1.5,
+    146,
+    "novig"
+   ],
+   [
+    "4251",
+    "Paul George",
+    "BOS",
+    "DET",
+    -0.1976,
+    "under",
+    true,
+    2.5,
+    103,
+    "draftkings"
+   ]
+  ]
+ },
+ "401909453": {
+  "date": "2026-12-05",
+  "points": [
+   [
+    "4903027",
+    "Cedric Coward",
+    "MEM",
+    "POR",
+    -0.0994,
+    "under",
+    false,
+    16.5,
+    -105,
+    "novig"
+   ],
+   [
+    "5081727",
+    "Sidy Cissoko",
+    "POR",
+    "MEM",
+    -0.1176,
+    "under",
+    false,
+    6.5,
+    101,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "3995",
+    "Jrue Holiday",
+    "POR",
+    "MEM",
+    -0.1455,
+    "under",
+    true,
+    2.5,
+    -176,
+    "caesars"
+   ],
+   [
+    "4065733",
+    "Ty Jerome",
+    "MEM",
+    "POR",
+    -0.0673,
+    "under",
+    false,
+    2.5,
+    -125,
+    "betmgm"
+   ],
+   [
+    "4279888",
+    "Ja Morant",
+    "POR",
+    "MEM",
+    -0.1687,
+    "under",
+    true,
+    1.5,
+    -145,
+    "novig"
+   ],
+   [
+    "4432810",
+    "Isaiah Stewart",
+    "MEM",
+    "POR",
+    0.0725,
+    "over",
+    false,
+    0.5,
+    -161,
+    "novig"
+   ],
+   [
+    "4433083",
+    "Cam Spencer",
+    "MEM",
+    "POR",
+    -0.0791,
+    "under",
+    false,
+    1.5,
+    105,
+    "draftkings"
+   ],
+   [
+    "4683021",
+    "Deni Avdija",
+    "POR",
+    "MEM",
+    -0.208,
+    "under",
+    true,
+    1.5,
+    129,
+    "novig"
+   ],
+   [
+    "4683678",
+    "Scoot Henderson",
+    "POR",
+    "MEM",
+    -0.1751,
+    "under",
+    true,
+    1.5,
+    -105,
+    "novig"
+   ],
+   [
+    "4903027",
+    "Cedric Coward",
+    "MEM",
+    "POR",
+    -0.0841,
+    "under",
+    false,
+    2.5,
+    -175,
+    "betmgm"
+   ],
+   [
+    "5081727",
+    "Sidy Cissoko",
+    "POR",
+    "MEM",
+    -0.2246,
+    "under",
+    true,
+    1.5,
+    -167,
+    "prophetx"
+   ],
+   [
+    "5105565",
+    "Donovan Clingan",
+    "POR",
+    "MEM",
+    -0.3499,
+    "under",
+    true,
+    0.5,
+    167,
+    "draftkings"
+   ]
+  ]
+ },
  "401909877": {
   "date": "2026-10-27",
   "points": [
