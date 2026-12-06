@@ -18654,16 +18654,16 @@
     "team": "MEM"
    },
    {
-    "id": "4397020",
-    "lead": 0.0,
-    "name": "Luguentz Dort",
-    "proj": 13.2,
-    "team": "ATL"
-   },
-   {
     "id": "5149077",
     "lead": 0.0,
     "name": "Kingston Flemings",
+    "proj": 13.3,
+    "team": "ATL"
+   },
+   {
+    "id": "4397020",
+    "lead": 0.0,
+    "name": "Luguentz Dort",
     "proj": 13.2,
     "team": "ATL"
    },
