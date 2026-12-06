@@ -1464,11 +1464,10 @@ async function summaryFontCSS() {
   return summaryFontCSSCache;
 }
 
-async function saveSummaryImage() {
-  const btn = document.getElementById("summary-save-btn");
-  const card = document.getElementById("summary-card");
-  btn.disabled = true;
-  btn.textContent = "Saving...";
+// The Summary card as a PNG data URL, exactly what Save image downloads.
+// Export Slate (slate-export.js) calls this inside its hidden copies of the
+// pages, so a Game Pack holds the very same two images.
+async function summaryCardPng(card = document.getElementById("summary-card")) {
   const phoneZoom = card.style.zoom;
   card.style.zoom = "";
   try {
@@ -1486,7 +1485,19 @@ async function saveSummaryImage() {
     // includeQueryParams: every team logo is the same ESPN resizer URL with
     // a different ?img=... query -- without this, html-to-image caches
     // images by URL minus the query and stamps the first logo on every team.
-    const url = await window.htmlToImage.toPng(card, { pixelRatio: 2, backgroundColor: bg, fontEmbedCSS, includeQueryParams: true });
+    return await window.htmlToImage.toPng(card, { pixelRatio: 2, backgroundColor: bg, fontEmbedCSS, includeQueryParams: true });
+  } finally {
+    card.style.zoom = phoneZoom;
+  }
+}
+
+async function saveSummaryImage() {
+  const btn = document.getElementById("summary-save-btn");
+  const card = document.getElementById("summary-card");
+  btn.disabled = true;
+  btn.textContent = "Saving...";
+  try {
+    const url = await summaryCardPng(card);
     const a = document.createElement("a");
     const away = card.dataset.away || document.getElementById("away-select")?.value;
     const home = card.dataset.home || document.getElementById("home-select")?.value;
@@ -1497,7 +1508,6 @@ async function saveSummaryImage() {
   } catch (e) {
     btn.textContent = "Couldn't save -- screenshot instead";
   }
-  card.style.zoom = phoneZoom;
   setTimeout(() => {
     btn.disabled = false;
     btn.textContent = "Save image";

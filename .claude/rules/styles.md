@@ -272,3 +272,9 @@ automatically." It was NHL Best Plays' popup; now `site/ytd.js` draws it for eve
     `.td-card.sc-tight ...`, `.gs-card.sc-tight ...`), then it shrinks only as far as still
     needed. Nothing is hidden. A new card type should define its own `.sc-tight` rules.
 - The check flags a card scaled below 0.85 and any cut-off text; run it after changing a card.
+- **Export Slate** (`slate-export.js`, owner-only button on the TD Data and Player Props Summary
+  toolbars, 2026-12-06): one ZIP of "Game Packs", each game's Props Summary (left) and TD Summary
+  (right) side by side. It opens both pages in hidden frames, clicks each game and takes each card
+  with `summaryCardPng` (common.js), the same capture Save image uses, so a half is pixel-identical
+  to the single card (picks and Hide column choices come along). **Never condense the cards for
+  sharing** (the owner rejected "Slate Boards": "summaries of summaries"). Test: `test_slate_export_site.py`.

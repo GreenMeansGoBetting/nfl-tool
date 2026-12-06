@@ -1452,6 +1452,17 @@ footer { border-top-color: var(--border); }
   cursor: pointer;
 }
 .summary-save-btn:disabled { opacity: 0.7; cursor: default; }
+/* Export Slate (slate-export.js, owner only): every game's Game Pack in one ZIP */
+.sx-box { max-width: 760px; }
+.sx-title { margin: 0 0 6px; font-family: var(--font-display); font-size: 1.4rem; }
+.sx-note { margin: 0 0 12px; font-size: 0.92rem; }
+.sx-quick, .sx-games { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.sx-game { display: inline-flex; align-items: center; gap: 5px; }
+.sx-game:not(.active) { opacity: 0.55; }
+.sx-go-row { display: flex; align-items: center; gap: 12px; margin-top: 6px; }
+.sx-go-row .summary-save-btn { white-space: nowrap; }
+.sx-status { font-weight: 600; }
+.sx-frame { position: fixed; left: 0; top: 0; width: 1440px; height: 1100px; border: 0; opacity: 0; pointer-events: none; z-index: -1; }
 .summary-card {
   width: 1160px;
   height: 980px;

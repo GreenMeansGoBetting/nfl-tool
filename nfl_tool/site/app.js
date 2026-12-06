@@ -1722,7 +1722,7 @@ function setActiveView(view) {
   document.getElementById("view-season").hidden = view !== "season";
   document.getElementById("view-first").hidden = view !== "first";
   document.getElementById("view-summary").hidden = view !== "summary";
-  document.querySelectorAll(".view-toggle-btn").forEach((btn) => {
+  document.querySelectorAll(".view-toggle-btn[data-view]").forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.view === view);
   });
   try {
@@ -1736,7 +1736,10 @@ function setActiveView(view) {
 // Best Plays loads this file for the First TD model and the TD Summary's
 // stars; only TD Data itself starts the page.
 const TD_DATA_PAGE = !!document.getElementById("view-season");
-if (TD_DATA_PAGE) document.querySelectorAll(".view-toggle-btn").forEach((btn) => {
+// Only the tab buttons (data-view): the Summary toolbar's Pick players / Hide
+// TD Odds / Export Slate share the look, and a click on one used to switch to
+// a tab named "undefined", blanking the page (found 2026-12-06).
+if (TD_DATA_PAGE) document.querySelectorAll(".view-toggle-btn[data-view]").forEach((btn) => {
   btn.addEventListener("click", () => setActiveView(btn.dataset.view));
 });
 
