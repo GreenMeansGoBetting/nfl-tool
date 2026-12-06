@@ -8880,8 +8880,8 @@
     "under",
     false,
     11.5,
-    119,
-    "novig"
+    101,
+    "draftkings"
    ],
    [
     "4065648",
@@ -8892,8 +8892,8 @@
     "under",
     false,
     25.5,
-    -110,
-    "circa"
+    -106,
+    "fanduel"
    ],
    [
     "4065804",
@@ -8904,7 +8904,7 @@
     "under",
     true,
     6.5,
-    -121,
+    -126,
     "novig"
    ],
    [
@@ -8916,8 +8916,8 @@
     "under",
     false,
     12.5,
-    -114,
-    "prophetx"
+    -112,
+    "novig"
    ],
    [
     "4251",
@@ -8928,8 +8928,8 @@
     "under",
     false,
     17.5,
-    116,
-    "novig"
+    115,
+    "circa"
    ],
    [
     "4395702",
@@ -8940,8 +8940,8 @@
     "under",
     false,
     14.5,
-    107,
-    "novig"
+    113,
+    "prophetx"
    ],
    [
     "4593841",
@@ -8951,9 +8951,9 @@
     -0.0672,
     "under",
     false,
-    5.5,
-    -127,
-    "caesars"
+    4.5,
+    -120,
+    "fliff"
    ],
    [
     "4684742",
@@ -8964,8 +8964,8 @@
     "under",
     true,
     9.5,
-    112,
-    "novig"
+    107,
+    "prophetx"
    ]
   ],
   "threes": [
@@ -8978,8 +8978,8 @@
     "under",
     true,
     2.5,
-    115,
-    "draftkings"
+    112,
+    "fanduel"
    ],
    [
     "4065804",
@@ -8991,7 +8991,7 @@
     true,
     1.5,
     124,
-    "novig"
+    "fanduel"
    ],
    [
     "4066354",
@@ -9002,7 +9002,7 @@
     "under",
     false,
     2.5,
-    -148,
+    -151,
     "novig"
    ],
    [
@@ -9014,7 +9014,7 @@
     "under",
     true,
     2.5,
-    114,
+    112,
     "novig"
    ],
    [
@@ -9026,14 +9026,38 @@
     "under",
     true,
     1.5,
-    -205,
+    -213,
     "caesars"
+   ],
+   [
+    "4683689",
+    "Jordan Walsh",
+    "BOS",
+    "DET",
+    0.1788,
+    "over",
+    true,
+    0.5,
+    -129,
+    "novig"
    ]
   ]
  },
  "401909453": {
   "date": "2026-12-05",
   "points": [
+   [
+    "4684806",
+    "Taylor Hendricks",
+    "MEM",
+    "POR",
+    -0.0982,
+    "under",
+    false,
+    7.5,
+    -113,
+    "fanduel"
+   ],
    [
     "4903027",
     "Cedric Coward",
@@ -9042,9 +9066,9 @@
     -0.1002,
     "under",
     false,
-    16.5,
-    -104,
-    "pinnacle"
+    17.5,
+    -122,
+    "draftkings"
    ],
    [
     "5081727",
@@ -9055,23 +9079,11 @@
     "under",
     false,
     8.5,
-    -130,
-    "caesars"
+    -123,
+    "draftkings"
    ]
   ],
   "threes": [
-   [
-    "3995",
-    "Jrue Holiday",
-    "POR",
-    "MEM",
-    -0.1633,
-    "under",
-    true,
-    2.5,
-    -163,
-    "prophetx"
-   ],
    [
     "4065733",
     "Ty Jerome",
@@ -9093,8 +9105,8 @@
     "under",
     true,
     1.5,
-    -143,
-    "prophetx"
+    -140,
+    "betmgm"
    ],
    [
     "4431736",
@@ -9117,7 +9129,7 @@
     "over",
     false,
     0.5,
-    -137,
+    -131,
     "novig"
    ],
    [
@@ -9141,8 +9153,8 @@
     "under",
     true,
     1.5,
-    125,
-    "circa"
+    130,
+    "betmgm"
    ],
    [
     "4683678",
@@ -9153,8 +9165,20 @@
     "under",
     true,
     1.5,
-    127,
-    "prophetx"
+    134,
+    "novig"
+   ],
+   [
+    "4684806",
+    "Taylor Hendricks",
+    "MEM",
+    "POR",
+    -0.0898,
+    "under",
+    false,
+    1.5,
+    -265,
+    "fanduel"
    ],
    [
     "4903027",
@@ -9165,8 +9189,8 @@
     "under",
     false,
     2.5,
-    -190,
-    "circa"
+    -179,
+    "novig"
    ],
    [
     "5081727",
@@ -9177,8 +9201,8 @@
     "under",
     true,
     1.5,
-    -146,
-    "pinnacle"
+    -139,
+    "novig"
    ],
    [
     "5105565",
@@ -9189,7 +9213,7 @@
     "under",
     true,
     0.5,
-    158,
+    157,
     "draftkings"
    ]
   ]
