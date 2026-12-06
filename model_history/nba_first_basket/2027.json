@@ -29451,7 +29451,7 @@
    ],
    "3032976": [
     "Rudy Gobert",
-    0.085,
+    0.088,
     800,
     false,
     "hard_rock"
@@ -29486,31 +29486,31 @@
    ],
    "4397002": [
     "Ayo Dosunmu",
-    0.102,
+    0.105,
     700,
     false,
     "bet365"
    ],
-   "4431671": [
-    "Jaden McDaniels",
-    0.1,
-    700,
-    false,
-    "fanduel"
-   ],
    "4432847": [
     "Terrence Shannon Jr.",
-    0.084,
+    0.085,
     920,
     false,
     "draftkings"
    ],
    "4433247": [
     "Jonathan Kuminga",
-    0.093,
+    0.096,
     750,
     false,
     "fanduel"
+   ],
+   "5279133": [
+    "Joan Beringer",
+    0.089,
+    null,
+    false,
+    null
    ]
   },
   "tip_home": 0.449
