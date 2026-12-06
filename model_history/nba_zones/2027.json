@@ -9055,8 +9055,8 @@
     "under",
     false,
     7.5,
-    -113,
-    "fanduel"
+    101,
+    "novig"
    ],
    [
     "4903027",
@@ -9067,8 +9067,8 @@
     "under",
     false,
     17.5,
-    -122,
-    "draftkings"
+    -105,
+    "prophetx"
    ],
    [
     "5081727",
@@ -9079,8 +9079,8 @@
     "under",
     false,
     8.5,
-    -123,
-    "draftkings"
+    -126,
+    "novig"
    ]
   ],
   "threes": [
@@ -9093,7 +9093,7 @@
     "under",
     false,
     2.5,
-    -146,
+    -145,
     "draftkings"
    ],
    [
@@ -9105,8 +9105,8 @@
     "under",
     true,
     1.5,
-    -140,
-    "betmgm"
+    -155,
+    "novig"
    ],
    [
     "4431736",
@@ -9129,7 +9129,7 @@
     "over",
     false,
     0.5,
-    -131,
+    -126,
     "novig"
    ],
    [
@@ -9141,7 +9141,7 @@
     "under",
     false,
     1.5,
-    110,
+    118,
     "draftkings"
    ],
    [
@@ -9177,8 +9177,8 @@
     "under",
     false,
     1.5,
-    -265,
-    "fanduel"
+    -220,
+    "betmgm"
    ],
    [
     "4903027",
@@ -9213,8 +9213,8 @@
     "under",
     true,
     0.5,
-    157,
-    "draftkings"
+    155,
+    "betmgm"
    ]
   ]
  },
