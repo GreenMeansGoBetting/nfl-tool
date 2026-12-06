@@ -29355,36 +29355,36 @@
   "players": {
    "3062679": [
     "Josh Hart",
-    0.065,
+    0.066,
     1440,
     false,
     "draftkings"
    ],
    "3136195": [
     "Karl-Anthony Towns",
-    0.101,
+    0.099,
     700,
     false,
     "fanduel"
    ],
    "3147657": [
     "Mikal Bridges",
-    0.085,
+    0.082,
     860,
     false,
     "draftkings"
    ],
+   "3914044": [
+    "Landry Shamet",
+    0.115,
+    null,
+    false,
+    null
+   ],
    "3934672": [
     "Jalen Brunson",
-    0.136,
+    0.13,
     500,
-    false,
-    "fanduel"
-   ],
-   "3934719": [
-    "OG Anunoby",
-    0.106,
-    850,
     false,
     "fanduel"
    ],
