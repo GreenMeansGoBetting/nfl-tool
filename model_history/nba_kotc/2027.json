@@ -18062,63 +18062,63 @@
   "board": [
    {
     "id": "4433134",
-    "lead": 0.1821,
+    "lead": 0.1829,
     "name": "Scottie Barnes",
     "proj": 38.3,
     "team": "TOR"
    },
    {
     "id": "3975",
-    "lead": 0.1418,
+    "lead": 0.1407,
     "name": "Stephen Curry",
-    "proj": 37.2,
+    "proj": 37.1,
     "team": "GS"
    },
    {
     "id": "4066261",
-    "lead": 0.1127,
+    "lead": 0.1112,
     "name": "Bam Adebayo",
-    "proj": 35.5,
+    "proj": 35.4,
     "team": "MIA"
    },
    {
     "id": "4396993",
-    "lead": 0.0976,
+    "lead": 0.0981,
     "name": "Tyrese Haliburton",
     "proj": 34.5,
     "team": "IND"
    },
    {
     "id": "3064514",
-    "lead": 0.0969,
+    "lead": 0.0973,
     "name": "Julius Randle",
     "proj": 34.7,
     "team": "BKN"
    },
    {
     "id": "4395628",
-    "lead": 0.0667,
+    "lead": 0.067,
     "name": "Zion Williamson",
     "proj": 33.3,
     "team": "NO"
    },
    {
     "id": "3149673",
-    "lead": 0.0616,
+    "lead": 0.0619,
     "name": "Pascal Siakam",
     "proj": 32.2,
     "team": "IND"
    },
    {
     "id": "5175737",
-    "lead": 0.0301,
+    "lead": 0.0297,
     "name": "Yaxel Lendeborg",
-    "proj": 29.8,
+    "proj": 29.7,
     "team": "GS"
    },
    {
     "id": "4278104",
-    "lead": 0.0284,
+    "lead": 0.0285,
     "name": "Michael Porter Jr.",
     "proj": 29.6,
     "team": "BKN"
@@ -18131,18 +18131,18 @@
     "team": "MIA"
    },
    {
-    "id": "4396971",
-    "lead": 0.0198,
-    "name": "Naz Reid",
-    "proj": 28.3,
-    "team": "CHA"
-   },
-   {
     "id": "4395724",
-    "lead": 0.0196,
+    "lead": 0.0199,
     "name": "Immanuel Quickley",
     "proj": 28.9,
     "team": "TOR"
+   },
+   {
+    "id": "4396971",
+    "lead": 0.0199,
+    "name": "Naz Reid",
+    "proj": 28.3,
+    "team": "CHA"
    },
    {
     "id": "5144091",
@@ -18153,21 +18153,21 @@
    },
    {
     "id": "4871145",
-    "lead": 0.0164,
+    "lead": 0.0166,
     "name": "Josh Giddey",
     "proj": 27.7,
     "team": "CHI"
    },
    {
     "id": "4397688",
-    "lead": 0.0148,
+    "lead": 0.015,
     "name": "Trey Murphy III",
     "proj": 27.0,
     "team": "NO"
    },
    {
     "id": "4397189",
-    "lead": 0.0122,
+    "lead": 0.0123,
     "name": "Jalen Smith",
     "proj": 26.6,
     "team": "CHI"
@@ -18218,14 +18218,14 @@
     "id": "4017837",
     "lead": 0.003,
     "name": "Ivica Zubac",
-    "proj": 22.2,
+    "proj": 22.1,
     "team": "IND"
    },
    {
     "id": "4397136",
     "lead": 0.0028,
     "name": "Saddiq Bey",
-    "proj": 23.3,
+    "proj": 23.2,
     "team": "NO"
    },
    {
@@ -18250,6 +18250,13 @@
     "team": "CHI"
    },
    {
+    "id": "3133603",
+    "lead": 0.0008,
+    "name": "Kelly Oubre Jr.",
+    "proj": 20.2,
+    "team": "IND"
+   },
+   {
     "id": "4437244",
     "lead": 0.0008,
     "name": "Jalen Green",
@@ -18262,13 +18269,6 @@
     "name": "Grayson Allen",
     "proj": 21.0,
     "team": "CHA"
-   },
-   {
-    "id": "3133603",
-    "lead": 0.0007,
-    "name": "Kelly Oubre Jr.",
-    "proj": 20.2,
-    "team": "IND"
    },
    {
     "id": "5101761",
