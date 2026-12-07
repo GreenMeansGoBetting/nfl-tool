@@ -41830,7 +41830,7 @@
     "Kelly Oubre Jr.",
     "IND",
     "MIA",
-    0.1236,
+    0.1284,
     "over",
     true,
     11.5,
@@ -41842,19 +41842,19 @@
     "Bam Adebayo",
     "MIA",
     "IND",
-    -0.0644,
+    -0.0637,
     "under",
     false,
     22.5,
-    -116,
-    "pinnacle"
+    -109,
+    "novig"
    ],
    [
     "4278355",
     "Obi Toppin",
     "IND",
     "MIA",
-    -0.0852,
+    -0.0861,
     "under",
     false,
     9.5,
@@ -41866,7 +41866,7 @@
     "Andrew Nembhard",
     "IND",
     "MIA",
-    0.0917,
+    0.091,
     "over",
     false,
     14.5,
@@ -41878,11 +41878,11 @@
     "Aaron Nesmith",
     "IND",
     "MIA",
-    -0.0515,
+    -0.0521,
     "under",
     false,
     12.5,
-    -105,
+    -109,
     "draftkings"
    ],
    [
@@ -41890,7 +41890,7 @@
     "Tyrese Haliburton",
     "IND",
     "MIA",
-    0.0916,
+    0.0919,
     "over",
     false,
     12.5,
@@ -41902,11 +41902,11 @@
     "Klay Thompson",
     "MIA",
     "IND",
-    0.1009,
+    0.1042,
     "over",
     false,
     15.5,
-    -121,
+    -116,
     "novig"
    ]
   ],
@@ -41916,11 +41916,11 @@
     "Kelly Oubre Jr.",
     "IND",
     "MIA",
-    0.2209,
+    0.2265,
     "over",
     true,
     1.5,
-    137,
+    140,
     "novig"
    ],
    [
@@ -41928,7 +41928,7 @@
     "Pascal Siakam",
     "IND",
     "MIA",
-    -0.1108,
+    -0.1101,
     "under",
     false,
     1.5,
@@ -41940,11 +41940,11 @@
     "Davion Mitchell",
     "MIA",
     "IND",
-    0.0549,
+    0.0597,
     "over",
     false,
     1.5,
-    -145,
+    -148,
     "novig"
    ],
    [
@@ -41952,7 +41952,7 @@
     "Obi Toppin",
     "IND",
     "MIA",
-    -0.1185,
+    -0.1186,
     "under",
     false,
     1.5,
@@ -41964,11 +41964,11 @@
     "Andrew Nembhard",
     "IND",
     "MIA",
-    0.1719,
+    0.1697,
     "over",
     true,
     1.5,
-    -129,
+    -131,
     "novig"
    ],
    [
@@ -41976,11 +41976,11 @@
     "Aaron Nesmith",
     "IND",
     "MIA",
-    -0.1377,
+    -0.1387,
     "under",
     true,
     1.5,
-    138,
+    140,
     "fanduel"
    ],
    [
@@ -41988,7 +41988,7 @@
     "Tyrese Haliburton",
     "IND",
     "MIA",
-    0.1833,
+    0.1824,
     "over",
     true,
     1.5,
@@ -42000,11 +42000,11 @@
     "Klay Thompson",
     "MIA",
     "IND",
-    0.1178,
+    0.1227,
     "over",
-    false,
+    true,
     3.5,
-    -109,
+    -112,
     "novig"
    ]
   ]
@@ -42017,11 +42017,11 @@
     "Jakob Poeltl",
     "TOR",
     "CHA",
-    -0.0703,
+    -0.0663,
     "under",
     false,
     9.5,
-    101,
+    -105,
     "novig"
    ],
    [
@@ -42029,7 +42029,7 @@
     "RJ Barrett",
     "TOR",
     "CHA",
-    0.066,
+    0.0526,
     "over",
     false,
     15.5,
@@ -42041,35 +42041,35 @@
     "Immanuel Quickley",
     "TOR",
     "CHA",
-    0.1172,
+    0.1296,
     "over",
-    false,
+    true,
     17.5,
-    -101,
-    "pinnacle"
+    103,
+    "novig"
    ],
    [
     "4432241",
     "Jamal Shead",
     "TOR",
     "CHA",
-    0.1087,
+    0.1206,
     "over",
-    false,
+    true,
     6.5,
-    -118,
-    "draftkings"
+    -107,
+    "novig"
    ],
    [
     "4684272",
     "Ja'Kobe Walter",
     "TOR",
     "CHA",
-    0.0641,
+    0.0771,
     "over",
     false,
     11.5,
-    101,
+    -109,
     "novig"
    ],
    [
@@ -42077,12 +42077,12 @@
     "Collin Murray-Boyles",
     "TOR",
     "CHA",
-    0.0837,
+    0.0693,
     "over",
     false,
-    9.5,
-    103,
-    "4cx"
+    10.5,
+    107,
+    "novig"
    ]
   ],
   "threes": [
@@ -42091,7 +42091,7 @@
     "RJ Barrett",
     "TOR",
     "CHA",
-    0.1591,
+    0.1419,
     "over",
     true,
     1.5,
@@ -42103,7 +42103,7 @@
     "Immanuel Quickley",
     "TOR",
     "CHA",
-    0.2271,
+    0.242,
     "over",
     true,
     2.5,
@@ -42115,11 +42115,11 @@
     "Jamal Shead",
     "TOR",
     "CHA",
-    0.2343,
+    0.2499,
     "over",
     true,
     0.5,
-    -175,
+    -172,
     "novig"
    ],
    [
@@ -42127,11 +42127,11 @@
     "Ja'Kobe Walter",
     "TOR",
     "CHA",
-    0.0879,
+    0.1025,
     "over",
     false,
     2.5,
-    158,
+    146,
     "novig"
    ]
   ]
@@ -42144,11 +42144,11 @@
     "Buddy Hield",
     "CHI",
     "BKN",
-    0.0787,
+    0.0794,
     "over",
     false,
     14.5,
-    109,
+    112,
     "novig"
    ],
    [
@@ -42159,32 +42159,32 @@
     0.0791,
     "over",
     false,
-    6.5,
-    -118,
-    "caesars"
+    7.5,
+    113,
+    "4cx"
    ],
    [
     "4395626",
     "Tre Jones",
     "CHI",
     "BKN",
-    0.0897,
+    0.0926,
     "over",
     false,
     12.5,
-    103,
-    "novig"
+    -124,
+    "prophetx"
    ],
    [
     "4397189",
     "Jalen Smith",
     "CHI",
     "BKN",
-    0.0662,
+    0.0661,
     "over",
     false,
     14.5,
-    -107,
+    -109,
     "novig"
    ],
    [
@@ -42192,19 +42192,19 @@
     "Patrick Williams",
     "CHI",
     "BKN",
-    0.0557,
+    0.0558,
     "over",
     false,
     5.5,
-    -103,
-    "novig"
+    -125,
+    "betmgm"
    ],
    [
     "4432194",
     "Day'Ron Sharpe",
     "BKN",
     "CHI",
-    0.0679,
+    0.0662,
     "over",
     false,
     11.5,
@@ -42216,11 +42216,11 @@
     "Isaac Okoro",
     "CHI",
     "BKN",
-    0.0679,
+    0.0659,
     "over",
     false,
     8.5,
-    -103,
+    -112,
     "novig"
    ],
    [
@@ -42228,12 +42228,12 @@
     "Josh Giddey",
     "CHI",
     "BKN",
-    0.0809,
+    0.0819,
     "over",
     false,
     12.5,
-    -109,
-    "novig"
+    -113,
+    "fanduel"
    ]
   ],
   "threes": [
@@ -42242,35 +42242,35 @@
     "Buddy Hield",
     "CHI",
     "BKN",
-    0.0615,
+    0.0606,
     "over",
     false,
-    3.5,
-    143,
-    "novig"
+    2.5,
+    -175,
+    "betmgm"
    ],
    [
     "4395626",
     "Tre Jones",
     "CHI",
     "BKN",
-    0.0691,
+    0.0684,
     "over",
     false,
     0.5,
-    137,
-    "novig"
+    129,
+    "4cx"
    ],
    [
     "4431687",
     "Patrick Williams",
     "CHI",
     "BKN",
-    0.0581,
+    0.0587,
     "over",
     false,
     0.5,
-    -183,
+    -172,
     "novig"
    ],
    [
@@ -42278,23 +42278,23 @@
     "Isaac Okoro",
     "CHI",
     "BKN",
-    0.0592,
+    0.0568,
     "over",
     false,
     1.5,
-    148,
-    "draftkings"
+    146,
+    "novig"
    ],
    [
     "4711294",
     "Matas Buzelis",
     "CHI",
     "BKN",
-    0.0593,
+    0.059,
     "over",
     false,
     2.5,
-    131,
+    134,
     "novig"
    ],
    [
@@ -42302,11 +42302,11 @@
     "Josh Giddey",
     "CHI",
     "BKN",
-    0.0966,
+    0.0944,
     "over",
     false,
     1.5,
-    143,
+    146,
     "novig"
    ]
   ]
@@ -42319,11 +42319,11 @@
     "Stephen Curry",
     "GS",
     "NO",
-    0.0712,
+    0.0694,
     "over",
     false,
     22.5,
-    105,
+    -101,
     "novig"
    ],
    [
@@ -42331,24 +42331,24 @@
     "De'Anthony Melton",
     "GS",
     "NO",
-    0.0601,
+    0.0595,
     "over",
     false,
     9.5,
-    101,
-    "4cx"
+    100,
+    "caesars"
    ],
    [
     "4397136",
     "Saddiq Bey",
     "NO",
     "GS",
-    0.0977,
+    0.0976,
     "over",
     false,
-    12.5,
-    -105,
-    "betmgm"
+    13.5,
+    109,
+    "novig"
    ],
    [
     "4397886",
@@ -42367,7 +42367,7 @@
     "Brandin Podziemski",
     "GS",
     "NO",
-    0.0802,
+    0.0795,
     "over",
     false,
     15.5,
@@ -42379,12 +42379,12 @@
     "Yaxel Lendeborg",
     "GS",
     "NO",
-    -0.0876,
+    -0.0865,
     "under",
     false,
     19.5,
-    -107,
-    "novig"
+    -108,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -42393,11 +42393,11 @@
     "Herbert Jones",
     "NO",
     "GS",
-    0.1821,
+    0.181,
     "over",
     true,
     0.5,
-    -164,
+    -178,
     "4cx"
    ],
    [
@@ -42405,11 +42405,11 @@
     "Saddiq Bey",
     "NO",
     "GS",
-    0.2081,
+    0.2068,
     "over",
     true,
     1.5,
-    -145,
+    -142,
     "novig"
    ],
    [
@@ -42417,19 +42417,19 @@
     "Trey Murphy III",
     "NO",
     "GS",
-    -0.0992,
+    -0.1017,
     "under",
     false,
     2.5,
-    107,
-    "prophetx"
+    105,
+    "novig"
    ],
    [
     "5144091",
     "Jeremiah Fears",
     "NO",
     "GS",
-    -0.1062,
+    -0.1086,
     "under",
     false,
     1.5,

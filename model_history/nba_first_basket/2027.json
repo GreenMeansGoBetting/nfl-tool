@@ -29744,12 +29744,12 @@
    ]
   ],
   "players": {
-   "3032977": [
-    "Giannis Antetokounmpo",
-    0.12,
-    450,
+   "3059319": [
+    "Andrew Wiggins",
+    0.085,
+    null,
     false,
-    "fanduel"
+    null
    ],
    "3133603": [
     "Kelly Oubre Jr.",
@@ -29767,14 +29767,14 @@
    ],
    "4066261": [
     "Bam Adebayo",
-    0.107,
+    0.12,
     525,
     false,
     "hard_rock"
    ],
    "4278053": [
     "Davion Mitchell",
-    0.086,
+    0.095,
     950,
     false,
     "fanduel"
@@ -29802,14 +29802,14 @@
    ],
    "4601025": [
     "Pelle Larsson",
-    0.077,
+    0.082,
     1015,
     false,
     "fliff"
    ],
    "6475": [
     "Klay Thompson",
-    0.086,
+    0.095,
     1000,
     false,
     "fanduel"
@@ -29842,21 +29842,14 @@
    ],
    "3134908": [
     "Jakob Poeltl",
-    0.08,
+    0.082,
     615,
     false,
     "fliff"
    ],
-   "4395625": [
-    "RJ Barrett",
-    0.118,
-    650,
-    false,
-    "fanduel"
-   ],
    "4395724": [
     "Immanuel Quickley",
-    0.086,
+    0.089,
     800,
     false,
     "bet365"
@@ -29870,7 +29863,7 @@
    ],
    "4433134": [
     "Scottie Barnes",
-    0.138,
+    0.142,
     700,
     true,
     "fanduel"
@@ -29898,10 +29891,17 @@
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.09,
+    0.092,
     1000,
     false,
     "bet365"
+   ],
+   "5093267": [
+    "Collin Murray-Boyles",
+    0.107,
+    null,
+    false,
+    null
    ]
   },
   "tip_home": 0.601
@@ -30456,9 +30456,9 @@
    ]
   ],
   "players": {
-   "3032977": [
-    "Giannis Antetokounmpo",
-    0.12,
+   "3059319": [
+    "Andrew Wiggins",
+    0.085,
     null,
     false,
     null
@@ -30479,7 +30479,7 @@
    ],
    "4066261": [
     "Bam Adebayo",
-    0.108,
+    0.121,
     null,
     false,
     null
@@ -30493,7 +30493,7 @@
    ],
    "4278053": [
     "Davion Mitchell",
-    0.087,
+    0.095,
     null,
     false,
     null
@@ -30507,7 +30507,7 @@
    ],
    "4601025": [
     "Pelle Larsson",
-    0.077,
+    0.083,
     null,
     false,
     null
@@ -30521,7 +30521,7 @@
    ],
    "6475": [
     "Klay Thompson",
-    0.087,
+    0.095,
     null,
     false,
     null
@@ -30554,21 +30554,14 @@
    ],
    "3134908": [
     "Jakob Poeltl",
-    0.075,
-    null,
-    false,
-    null
-   ],
-   "4395625": [
-    "RJ Barrett",
-    0.111,
+    0.077,
     null,
     false,
     null
    ],
    "4395724": [
     "Immanuel Quickley",
-    0.081,
+    0.084,
     null,
     false,
     null
@@ -30589,7 +30582,7 @@
    ],
    "4433134": [
     "Scottie Barnes",
-    0.13,
+    0.133,
     null,
     false,
     null
@@ -30603,7 +30596,7 @@
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.084,
+    0.086,
     null,
     false,
     null
@@ -30611,6 +30604,13 @@
    "5082206": [
     "Brayden Burries",
     0.098,
+    null,
+    false,
+    null
+   ],
+   "5093267": [
+    "Collin Murray-Boyles",
+    0.1,
     null,
     false,
     null
