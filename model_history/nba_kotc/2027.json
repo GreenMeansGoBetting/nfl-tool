@@ -18062,49 +18062,49 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.3599,
+    "lead": 0.3594,
     "name": "Giannis Antetokounmpo",
     "proj": 47.1,
     "team": "MIA"
    },
    {
     "id": "4433134",
-    "lead": 0.1188,
+    "lead": 0.1187,
     "name": "Scottie Barnes",
     "proj": 38.3,
     "team": "TOR"
    },
    {
     "id": "3975",
-    "lead": 0.0951,
+    "lead": 0.0969,
     "name": "Stephen Curry",
-    "proj": 37.1,
+    "proj": 37.2,
     "team": "GS"
    },
    {
     "id": "4066261",
-    "lead": 0.07,
+    "lead": 0.0696,
     "name": "Bam Adebayo",
     "proj": 35.5,
     "team": "MIA"
    },
    {
     "id": "3064514",
-    "lead": 0.0619,
+    "lead": 0.0617,
     "name": "Julius Randle",
     "proj": 34.7,
     "team": "BKN"
    },
    {
     "id": "4396993",
-    "lead": 0.0583,
+    "lead": 0.0577,
     "name": "Tyrese Haliburton",
     "proj": 34.5,
     "team": "IND"
    },
    {
     "id": "4395628",
-    "lead": 0.0477,
+    "lead": 0.0474,
     "name": "Zion Williamson",
     "proj": 33.3,
     "team": "NO"
@@ -18125,23 +18125,23 @@
    },
    {
     "id": "4278053",
-    "lead": 0.0176,
+    "lead": 0.0175,
     "name": "Davion Mitchell",
     "proj": 29.1,
     "team": "MIA"
    },
    {
     "id": "4278104",
-    "lead": 0.0173,
+    "lead": 0.0172,
     "name": "Michael Porter Jr.",
     "proj": 29.6,
     "team": "BKN"
    },
    {
     "id": "5175737",
-    "lead": 0.0143,
+    "lead": 0.0146,
     "name": "Yaxel Lendeborg",
-    "proj": 29.7,
+    "proj": 29.8,
     "team": "GS"
    },
    {
@@ -18160,7 +18160,7 @@
    },
    {
     "id": "5144091",
-    "lead": 0.0092,
+    "lead": 0.0091,
     "name": "Jeremiah Fears",
     "proj": 27.4,
     "team": "NO"
@@ -18223,9 +18223,9 @@
    },
    {
     "id": "4397136",
-    "lead": 0.0022,
+    "lead": 0.0023,
     "name": "Saddiq Bey",
-    "proj": 23.2,
+    "proj": 23.3,
     "team": "NO"
    },
    {
