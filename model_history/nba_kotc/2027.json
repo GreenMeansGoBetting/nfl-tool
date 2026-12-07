@@ -18062,21 +18062,21 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.3545,
+    "lead": 0.3544,
     "name": "Giannis Antetokounmpo",
     "proj": 47.2,
     "team": "MIA"
    },
    {
     "id": "4433134",
-    "lead": 0.1215,
+    "lead": 0.1214,
     "name": "Scottie Barnes",
     "proj": 38.4,
     "team": "TOR"
    },
    {
     "id": "3975",
-    "lead": 0.0909,
+    "lead": 0.0907,
     "name": "Stephen Curry",
     "proj": 37.0,
     "team": "GS"
@@ -18097,14 +18097,14 @@
    },
    {
     "id": "4396993",
-    "lead": 0.0599,
+    "lead": 0.0598,
     "name": "Tyrese Haliburton",
     "proj": 34.6,
     "team": "IND"
    },
    {
     "id": "4395628",
-    "lead": 0.0436,
+    "lead": 0.0435,
     "name": "Zion Williamson",
     "proj": 33.2,
     "team": "NO"
@@ -18132,9 +18132,9 @@
    },
    {
     "id": "5175737",
-    "lead": 0.0166,
+    "lead": 0.0174,
     "name": "Yaxel Lendeborg",
-    "proj": 29.6,
+    "proj": 29.7,
     "team": "GS"
    },
    {
@@ -18146,7 +18146,7 @@
    },
    {
     "id": "4395724",
-    "lead": 0.0139,
+    "lead": 0.0138,
     "name": "Immanuel Quickley",
     "proj": 28.9,
     "team": "TOR"
@@ -18160,7 +18160,7 @@
    },
    {
     "id": "4396971",
-    "lead": 0.009,
+    "lead": 0.0089,
     "name": "Naz Reid",
     "proj": 28.3,
     "team": "CHA"
@@ -18174,7 +18174,7 @@
    },
    {
     "id": "5144091",
-    "lead": 0.0078,
+    "lead": 0.0077,
     "name": "Jeremiah Fears",
     "proj": 27.3,
     "team": "NO"
@@ -18195,14 +18195,14 @@
    },
    {
     "id": "4711294",
-    "lead": 0.0044,
+    "lead": 0.0043,
     "name": "Matas Buzelis",
     "proj": 25.7,
     "team": "CHI"
    },
    {
     "id": "4395651",
-    "lead": 0.0037,
+    "lead": 0.0036,
     "name": "Coby White",
     "proj": 25.4,
     "team": "CHA"
@@ -18211,7 +18211,7 @@
     "id": "4709138",
     "lead": 0.0032,
     "name": "Brandin Podziemski",
-    "proj": 25.0,
+    "proj": 25.1,
     "team": "GS"
    },
    {
