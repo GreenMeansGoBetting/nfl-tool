@@ -18062,49 +18062,49 @@
   "board": [
    {
     "id": "4433134",
-    "lead": 0.1832,
+    "lead": 0.1836,
     "name": "Scottie Barnes",
     "proj": 38.3,
     "team": "TOR"
    },
    {
     "id": "3975",
-    "lead": 0.1412,
+    "lead": 0.1416,
     "name": "Stephen Curry",
     "proj": 37.1,
     "team": "GS"
    },
    {
     "id": "4066261",
-    "lead": 0.1112,
+    "lead": 0.1115,
     "name": "Bam Adebayo",
     "proj": 35.4,
     "team": "MIA"
    },
    {
     "id": "4396993",
-    "lead": 0.0983,
+    "lead": 0.0961,
     "name": "Tyrese Haliburton",
-    "proj": 34.5,
+    "proj": 34.4,
     "team": "IND"
    },
    {
     "id": "3064514",
-    "lead": 0.0953,
+    "lead": 0.0956,
     "name": "Julius Randle",
     "proj": 34.6,
     "team": "BKN"
    },
    {
     "id": "4395628",
-    "lead": 0.067,
+    "lead": 0.0671,
     "name": "Zion Williamson",
     "proj": 33.3,
     "team": "NO"
    },
    {
     "id": "3149673",
-    "lead": 0.062,
+    "lead": 0.0622,
     "name": "Pascal Siakam",
     "proj": 32.2,
     "team": "IND"
@@ -18118,7 +18118,7 @@
    },
    {
     "id": "4278104",
-    "lead": 0.0287,
+    "lead": 0.0288,
     "name": "Michael Porter Jr.",
     "proj": 29.6,
     "team": "BKN"
@@ -18132,7 +18132,7 @@
    },
    {
     "id": "4396971",
-    "lead": 0.02,
+    "lead": 0.0201,
     "name": "Naz Reid",
     "proj": 28.3,
     "team": "CHA"
@@ -18153,7 +18153,7 @@
    },
    {
     "id": "4871145",
-    "lead": 0.0168,
+    "lead": 0.017,
     "name": "Josh Giddey",
     "proj": 27.7,
     "team": "CHI"
@@ -18167,7 +18167,7 @@
    },
    {
     "id": "4397189",
-    "lead": 0.0121,
+    "lead": 0.0122,
     "name": "Jalen Smith",
     "proj": 26.5,
     "team": "CHI"
@@ -18188,9 +18188,9 @@
    },
    {
     "id": "4395712",
-    "lead": 0.0078,
+    "lead": 0.0076,
     "name": "Andrew Nembhard",
-    "proj": 24.9,
+    "proj": 24.8,
     "team": "IND"
    },
    {
@@ -18292,6 +18292,13 @@
     "team": "MIA"
    },
    {
+    "id": "2990984",
+    "lead": 0.0002,
+    "name": "Buddy Hield",
+    "proj": 19.4,
+    "team": "CHI"
+   },
+   {
     "id": "3032979",
     "lead": 0.0002,
     "name": "Dennis Schroder",
@@ -18311,13 +18318,6 @@
     "name": "Brandon Williams",
     "proj": 15.8,
     "team": "GS"
-   },
-   {
-    "id": "2990984",
-    "lead": 0.0001,
-    "name": "Buddy Hield",
-    "proj": 19.4,
-    "team": "CHI"
    },
    {
     "id": "4277956",
