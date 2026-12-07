@@ -41821,5 +41821,451 @@
     "prophetx"
    ]
   ]
+ },
+ "401937103": {
+  "date": "2026-12-07",
+  "points": [
+   [
+    "3133603",
+    "Kelly Oubre Jr.",
+    "IND",
+    "MIA",
+    0.1209,
+    "over",
+    true,
+    11.5,
+    -114,
+    "novig"
+   ],
+   [
+    "4066261",
+    "Bam Adebayo",
+    "MIA",
+    "IND",
+    -0.0635,
+    "under",
+    false,
+    19.5,
+    112,
+    "novig"
+   ],
+   [
+    "4278355",
+    "Obi Toppin",
+    "IND",
+    "MIA",
+    -0.0837,
+    "under",
+    false,
+    9.5,
+    -118,
+    "fanduel"
+   ],
+   [
+    "4395712",
+    "Andrew Nembhard",
+    "IND",
+    "MIA",
+    0.0933,
+    "over",
+    false,
+    14.5,
+    -112,
+    "novig"
+   ],
+   [
+    "4396909",
+    "Aaron Nesmith",
+    "IND",
+    "MIA",
+    -0.0505,
+    "under",
+    false,
+    13.5,
+    -126,
+    "novig"
+   ],
+   [
+    "4396993",
+    "Tyrese Haliburton",
+    "IND",
+    "MIA",
+    0.0912,
+    "over",
+    false,
+    14.5,
+    101,
+    "novig"
+   ],
+   [
+    "6475",
+    "Klay Thompson",
+    "MIA",
+    "IND",
+    0.1077,
+    "over",
+    false,
+    15.5,
+    -123,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "3133603",
+    "Kelly Oubre Jr.",
+    "IND",
+    "MIA",
+    0.2301,
+    "over",
+    true,
+    1.5,
+    124,
+    "novig"
+   ],
+   [
+    "3149673",
+    "Pascal Siakam",
+    "IND",
+    "MIA",
+    -0.1213,
+    "under",
+    true,
+    1.5,
+    114,
+    "novig"
+   ],
+   [
+    "4278053",
+    "Davion Mitchell",
+    "MIA",
+    "IND",
+    0.0639,
+    "over",
+    false,
+    1.5,
+    -148,
+    "novig"
+   ],
+   [
+    "4278355",
+    "Obi Toppin",
+    "IND",
+    "MIA",
+    -0.1298,
+    "under",
+    true,
+    1.5,
+    -169,
+    "draftkings"
+   ],
+   [
+    "4395712",
+    "Andrew Nembhard",
+    "IND",
+    "MIA",
+    0.1821,
+    "over",
+    true,
+    1.5,
+    -151,
+    "novig"
+   ],
+   [
+    "4396909",
+    "Aaron Nesmith",
+    "IND",
+    "MIA",
+    -0.1456,
+    "under",
+    true,
+    1.5,
+    142,
+    "fanduel"
+   ],
+   [
+    "4396993",
+    "Tyrese Haliburton",
+    "IND",
+    "MIA",
+    0.1926,
+    "over",
+    true,
+    1.5,
+    -172,
+    "novig"
+   ],
+   [
+    "6475",
+    "Klay Thompson",
+    "MIA",
+    "IND",
+    0.1276,
+    "over",
+    true,
+    3.5,
+    -137,
+    "novig"
+   ]
+  ]
+ },
+ "401937104": {
+  "date": "2026-12-07",
+  "points": [],
+  "threes": []
+ },
+ "401937105": {
+  "date": "2026-12-07",
+  "points": [
+   [
+    "4278067",
+    "Nic Claxton",
+    "CHI",
+    "BKN",
+    0.0713,
+    "over",
+    false,
+    7.5,
+    -118,
+    "fanduel"
+   ],
+   [
+    "4395626",
+    "Tre Jones",
+    "CHI",
+    "BKN",
+    0.1115,
+    "over",
+    false,
+    12.5,
+    -114,
+    "novig"
+   ],
+   [
+    "4431687",
+    "Patrick Williams",
+    "CHI",
+    "BKN",
+    0.0595,
+    "over",
+    false,
+    5.5,
+    -107,
+    "novig"
+   ],
+   [
+    "4432194",
+    "Day'Ron Sharpe",
+    "BKN",
+    "CHI",
+    0.0626,
+    "over",
+    false,
+    11.5,
+    -125,
+    "fliff"
+   ],
+   [
+    "4432822",
+    "Isaac Okoro",
+    "CHI",
+    "BKN",
+    0.0539,
+    "over",
+    false,
+    9.5,
+    112,
+    "novig"
+   ],
+   [
+    "4871145",
+    "Josh Giddey",
+    "CHI",
+    "BKN",
+    0.0916,
+    "over",
+    false,
+    12.5,
+    -105,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "4397189",
+    "Jalen Smith",
+    "CHI",
+    "BKN",
+    -0.1833,
+    "under",
+    true,
+    1.5,
+    130,
+    "fliff"
+   ],
+   [
+    "4431687",
+    "Patrick Williams",
+    "CHI",
+    "BKN",
+    0.0906,
+    "over",
+    false,
+    0.5,
+    -190,
+    "fliff"
+   ],
+   [
+    "4432822",
+    "Isaac Okoro",
+    "CHI",
+    "BKN",
+    0.054,
+    "over",
+    false,
+    0.5,
+    -240,
+    "fliff"
+   ],
+   [
+    "4711294",
+    "Matas Buzelis",
+    "CHI",
+    "BKN",
+    0.0857,
+    "over",
+    false,
+    2.5,
+    134,
+    "novig"
+   ]
+  ]
+ },
+ "401937106": {
+  "date": "2026-12-07",
+  "points": [
+   [
+    "3975",
+    "Stephen Curry",
+    "GS",
+    "NO",
+    0.0733,
+    "over",
+    false,
+    22.5,
+    102,
+    "pinnacle"
+   ],
+   [
+    "4066436",
+    "De'Anthony Melton",
+    "GS",
+    "NO",
+    0.0637,
+    "over",
+    false,
+    9.5,
+    103,
+    "novig"
+   ],
+   [
+    "4397136",
+    "Saddiq Bey",
+    "NO",
+    "GS",
+    0.0886,
+    "over",
+    false,
+    13.5,
+    112,
+    "novig"
+   ],
+   [
+    "4397886",
+    "Charles Bassey",
+    "GS",
+    "NO",
+    0.0878,
+    "over",
+    false,
+    10.5,
+    -136,
+    "fanduel"
+   ],
+   [
+    "4709138",
+    "Brandin Podziemski",
+    "GS",
+    "NO",
+    0.0832,
+    "over",
+    false,
+    15.5,
+    102,
+    "pinnacle"
+   ],
+   [
+    "5175737",
+    "Yaxel Lendeborg",
+    "GS",
+    "NO",
+    -0.0842,
+    "under",
+    false,
+    18.5,
+    103,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "4277813",
+    "Herbert Jones",
+    "NO",
+    "GS",
+    0.1604,
+    "over",
+    true,
+    0.5,
+    -197,
+    "caesars"
+   ],
+   [
+    "4397136",
+    "Saddiq Bey",
+    "NO",
+    "GS",
+    0.1778,
+    "over",
+    true,
+    1.5,
+    -145,
+    "novig"
+   ],
+   [
+    "4397688",
+    "Trey Murphy III",
+    "NO",
+    "GS",
+    -0.0907,
+    "under",
+    false,
+    2.5,
+    -103,
+    "novig"
+   ],
+   [
+    "5144091",
+    "Jeremiah Fears",
+    "NO",
+    "GS",
+    -0.0977,
+    "under",
+    false,
+    1.5,
+    -145,
+    "novig"
+   ]
+  ]
  }
 }
