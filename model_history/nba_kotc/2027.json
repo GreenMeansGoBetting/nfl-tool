@@ -18487,63 +18487,63 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.4185,
+    "lead": 0.4161,
     "name": "Victor Wembanyama",
-    "proj": 45.5,
+    "proj": 45.4,
     "team": "SA"
    },
    {
     "id": "4065648",
-    "lead": 0.2527,
+    "lead": 0.2539,
     "name": "Jayson Tatum",
     "proj": 40.8,
     "team": "BOS"
    },
    {
     "id": "4701230",
-    "lead": 0.1397,
+    "lead": 0.1403,
     "name": "Jalen Johnson",
     "proj": 36.3,
     "team": "ATL"
    },
    {
     "id": "4845367",
-    "lead": 0.0584,
+    "lead": 0.0589,
     "name": "Stephon Castle",
     "proj": 31.2,
     "team": "SA"
    },
    {
     "id": "5037871",
-    "lead": 0.0354,
+    "lead": 0.0345,
     "name": "Dylan Harper",
-    "proj": 29.0,
+    "proj": 28.9,
     "team": "SA"
    },
    {
     "id": "4251",
-    "lead": 0.0268,
+    "lead": 0.0271,
     "name": "Paul George",
     "proj": 28.2,
     "team": "BOS"
    },
    {
     "id": "4065733",
-    "lead": 0.0235,
+    "lead": 0.0239,
     "name": "Ty Jerome",
     "proj": 27.5,
     "team": "MEM"
    },
    {
     "id": "4903027",
-    "lead": 0.0146,
+    "lead": 0.0149,
     "name": "Cedric Coward",
     "proj": 25.9,
     "team": "MEM"
    },
    {
     "id": "4278039",
-    "lead": 0.0085,
+    "lead": 0.0086,
     "name": "Nickeil Alexander-Walker",
     "proj": 24.3,
     "team": "ATL"
@@ -18564,7 +18564,7 @@
    },
    {
     "id": "4869342",
-    "lead": 0.0035,
+    "lead": 0.0036,
     "name": "Dyson Daniels",
     "proj": 22.6,
     "team": "ATL"
@@ -18578,9 +18578,9 @@
    },
    {
     "id": "4066259",
-    "lead": 0.0021,
+    "lead": 0.002,
     "name": "De'Aaron Fox",
-    "proj": 21.1,
+    "proj": 21.0,
     "team": "SA"
    },
    {
@@ -18606,9 +18606,9 @@
    },
    {
     "id": "4592479",
-    "lead": 0.0005,
+    "lead": 0.0004,
     "name": "Julian Champagnie",
-    "proj": 17.6,
+    "proj": 17.5,
     "team": "SA"
    },
    {
@@ -18650,7 +18650,7 @@
     "id": "4395723",
     "lead": 0.0,
     "name": "Keldon Johnson",
-    "proj": 14.4,
+    "proj": 14.3,
     "team": "SA"
    },
    {
