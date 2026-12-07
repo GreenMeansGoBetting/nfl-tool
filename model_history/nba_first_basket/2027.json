@@ -28979,7 +28979,7 @@
     "fanduel"
    ]
   },
-  "tip_home": 0.541
+  "tip_home": 0.542
  },
  "401937080": {
   "away": "SA",
@@ -29251,6 +29251,11 @@
     null
    ]
   },
+  "result": {
+   "scorer": "4395725",
+   "team": "MIL",
+   "tip": "UTAH"
+  },
   "tip_home": 0.455
  },
  "401937098": {
@@ -29339,6 +29344,11 @@
     false,
     null
    ]
+  },
+  "result": {
+   "scorer": "3908809",
+   "team": "CLE",
+   "tip": "CLE"
   },
   "tip_home": 0.532
  },
@@ -29641,14 +29651,14 @@
    ],
    "3138196": [
     "Cameron Johnson",
-    0.106,
+    0.107,
     750,
     false,
     "fanduel"
    ],
    "3155942": [
     "Domantas Sabonis",
-    0.11,
+    0.109,
     750,
     false,
     "thescore"
@@ -29696,7 +29706,7 @@
     "bet365"
    ]
   },
-  "tip_home": 0.605
+  "tip_home": 0.607
  },
  "401937103": {
   "away": "MIA",
@@ -29790,7 +29800,7 @@
  "401937104": {
   "away": "CHA",
   "date": "2026-12-07",
-  "first_home": 0.534,
+  "first_home": 0.533,
   "home": "TOR",
   "jumpers": [
    [
@@ -29854,7 +29864,7 @@
    ],
    "4602025": [
     "Sion James",
-    0.064,
+    0.065,
     null,
     false,
     null
@@ -29874,7 +29884,7 @@
     null
    ]
   },
-  "tip_home": 0.602
+  "tip_home": 0.601
  },
  "401937105": {
   "away": "BKN",
@@ -30052,7 +30062,7 @@
     null
    ]
   },
-  "tip_home": 0.515
+  "tip_home": 0.516
  },
  "401937107": {
   "away": "NY",

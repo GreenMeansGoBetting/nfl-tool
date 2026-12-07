@@ -41739,11 +41739,11 @@
     "Cameron Johnson",
     "DEN",
     "SAC",
-    0.0597,
+    0.0593,
     "over",
     false,
     13.5,
-    105,
+    103,
     "novig"
    ],
    [
@@ -41751,24 +41751,24 @@
     "Jamal Murray",
     "DEN",
     "SAC",
-    0.0732,
+    0.0726,
     "over",
     false,
     24.5,
-    100,
-    "fanduel"
+    -101,
+    "novig"
    ],
    [
     "4432181",
     "Julian Strawther",
     "DEN",
     "SAC",
-    0.1736,
+    0.173,
     "over",
     true,
     7.5,
-    -121,
-    "novig"
+    -125,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -41777,11 +41777,11 @@
     "Aaron Gordon",
     "DEN",
     "SAC",
-    0.1356,
+    0.1358,
     "over",
     true,
     1.5,
-    188,
+    193,
     "novig"
    ],
    [
@@ -41789,23 +41789,23 @@
     "Nikola Jokic",
     "DEN",
     "SAC",
-    -0.3057,
+    -0.3043,
     "under",
     true,
     1.5,
-    -155,
-    "betmgm"
+    -151,
+    "novig"
    ],
    [
     "3138196",
     "Cameron Johnson",
     "DEN",
     "SAC",
-    0.0943,
+    0.0941,
     "over",
     false,
     2.5,
-    162,
+    139,
     "pinnacle"
    ],
    [
@@ -41813,12 +41813,12 @@
     "Jamal Murray",
     "DEN",
     "SAC",
-    0.0838,
+    0.0837,
     "over",
     false,
     2.5,
-    -115,
-    "fanatics"
+    -114,
+    "prophetx"
    ]
   ]
  }
