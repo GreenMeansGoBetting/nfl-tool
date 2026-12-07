@@ -18062,14 +18062,14 @@
   "board": [
    {
     "id": "4433134",
-    "lead": 0.1829,
+    "lead": 0.1832,
     "name": "Scottie Barnes",
     "proj": 38.3,
     "team": "TOR"
    },
    {
     "id": "3975",
-    "lead": 0.1407,
+    "lead": 0.1412,
     "name": "Stephen Curry",
     "proj": 37.1,
     "team": "GS"
@@ -18083,16 +18083,16 @@
    },
    {
     "id": "4396993",
-    "lead": 0.0981,
+    "lead": 0.0983,
     "name": "Tyrese Haliburton",
     "proj": 34.5,
     "team": "IND"
    },
    {
     "id": "3064514",
-    "lead": 0.0973,
+    "lead": 0.0953,
     "name": "Julius Randle",
-    "proj": 34.7,
+    "proj": 34.6,
     "team": "BKN"
    },
    {
@@ -18104,31 +18104,38 @@
    },
    {
     "id": "3149673",
-    "lead": 0.0619,
+    "lead": 0.062,
     "name": "Pascal Siakam",
     "proj": 32.2,
     "team": "IND"
    },
    {
     "id": "5175737",
-    "lead": 0.0297,
+    "lead": 0.0298,
     "name": "Yaxel Lendeborg",
     "proj": 29.7,
     "team": "GS"
    },
    {
     "id": "4278104",
-    "lead": 0.0285,
+    "lead": 0.0287,
     "name": "Michael Porter Jr.",
     "proj": 29.6,
     "team": "BKN"
    },
    {
     "id": "4278053",
-    "lead": 0.0282,
+    "lead": 0.0283,
     "name": "Davion Mitchell",
     "proj": 29.1,
     "team": "MIA"
+   },
+   {
+    "id": "4396971",
+    "lead": 0.02,
+    "name": "Naz Reid",
+    "proj": 28.3,
+    "team": "CHA"
    },
    {
     "id": "4395724",
@@ -18136,13 +18143,6 @@
     "name": "Immanuel Quickley",
     "proj": 28.9,
     "team": "TOR"
-   },
-   {
-    "id": "4396971",
-    "lead": 0.0199,
-    "name": "Naz Reid",
-    "proj": 28.3,
-    "team": "CHA"
    },
    {
     "id": "5144091",
@@ -18153,23 +18153,23 @@
    },
    {
     "id": "4871145",
-    "lead": 0.0166,
+    "lead": 0.0168,
     "name": "Josh Giddey",
     "proj": 27.7,
     "team": "CHI"
    },
    {
     "id": "4397688",
-    "lead": 0.015,
+    "lead": 0.0151,
     "name": "Trey Murphy III",
     "proj": 27.0,
     "team": "NO"
    },
    {
     "id": "4397189",
-    "lead": 0.0123,
+    "lead": 0.0121,
     "name": "Jalen Smith",
-    "proj": 26.6,
+    "proj": 26.5,
     "team": "CHI"
    },
    {
@@ -18180,6 +18180,13 @@
     "team": "CHA"
    },
    {
+    "id": "4711294",
+    "lead": 0.0078,
+    "name": "Matas Buzelis",
+    "proj": 25.6,
+    "team": "CHI"
+   },
+   {
     "id": "4395712",
     "lead": 0.0078,
     "name": "Andrew Nembhard",
@@ -18187,15 +18194,8 @@
     "team": "IND"
    },
    {
-    "id": "4711294",
-    "lead": 0.0077,
-    "name": "Matas Buzelis",
-    "proj": 25.6,
-    "team": "CHI"
-   },
-   {
     "id": "4709138",
-    "lead": 0.007,
+    "lead": 0.0071,
     "name": "Brandin Podziemski",
     "proj": 25.1,
     "team": "GS"
@@ -18292,13 +18292,6 @@
     "team": "MIA"
    },
    {
-    "id": "2990984",
-    "lead": 0.0002,
-    "name": "Buddy Hield",
-    "proj": 19.5,
-    "team": "CHI"
-   },
-   {
     "id": "3032979",
     "lead": 0.0002,
     "name": "Dennis Schroder",
@@ -18318,6 +18311,13 @@
     "name": "Brandon Williams",
     "proj": 15.8,
     "team": "GS"
+   },
+   {
+    "id": "2990984",
+    "lead": 0.0001,
+    "name": "Buddy Hield",
+    "proj": 19.4,
+    "team": "CHI"
    },
    {
     "id": "4277956",
