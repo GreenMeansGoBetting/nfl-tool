@@ -28917,7 +28917,7 @@
    ],
    "4065648": [
     "Jayson Tatum",
-    0.129,
+    0.128,
     700,
     false,
     "bet365"
@@ -29006,7 +29006,7 @@
    ],
    "4066259": [
     "De'Aaron Fox",
-    0.12,
+    0.121,
     915,
     true,
     "fliff"
@@ -29815,6 +29815,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "4395712",
+   "team": "IND",
+   "tip": "MIA"
+  },
   "tip_home": 0.512
  },
  "401937104": {
@@ -30171,7 +30176,7 @@
     null
    ]
   },
-  "tip_home": 0.375
+  "tip_home": 0.376
  },
  "401937108": {
   "away": "CHI",
@@ -30265,7 +30270,7 @@
  "401937109": {
   "away": "IND",
   "date": "2026-12-10",
-  "first_home": 0.476,
+  "first_home": 0.482,
   "home": "WSH",
   "jumpers": [
    [
@@ -30280,76 +30285,76 @@
   "players": {
    "3133603": [
     "Kelly Oubre Jr.",
-    0.103,
+    0.102,
     null,
     false,
     null
    ],
    "3149673": [
     "Pascal Siakam",
-    0.123,
+    0.119,
     null,
     false,
     null
    ],
    "4277905": [
     "Trae Young",
-    0.078,
+    0.079,
     null,
     false,
     null
    ],
    "4395712": [
     "Andrew Nembhard",
-    0.102,
+    0.106,
     null,
     false,
     null
    ],
    "4396909": [
     "Aaron Nesmith",
-    0.08,
+    0.078,
     null,
     false,
     null
    ],
    "4396993": [
     "Tyrese Haliburton",
-    0.094,
+    0.092,
     null,
     false,
     null
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.097,
+    0.098,
     null,
     false,
     null
    ],
    "5160992": [
     "Alex Sarr",
-    0.085,
+    0.086,
     null,
     false,
     null
    ],
    "5174563": [
     "Kyshawn George",
-    0.084,
+    0.085,
     null,
     false,
     null
    ],
    "6583": [
     "Anthony Davis",
-    0.113,
+    0.115,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.427
+  "tip_home": 0.445
  },
  "401937110": {
   "away": "NO",
@@ -30443,7 +30448,7 @@
  "401937111": {
   "away": "CLE",
   "date": "2026-12-10",
-  "first_home": 0.499,
+  "first_home": 0.505,
   "home": "MIA",
   "jumpers": [
    [
@@ -30458,13 +30463,6 @@
   "players": {
    "3059319": [
     "Andrew Wiggins",
-    0.087,
-    null,
-    false,
-    null
-   ],
-   "3064482": [
-    "Bobby Portis",
     0.086,
     null,
     false,
@@ -30472,49 +30470,49 @@
    ],
    "3908809": [
     "Donovan Mitchell",
-    0.123,
+    0.122,
     null,
     false,
     null
    ],
    "3992": [
     "James Harden",
-    0.09,
+    0.089,
     null,
     false,
     null
    ],
    "4066261": [
     "Bam Adebayo",
-    0.123,
+    0.126,
     null,
     false,
     null
    ],
    "4066328": [
     "Jarrett Allen",
-    0.106,
+    0.105,
     null,
     false,
     null
    ],
    "4278053": [
     "Davion Mitchell",
-    0.098,
+    0.095,
     null,
     false,
     null
    ],
    "4576087": [
     "Peyton Watson",
-    0.084,
+    0.083,
     null,
     false,
     null
    ],
    "4601025": [
     "Pelle Larsson",
-    0.085,
+    0.083,
     null,
     false,
     null
@@ -30525,9 +30523,16 @@
     null,
     false,
     null
+   ],
+   "6475": [
+    "Klay Thompson",
+    0.094,
+    null,
+    false,
+    null
    ]
   },
-  "tip_home": 0.498
+  "tip_home": 0.514
  },
  "401937112": {
   "away": "TOR",
@@ -30760,7 +30765,7 @@
    ],
    "4066436": [
     "De'Anthony Melton",
-    0.073,
+    0.074,
     null,
     false,
     null
@@ -30794,7 +30799,7 @@
     null
    ]
   },
-  "tip_home": 0.294
+  "tip_home": 0.295
  },
  "401937115": {
   "away": "UTAH",
@@ -30931,7 +30936,7 @@
    ],
    "4431671": [
     "Jaden McDaniels",
-    0.115,
+    0.116,
     550,
     false,
     "hard_rock"
@@ -31061,12 +31066,12 @@
     null
    ]
   },
-  "tip_home": 0.548
+  "tip_home": 0.549
  },
  "401938680": {
   "away": "DET",
   "date": "2026-12-10",
-  "first_home": 0.551,
+  "first_home": 0.55,
   "home": "PHI",
   "jumpers": [
    [
@@ -31102,7 +31107,7 @@
    ],
    "3908845": [
     "John Collins",
-    0.089,
+    0.09,
     null,
     false,
     null
@@ -31150,7 +31155,7 @@
     null
    ]
   },
-  "tip_home": 0.652
+  "tip_home": 0.651
  },
  "401938765": {
   "away": "POR",
