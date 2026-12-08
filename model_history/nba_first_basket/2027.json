@@ -28911,51 +28911,51 @@
    "3078576": [
     "Derrick White",
     0.086,
-    1000,
+    950,
     false,
     "fanduel"
    ],
    "4065648": [
     "Jayson Tatum",
     0.129,
-    550,
+    700,
     false,
-    "fanduel"
+    "bet365"
    ],
    "4251": [
     "Paul George",
     0.128,
-    640,
+    660,
     false,
     "draftkings"
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
     0.112,
-    700,
+    690,
     false,
     "draftkings"
    ],
    "4397424": [
     "Neemias Queta",
     0.064,
-    860,
+    700,
     false,
-    "fliff"
+    "bet365"
    ],
    "4431680": [
     "Onyeka Okongwu",
     0.083,
-    800,
+    880,
     false,
-    "fanduel"
+    "draftkings"
    ],
    "4683689": [
     "Jordan Walsh",
     0.06,
-    1100,
+    1200,
     false,
-    "fanduel"
+    "fliff"
    ],
    "4701230": [
     "Jalen Johnson",
@@ -28967,16 +28967,16 @@
    "4869342": [
     "Dyson Daniels",
     0.094,
-    1100,
-    true,
+    1000,
+    false,
     "draftkings"
    ],
    "5149077": [
     "Kingston Flemings",
     0.077,
-    1000,
+    1250,
     false,
-    "fanduel"
+    "bet365"
    ]
   },
   "tip_home": 0.542
@@ -29000,30 +29000,30 @@
    "4065733": [
     "Ty Jerome",
     0.084,
-    650,
+    750,
     false,
-    "fanduel"
+    "bet365"
    ],
    "4066259": [
     "De'Aaron Fox",
     0.12,
-    955,
+    915,
     true,
     "fliff"
    ],
    "4395630": [
     "Devin Vassell",
     0.096,
-    925,
+    930,
     false,
     "fliff"
    ],
    "4433083": [
     "Cam Spencer",
     0.071,
-    735,
+    null,
     false,
-    "fliff"
+    null
    ],
    "4600663": [
     "Zach Edey",
@@ -29035,28 +29035,28 @@
    "4845367": [
     "Stephon Castle",
     0.097,
-    800,
+    750,
     false,
     "fanduel"
    ],
    "4903027": [
     "Cedric Coward",
     0.087,
-    900,
+    1100,
     false,
-    "fanduel"
+    "draftkings"
    ],
    "5037871": [
     "Dylan Harper",
     0.097,
-    650,
+    700,
     false,
-    "fanduel"
+    "bet365"
    ],
    "5104157": [
     "Victor Wembanyama",
     0.15,
-    380,
+    390,
     false,
     "fanduel"
    ],
@@ -29065,7 +29065,7 @@
     0.077,
     1200,
     false,
-    "fanduel"
+    "bet365"
    ]
   },
   "tip_home": 0.245
@@ -30458,7 +30458,14 @@
   "players": {
    "3059319": [
     "Andrew Wiggins",
-    0.085,
+    0.087,
+    null,
+    false,
+    null
+   ],
+   "3064482": [
+    "Bobby Portis",
+    0.086,
     null,
     false,
     null
@@ -30479,7 +30486,7 @@
    ],
    "4066261": [
     "Bam Adebayo",
-    0.121,
+    0.123,
     null,
     false,
     null
@@ -30493,7 +30500,7 @@
    ],
    "4278053": [
     "Davion Mitchell",
-    0.095,
+    0.098,
     null,
     false,
     null
@@ -30507,7 +30514,7 @@
    ],
    "4601025": [
     "Pelle Larsson",
-    0.083,
+    0.085,
     null,
     false,
     null
@@ -30515,13 +30522,6 @@
    "4683747": [
     "Jaylon Tyson",
     0.077,
-    null,
-    false,
-    null
-   ],
-   "6475": [
-    "Klay Thompson",
-    0.095,
     null,
     false,
     null

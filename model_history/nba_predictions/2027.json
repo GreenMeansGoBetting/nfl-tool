@@ -38187,16 +38187,16 @@ null
 "away": "BOS",
 "book": {
 "ml": [
--170,
-163
+-174,
+170
 ],
 "spread": [
 -4.5,
 4.5
 ],
 "spread_odds": [
-102,
--106
+-102,
+-100
 ],
 "total": 216.5,
 "total_odds": [
@@ -38332,7 +38332,7 @@ null
 "book": {
 "ml": [
 -326,
-308
+303
 ],
 "spread": [
 -8.5,
@@ -38340,11 +38340,11 @@ null
 ],
 "spread_odds": [
 -106,
-101
+-102
 ],
 "total": 218.5,
 "total_odds": [
--108,
+-111,
 104
 ]
 },
@@ -40087,8 +40087,8 @@ null
 "away": "NY",
 "book": {
 "ml": [
--357,
-245
+-376,
+257
 ],
 "spread": [
 null,
@@ -40225,8 +40225,8 @@ null
 "away": "CHI",
 "book": {
 "ml": [
-217,
--277
+233,
+-270
 ],
 "spread": [
 null,
@@ -40363,8 +40363,8 @@ null
 "away": "IND",
 "book": {
 "ml": [
--178,
-135
+-174,
+147
 ],
 "spread": [
 null,
@@ -40501,8 +40501,8 @@ null
 "away": "NO",
 "book": {
 "ml": [
-null,
-null
+-120,
+-106
 ],
 "spread": [
 null,
@@ -40639,8 +40639,8 @@ null
 "away": "CLE",
 "book": {
 "ml": [
-null,
-null
+125,
+-167
 ],
 "spread": [
 null,
@@ -40777,8 +40777,8 @@ null
 "away": "TOR",
 "book": {
 "ml": [
-null,
-null
+-228,
+170
 ],
 "spread": [
 null,
@@ -41743,8 +41743,8 @@ null
 "away": "POR",
 "book": {
 "ml": [
-null,
-null
+-125,
+-102
 ],
 "spread": [
 null,

@@ -3390,6 +3390,62 @@
   "updated": "2026-12-06T07:51Z",
   "week": 13
  },
+ "2026_13_DAL_SEA": {
+  "away": "DAL",
+  "away_pts": 21.8,
+  "date": "2026-12-07",
+  "frozen": true,
+  "home": "SEA",
+  "home_pts": 28.1,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": -0.171,
+     "explosive": -2.764,
+     "passing": -1.356,
+     "penalties": -0.453,
+     "redzone": 0.582,
+     "rushing": -0.727,
+     "sacks": 0.6,
+     "scheme": -0.534,
+     "third": 0.026,
+     "trenches": -1.33,
+     "turnovers": 1.147
+    },
+    "r": 1.7,
+    "s": 0.736,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": 1.862,
+     "explosive": 1.349,
+     "passing": 1.872,
+     "penalties": 1.843,
+     "redzone": 0.501,
+     "rushing": 1.044,
+     "sacks": -1.315,
+     "scheme": 1.894,
+     "third": 1.681,
+     "trenches": 0.06,
+     "turnovers": 0.205
+    },
+    "r": 3.08,
+    "s": 4.209,
+    "t": 1.0
+   },
+   "league": 23.027
+  },
+  "qb_out": [],
+  "spread": -6.5,
+  "spread_edge": 0.2,
+  "spread_pick": "away",
+  "total": 51.5,
+  "total_edge": 1.7,
+  "total_pick": "under",
+  "updated": "2026-12-07T08:32Z",
+  "week": 13
+ },
  "2026_13_DET_ATL": {
   "away": "DET",
   "away_pts": 28.5,
