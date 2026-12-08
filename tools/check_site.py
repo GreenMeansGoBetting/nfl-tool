@@ -47,6 +47,7 @@ PAGES = [
     ("Best Plays", "best-plays.html", None),
     ("Opening Drive Tool", "opening-drives.html", None),
     ("NFL Vs Position", "nfl-vs-position.html", None),
+    ("NFL Slate Standouts", "nfl-standouts.html", None),
     ("$100 Contest", "contest.html", None),
     ("My Plays", "my-plays.html", None),
     ("Promo Tools", "promo-tools.html", None),

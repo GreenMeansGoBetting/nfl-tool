@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GMG's NFL Suite &mdash; Slate Standouts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@500;600;700&family=Sofia+Sans+Semi+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem("nfl-tool.theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="nfl-standouts.css">
+</head>
+<body>
+<div class="topbar">
+  <a class="brand" href="game-overview.html" aria-label="GMG Sports Data Suite home"><span class="brand-mark">GMG</span><span class="brand-name">Sports Data <b>Suite</b></span></a>
+  <nav class="page-nav">
+    <a href="/game-overview.html" data-sport="nfl">NFL</a>
+    <a href="/nba/" data-sport="nba">NBA</a>
+    <a href="/nhl/" data-sport="nhl">NHL</a>
+    <a href="/promo-tools.html" data-sport="promo">Promo Tools</a>
+  </nav>
+  <div class="topbar-actions">
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch light/dark theme" title="Switch light/dark theme">&#9788;</button>
+  </div>
+</div>
+
+<main>
+  <div id="empty-state" class="empty-state"><p>Loading the slate&hellip;</p></div>
+
+  <div id="nss-wrap" class="section-wrap" hidden>
+    <div class="bp-title-row">
+      <h2 class="section-title">Slate Standouts</h2>
+      <button type="button" class="info-i" aria-expanded="false" aria-controls="nss-note" title="How to read this">i</button>
+    </div>
+    <p class="section-note info-note" id="nss-note" hidden>Every mismatch on the week's slate in one place, by category. <b>Standouts</b> point toward more; <b>Tough Spots</b> point toward less. Every row reads <b>both sides</b>. <b>Team rows</b>: the offense's number and what the other defense allows of the same thing, each ranked of 32 (green = good for the offense, red = good for the defense): one side clearly one way and the other side not the other way. Sacks and Turnovers read from the defense's side: a Standout there means more sacks or takeaways for that defense. <b>Player rows</b>: how players at his position did against this defense compared with <b>their own averages</b> (+18.2 = 18.2 yards over their usual game), and in how many of those games they beat their average. He has to be a real producer at it himself, and players ruled Out or Doubtful are left off. <b>Stacked</b> = a player spot and a team spot in the same game point the same way. <b>Sort By Game</b> shows the same spots a card per game, for same-game parlays. Numbers, not picks.</p>
+    <div class="week-picker nss-days">
+      <button type="button" id="week-prev" class="week-nav-btn">&lsaquo;</button>
+      <span id="week-label" class="week-label">Week</span>
+      <button type="button" id="week-next" class="week-nav-btn">&rsaquo;</button>
+    </div>
+    <div class="nss-bar" id="nss-bar"></div>
+    <div id="nss-body"></div>
+  </div>
+</main>
+
+<footer>
+  Data: <a href="https://github.com/nflverse/nflverse-data" target="_blank" rel="noopener">nflverse-data</a> play-by-play, regular season only.
+</footer>
+
+<script src="sync.js"></script>
+<script src="teams.js"></script>
+<script src="common.js"></script>
+<script src="player-card.js"></script>
+<script src="book-odds.js"></script>
+<script src="nfl-standouts.js"></script>
+</body>
+</html>

@@ -78,7 +78,7 @@ message, so every line costs usage); detail belongs in a rules file.
 - `tools/`: `check_site.py` (local page check), `run_tests.py` + `tests/` (site JS runs in a real
   browser via `tests/site_browser.py`), `backtest/` (season replays per model).
 - NFL pages (`nfl_tool/site/`): `game-overview.html/.js` + `game-summary.js` Game Previews;
-  `index.html` + `app.js` TD Data; `opening-drives.html/.js` Opening Drive Tool, `nfl-vs-position.html/.js` Vs Position (td-data.md); `player-props.html/.js` + `props-summary.js` Player Props;
+  `index.html` + `app.js` TD Data; `opening-drives.html/.js` Opening Drive Tool, `nfl-vs-position.html/.js` Vs Position (td-data.md), `nfl-standouts.html/.js` Slate Standouts (nfl-standouts.md); `player-props.html/.js` + `props-summary.js` Player Props;
   `best-plays.html/.js` NFL Best Plays; `player-card.js` player card popup; `promo-tools.html/.js`
   King of the Endzone; `contest.html/.js` $100 CONTEST (promos.md); `support.html`.
 - Shared: `my-plays.html/.js` My Plays (every sport's saved plays, Photo Export, `parlay-wheel.js`;
@@ -132,7 +132,7 @@ message, so every line costs usage); detail belongs in a rules file.
 
 Area rules in `.claude/rules/` (each loads when you open a file it lists; a new tool's rules get their own
 file): `game-previews.md` (Summary card, GMG model, grades / tags, trenches), `td-data.md`, `player-props.md`
-(Props Summary, Zone Targets, player card), `plays-and-promos.md` (My Plays, Photo Export, Pick Tracker),
+(Props Summary, Zone Targets, player card), `nfl-standouts.md`, `plays-and-promos.md` (My Plays, Photo Export, Pick Tracker),
 `promos.md` (King of the Endzone, $100 CONTEST), `members.md` (login, Stripe, Buildr), `member-profiles.md`
 (`/api/state`, saved data), `hosting.md` (Cloudflare, sport addresses), `deploy.md` (never down, each run),
 `data-pipeline.md` (sources, injuries, usage), `nfl-odds.md` (SmartStake / Novig, odds lock), `styles.md`

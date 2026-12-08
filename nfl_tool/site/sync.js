@@ -412,6 +412,12 @@ window.GMGSettings = { open: openGmgSettings };
 // big announcement: a banner with the sports' status and phone screenshots in frames (the owner, 2026-12-03).
 const GMG_UPDATES = [
   {
+    id: "2026-12-08",
+    items: [
+      ["🏈", "<b>New NFL Tool: Slate Standouts</b>: every mismatch of the week in one place, like the NBA page. Team spots read both sides (the offense's number and what the defense gives up), and player spots show how QBs, RBs, WRs and TEs have done against this defense over their own averages. Click a player to see every game behind it, or Sort By Game for same-game parlays. It's next to Vs Position in the NFL menu. (Member request)"],
+    ],
+  },
+  {
     id: "2026-12-04",
     items: [
       ["🏈", "<b>NFL On Your Phone</b>: the NFL pages now fit your screen too. On Best Plays, each play shows the player, the bet, the price, the edge and the reasons together, with buttons to sort the list."],
@@ -1370,7 +1376,8 @@ const GMG_UPDATES_SEEN_KEY = "nfl-tool.updates-seen.v1";
       pills(["Game Previews", "game-overview.html", 140], ["TD Data", "index.html", 20]),
       pills(["Opening Drive Tool", "opening-drives.html", 45]),
       // Vs Position: what each defense allows to QB / RB / WR / TE (the owner, 2026-11-24: its own tool, under Opening Drive).
-      pills(["Vs Position", "nfl-vs-position.html", 265]),
+      // Slate Standouts: every mismatch of the week in one place, the NBA page's look (members, 2026-11-29; the owner's OK 2026-12-08).
+      pills(["Vs Position", "nfl-vs-position.html", 265], ["Slate Standouts", "nfl-standouts.html", 185]),
       { head: "Player Props" },
       pills(["Best Plays", "best-plays.html", 300]),
       // One page, three views: the link's #view opens that tab (player-props.js).

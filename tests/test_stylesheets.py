@@ -21,6 +21,7 @@ PAGE_FILES = {
     "support.css": ["support.html"],
     "activity.css": ["activity.html"],
     "nfl-vs-position.css": ["nfl-vs-position.html"],
+    "nfl-standouts.css": ["nfl-standouts.html"],
 }
 OWNER = {page: css for css, pages in PAGE_FILES.items() for page in pages}
 

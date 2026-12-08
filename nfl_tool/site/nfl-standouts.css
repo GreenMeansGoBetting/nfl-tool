@@ -1,0 +1,139 @@
+/* NFL Slate Standouts (nfl-standouts.html): the NBA page's look (nba/standouts.css, the owner's pick of three
+   mockups, 2026-11-12) on the NFL's numbers. Two views: By Category (the slate strip, the headliners, then
+   Standouts beside Tough Spots by category) and Sort By Game (one card per game). Built from the One Look grid
+   (style.css .od-grid / .od-tile, the 8-step scale, team-color boxes). Bands: Standouts = the accent band,
+   Tough Spots = the same band in the scale's red. The phone block stays last. */
+.nss-days { margin: 4px 0 10px; justify-content: flex-start; }
+.nss-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 12px; }
+.nss-seg { display: inline-flex; }
+.nss-seg .view-toggle-btn { border-radius: 0; }
+.nss-seg .view-toggle-btn:first-child { border-radius: 8px 0 0 8px; }
+.nss-seg .view-toggle-btn:last-child { border-radius: 0 8px 8px 0; }
+.nss-seg .view-toggle-btn small { opacity: 0.7; font-size: 0.72rem; margin-left: 2px; }
+.nss-bygame { border-radius: 8px; font-weight: 700; }
+
+/* bands, counts, the tally */
+.nss-band { --zg: var(--accent-rgb); background: rgba(var(--zg), 0.3); color: var(--text); font: 800 1rem var(--font-display);
+  letter-spacing: 0.05em; text-transform: uppercase; padding: 7px 10px; border-radius: 10px 10px 0 0; }
+.nss-band.nss-less { --zg: 214, 72, 64; }
+.nss-band .nss-n { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 999px; background: rgba(var(--zg), 0.45); font-size: 0.8rem; }
+.data-table.od-grid .od-ggroups th.nss-band { background: rgba(var(--zg), 0.3); padding: 8px 4px; font-size: 1.05rem; }
+.nss-up, .nss-down { display: inline-block; padding: 1px 7px; border-radius: 6px; font: 800 0.8rem var(--font-display); color: var(--text); }
+.nss-up { background: rgba(var(--accent-rgb), 0.32); }
+.nss-down { background: rgba(214, 72, 64, 0.34); }
+.nss-counts { display: inline-flex; gap: 4px; }
+.nss-tally { display: inline-flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-left: auto; }
+.nss-tally > span { font-size: 0.9rem; padding: 4px 10px; }
+.nss-games { font: 700 0.85rem var(--font-display); text-transform: uppercase; letter-spacing: 0.04em; }
+
+/* faces and logos (team-color boxes) */
+.nss-face { flex: none; display: inline-flex; align-items: flex-end; justify-content: center; width: 40px; height: 30px; overflow: hidden; border-radius: 7px;
+  background: rgba(var(--team), 0.42); border: 1px solid rgba(var(--team), 0.85); border-left: 4px solid rgb(var(--team)); }
+.nss-face img { width: 40px; height: 29px; object-fit: cover; object-position: top; }
+.nss-face b { align-self: center; font: 800 0.72rem var(--font-display); }
+.nss-face-lg { width: 64px; height: 47px; }
+.nss-face-lg img { width: 64px; height: 46px; }
+.nss-logo { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 28px; border-radius: 7px; cursor: pointer;
+  background: rgba(var(--team), 0.42); border: 1px solid rgba(var(--team), 0.85); border-left: 4px solid rgb(var(--team)); }
+.nss-logo:hover { filter: brightness(1.25); }
+.nss-logo-lg { width: 52px; height: 44px; }
+.nss-pair { display: inline-flex; gap: 2px; flex: none; }
+.nss-who, .nss-cwho { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.nss-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; font-size: 0.86rem; text-align: left; }
+.nss-name small { display: block; font-weight: 600; font-size: 0.7rem; opacity: 0.8; }
+.nss-team { cursor: pointer; }
+.nss-team:hover b { color: var(--accent); }
+.nss-cat-chip { flex: none; display: inline-block; padding: 4px 8px; border-radius: 6px; font: 800 0.72rem var(--font-display); letter-spacing: 0.04em;
+  text-transform: uppercase; color: var(--text); text-align: center; white-space: nowrap; }
+.nss-stack, .nss-also { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; font: 800 0.66rem var(--font-display);
+  letter-spacing: 0.04em; text-transform: uppercase; background: rgba(var(--accent-rgb), 0.22); color: var(--text);
+  box-shadow: inset 0 0 0 1px rgba(var(--accent-rgb), 0.7); vertical-align: middle; }
+.nss-also { background: var(--panel-2); box-shadow: inset 0 0 0 1px var(--border-strong); cursor: help; }
+.nss-none { padding: 10px; text-align: left; }
+
+/* tiles (in the lists or in a one-row grid of their own) */
+.data-table.nss-grid td { padding: 2px; }
+.nss-tile { padding: 5px 0; position: relative; }
+.nss-tile b { font-size: 0.9rem; }
+.nss-tile small { font-size: 0.62rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nss-grid .nss-click { cursor: pointer; }
+.nss-grid .nss-click:hover { filter: brightness(1.2); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35); }
+.data-table.nss-tiles.nss-grid { width: auto; table-layout: fixed; margin: 0; }
+.nss-tiles.nss-grid td { width: 80px; padding: 0 2px; }
+.nss-tiles.nss-grid td:empty { padding: 0; width: 0; }
+.nss-tiles-lg .od-tile b { font-size: 1.15rem; }
+
+/* ---------- By Category ---------- */
+.nss-slate { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.nss-slate-game { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 10px; background: var(--panel-2);
+  border: 1px solid var(--border); cursor: pointer; }
+.nss-slate-game:hover { border-color: var(--accent); }
+.nss-slate-teams { display: flex; align-items: center; gap: 4px; font-weight: 700; font-size: 0.75rem; }
+.nss-slate-info b { display: block; font: 800 0.92rem var(--font-display); letter-spacing: 0.03em; }
+.nss-slate-info small { font-size: 0.72rem; font-weight: 600; opacity: 0.8; }
+.nss-hero { display: flex; flex-wrap: wrap; gap: 14px; margin: 0 0 16px; }
+.nss-hero-col { width: 694px; max-width: 100%; }
+.nss-hero-band { padding: 8px 12px; }
+.nss-hero-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 6px; background: rgba(var(--accent-rgb), 0.13); border-radius: 0 0 10px 10px; }
+.nss-hero-col.nss-less .nss-hero-cards { background: rgba(214, 72, 64, 0.13); }
+.nss-hero-card { display: flex; flex-direction: column; gap: 6px; padding: 8px; border-radius: 9px; background: var(--panel); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+  border-top: 3px solid rgb(var(--team)); min-width: 0; }
+.nss-hero-top { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.nss-hero-who { min-width: 0; flex: 1; font: 800 1rem var(--font-display); line-height: 1.1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.nss-hero-who small { display: block; font: 600 0.72rem var(--font-body); margin-top: 2px; opacity: 0.8; }
+.nss-hero-read { font-weight: 700; font-size: 0.86rem; min-height: 24px; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.nss-hero-read .nss-cat-chip { margin-right: 4px; }
+.nss-hero-card .nss-tiles-lg.nss-grid { width: 100%; margin-top: auto; }
+.nss-hero-card .nss-tiles-lg.nss-grid td { width: auto; }
+.nss-hero-card .nss-tiles-lg td:empty { display: none; }
+.nss-cols { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; }
+.nss-box { overflow-x: auto; max-width: 100%; }
+.data-table.nss-grid.nss-list { width: 694px; table-layout: fixed; }
+.nss-list tr.nss-cat td { padding: 8px 2px 3px; }
+.nss-catband { --zg: var(--accent-rgb); display: flex; align-items: center; gap: 6px; padding: 5px 9px; border-radius: 7px; text-align: left; color: var(--text);
+  background: rgba(var(--zg), 0.2); border-left: 4px solid rgba(var(--zg), 0.9); font: 800 0.8rem var(--font-display); letter-spacing: 0.06em; text-transform: uppercase; }
+.nss-catband.nss-less { --zg: 214, 72, 64; }
+.nss-catband span { margin-left: auto; padding: 0 7px; border-radius: 999px; background: rgba(var(--zg), 0.4); }
+.nss-grid td.nss-game { font-size: 0.74rem; font-weight: 700; text-align: left; padding-left: 6px; cursor: pointer; }
+.nss-grid td.nss-game:hover { color: var(--accent); }
+.nss-grid td.nss-game small { display: block; font-weight: 600; font-size: 0.64rem; opacity: 0.8; }
+.nss-grid td.pt-name { text-align: left; font-weight: 700; overflow: hidden; padding-left: 4px; }
+.nss-grid td.nss-read { text-align: left; font-weight: 700; font-size: 0.84rem; white-space: normal; line-height: 1.2; padding: 4px 6px; }
+
+/* ---------- Sort By Game ---------- */
+.nss-gcards { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; }
+.nss-gcard { width: 660px; max-width: 100%; border-radius: 12px; background: var(--panel); border: 1px solid var(--border); overflow: hidden; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); }
+.nss-ghead { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 8px; padding: 8px; background: var(--panel-2); }
+.nss-gteam { display: flex; align-items: center; gap: 8px; padding: 4px 8px 4px 4px; border-radius: 9px; background: rgba(var(--team), 0.22); cursor: pointer; min-width: 0; }
+.nss-gteam:hover { box-shadow: inset 0 0 0 1px var(--accent); }
+.nss-gteam:last-child { flex-direction: row-reverse; text-align: right; padding: 4px 4px 4px 8px; }
+.nss-gteam:last-child .nss-logo { border-left-width: 1px; border-right: 4px solid rgb(var(--team)); }
+.nss-gteam b { display: block; font: 800 0.95rem var(--font-display); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nss-gteam small { font-size: 0.7rem; font-weight: 600; opacity: 0.8; }
+.nss-gteam div { min-width: 0; }
+.nss-gmid { text-align: center; display: grid; gap: 4px; justify-items: center; }
+.nss-gmid b { font: 800 0.95rem var(--font-display); }
+.nss-cband { border-radius: 0; padding: 5px 10px; font-size: 0.82rem; }
+.nss-cbody { padding: 4px 6px 6px; display: grid; gap: 3px; }
+.nss-cbody .nss-none { margin: 0; padding: 6px; }
+.nss-crow { display: grid; grid-template-columns: 88px 172px minmax(0, 1fr) auto; align-items: center; gap: 6px; padding: 3px 4px; border-radius: 8px; background: var(--panel-2); }
+.nss-crow .nss-cat-chip { width: 100%; box-sizing: border-box; }
+.nss-cread { font-weight: 700; font-size: 0.8rem; line-height: 1.2; text-align: left; min-width: 0; }
+
+/* a player row's drop-down: every game by his position against that defense */
+.nss-grid tr.nss-drop > td { padding: 4px 4px 10px; background: var(--panel-2); }
+.nss-dbox { display: grid; gap: 6px; }
+.nss-dsum { margin: 0; font-size: 0.82rem; white-space: normal; text-align: left; }
+.nss-dscroll { max-height: 260px; overflow: auto; }
+.data-table.nss-dgrid { width: auto; table-layout: auto; }
+.nss-dgrid th, .nss-dgrid td { padding: 2px 3px; min-width: 52px; }
+.nss-dgrid td.pt-name { min-width: 170px; text-align: left; white-space: nowrap; }
+
+@media (max-width: 760px) {
+  .nss-seg { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; width: 100%; }
+  .nss-seg .view-toggle-btn { padding: 6px 3px; border: 1px solid var(--border); border-radius: 8px; line-height: 1.15; }
+  .nss-tally { margin-left: 0; }
+  .nss-hero-cards { grid-template-columns: 1fr; }
+  .nss-crow { grid-template-columns: 82px minmax(0, 1fr); }
+  .nss-crow .nss-tiles { grid-column: 2 / 3; justify-self: end; }
+}
