@@ -29922,6 +29922,13 @@
    ]
   ],
   "players": {
+   "2990984": [
+    "Buddy Hield",
+    0.102,
+    950,
+    false,
+    "fanduel"
+   ],
    "3064514": [
     "Julius Randle",
     0.131,
@@ -29931,7 +29938,7 @@
    ],
    "4278067": [
     "Nic Claxton",
-    0.078,
+    0.077,
     null,
     false,
     null
@@ -29945,7 +29952,7 @@
    ],
    "4397189": [
     "Jalen Smith",
-    0.106,
+    0.099,
     600,
     false,
     "bet365"
@@ -29959,24 +29966,17 @@
    ],
    "4432822": [
     "Isaac Okoro",
-    0.071,
+    0.069,
     1200,
     false,
     "bet365"
    ],
    "4711294": [
     "Matas Buzelis",
-    0.083,
+    0.08,
     800,
     false,
     "draftkings"
-   ],
-   "4871145": [
-    "Josh Giddey",
-    0.09,
-    1000,
-    false,
-    "bet365"
    ],
    "5107173": [
     "Danny Wolf",
@@ -30189,6 +30189,13 @@
    ]
   ],
   "players": {
+   "2990984": [
+    "Buddy Hield",
+    0.098,
+    null,
+    false,
+    null
+   ],
    "4066320": [
     "Desmond Bane",
     0.119,
@@ -30205,14 +30212,14 @@
    ],
    "4278067": [
     "Nic Claxton",
-    0.075,
+    0.074,
     null,
     false,
     null
    ],
    "4397189": [
     "Jalen Smith",
-    0.102,
+    0.096,
     null,
     false,
     null
@@ -30226,7 +30233,7 @@
    ],
    "4432822": [
     "Isaac Okoro",
-    0.068,
+    0.066,
     null,
     false,
     null
@@ -30240,7 +30247,7 @@
    ],
    "4711294": [
     "Matas Buzelis",
-    0.08,
+    0.077,
     null,
     false,
     null
@@ -30248,13 +30255,6 @@
    "4712849": [
     "Anthony Black",
     0.089,
-    null,
-    false,
-    null
-   ],
-   "4871145": [
-    "Josh Giddey",
-    0.087,
     null,
     false,
     null
