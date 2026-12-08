@@ -3394,6 +3394,10 @@
   "away": "DAL",
   "away_pts": 21.8,
   "date": "2026-12-07",
+  "final": [
+   10,
+   36
+  ],
   "frozen": true,
   "home": "SEA",
   "home_pts": 28.1,
@@ -3440,9 +3444,11 @@
   "spread": -6.5,
   "spread_edge": 0.2,
   "spread_pick": "away",
+  "spread_result": "loss",
   "total": 51.5,
   "total_edge": 1.7,
   "total_pick": "under",
+  "total_result": "win",
   "updated": "2026-12-07T08:32Z",
   "week": 13
  },

@@ -29623,56 +29623,56 @@
    "3078576": [
     "Derrick White",
     0.086,
-    950,
+    1040,
     false,
-    "fanduel"
+    "draftkings"
    ],
    "4065648": [
     "Jayson Tatum",
     0.129,
-    700,
+    650,
     false,
     "bet365"
    ],
    "4251": [
     "Paul George",
     0.128,
-    660,
+    575,
     false,
-    "draftkings"
+    "bet365"
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
     0.112,
-    690,
+    650,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "4397424": [
     "Neemias Queta",
     0.064,
-    700,
+    730,
     false,
-    "bet365"
+    "draftkings"
    ],
    "4431680": [
     "Onyeka Okongwu",
     0.083,
-    880,
+    950,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "4683689": [
     "Jordan Walsh",
     0.06,
-    1200,
+    1320,
     false,
-    "fliff"
+    "draftkings"
    ],
    "4701230": [
     "Jalen Johnson",
     0.128,
-    700,
+    600,
     false,
     "fanduel"
    ],
@@ -29681,12 +29681,12 @@
     0.094,
     1000,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "5149077": [
     "Kingston Flemings",
     0.077,
-    1250,
+    1300,
     false,
     "bet365"
    ]
@@ -29712,16 +29712,16 @@
    "4066259": [
     "De'Aaron Fox",
     0.121,
-    915,
-    true,
-    "fliff"
+    700,
+    false,
+    "hard_rock"
    ],
    "4395630": [
     "Devin Vassell",
     0.096,
-    930,
+    900,
     false,
-    "fliff"
+    "hard_rock"
    ],
    "4432810": [
     "Isaiah Stewart",
@@ -29733,9 +29733,9 @@
    "4433083": [
     "Cam Spencer",
     0.074,
-    null,
+    950,
     false,
-    null
+    "bet365"
    ],
    "4600663": [
     "Zach Edey",
@@ -29747,37 +29747,37 @@
    "4845367": [
     "Stephon Castle",
     0.097,
-    750,
+    960,
     false,
-    "fanduel"
+    "draftkings"
    ],
    "4903027": [
     "Cedric Coward",
     0.087,
-    1100,
+    1000,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "5037871": [
     "Dylan Harper",
     0.097,
-    700,
+    840,
     false,
-    "bet365"
+    "draftkings"
    ],
    "5104157": [
     "Victor Wembanyama",
     0.15,
-    390,
+    400,
     false,
-    "fanduel"
+    "bet365"
    ],
    "5112087": [
     "Jaylen Wells",
     0.077,
     1200,
     false,
-    "bet365"
+    "fanduel"
    ]
   },
   "tip_home": 0.244
