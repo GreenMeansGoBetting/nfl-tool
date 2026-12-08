@@ -42011,106 +42011,8 @@
  },
  "401937104": {
   "date": "2026-12-07",
-  "points": [
-   [
-    "3134908",
-    "Jakob Poeltl",
-    "TOR",
-    "CHA",
-    -0.0703,
-    "under",
-    false,
-    9.5,
-    105,
-    "novig"
-   ],
-   [
-    "4395724",
-    "Immanuel Quickley",
-    "TOR",
-    "CHA",
-    0.1172,
-    "over",
-    false,
-    18.5,
-    103,
-    "novig"
-   ],
-   [
-    "4432241",
-    "Jamal Shead",
-    "TOR",
-    "CHA",
-    0.1087,
-    "over",
-    false,
-    6.5,
-    -105,
-    "betmgm"
-   ],
-   [
-    "4684272",
-    "Ja'Kobe Walter",
-    "TOR",
-    "CHA",
-    0.0641,
-    "over",
-    false,
-    11.5,
-    -103,
-    "novig"
-   ],
-   [
-    "5093267",
-    "Collin Murray-Boyles",
-    "TOR",
-    "CHA",
-    0.0837,
-    "over",
-    false,
-    9.5,
-    103,
-    "novig"
-   ]
-  ],
-  "threes": [
-   [
-    "4395724",
-    "Immanuel Quickley",
-    "TOR",
-    "CHA",
-    0.2271,
-    "over",
-    true,
-    2.5,
-    -126,
-    "novig"
-   ],
-   [
-    "4432241",
-    "Jamal Shead",
-    "TOR",
-    "CHA",
-    0.2343,
-    "over",
-    true,
-    0.5,
-    -172,
-    "novig"
-   ],
-   [
-    "4684272",
-    "Ja'Kobe Walter",
-    "TOR",
-    "CHA",
-    0.0879,
-    "over",
-    false,
-    2.5,
-    152,
-    "novig"
-   ]
-  ]
+  "points": [],
+  "threes": []
  },
  "401937105": {
   "date": "2026-12-07",
@@ -42148,7 +42050,7 @@
     "over",
     false,
     16.5,
-    -105,
+    -111,
     "pinnacle"
    ],
    [
@@ -42160,8 +42062,8 @@
     "over",
     false,
     15.5,
-    105,
-    "novig"
+    109,
+    "prophetx"
    ],
    [
     "4431687",
@@ -42172,7 +42074,7 @@
     "over",
     false,
     6.5,
-    106,
+    102,
     "fanduel"
    ],
    [
@@ -42196,7 +42098,7 @@
     "over",
     false,
     8.5,
-    -119,
+    -123,
     "novig"
    ]
   ],
@@ -42222,7 +42124,7 @@
     "over",
     false,
     0.5,
-    -103,
+    101,
     "novig"
    ],
    [
@@ -42258,7 +42160,7 @@
     "over",
     false,
     2.5,
-    134,
+    137,
     "novig"
    ]
   ]
@@ -42275,8 +42177,8 @@
     "over",
     false,
     23.5,
-    -111,
-    "prophetx"
+    -112,
+    "novig"
    ],
    [
     "4066436",
@@ -42298,9 +42200,9 @@
     0.0977,
     "over",
     false,
-    12.5,
-    -115,
-    "betmgm"
+    13.5,
+    109,
+    "novig"
    ],
    [
     "4397886",

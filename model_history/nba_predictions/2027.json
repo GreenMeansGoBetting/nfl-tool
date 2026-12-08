@@ -38332,7 +38332,7 @@ null
 "book": {
 "ml": [
 -326,
-303
+308
 ],
 "spread": [
 -8.5,
@@ -38344,7 +38344,7 @@ null
 ],
 "total": 218.5,
 "total_odds": [
--111,
+-108,
 104
 ]
 },
@@ -39655,21 +39655,21 @@ null
 "away": "CHA",
 "book": {
 "ml": [
-203,
--208
+199,
+-203
 ],
 "spread": [
 5.5,
 -5.5
 ],
 "spread_odds": [
--100,
--102
+-102,
+-100
 ],
 "total": 207.5,
 "total_odds": [
--100,
--104
+-104,
+102
 ]
 },
 "date": "2026-12-07",
@@ -40087,8 +40087,8 @@ null
 "away": "NY",
 "book": {
 "ml": [
-null,
-null
+-9900,
+-9900
 ],
 "spread": [
 null,
@@ -40225,8 +40225,8 @@ null
 "away": "CHI",
 "book": {
 "ml": [
-null,
-null
+-9900,
+-9900
 ],
 "spread": [
 null,
@@ -40363,8 +40363,8 @@ null
 "away": "IND",
 "book": {
 "ml": [
-null,
-null
+-9900,
+-9900
 ],
 "spread": [
 null,
@@ -41605,8 +41605,8 @@ null
 "away": "DET",
 "book": {
 "ml": [
-null,
-null
+186,
+-194
 ],
 "spread": [
 null,
