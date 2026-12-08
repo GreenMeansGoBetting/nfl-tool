@@ -41025,43 +41025,43 @@
     "Derrick White",
     "BOS",
     "ATL",
-    -0.1164,
+    -0.1161,
     "under",
     false,
-    13.5,
+    12.5,
     -106,
-    "draftkings"
+    "caesars"
    ],
    [
     "4066354",
     "Payton Pritchard",
     "BOS",
     "ATL",
-    -0.1201,
+    -0.1176,
     "under",
-    true,
+    false,
     13.5,
-    111,
-    "4cx"
+    105,
+    "novig"
    ],
    [
     "4351852",
     "Mitchell Robinson",
     "BOS",
     "ATL",
-    0.1352,
+    0.1524,
     "over",
     true,
-    4.5,
-    -112,
-    "draftkings"
+    5.5,
+    105,
+    "novig"
    ],
    [
     "4397020",
     "Luguentz Dort",
     "ATL",
     "BOS",
-    -0.0534,
+    -0.0592,
     "under",
     false,
     7.5,
@@ -41073,23 +41073,23 @@
     "Jalen Johnson",
     "ATL",
     "BOS",
-    -0.0752,
+    -0.0732,
     "under",
     false,
-    20.5,
-    -104,
-    "draftkings"
+    21.5,
+    -123,
+    "novig"
    ],
    [
     "4869342",
     "Dyson Daniels",
     "ATL",
     "BOS",
-    -0.0779,
+    -0.0821,
     "under",
     false,
     9.5,
-    -105,
+    100,
     "betmgm"
    ],
    [
@@ -41097,24 +41097,24 @@
     "Zuby Ejiofor",
     "ATL",
     "BOS",
-    -0.1124,
+    -0.126,
     "under",
-    false,
+    true,
     4.5,
-    -102,
-    "draftkings"
+    103,
+    "novig"
    ],
    [
     "5149077",
     "Kingston Flemings",
     "ATL",
     "BOS",
-    -0.0947,
+    -0.0729,
     "under",
     false,
     7.5,
-    100,
-    "betmgm"
+    105,
+    "novig"
    ]
   ],
   "threes": [
@@ -41123,7 +41123,7 @@
     "Derrick White",
     "BOS",
     "ATL",
-    -0.1394,
+    -0.141,
     "under",
     true,
     2.5,
@@ -41135,24 +41135,24 @@
     "Payton Pritchard",
     "BOS",
     "ATL",
-    -0.167,
+    -0.1688,
     "under",
     true,
     2.5,
-    -142,
-    "novig"
+    -146,
+    "pinnacle"
    ],
    [
     "4683689",
     "Jordan Walsh",
     "BOS",
     "ATL",
-    -0.1037,
+    -0.1021,
     "under",
     false,
     0.5,
-    122,
-    "draftkings"
+    101,
+    "novig"
    ]
   ]
  },
@@ -41164,23 +41164,23 @@
     "Devin Vassell",
     "SA",
     "MEM",
-    -0.1195,
+    -0.0982,
     "under",
     false,
     11.5,
-    -115,
-    "draftkings"
+    -114,
+    "fanduel"
    ],
    [
     "4592479",
     "Julian Champagnie",
     "SA",
     "MEM",
-    -0.0604,
+    -0.075,
     "under",
     false,
     8.5,
-    100,
+    -110,
     "betmgm"
    ],
    [
@@ -41188,24 +41188,12 @@
     "Kris Murray",
     "MEM",
     "SA",
-    -0.1474,
+    -0.1622,
     "under",
     true,
     6.5,
-    -121,
+    -113,
     "draftkings"
-   ],
-   [
-    "4684806",
-    "Taylor Hendricks",
-    "MEM",
-    "SA",
-    -0.0986,
-    "under",
-    false,
-    7.5,
-    100,
-    "betmgm"
    ]
   ],
   "threes": [
@@ -41214,35 +41202,35 @@
     "Ty Jerome",
     "MEM",
     "SA",
-    -0.0506,
+    -0.0781,
     "under",
     false,
     2.5,
-    -172,
-    "novig"
+    -188,
+    "prophetx"
    ],
    [
     "4066259",
     "De'Aaron Fox",
     "SA",
     "MEM",
-    -0.1702,
+    -0.1496,
     "under",
     true,
     0.5,
-    175,
-    "betmgm"
+    173,
+    "draftkings"
    ],
    [
     "4395630",
     "Devin Vassell",
     "SA",
     "MEM",
-    -0.1005,
+    -0.134,
     "under",
-    false,
+    true,
     1.5,
-    124,
+    121,
     "novig"
    ],
    [
@@ -41250,59 +41238,35 @@
     "Keldon Johnson",
     "SA",
     "MEM",
-    -0.1521,
+    -0.1176,
     "under",
-    true,
-    0.5,
-    -135,
-    "prophetx"
-   ],
-   [
-    "4432810",
-    "Isaiah Stewart",
-    "MEM",
-    "SA",
-    0.1017,
-    "over",
     false,
     0.5,
-    -134,
-    "novig"
+    -128,
+    "prophetx"
    ],
    [
     "4592479",
     "Julian Champagnie",
     "SA",
     "MEM",
-    -0.0835,
+    -0.1189,
     "under",
     false,
     2.5,
-    -147,
-    "draftkings"
-   ],
-   [
-    "4594326",
-    "Kris Murray",
-    "MEM",
-    "SA",
-    -0.1392,
-    "under",
-    true,
-    0.5,
-    104,
-    "draftkings"
+    -175,
+    "betmgm"
    ],
    [
     "4845367",
     "Stephon Castle",
     "SA",
     "MEM",
-    -0.1688,
+    -0.1401,
     "under",
     true,
     2.5,
-    -183,
+    -174,
     "draftkings"
    ],
    [
@@ -41310,11 +41274,11 @@
     "Dylan Harper",
     "SA",
     "MEM",
-    -0.136,
+    -0.1733,
     "under",
     true,
     1.5,
-    -191,
+    -175,
     "novig"
    ],
    [
@@ -41322,12 +41286,12 @@
     "Victor Wembanyama",
     "SA",
     "MEM",
-    -0.1558,
+    -0.1191,
     "under",
-    true,
+    false,
     2.5,
-    -158,
-    "novig"
+    -160,
+    "betmgm"
    ]
   ]
  },
