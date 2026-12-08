@@ -41101,8 +41101,8 @@
     "under",
     false,
     7.5,
-    -105,
-    "draftkings"
+    101,
+    "novig"
    ]
   ],
   "threes": [
@@ -41290,7 +41290,7 @@
     "under",
     true,
     2.5,
-    -175,
+    -179,
     "novig"
    ],
    [
