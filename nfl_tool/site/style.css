@@ -2489,6 +2489,10 @@ main { max-width: 1840px; }
 .set-custom input[type="color"] { width: 34px; height: 26px; padding: 0; border: 1px solid var(--border-strong); border-radius: 4px; background: none; cursor: pointer; }
 .set-tz { width: 100%; padding: 8px 10px; border-radius: 6px; border: 1px solid var(--border); background: var(--panel-2); color: var(--text); font: inherit; font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; cursor: pointer; }
 .set-tz:hover { border-color: var(--border-strong); }
+.set-unit { display: inline-flex; align-items: center; gap: 6px; width: fit-content; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); background: var(--panel-2); font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--text); }
+.set-unit:focus-within { border-color: var(--accent); }
+.set-unit input { width: 90px; padding: 4px 0; border: 0; background: none; color: var(--text); font: inherit; outline: none; -moz-appearance: textfield; appearance: textfield; }
+.set-unit input::-webkit-inner-spin-button, .set-unit input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
 .set-books { margin-top: 8px; }
 .set-actions { display: flex; justify-content: flex-end; margin-top: 14px; }
 .set-done { padding: 7px 22px; border-radius: 6px; border: none; background: var(--accent); color: var(--on-accent); font: inherit; font-weight: 700; cursor: pointer; }

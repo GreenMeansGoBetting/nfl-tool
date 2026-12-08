@@ -289,6 +289,7 @@ function renderControls() {
     <div class="mp-actions">
       <button type="button" id="mp-wheel-btn" class="wheel-spin-btn">&#127920; Parlay Wheel</button>
       <button type="button" id="photo-export-btn" class="wheel-spin-btn">&#128247; Photo Export</button>
+      <button type="button" id="mp-unit-btn" class="wheel-spin-btn" title="Show results in dollars: set what 1 unit is worth to you (Settings)">&#128181; ${unitDollars() ? `1 Unit = ${fmtDollars(unitDollars()).slice(1)}` : "Set Unit Size"}</button>
     </div>`;
 }
 // <option>s for a When / Type select, grouped by sport (newest week / day first).
@@ -310,7 +311,7 @@ function recordLine(label, list) {
   const t = tallyResults(list);
   const pv = t.push + t.void;
   const tone = t.win + t.loss === 0 ? "" : t.units >= 0 ? " mp-up" : " mp-down";
-  return `<div class="results-type-summary-row${tone}"><span>${label}</span><span>${t.win}-${t.loss}${pv ? `-${pv}` : ""}${t.winPct !== null ? ` (${t.winPct}%)` : ""}</span><span><b>${fmtUnits(t.units)}</b>${t.pending ? ` <small class="muted-label">${t.pending} pending</small>` : ""}</span></div>`;
+  return `<div class="results-type-summary-row${tone}"><span>${label}</span><span>${t.win}-${t.loss}${pv ? `-${pv}` : ""}${t.winPct !== null ? ` (${t.winPct}%)` : ""}</span><span><b>${fmtUnits(t.units)}</b>${unitDollars() ? ` <small class="mp-units-too">${fmtUnitsOnly(t.units)}</small>` : ""}${t.pending ? ` <small class="muted-label">${t.pending} pending</small>` : ""}</span></div>`;
 }
 function renderSummary(list) {
   const picked = list.filter((p) => mpSelected.has(p.id));
@@ -376,7 +377,7 @@ function renderTable() {
     </tr>`;
   }).join("");
   box.innerHTML = `<div class="results-table-scroll"><table class="data-table results-table mp-table">
-    <thead><tr><th><input type="checkbox" id="mp-select-all"${allOn ? " checked" : ""} aria-label="Check every play shown"></th>${sortHead("sport", "Sport")}${sortHead("when", "When")}${sortHead("game", "Game")}${sortHead("type", "Type")}${sortHead("play", "Play")}${sortHead("odds", "Odds", "num")}${sortHead("units", "Units", "num")}${sortHead("result", "Result")}<th>Set Result</th></tr></thead>
+    <thead><tr><th><input type="checkbox" id="mp-select-all"${allOn ? " checked" : ""} aria-label="Check every play shown"></th>${sortHead("sport", "Sport")}${sortHead("when", "When")}${sortHead("game", "Game")}${sortHead("type", "Type")}${sortHead("play", "Play")}${sortHead("odds", "Odds", "num")}${sortHead("units", unitDollars() ? "Won / Lost" : "Units", "num")}${sortHead("result", "Result")}<th>Set Result</th></tr></thead>
     <tbody>${rows}</tbody></table></div>`;
 }
 function render() {
@@ -653,6 +654,7 @@ document.addEventListener("click", (e) => {
   }
   if (e.target.closest("#photo-export-btn")) return openExport();
   if (e.target.closest("#mp-wheel-btn")) return openWheelPicker();
+  if (e.target.closest("#mp-unit-btn")) return window.GMGSettings?.open("units");
   const head = e.target.closest(".mp-sort");
   if (head) {
     const col = head.dataset.sort;

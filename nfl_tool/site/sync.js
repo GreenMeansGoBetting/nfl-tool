@@ -22,7 +22,7 @@
 // for good / middle / bad numbers, and My Books. Saved per member (synced
 // below), read by every page as it draws, so these are globals: showOdds()
 // for every price on the site, scaleHsla() for every red-to-green shade.
-const GMG_SETTINGS_KEY = "nfl-tool.settings.v1"; // { odds: "american"|"decimal"|"percent", colors: set id, custom: {good, mid, bad}, tz: "auto"|zone id }
+const GMG_SETTINGS_KEY = "nfl-tool.settings.v1"; // { odds: "american"|"decimal"|"percent", colors: set id, custom: {good, mid, bad}, tz: "auto"|zone id, unit: dollars a unit (My Plays) | null }
 let gmgSettingsCache = null;
 function gmgSettings() {
   if (!gmgSettingsCache) {
@@ -313,6 +313,12 @@ function gmgSettingsModal() {
     }
   });
   overlay.addEventListener("change", (e) => {
+    const unit = e.target.closest("[data-unit-size]");
+    if (unit) {
+      const v = Math.round(Number(unit.value) * 100) / 100;
+      saveGmgSettings({ ...gmgSettings(), unit: v > 0 ? v : null });
+      return drawGmgSettings();
+    }
     const tz = e.target.closest("[data-time-zone]");
     if (tz) {
       saveGmgSettings({ ...gmgSettings(), tz: tz.value });
@@ -361,6 +367,8 @@ function drawGmgSettings() {
       return `<button type="button" class="set-opt set-color${id === colors ? " set-on" : ""}" data-color-set="${id}"><b>${set.name}</b><span class="set-swatch">${swatches(shown)}</span>${set.note ? `<small>${set.note}</small>` : ""}</button>`;
     }).join("")}</div>
     ${colors === "custom" ? `<div class="set-custom">${[["good", "Good"], ["mid", "Middle"], ["bad", "Bad"]].map(([k, label]) => `<label><input type="color" value="${custom[k]}" data-custom-color="${k}"> ${label}</label>`).join("")}</div>` : ""}
+    <div class="bo-lbl bo-field">My Plays Unit Size <span class="set-hint">${s.unit > 0 ? `results in dollars, 1 unit = $${s.unit}` : "blank = results in units"}</span></div>
+    <label class="set-unit"><span>$</span><input type="number" min="0" step="any" inputmode="decimal" data-unit-size value="${s.unit > 0 ? s.unit : ""}" placeholder="Units" aria-label="Unit Size In Dollars"></label>
     <div class="bo-lbl bo-field">My Books</div>
     <div class="bo-sub">Only the books you turn on are shown and used for the best price.</div>
     <div class="bo-chips set-books">${Object.entries(GMG_BOOKS).map(([id, name]) => `<button type="button" class="bo-chip${hidden.includes(id) ? "" : " bo-on"}" data-book="${id}"><span class="bo-box">${hidden.includes(id) ? "" : "&#10003;"}</span>${name}</button>`).join("")}</div>
@@ -368,17 +376,22 @@ function drawGmgSettings() {
 }
 function openGmgSettings(section) {
   const overlay = gmgSettingsModal();
-  gmgSettingsOpenedWith = JSON.stringify({ odds: gmgSettings().odds, colors: gmgSettings().colors, custom: gmgSettings().custom, tz: gmgSettings().tz });
+  gmgSettingsOpenedWith = gmgSettingsDrawn();
   drawGmgSettings();
   overlay.hidden = false;
   if (section === "books") overlay.querySelector(".set-books")?.scrollIntoView({ block: "center" });
+  if (section === "units") overlay.querySelector("[data-unit-size]")?.focus();
 }
+// The settings every page draws with (My Books redraws price lists by itself).
+const gmgSettingsDrawn = () => { const s = gmgSettings(); return JSON.stringify({ odds: s.odds, colors: s.colors, custom: s.custom, tz: s.tz, unit: s.unit || null }); };
 function closeGmgSettings() {
   const overlay = document.getElementById("settings-modal");
   if (!overlay || overlay.hidden) return;
+  // a unit size typed in and closed without leaving the box still counts
+  const unit = overlay.querySelector("[data-unit-size]");
+  if (unit && unit.value !== String(gmgSettings().unit || "")) unit.dispatchEvent(new Event("change", { bubbles: true }));
   overlay.hidden = true;
-  const now = JSON.stringify({ odds: gmgSettings().odds, colors: gmgSettings().colors, custom: gmgSettings().custom, tz: gmgSettings().tz });
-  if (now !== gmgSettingsOpenedWith) location.reload(); // every price, shade and time is drawn with the page
+  if (gmgSettingsDrawn() !== gmgSettingsOpenedWith) location.reload(); // every price, shade, time and result is drawn with the page
 }
 window.GMGSettings = { open: openGmgSettings };
 

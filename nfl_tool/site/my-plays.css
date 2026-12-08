@@ -188,3 +188,4 @@
 .mp-odds-mine { font-weight: 700; border-bottom: 1px dashed currentColor; }
 .mp-edit-price { margin-left: 4px; padding: 0 3px; border: 0; background: none; color: var(--text); opacity: 0.55; cursor: pointer; font-size: 0.85rem; line-height: 1; }
 .mp-edit-price:hover { opacity: 1; }
+.mp-units-too { font-size: 0.8em; font-weight: 600; }

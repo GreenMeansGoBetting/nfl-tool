@@ -89,7 +89,7 @@ or tile follows this, unasked:
 - **Settings** in the account menu on every page (local testing has no account, so it gets a gear
   button, `#settings-btn`, alone) opens it: **Odds format** (American default, Decimal, Percent), **Colors** (Green / Red =
   the site's own, Blue / Orange for red-green color blindness, Blue / Red, Teal / Pink, Pick my
-  own: good / middle / bad pickers) and **My Books** (moved here from the account chip and its
+  own: good / middle / bad pickers), **My Plays Unit Size** (dollars a unit, `unit`; plays-and-promos.md) and **My Books** (moved here from the account chip and its
   own popup; "Edit my books" in a price list opens this). Saved in `nfl-tool.settings.v1`
   (synced; My Books keeps `nfl-tool.my-books.v1`). Book changes redraw price lists at once; odds
   and colors reload the page when the window closes (a synced change from another device

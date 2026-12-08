@@ -52,6 +52,11 @@ its prop pages get the box from day one).
 - **NBA:** the page is ready for it: once the NBA prop pages bring `loadNbaPlays` / `saveNbaPlays`
   (sync.js, both sync key lists), its plays show here with a `date`, chip, filters and wheel.
   Grading, logos and wheel colors for NBA still need adding then (`gradeNhlPlay`'s twin, `WHEEL_LOOK`).
+- **Unit size in dollars** (a member, 2026-11-24; built 2026-12-08): Settings `unit` (sync.js, synced with the
+  other settings). Blank = results in units, as before. Set, every result on My Plays and Photo Export reads in
+  dollars (`fmtUnits` -> `fmtDollars`, plays-grading.js; the tiered stakes still decide the units), the record
+  keeps the units small beside the dollars (`fmtUnitsOnly`), the column reads "Won / Lost", and the
+  "1 Unit = $50" / "Set Unit Size" button beside Photo Export opens Settings at the box.
 - Tests: `tests/test_my_plays_site.py`.
 
 - **NBA plays** (2026-10-21): saved from NBA First Basket's every-book window (nba-first-basket.md, "Saving a

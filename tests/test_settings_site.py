@@ -99,9 +99,32 @@ class SettingsWindow(unittest.TestCase):
             box.querySelector('.modal-close').click();
             return text;
         }""")
-        for part in ("Odds format", "American", "Decimal", "Percent", "Colors", "Blue / Orange", "My Books", "DraftKings"):
+        for part in ("Odds format", "American", "Decimal", "Percent", "Colors", "Blue / Orange", "My Plays Unit Size", "My Books", "DraftKings"):
             self.assertIn(part, text)
         self.assertNotIn("New Jersey", text)
+
+    def test_a_unit_size_saves_and_clears(self):
+        # My Plays reads results in dollars once a member sets what a unit is (2026-12-08); blank = units.
+        got = PAGE.evaluate("""() => {
+            const before = localStorage.getItem('nfl-tool.settings.v1');
+            const set = (v) => {
+                const box = document.querySelector('#settings-modal [data-unit-size]');
+                box.value = v;
+                box.dispatchEvent(new Event('change', { bubbles: true }));
+                return gmgSettings().unit;
+            };
+            try {
+                openGmgSettings('units');
+                const focused = document.activeElement === document.querySelector('#settings-modal [data-unit-size]');
+                const out = [focused, set('25'), set('12.345'), set(''), set('-5')];
+                document.getElementById('settings-modal').hidden = true;  // closing would reload the page
+                return out;
+            } finally {
+                before === null ? localStorage.removeItem('nfl-tool.settings.v1') : localStorage.setItem('nfl-tool.settings.v1', before);
+                gmgSettingsCache = null;
+            }
+        }""")
+        self.assertEqual(got, [True, 25, 12.35, None, None])
 
     def test_no_page_errors(self):
         self.assertEqual(SITE.errors, [])

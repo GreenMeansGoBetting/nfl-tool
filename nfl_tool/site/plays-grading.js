@@ -248,8 +248,25 @@ function tallyResults(list) {
   const units = Math.round(list.reduce((sum, p) => sum + unitsForPlay(p), 0) * 100) / 100;
   return { win, loss, push, void: voidCt, pending, winPct: decided ? Math.round((win / decided) * 100) : null, units };
 }
-function fmtUnits(units) {
+// The member's unit size in dollars (the Settings gear, sync.js `unit`; a member, 2026-11-24: "a way to
+// update unit size and or offer ability to $ amount vs units"), or null: results then read in units.
+function unitDollars() {
+  const v = Number(typeof gmgSettings === "function" ? gmgSettings().unit : NaN);
+  return Number.isFinite(v) && v > 0 ? v : null;
+}
+// "+$75", "-$50", "+$90.91": cents only when there are some.
+function fmtDollars(amount) {
+  const abs = Math.round(Math.abs(amount) * 100) / 100;
+  const text = abs.toLocaleString("en-US", { minimumFractionDigits: Number.isInteger(abs) ? 0 : 2, maximumFractionDigits: 2 });
+  return `${amount < 0 && abs ? "-" : "+"}$${text}`;
+}
+function fmtUnitsOnly(units) {
   return `${units >= 0 ? "+" : ""}${units.toFixed(2)}u`;
+}
+// A result as this member reads it: "+1.50u", or dollars once they set a unit size.
+function fmtUnits(units) {
+  const usd = unitDollars();
+  return usd ? fmtDollars(units * usd) : fmtUnitsOnly(units);
 }
 
 // ---- How a play reads on a picture (Photo Export on both pages) ----

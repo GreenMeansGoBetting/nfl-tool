@@ -225,6 +225,33 @@ class MyPlays(unittest.TestCase):
             page.close()
         self.assertEqual(SITE.errors, [])
 
+    def test_a_unit_size_shows_results_in_dollars(self):
+        # A member, 2026-11-24: "a way to update unit size and or offer ability to $ amount vs units".
+        # The units still decide the stakes (tiered by price); a unit size only turns them into dollars.
+        page = open_my_plays()
+        try:
+            self.assertIn("+2.74u", page.inner_text(".mp-summary"))  # no unit size: units, as before
+            self.assertIn("Set Unit Size", page.inner_text("#mp-unit-btn"))
+            page.evaluate("() => localStorage.setItem('nfl-tool.settings.v1', JSON.stringify({ unit: 50 }))")
+            page.reload()
+            page.wait_for_selector(".mp-table")
+            summary = page.inner_text(".mp-summary")
+            self.assertIn("+$137", summary)  # 2.74u x $50
+            self.assertIn("+2.74u", summary)  # the units stay beside it
+            self.assertIn("1 Unit = $50", page.inner_text("#mp-unit-btn"))
+            self.assertIn("Won / Lost", page.text_content(".mp-table thead"))
+            cells = page.evaluate("() => [...document.querySelectorAll('.mp-table tbody tr')].map((r) => r.children[7].textContent.trim())")
+            self.assertIn("+$100", cells)  # Josh Allen at +200, 1u
+            self.assertIn("+$41.67", cells)  # a -120 winner: cents when there are some
+            self.assertIn("-$50", cells)
+            page.click("#photo-export-btn")
+            self.assertIn("+$137", page.inner_text("#plays-export-card .pe-head"))
+            self.assertEqual(page.evaluate("() => [fmtDollars(-0.001), fmtDollars(1234.5), fmtUnits(-1)]"), ["+$0", "+$1,234.50", "-$50"])
+        finally:
+            page.evaluate("() => localStorage.removeItem('nfl-tool.settings.v1')")
+            page.close()
+        self.assertEqual(SITE.errors, [])
+
     def test_type_in_the_price_you_got(self):
         # A member, 2026-11-09: the site saved -130, Novig gave him +105; the record grades on his price.
         page = open_my_plays()
