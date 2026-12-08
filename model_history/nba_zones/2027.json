@@ -41017,6 +41017,308 @@
    ]
   ]
  },
+ "401937079": {
+  "date": "2026-12-08",
+  "points": [
+   [
+    "3078576",
+    "Derrick White",
+    "BOS",
+    "ATL",
+    -0.1164,
+    "under",
+    false,
+    13.5,
+    -101,
+    "novig"
+   ],
+   [
+    "4066354",
+    "Payton Pritchard",
+    "BOS",
+    "ATL",
+    -0.1201,
+    "under",
+    true,
+    13.5,
+    -109,
+    "novig"
+   ],
+   [
+    "4351852",
+    "Mitchell Robinson",
+    "BOS",
+    "ATL",
+    0.1352,
+    "over",
+    true,
+    4.5,
+    -119,
+    "novig"
+   ],
+   [
+    "4701230",
+    "Jalen Johnson",
+    "ATL",
+    "BOS",
+    -0.0752,
+    "under",
+    false,
+    20.5,
+    -108,
+    "caesars"
+   ],
+   [
+    "4869342",
+    "Dyson Daniels",
+    "ATL",
+    "BOS",
+    -0.0779,
+    "under",
+    false,
+    9.5,
+    -103,
+    "novig"
+   ],
+   [
+    "5106262",
+    "Zuby Ejiofor",
+    "ATL",
+    "BOS",
+    -0.1124,
+    "under",
+    false,
+    4.5,
+    -101,
+    "novig"
+   ],
+   [
+    "5149077",
+    "Kingston Flemings",
+    "ATL",
+    "BOS",
+    -0.0947,
+    "under",
+    false,
+    7.5,
+    -105,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "3078576",
+    "Derrick White",
+    "BOS",
+    "ATL",
+    -0.1394,
+    "under",
+    true,
+    2.5,
+    -179,
+    "novig"
+   ],
+   [
+    "4066354",
+    "Payton Pritchard",
+    "BOS",
+    "ATL",
+    -0.167,
+    "under",
+    true,
+    2.5,
+    -141,
+    "draftkings"
+   ],
+   [
+    "4683689",
+    "Jordan Walsh",
+    "BOS",
+    "ATL",
+    -0.1037,
+    "under",
+    false,
+    0.5,
+    118,
+    "draftkings"
+   ]
+  ]
+ },
+ "401937080": {
+  "date": "2026-12-08",
+  "points": [
+   [
+    "4395630",
+    "Devin Vassell",
+    "SA",
+    "MEM",
+    -0.1195,
+    "under",
+    false,
+    11.5,
+    -116,
+    "novig"
+   ],
+   [
+    "4592479",
+    "Julian Champagnie",
+    "SA",
+    "MEM",
+    -0.0604,
+    "under",
+    false,
+    8.5,
+    -101,
+    "novig"
+   ],
+   [
+    "4594326",
+    "Kris Murray",
+    "MEM",
+    "SA",
+    -0.1474,
+    "under",
+    true,
+    6.5,
+    -105,
+    "novig"
+   ],
+   [
+    "4684806",
+    "Taylor Hendricks",
+    "MEM",
+    "SA",
+    -0.0986,
+    "under",
+    false,
+    7.5,
+    -102,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "4065733",
+    "Ty Jerome",
+    "MEM",
+    "SA",
+    -0.0506,
+    "under",
+    false,
+    2.5,
+    -172,
+    "novig"
+   ],
+   [
+    "4066259",
+    "De'Aaron Fox",
+    "SA",
+    "MEM",
+    -0.1702,
+    "under",
+    true,
+    0.5,
+    165,
+    "novig"
+   ],
+   [
+    "4395630",
+    "Devin Vassell",
+    "SA",
+    "MEM",
+    -0.1005,
+    "under",
+    false,
+    1.5,
+    126,
+    "novig"
+   ],
+   [
+    "4395723",
+    "Keldon Johnson",
+    "SA",
+    "MEM",
+    -0.1521,
+    "under",
+    true,
+    0.5,
+    -170,
+    "fliff"
+   ],
+   [
+    "4432810",
+    "Isaiah Stewart",
+    "MEM",
+    "SA",
+    0.1017,
+    "over",
+    false,
+    0.5,
+    -126,
+    "novig"
+   ],
+   [
+    "4592479",
+    "Julian Champagnie",
+    "SA",
+    "MEM",
+    -0.0835,
+    "under",
+    false,
+    2.5,
+    -148,
+    "novig"
+   ],
+   [
+    "4594326",
+    "Kris Murray",
+    "MEM",
+    "SA",
+    -0.1392,
+    "under",
+    true,
+    0.5,
+    104,
+    "draftkings"
+   ],
+   [
+    "4845367",
+    "Stephon Castle",
+    "SA",
+    "MEM",
+    -0.1688,
+    "under",
+    true,
+    2.5,
+    -175,
+    "novig"
+   ],
+   [
+    "5037871",
+    "Dylan Harper",
+    "SA",
+    "MEM",
+    -0.136,
+    "under",
+    true,
+    1.5,
+    -175,
+    "novig"
+   ],
+   [
+    "5104157",
+    "Victor Wembanyama",
+    "SA",
+    "MEM",
+    -0.1558,
+    "under",
+    true,
+    2.5,
+    -165,
+    "novig"
+   ]
+  ]
+ },
  "401937096": {
   "date": "2026-12-06",
   "points": [
