@@ -412,6 +412,12 @@ window.GMGSettings = { open: openGmgSettings };
 // big announcement: a banner with the sports' status and phone screenshots in frames (the owner, 2026-12-03).
 const GMG_UPDATES = [
   {
+    id: "2026-12-08b", // its own id: the 2026-12-08 note went live first, and a member who saw it would miss a line added there
+    items: [
+      ["💵", "<b>My Plays In Dollars</b>: set how much one unit is with the Set Unit Size button on My Plays (or My Plays Unit Size in Settings), and My Plays shows your results in dollars with the units beside them. Leave it blank to keep units. (Member request)"],
+    ],
+  },
+  {
     id: "2026-12-08",
     items: [
       ["🏈", "<b>New NFL Tool: Slate Standouts</b>: every mismatch of the week in one place, like the NBA page. Team spots read both sides (the offense's number and what the defense gives up), and player spots show how QBs, RBs, WRs and TEs have done against this defense over their own averages. Click a player to see every game behind it, or Sort By Game for same-game parlays. It's next to Vs Position in the NFL menu. (Member request)"],
