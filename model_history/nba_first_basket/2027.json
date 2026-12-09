@@ -28979,7 +28979,7 @@
     null
    ]
   },
-  "tip_home": 0.512
+  "tip_home": 0.511
  },
  "401910091": {
   "away": "CHA",
@@ -29068,7 +29068,7 @@
     null
    ]
   },
-  "tip_home": 0.633
+  "tip_home": 0.632
  },
  "401910092": {
   "away": "ORL",
@@ -29424,7 +29424,7 @@
     null
    ]
   },
-  "tip_home": 0.318
+  "tip_home": 0.317
  },
  "401910096": {
   "away": "DEN",
@@ -29513,12 +29513,12 @@
     "fanduel"
    ]
   },
-  "tip_home": 0.484
+  "tip_home": 0.485
  },
  "401910097": {
   "away": "ATL",
   "date": "2026-12-12",
-  "first_home": 0.56,
+  "first_home": 0.556,
   "home": "POR",
   "jumpers": [
    [
@@ -29540,35 +29540,35 @@
    ],
    "4279888": [
     "Ja Morant",
-    0.121,
+    0.12,
     null,
     false,
     null
    ],
    "4431680": [
     "Onyeka Okongwu",
-    0.071,
+    0.076,
     null,
     false,
     null
    ],
    "4431736": [
     "Toumani Camara",
-    0.09,
+    0.089,
     null,
     false,
     null
    ],
    "4683021": [
     "Deni Avdija",
-    0.148,
+    0.147,
     null,
     false,
     null
    ],
    "4701230": [
     "Jalen Johnson",
-    0.11,
+    0.109,
     null,
     false,
     null
@@ -29582,27 +29582,27 @@
    ],
    "5081727": [
     "Sidy Cissoko",
-    0.085,
+    0.084,
     null,
     false,
     null
    ],
    "5105565": [
     "Donovan Clingan",
-    0.094,
+    0.093,
     null,
     false,
     null
    ],
    "5149077": [
     "Kingston Flemings",
-    0.066,
+    0.065,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.68
+  "tip_home": 0.669
  },
  "401937079": {
   "away": "BOS",
@@ -29690,6 +29690,11 @@
     false,
     "bet365"
    ]
+  },
+  "result": {
+   "scorer": "4431680",
+   "team": "ATL",
+   "tip": "ATL"
   },
   "tip_home": 0.541
  },
@@ -30908,7 +30913,7 @@
  "401937108": {
   "away": "CHI",
   "date": "2026-12-10",
-  "first_home": 0.566,
+  "first_home": 0.565,
   "home": "ORL",
   "jumpers": [
    [
@@ -30992,7 +30997,7 @@
     null
    ]
   },
-  "tip_home": 0.698
+  "tip_home": 0.697
  },
  "401937109": {
   "away": "IND",
@@ -31170,7 +31175,7 @@
     null
    ]
   },
-  "tip_home": 0.626
+  "tip_home": 0.627
  },
  "401937111": {
   "away": "CLE",
@@ -31259,12 +31264,12 @@
     null
    ]
   },
-  "tip_home": 0.512
+  "tip_home": 0.513
  },
  "401937112": {
   "away": "TOR",
   "date": "2026-12-10",
-  "first_home": 0.494,
+  "first_home": 0.495,
   "home": "MIL",
   "jumpers": [
    [
@@ -31348,7 +31353,7 @@
     null
    ]
   },
-  "tip_home": 0.483
+  "tip_home": 0.484
  },
  "401937113": {
   "away": "OKC",
@@ -31442,7 +31447,7 @@
  "401937114": {
   "away": "DEN",
   "date": "2026-12-10",
-  "first_home": 0.431,
+  "first_home": 0.432,
   "home": "GS",
   "jumpers": [
    [
@@ -31526,7 +31531,7 @@
     null
    ]
   },
-  "tip_home": 0.293
+  "tip_home": 0.294
  },
  "401937115": {
   "away": "UTAH",
@@ -31615,7 +31620,7 @@
     null
    ]
   },
-  "tip_home": 0.662
+  "tip_home": 0.663
  },
  "401937116": {
   "away": "MIN",
@@ -31704,7 +31709,7 @@
     "thescore"
    ]
   },
-  "tip_home": 0.307
+  "tip_home": 0.306
  },
  "401937117": {
   "away": "HOU",
@@ -31793,7 +31798,7 @@
     null
    ]
   },
-  "tip_home": 0.549
+  "tip_home": 0.548
  },
  "401938680": {
   "away": "DET",
@@ -31887,7 +31892,7 @@
  "401938765": {
   "away": "POR",
   "date": "2026-12-10",
-  "first_home": 0.437,
+  "first_home": 0.436,
   "home": "DAL",
   "jumpers": [
    [
@@ -31971,6 +31976,6 @@
     null
    ]
   },
-  "tip_home": 0.309
+  "tip_home": 0.308
  }
 }
