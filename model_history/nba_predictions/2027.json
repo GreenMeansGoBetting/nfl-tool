@@ -38207,8 +38207,8 @@ null
 "date": "2026-12-12",
 "fair": {
 "ml": [
-0.157,
-0.843
+0.1569,
+0.8431
 ],
 "spread": null,
 "total": null
@@ -38282,7 +38282,7 @@ null
 [
 "tov",
 -0.2,
-1.5,
+1.6,
 null
 ],
 [
@@ -38301,7 +38301,7 @@ null
 -0.4
 ],
 [
--0.7,
+-0.8,
 0.7
 ]
 ]
@@ -38833,7 +38833,7 @@ null
 ],
 [
 "tov",
--0.0,
+-0.1,
 2.9,
 null
 ],
@@ -39863,8 +39863,8 @@ null
 "date": "2026-12-13",
 "fair": {
 "ml": [
-0.0957,
-0.9043
+0.0958,
+0.9042
 ],
 "spread": null,
 "total": null
@@ -39912,7 +39912,7 @@ null
 [
 [
 -0.1,
--2.8
+-2.9
 ],
 [
 0.3,
@@ -39937,7 +39937,7 @@ null
 ],
 [
 "tov",
--0.9,
+-0.8,
 1.9,
 null
 ],
@@ -42043,21 +42043,21 @@ null
 "away": "NY",
 "book": {
 "ml": [
--239,
-228
+-217,
+208
 ],
 "spread": [
-null,
-null
+-5.5,
+5.5
 ],
 "spread_odds": [
-null,
-null
+-120,
+102
 ],
-"total": null,
+"total": 206.5,
 "total_odds": [
-null,
-null
+-125,
+-113
 ]
 },
 "date": "2026-12-10",
@@ -42066,8 +42066,14 @@ null
 0.5957,
 0.4043
 ],
-"spread": null,
-"total": null
+"spread": [
+0.4145,
+0.5855
+],
+"total": [
+0.5011,
+0.4989
+]
 },
 "fair_spread": 2.9,
 "home": "CHA",
@@ -42175,14 +42181,14 @@ null
 null
 ]
 ],
-"total": 206.6
+"total": 206.5
 },
 "401937108": {
 "away": "CHI",
 "book": {
 "ml": [
-308,
--326
+300,
+-317
 ],
 "spread": [
 null,
@@ -42323,17 +42329,17 @@ null
 174
 ],
 "spread": [
-null,
-null
+-4.5,
+4.5
 ],
 "spread_odds": [
-null,
-null
+-113,
+-102
 ],
-"total": null,
+"total": 231.5,
 "total_odds": [
-null,
-null
+-117,
+108
 ]
 },
 "date": "2026-12-10",
@@ -42342,8 +42348,14 @@ null
 0.5926,
 0.4074
 ],
-"spread": null,
-"total": null
+"spread": [
+0.4441,
+0.5559
+],
+"total": [
+0.4332,
+0.5668
+]
 },
 "fair_spread": 2.8,
 "home": "WSH",
@@ -42384,7 +42396,7 @@ null
 [
 "paint",
 2.1,
-0.3,
+0.4,
 [
 [
 0.4,
@@ -42457,21 +42469,21 @@ null
 "away": "NO",
 "book": {
 "ml": [
-108,
--111
+104,
+-108
 ],
 "spread": [
-null,
-null
+1.5,
+-1.5
 ],
 "spread_odds": [
-null,
-null
+-127,
+-113
 ],
-"total": null,
+"total": 230.5,
 "total_odds": [
-null,
-null
+-122,
+-117
 ]
 },
 "date": "2026-12-10",
@@ -42480,8 +42492,14 @@ null
 0.4493,
 0.5507
 ],
-"spread": null,
-"total": null
+"spread": [
+0.4991,
+0.5009
+],
+"total": [
+0.6428,
+0.3572
+]
 },
 "fair_spread": -1.5,
 "home": "BKN",
@@ -42551,7 +42569,7 @@ null
 ],
 [
 "tov",
-0.0,
+-0.0,
 -2.1,
 null
 ],
@@ -42595,8 +42613,8 @@ null
 "away": "CLE",
 "book": {
 "ml": [
-138,
--144
+141,
+-147
 ],
 "spread": [
 null,
@@ -42733,8 +42751,8 @@ null
 "away": "TOR",
 "book": {
 "ml": [
--239,
-233
+-245,
+239
 ],
 "spread": [
 null,
@@ -42875,17 +42893,17 @@ null
 147
 ],
 "spread": [
-null,
-null
+-2.5,
+2.5
 ],
 "spread_odds": [
-null,
-null
+-117,
+-102
 ],
-"total": null,
+"total": 222.5,
 "total_odds": [
-null,
-null
+-113,
+-100
 ]
 },
 "date": "2026-12-10",
@@ -42894,8 +42912,14 @@ null
 0.5247,
 0.4753
 ],
-"spread": null,
-"total": null
+"spread": [
+0.4418,
+0.5582
+],
+"total": [
+0.5065,
+0.4935
+]
 },
 "fair_spread": 0.7,
 "home": "PHX",
@@ -42965,7 +42989,7 @@ null
 ],
 [
 "tov",
-1.6,
+1.5,
 1.3,
 null
 ],
@@ -43009,8 +43033,8 @@ null
 "away": "DEN",
 "book": {
 "ml": [
-120,
--133
+-100,
+-104
 ],
 "spread": [
 null,
@@ -43148,7 +43172,7 @@ null
 "book": {
 "ml": [
 388,
--413
+-400
 ],
 "spread": [
 null,
@@ -43285,8 +43309,8 @@ null
 "away": "MIN",
 "book": {
 "ml": [
--456,
-441
+-441,
+413
 ],
 "spread": [
 null,
@@ -43423,21 +43447,21 @@ null
 "away": "HOU",
 "book": {
 "ml": [
--545,
-506
+-400,
+376
 ],
 "spread": [
-null,
-null
+-9.5,
+9.5
 ],
 "spread_odds": [
-null,
-null
+-113,
+-122
 ],
-"total": null,
+"total": 220.5,
 "total_odds": [
-null,
-null
+-113,
+-115
 ]
 },
 "date": "2026-12-10",
@@ -43446,8 +43470,14 @@ null
 0.7607,
 0.2393
 ],
-"spread": null,
-"total": null
+"spread": [
+0.4669,
+0.5331
+],
+"total": [
+0.5911,
+0.4089
+]
 },
 "fair_spread": 8.5,
 "home": "LAC",
@@ -43537,7 +43567,7 @@ null
 0.1
 ],
 [
--2.0,
+-1.9,
 0.3
 ]
 ]
@@ -43561,8 +43591,8 @@ null
 "away": "DET",
 "book": {
 "ml": [
-156,
--160
+147,
+-150
 ],
 "spread": [
 null,
@@ -43699,7 +43729,7 @@ null
 "away": "POR",
 "book": {
 "ml": [
--120,
+-122,
 117
 ],
 "spread": [
