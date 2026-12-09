@@ -29604,6 +29604,540 @@
   },
   "tip_home": 0.669
  },
+ "401910098": {
+  "away": "BOS",
+  "date": "2026-12-13",
+  "first_home": 0.53,
+  "home": "BKN",
+  "jumpers": [
+   [
+    "4397424",
+    "Neemias Queta"
+   ],
+   [
+    "4432194",
+    "Day'Ron Sharpe"
+   ]
+  ],
+  "players": {
+   "3064514": [
+    "Julius Randle",
+    0.123,
+    null,
+    false,
+    null
+   ],
+   "3078576": [
+    "Derrick White",
+    0.088,
+    null,
+    false,
+    null
+   ],
+   "4065648": [
+    "Jayson Tatum",
+    0.123,
+    null,
+    false,
+    null
+   ],
+   "4251": [
+    "Paul George",
+    0.122,
+    null,
+    false,
+    null
+   ],
+   "4278104": [
+    "Michael Porter Jr.",
+    0.107,
+    null,
+    false,
+    null
+   ],
+   "4397424": [
+    "Neemias Queta",
+    0.061,
+    null,
+    false,
+    null
+   ],
+   "4432194": [
+    "Day'Ron Sharpe",
+    0.107,
+    null,
+    false,
+    null
+   ],
+   "4683689": [
+    "Jordan Walsh",
+    0.057,
+    null,
+    false,
+    null
+   ],
+   "5107173": [
+    "Danny Wolf",
+    0.076,
+    null,
+    false,
+    null
+   ],
+   "5175643": [
+    "Egor Demin",
+    0.097,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.592
+ },
+ "401910099": {
+  "away": "TOR",
+  "date": "2026-12-13",
+  "first_home": 0.476,
+  "home": "OKC",
+  "jumpers": [
+   [
+    "3134908",
+    "Jakob Poeltl"
+   ],
+   [
+    "4222252",
+    "Isaiah Hartenstein"
+   ]
+  ],
+  "players": {
+   "3133626": [
+    "Kenrich Williams",
+    0.084,
+    null,
+    false,
+    null
+   ],
+   "3134908": [
+    "Jakob Poeltl",
+    0.079,
+    null,
+    false,
+    null
+   ],
+   "4222252": [
+    "Isaiah Hartenstein",
+    0.087,
+    null,
+    false,
+    null
+   ],
+   "4278073": [
+    "Shai Gilgeous-Alexander",
+    0.103,
+    null,
+    false,
+    null
+   ],
+   "4395724": [
+    "Immanuel Quickley",
+    0.084,
+    null,
+    false,
+    null
+   ],
+   "4432241": [
+    "Jamal Shead",
+    0.108,
+    null,
+    false,
+    null
+   ],
+   "4433134": [
+    "Scottie Barnes",
+    0.145,
+    null,
+    false,
+    null
+   ],
+   "4683778": [
+    "Jared McCain",
+    0.09,
+    null,
+    false,
+    null
+   ],
+   "4684272": [
+    "Ja'Kobe Walter",
+    0.087,
+    null,
+    false,
+    null
+   ],
+   "4900671": [
+    "Ajay Mitchell",
+    0.092,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.428
+ },
+ "401910100": {
+  "away": "DET",
+  "date": "2026-12-13",
+  "first_home": 0.567,
+  "home": "IND",
+  "jumpers": [
+   [
+    "3908845",
+    "John Collins"
+   ],
+   [
+    "4017837",
+    "Ivica Zubac"
+   ]
+  ],
+  "players": {
+   "3133603": [
+    "Kelly Oubre Jr.",
+    0.111,
+    null,
+    false,
+    null
+   ],
+   "3149673": [
+    "Pascal Siakam",
+    0.13,
+    null,
+    false,
+    null
+   ],
+   "3157465": [
+    "Duncan Robinson",
+    0.073,
+    null,
+    false,
+    null
+   ],
+   "3908845": [
+    "John Collins",
+    0.086,
+    null,
+    false,
+    null
+   ],
+   "4066372": [
+    "Kevin Huerter",
+    0.086,
+    null,
+    false,
+    null
+   ],
+   "4395712": [
+    "Andrew Nembhard",
+    0.116,
+    null,
+    false,
+    null
+   ],
+   "4396909": [
+    "Aaron Nesmith",
+    0.086,
+    null,
+    false,
+    null
+   ],
+   "4396993": [
+    "Tyrese Haliburton",
+    0.101,
+    null,
+    false,
+    null
+   ],
+   "4684742": [
+    "Ausar Thompson",
+    0.082,
+    null,
+    false,
+    null
+   ],
+   "5107199": [
+    "Daniss Jenkins",
+    0.089,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.702
+ },
+ "401910101": {
+  "away": "HOU",
+  "date": "2026-12-13",
+  "first_home": 0.432,
+  "home": "CHI",
+  "jumpers": [
+   [
+    "4871144",
+    "Alperen Sengun"
+   ],
+   [
+    "4397189",
+    "Jalen Smith"
+   ]
+  ],
+  "players": {
+   "2991230": [
+    "Fred VanVleet",
+    0.098,
+    null,
+    false,
+    null
+   ],
+   "3202": [
+    "Kevin Durant",
+    0.127,
+    null,
+    false,
+    null
+   ],
+   "4278067": [
+    "Nic Claxton",
+    0.076,
+    null,
+    false,
+    null
+   ],
+   "4397189": [
+    "Jalen Smith",
+    0.103,
+    null,
+    false,
+    null
+   ],
+   "4432639": [
+    "Jabari Smith Jr.",
+    0.096,
+    null,
+    false,
+    null
+   ],
+   "4432822": [
+    "Isaac Okoro",
+    0.068,
+    null,
+    false,
+    null
+   ],
+   "4684740": [
+    "Amen Thompson",
+    0.117,
+    null,
+    false,
+    null
+   ],
+   "4711294": [
+    "Matas Buzelis",
+    0.08,
+    null,
+    false,
+    null
+   ],
+   "4871144": [
+    "Alperen Sengun",
+    0.108,
+    null,
+    false,
+    null
+   ],
+   "4871145": [
+    "Josh Giddey",
+    0.089,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.294
+ },
+ "401910102": {
+  "away": "LAC",
+  "date": "2026-12-13",
+  "first_home": 0.566,
+  "home": "SA",
+  "jumpers": [
+   [
+    "3448",
+    "Brook Lopez"
+   ],
+   [
+    "5104157",
+    "Victor Wembanyama"
+   ]
+  ],
+  "players": {
+   "2991139": [
+    "Kris Dunn",
+    0.063,
+    null,
+    false,
+    null
+   ],
+   "3913176": [
+    "Brandon Ingram",
+    0.085,
+    null,
+    false,
+    null
+   ],
+   "3936099": [
+    "Derrick Jones Jr.",
+    0.071,
+    null,
+    false,
+    null
+   ],
+   "4066259": [
+    "De'Aaron Fox",
+    0.117,
+    null,
+    false,
+    null
+   ],
+   "4066648": [
+    "Rui Hachimura",
+    0.093,
+    null,
+    false,
+    null
+   ],
+   "4395630": [
+    "Devin Vassell",
+    0.093,
+    null,
+    false,
+    null
+   ],
+   "4396907": [
+    "Darius Garland",
+    0.105,
+    null,
+    false,
+    null
+   ],
+   "4845367": [
+    "Stephon Castle",
+    0.094,
+    null,
+    false,
+    null
+   ],
+   "5037871": [
+    "Dylan Harper",
+    0.094,
+    null,
+    false,
+    null
+   ],
+   "5104157": [
+    "Victor Wembanyama",
+    0.145,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.698
+ },
+ "401910103": {
+  "away": "NO",
+  "date": "2026-12-13",
+  "first_home": 0.515,
+  "home": "SAC",
+  "jumpers": [
+   [
+    "5061589",
+    "Yves Missi"
+   ],
+   [
+    "3155942",
+    "Domantas Sabonis"
+   ]
+  ],
+  "players": {
+   "3155942": [
+    "Domantas Sabonis",
+    0.12,
+    560,
+    false,
+    "draftkings"
+   ],
+   "4065732": [
+    "De'Andre Hunter",
+    0.091,
+    810,
+    false,
+    "draftkings"
+   ],
+   "4277813": [
+    "Herbert Jones",
+    0.078,
+    null,
+    false,
+    null
+   ],
+   "4395628": [
+    "Zion Williamson",
+    0.102,
+    670,
+    false,
+    "draftkings"
+   ],
+   "4397688": [
+    "Trey Murphy III",
+    0.101,
+    null,
+    false,
+    null
+   ],
+   "4431679": [
+    "Precious Achiuwa",
+    0.089,
+    null,
+    false,
+    null
+   ],
+   "4437244": [
+    "Jalen Green",
+    0.096,
+    null,
+    false,
+    null
+   ],
+   "4594327": [
+    "Keegan Murray",
+    0.083,
+    900,
+    false,
+    "thescore"
+   ],
+   "5142620": [
+    "Darius Acuff Jr.",
+    0.112,
+    850,
+    false,
+    "bet365"
+   ],
+   "5144091": [
+    "Jeremiah Fears",
+    0.088,
+    710,
+    false,
+    "draftkings"
+   ]
+  },
+  "tip_home": 0.545
+ },
  "401937079": {
   "away": "BOS",
   "date": "2026-12-08",

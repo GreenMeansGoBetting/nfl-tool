@@ -42557,5 +42557,180 @@
     "caesars"
    ]
   ]
+ },
+ "401937107": {
+  "date": "2026-12-10",
+  "points": [],
+  "threes": []
+ },
+ "401937108": {
+  "date": "2026-12-10",
+  "points": [],
+  "threes": []
+ },
+ "401937109": {
+  "date": "2026-12-10",
+  "points": [],
+  "threes": []
+ },
+ "401937110": {
+  "date": "2026-12-10",
+  "points": [],
+  "threes": []
+ },
+ "401937111": {
+  "date": "2026-12-10",
+  "points": [],
+  "threes": []
+ },
+ "401937112": {
+  "date": "2026-12-10",
+  "points": [],
+  "threes": []
+ },
+ "401937113": {
+  "date": "2026-12-10",
+  "points": [],
+  "threes": []
+ },
+ "401937114": {
+  "date": "2026-12-10",
+  "points": [],
+  "threes": []
+ },
+ "401937115": {
+  "date": "2026-12-10",
+  "points": [],
+  "threes": []
+ },
+ "401937116": {
+  "date": "2026-12-10",
+  "points": [
+   [
+    "3064440",
+    "Zach LaVine",
+    "SAC",
+    "MIN",
+    -0.1175,
+    "under",
+    false,
+    16.5,
+    -130,
+    "pinnacle"
+   ],
+   [
+    "3136196",
+    "Trey Lyles",
+    "MIN",
+    "SAC",
+    0.0748,
+    "over",
+    false,
+    7.5,
+    109,
+    "4cx"
+   ],
+   [
+    "3155942",
+    "Domantas Sabonis",
+    "SAC",
+    "MIN",
+    -0.0713,
+    "under",
+    false,
+    14.5,
+    -115,
+    "draftkings"
+   ],
+   [
+    "4431671",
+    "Jaden McDaniels",
+    "MIN",
+    "SAC",
+    0.1552,
+    "over",
+    true,
+    19.5,
+    -108,
+    "prophetx"
+   ],
+   [
+    "4433247",
+    "Jonathan Kuminga",
+    "MIN",
+    "SAC",
+    0.0541,
+    "over",
+    false,
+    15.5,
+    -110,
+    "prophetx"
+   ],
+   [
+    "4594327",
+    "Keegan Murray",
+    "SAC",
+    "MIN",
+    -0.1184,
+    "under",
+    false,
+    14.5,
+    -119,
+    "prophetx"
+   ]
+  ],
+  "threes": [
+   [
+    "3064440",
+    "Zach LaVine",
+    "SAC",
+    "MIN",
+    -0.0959,
+    "under",
+    false,
+    2.5,
+    -220,
+    "pinnacle"
+   ],
+   [
+    "3155942",
+    "Domantas Sabonis",
+    "SAC",
+    "MIN",
+    -0.1974,
+    "under",
+    true,
+    0.5,
+    -248,
+    "prophetx"
+   ],
+   [
+    "4433247",
+    "Jonathan Kuminga",
+    "MIN",
+    "SAC",
+    0.1133,
+    "over",
+    false,
+    1.5,
+    106,
+    "prophetx"
+   ]
+  ]
+ },
+ "401937117": {
+  "date": "2026-12-10",
+  "points": [],
+  "threes": []
+ },
+ "401938680": {
+  "date": "2026-12-10",
+  "points": [],
+  "threes": []
+ },
+ "401938765": {
+  "date": "2026-12-10",
+  "points": [],
+  "threes": []
  }
 }
