@@ -41168,8 +41168,8 @@
     "under",
     false,
     11.5,
-    -114,
-    "novig"
+    -104,
+    "fanduel"
    ],
    [
     "4592479",
@@ -41180,8 +41180,8 @@
     "under",
     false,
     8.5,
-    -107,
-    "prophetx"
+    -128,
+    "fanduel"
    ],
    [
     "4594326",
@@ -41192,23 +41192,11 @@
     "under",
     true,
     6.5,
-    -121,
-    "draftkings"
+    -113,
+    "fanduel"
    ]
   ],
   "threes": [
-   [
-    "4065733",
-    "Ty Jerome",
-    "MEM",
-    "SA",
-    -0.0781,
-    "under",
-    false,
-    2.5,
-    -192,
-    "pinnacle"
-   ],
    [
     "4066259",
     "De'Aaron Fox",
@@ -41218,7 +41206,7 @@
     "under",
     true,
     0.5,
-    172,
+    173,
     "draftkings"
    ],
    [
@@ -41230,8 +41218,8 @@
     "under",
     true,
     1.5,
-    121,
-    "novig"
+    124,
+    "fanduel"
    ],
    [
     "4395723",
@@ -41242,8 +41230,8 @@
     "under",
     false,
     0.5,
-    -128,
-    "prophetx"
+    -129,
+    "novig"
    ],
    [
     "4592479",
@@ -41254,8 +41242,8 @@
     "under",
     false,
     2.5,
-    -179,
-    "caesars"
+    -190,
+    "betmgm"
    ],
    [
     "4845367",
@@ -41266,7 +41254,7 @@
     "under",
     true,
     2.5,
-    -180,
+    -175,
     "draftkings"
    ],
    [
@@ -41278,8 +41266,8 @@
     "under",
     true,
     1.5,
-    -183,
-    "novig"
+    -190,
+    "betmgm"
    ],
    [
     "5104157",
@@ -41291,7 +41279,7 @@
     false,
     2.5,
     -165,
-    "novig"
+    "prophetx"
    ]
   ]
  },
