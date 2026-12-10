@@ -29266,7 +29266,7 @@
   "players": {
    "3908809": [
     "Donovan Mitchell",
-    0.145,
+    0.134,
     null,
     false,
     null
@@ -29280,14 +29280,14 @@
    ],
    "3992": [
     "James Harden",
-    0.106,
+    0.101,
     null,
     false,
     null
    ],
    "4066328": [
     "Jarrett Allen",
-    0.126,
+    0.115,
     null,
     false,
     null
@@ -29299,16 +29299,16 @@
     false,
     null
    ],
-   "4576087": [
-    "Peyton Watson",
-    0.099,
+   "4432158": [
+    "Evan Mobley",
+    0.123,
     null,
     false,
     null
    ],
-   "4683747": [
-    "Jaylon Tyson",
-    0.091,
+   "4576087": [
+    "Peyton Watson",
+    0.094,
     null,
     false,
     null
@@ -29538,13 +29538,6 @@
     false,
     "fanduel"
    ],
-   "3102530": [
-    "Jusuf Nurkic",
-    0.073,
-    1000,
-    false,
-    "hard_rock"
-   ],
    "3112335": [
     "Nikola Jokic",
     0.115,
@@ -29566,9 +29559,16 @@
     false,
     "fanduel"
    ],
+   "4066336": [
+    "Lauri Markkanen",
+    0.109,
+    null,
+    false,
+    null
+   ],
    "4397077": [
     "Jaxson Hayes",
-    0.075,
+    0.07,
     750,
     false,
     "fanduel"
@@ -29582,21 +29582,21 @@
    ],
    "4433627": [
     "Keyonte George",
-    0.12,
+    0.108,
     690,
     false,
     "draftkings"
    ],
    "4873138": [
     "Ace Bailey",
-    0.105,
+    0.095,
     860,
     false,
     "draftkings"
    ],
    "5041955": [
     "Darryn Peterson",
-    0.103,
+    0.093,
     750,
     false,
     "fanduel"
@@ -31830,14 +31830,14 @@
    ],
    "3908809": [
     "Donovan Mitchell",
-    0.122,
+    0.113,
     650,
     false,
     "bet365"
    ],
    "3992": [
     "James Harden",
-    0.089,
+    0.085,
     1040,
     false,
     "draftkings"
@@ -31851,7 +31851,7 @@
    ],
    "4066328": [
     "Jarrett Allen",
-    0.105,
+    0.097,
     700,
     false,
     "bet365"
@@ -31863,9 +31863,16 @@
     false,
     "bet365"
    ],
+   "4432158": [
+    "Evan Mobley",
+    0.103,
+    750,
+    false,
+    "fanduel"
+   ],
    "4576087": [
     "Peyton Watson",
-    0.083,
+    0.079,
     1200,
     false,
     "draftkings"
@@ -31876,13 +31883,6 @@
     1120,
     false,
     "draftkings"
-   ],
-   "4683747": [
-    "Jaylon Tyson",
-    0.077,
-    null,
-    false,
-    null
    ],
    "6475": [
     "Klay Thompson",
@@ -31919,14 +31919,21 @@
    ],
    "3134908": [
     "Jakob Poeltl",
-    0.076,
+    0.075,
     700,
     false,
     "hard_rock"
    ],
+   "4395625": [
+    "RJ Barrett",
+    0.111,
+    750,
+    false,
+    "draftkings"
+   ],
    "4395724": [
     "Immanuel Quickley",
-    0.081,
+    0.08,
     790,
     false,
     "draftkings"
@@ -31938,13 +31945,6 @@
     false,
     "fanduel"
    ],
-   "4432241": [
-    "Jamal Shead",
-    0.105,
-    null,
-    false,
-    null
-   ],
    "4432848": [
     "Jaime Jaquez Jr.",
     0.115,
@@ -31954,7 +31954,7 @@
    ],
    "4433134": [
     "Scottie Barnes",
-    0.14,
+    0.136,
     586,
     false,
     "draftkings"
@@ -31968,7 +31968,7 @@
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.084,
+    0.083,
     950,
     false,
     "fanduel"
@@ -32177,17 +32177,17 @@
    ]
   ],
   "players": {
-   "3102530": [
-    "Jusuf Nurkic",
-    0.066,
-    1000,
-    false,
-    "fanduel"
-   ],
    "3907498": [
     "Matisse Thybulle",
     0.1,
     1000,
+    false,
+    "fanduel"
+   ],
+   "4066336": [
+    "Lauri Markkanen",
+    0.099,
+    850,
     false,
     "fanduel"
    ],
@@ -32207,7 +32207,7 @@
    ],
    "4397077": [
     "Jaxson Hayes",
-    0.068,
+    0.063,
     null,
     false,
     null
@@ -32221,7 +32221,7 @@
    ],
    "4433627": [
     "Keyonte George",
-    0.108,
+    0.097,
     750,
     false,
     "fanduel"
@@ -32235,14 +32235,14 @@
    ],
    "4873138": [
     "Ace Bailey",
-    0.094,
+    0.085,
     1000,
     false,
     "fanduel"
    ],
    "5041955": [
     "Darryn Peterson",
-    0.092,
+    0.084,
     1000,
     false,
     "fanduel"
