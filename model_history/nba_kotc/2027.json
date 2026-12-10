@@ -18709,7 +18709,7 @@
    },
    {
     "id": "4433134",
-    "lead": 0.1221,
+    "lead": 0.1222,
     "name": "Scottie Barnes",
     "proj": 45.1,
     "team": "TOR"
@@ -18744,7 +18744,7 @@
    },
    {
     "id": "4683021",
-    "lead": 0.0426,
+    "lead": 0.0427,
     "name": "Deni Avdija",
     "proj": 39.3,
     "team": "POR"
@@ -18758,7 +18758,7 @@
    },
    {
     "id": "3908809",
-    "lead": 0.0345,
+    "lead": 0.0344,
     "name": "Donovan Mitchell",
     "proj": 38.4,
     "team": "CLE"
@@ -18786,16 +18786,16 @@
    },
    {
     "id": "4396993",
-    "lead": 0.0144,
+    "lead": 0.0145,
     "name": "Tyrese Haliburton",
     "proj": 34.3,
     "team": "IND"
    },
    {
     "id": "3136195",
-    "lead": 0.0125,
+    "lead": 0.0127,
     "name": "Karl-Anthony Towns",
-    "proj": 34.0,
+    "proj": 34.1,
     "team": "NY"
    },
    {
@@ -18813,6 +18813,13 @@
     "team": "BKN"
    },
    {
+    "id": "3934672",
+    "lead": 0.0099,
+    "name": "Jalen Brunson",
+    "proj": 34.1,
+    "team": "NY"
+   },
+   {
     "id": "4395625",
     "lead": 0.0098,
     "name": "RJ Barrett",
@@ -18820,25 +18827,18 @@
     "team": "TOR"
    },
    {
-    "id": "3934672",
-    "lead": 0.0097,
-    "name": "Jalen Brunson",
-    "proj": 34.0,
-    "team": "NY"
-   },
-   {
-    "id": "4066457",
-    "lead": 0.0092,
-    "name": "Austin Reaves",
-    "proj": 33.5,
-    "team": "LAL"
-   },
-   {
     "id": "3149673",
-    "lead": 0.0089,
+    "lead": 0.0088,
     "name": "Pascal Siakam",
     "proj": 33.1,
     "team": "IND"
+   },
+   {
+    "id": "4066457",
+    "lead": 0.0086,
+    "name": "Austin Reaves",
+    "proj": 33.4,
+    "team": "LAL"
    },
    {
     "id": "1966",
@@ -18856,14 +18856,14 @@
    },
    {
     "id": "5142620",
-    "lead": 0.0073,
+    "lead": 0.0072,
     "name": "Darius Acuff Jr.",
-    "proj": 33.2,
+    "proj": 33.1,
     "team": "SAC"
    },
    {
     "id": "3136193",
-    "lead": 0.0059,
+    "lead": 0.006,
     "name": "Devin Booker",
     "proj": 32.1,
     "team": "PHX"
@@ -18877,7 +18877,7 @@
    },
    {
     "id": "4066261",
-    "lead": 0.0053,
+    "lead": 0.0054,
     "name": "Bam Adebayo",
     "proj": 32.0,
     "team": "MIA"
@@ -18949,7 +18949,7 @@
     "id": "4278053",
     "lead": 0.0014,
     "name": "Davion Mitchell",
-    "proj": 28.2,
+    "proj": 28.1,
     "team": "MIA"
    },
    {
@@ -19033,7 +19033,7 @@
     "id": "4433287",
     "lead": 0.0004,
     "name": "Brandon Miller",
-    "proj": 24.6,
+    "proj": 24.7,
     "team": "CHA"
    },
    {
@@ -19110,7 +19110,7 @@
     "id": "4395651",
     "lead": 0.0002,
     "name": "Coby White",
-    "proj": 24.6,
+    "proj": 24.7,
     "team": "CHA"
    },
    {
