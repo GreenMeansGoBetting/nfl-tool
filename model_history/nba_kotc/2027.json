@@ -18702,23 +18702,23 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.1781,
+    "lead": 0.1785,
     "name": "Giannis Antetokounmpo",
     "proj": 47.9,
     "team": "MIA"
    },
    {
     "id": "4433134",
-    "lead": 0.1245,
+    "lead": 0.1246,
     "name": "Scottie Barnes",
     "proj": 45.2,
     "team": "TOR"
    },
    {
     "id": "3112335",
-    "lead": 0.1149,
+    "lead": 0.1137,
     "name": "Nikola Jokic",
-    "proj": 45.2,
+    "proj": 45.1,
     "team": "DEN"
    },
    {
@@ -18730,7 +18730,7 @@
    },
    {
     "id": "4566434",
-    "lead": 0.0937,
+    "lead": 0.0938,
     "name": "Franz Wagner",
     "proj": 43.3,
     "team": "ORL"
@@ -18744,14 +18744,14 @@
    },
    {
     "id": "4683021",
-    "lead": 0.0424,
+    "lead": 0.0425,
     "name": "Deni Avdija",
     "proj": 39.3,
     "team": "POR"
    },
    {
     "id": "4871144",
-    "lead": 0.0346,
+    "lead": 0.0348,
     "name": "Alperen Sengun",
     "proj": 38.9,
     "team": "HOU"
@@ -18856,7 +18856,7 @@
    },
    {
     "id": "5142620",
-    "lead": 0.007,
+    "lead": 0.0071,
     "name": "Darius Acuff Jr.",
     "proj": 33.1,
     "team": "SAC"
@@ -18870,14 +18870,14 @@
    },
    {
     "id": "4433627",
-    "lead": 0.0055,
+    "lead": 0.0056,
     "name": "Keyonte George",
     "proj": 31.8,
     "team": "UTAH"
    },
    {
     "id": "4066261",
-    "lead": 0.0053,
+    "lead": 0.0054,
     "name": "Bam Adebayo",
     "proj": 32.0,
     "team": "MIA"
@@ -18918,18 +18918,18 @@
     "team": "MIN"
    },
    {
-    "id": "5175737",
-    "lead": 0.0028,
-    "name": "Yaxel Lendeborg",
-    "proj": 29.3,
-    "team": "GS"
-   },
-   {
     "id": "5142718",
     "lead": 0.0027,
     "name": "AJ Dybantsa",
     "proj": 30.3,
     "team": "WSH"
+   },
+   {
+    "id": "5175737",
+    "lead": 0.0027,
+    "name": "Yaxel Lendeborg",
+    "proj": 29.2,
+    "team": "GS"
    },
    {
     "id": "4431678",
