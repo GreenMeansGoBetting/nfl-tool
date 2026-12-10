@@ -18702,56 +18702,56 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.1788,
+    "lead": 0.1785,
     "name": "Giannis Antetokounmpo",
     "proj": 47.9,
     "team": "MIA"
    },
    {
     "id": "4433134",
-    "lead": 0.1226,
+    "lead": 0.1246,
     "name": "Scottie Barnes",
-    "proj": 45.1,
+    "proj": 45.2,
     "team": "TOR"
    },
    {
     "id": "3112335",
-    "lead": 0.114,
+    "lead": 0.1137,
     "name": "Nikola Jokic",
     "proj": 45.1,
     "team": "DEN"
    },
    {
     "id": "4278073",
-    "lead": 0.0951,
+    "lead": 0.0947,
     "name": "Shai Gilgeous-Alexander",
     "proj": 43.2,
     "team": "OKC"
    },
    {
     "id": "4566434",
-    "lead": 0.0939,
+    "lead": 0.0938,
     "name": "Franz Wagner",
     "proj": 43.3,
     "team": "ORL"
    },
    {
     "id": "6583",
-    "lead": 0.0487,
+    "lead": 0.0485,
     "name": "Anthony Davis",
     "proj": 39.9,
     "team": "WSH"
    },
    {
     "id": "4683021",
-    "lead": 0.0427,
+    "lead": 0.0425,
     "name": "Deni Avdija",
     "proj": 39.3,
     "team": "POR"
    },
    {
     "id": "4871144",
-    "lead": 0.0349,
+    "lead": 0.0348,
     "name": "Alperen Sengun",
     "proj": 38.9,
     "team": "HOU"
@@ -18786,7 +18786,7 @@
    },
    {
     "id": "4396993",
-    "lead": 0.0145,
+    "lead": 0.0144,
     "name": "Tyrese Haliburton",
     "proj": 34.3,
     "team": "IND"
@@ -18800,7 +18800,7 @@
    },
    {
     "id": "3992",
-    "lead": 0.0113,
+    "lead": 0.0112,
     "name": "James Harden",
     "proj": 33.9,
     "team": "CLE"
@@ -18821,9 +18821,9 @@
    },
    {
     "id": "4395625",
-    "lead": 0.0098,
+    "lead": 0.0099,
     "name": "RJ Barrett",
-    "proj": 33.4,
+    "proj": 33.5,
     "team": "TOR"
    },
    {
@@ -18856,7 +18856,7 @@
    },
    {
     "id": "5142620",
-    "lead": 0.0072,
+    "lead": 0.0071,
     "name": "Darius Acuff Jr.",
     "proj": 33.1,
     "team": "SAC"
@@ -18884,7 +18884,7 @@
    },
    {
     "id": "3059318",
-    "lead": 0.0049,
+    "lead": 0.0048,
     "name": "Joel Embiid",
     "proj": 31.9,
     "team": "PHI"
@@ -18905,9 +18905,9 @@
    },
    {
     "id": "4395725",
-    "lead": 0.003,
+    "lead": 0.0031,
     "name": "Tyler Herro",
-    "proj": 30.9,
+    "proj": 31.0,
     "team": "MIL"
    },
    {
@@ -18968,14 +18968,14 @@
    },
    {
     "id": "5144091",
-    "lead": 0.0011,
+    "lead": 0.001,
     "name": "Jeremiah Fears",
-    "proj": 28.0,
+    "proj": 27.9,
     "team": "NO"
    },
    {
     "id": "5174563",
-    "lead": 0.0011,
+    "lead": 0.001,
     "name": "Kyshawn George",
     "proj": 27.4,
     "team": "WSH"
