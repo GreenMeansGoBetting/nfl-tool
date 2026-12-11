@@ -4077,5 +4077,69 @@
   "total_result": "win",
   "updated": "2026-12-06T07:51Z",
   "week": 13
+ },
+ "2026_14_MIN_NE": {
+  "away": "MIN",
+  "away_pts": 20.7,
+  "date": "2026-12-10",
+  "final": [
+   10,
+   9
+  ],
+  "frozen": true,
+  "home": "NE",
+  "home_pts": 14.3,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": -0.545,
+     "explosive": 0.753,
+     "passing": -0.054,
+     "penalties": 1.529,
+     "redzone": -1.485,
+     "rushing": -0.49,
+     "sacks": -0.05,
+     "scheme": -0.175,
+     "third": -0.868,
+     "trenches": -0.03,
+     "turnovers": 1.382
+    },
+    "r": -2.01,
+    "s": -2.919,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": -0.916,
+     "explosive": 0.891,
+     "passing": -0.274,
+     "penalties": -1.118,
+     "redzone": -1.867,
+     "rushing": 0.178,
+     "sacks": -3.139,
+     "scheme": 0.096,
+     "third": -1.326,
+     "trenches": -2.49,
+     "turnovers": -2.104
+    },
+    "r": -7.55,
+    "s": -4.955,
+    "t": 1.0
+   },
+   "league": 23.013
+  },
+  "qb_out": [
+   "NE"
+  ],
+  "spread": 4.5,
+  "spread_edge": 1.9,
+  "spread_pick": "away",
+  "spread_result": "loss",
+  "total": 39.5,
+  "total_edge": 4.5,
+  "total_pick": "under",
+  "total_result": "win",
+  "updated": "2026-12-10T23:07Z",
+  "week": 14
  }
 }

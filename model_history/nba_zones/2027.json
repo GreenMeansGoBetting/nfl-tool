@@ -9218,6 +9218,61 @@
    ]
   ]
  },
+ "401909456": {
+  "date": "2026-12-11",
+  "points": [
+   [
+    "4066259",
+    "De'Aaron Fox",
+    "SA",
+    "BOS",
+    -0.0592,
+    "under",
+    false,
+    13.5,
+    -120,
+    "betmgm"
+   ],
+   [
+    "4845367",
+    "Stephon Castle",
+    "SA",
+    "BOS",
+    -0.0656,
+    "under",
+    false,
+    17.5,
+    -110,
+    "fanduel"
+   ],
+   [
+    "5037871",
+    "Dylan Harper",
+    "SA",
+    "BOS",
+    -0.0849,
+    "under",
+    false,
+    19.5,
+    -110,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "4397424",
+    "Neemias Queta",
+    "BOS",
+    "SA",
+    0.1614,
+    "over",
+    true,
+    0.5,
+    -3333,
+    "novig"
+   ]
+  ]
+ },
  "401909877": {
   "date": "2026-10-27",
   "points": [
