@@ -9484,7 +9484,7 @@ null
 ],
 "spread_odds": [
 104,
--108
+-106
 ],
 "total": 213.5,
 "total_odds": [
@@ -38331,8 +38331,8 @@ null
 "away": "MIL",
 "book": {
 "ml": [
-335,
--376
+317,
+-365
 ],
 "spread": [
 null,
@@ -38745,8 +38745,8 @@ null
 "away": "GS",
 "book": {
 "ml": [
-102,
--106
+104,
+-113
 ],
 "spread": [
 null,
@@ -39988,7 +39988,7 @@ null
 "book": {
 "ml": [
 388,
--488
+-506
 ],
 "spread": [
 null,
