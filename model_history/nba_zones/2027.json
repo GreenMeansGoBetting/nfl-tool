@@ -9230,6 +9230,30 @@
     "under",
     false,
     13.5,
+    -112,
+    "draftkings"
+   ],
+   [
+    "4593841",
+    "Baylor Scheierman",
+    "BOS",
+    "SA",
+    -0.0561,
+    "under",
+    false,
+    4.5,
+    -126,
+    "novig"
+   ],
+   [
+    "4683689",
+    "Jordan Walsh",
+    "BOS",
+    "SA",
+    -0.171,
+    "under",
+    true,
+    4.5,
     -120,
     "betmgm"
    ],
@@ -9242,8 +9266,8 @@
     "under",
     false,
     17.5,
-    -110,
-    "fanduel"
+    -107,
+    "novig"
    ],
    [
     "5037871",
@@ -9253,9 +9277,9 @@
     -0.0849,
     "under",
     false,
-    19.5,
-    -110,
-    "draftkings"
+    18.5,
+    -125,
+    "pinnacle"
    ]
   ],
   "threes": [
@@ -9268,7 +9292,7 @@
     "over",
     true,
     0.5,
-    -3333,
+    216,
     "novig"
    ]
   ]
