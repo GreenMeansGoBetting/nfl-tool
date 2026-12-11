@@ -29055,7 +29055,7 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.097,
+    0.098,
     null,
     false,
     null
@@ -29068,7 +29068,7 @@
     null
    ]
   },
-  "tip_home": 0.504
+  "tip_home": 0.503
  },
  "401910091": {
   "away": "CHA",
@@ -29095,7 +29095,7 @@
    ],
    "4277905": [
     "Trae Young",
-    0.095,
+    0.094,
     null,
     false,
     null
@@ -29251,7 +29251,7 @@
  "401910093": {
   "away": "GS",
   "date": "2026-12-12",
-  "first_home": 0.591,
+  "first_home": 0.588,
   "home": "CLE",
   "jumpers": [
    [
@@ -29266,81 +29266,81 @@
   "players": {
    "3908809": [
     "Donovan Mitchell",
-    0.134,
+    0.139,
     null,
     false,
     null
    ],
    "3975": [
     "Stephen Curry",
-    0.104,
+    0.101,
     null,
     false,
     null
    ],
    "3992": [
     "James Harden",
-    0.101,
+    0.1,
     null,
     false,
     null
    ],
    "4066328": [
     "Jarrett Allen",
-    0.115,
+    0.113,
+    null,
+    false,
+    null
+   ],
+   "4066436": [
+    "De'Anthony Melton",
+    0.07,
     null,
     false,
     null
    ],
    "4432158": [
     "Evan Mobley",
-    0.123,
+    0.12,
     null,
     false,
     null
    ],
    "4576087": [
     "Peyton Watson",
-    0.094,
+    0.092,
     null,
     false,
     null
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.099,
-    null,
-    false,
-    null
-   ],
-   "4997536": [
-    "Gui Santos",
-    0.059,
+    0.096,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.076,
+    0.075,
     null,
     false,
     null
    ],
    "6589": [
     "Draymond Green",
-    0.055,
+    0.054,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.774
+  "tip_home": 0.764
  },
  "401910094": {
   "away": "NY",
   "date": "2026-12-12",
-  "first_home": 0.528,
+  "first_home": 0.533,
   "home": "MIA",
   "jumpers": [
    [
@@ -29362,42 +29362,42 @@
    ],
    "3062679": [
     "Josh Hart",
-    0.065,
+    0.064,
     null,
     false,
     null
    ],
    "3136195": [
     "Karl-Anthony Towns",
-    0.088,
+    0.087,
     null,
     false,
     null
    ],
    "3147657": [
     "Mikal Bridges",
-    0.074,
+    0.073,
     null,
     false,
     null
    ],
    "3914044": [
     "Landry Shamet",
-    0.11,
+    0.109,
     null,
     false,
     null
    ],
    "3934672": [
     "Jalen Brunson",
-    0.116,
+    0.115,
     null,
     false,
     null
    ],
    "4066261": [
     "Bam Adebayo",
-    0.118,
+    0.124,
     null,
     false,
     null
@@ -29411,7 +29411,7 @@
    ],
    "4601025": [
     "Pelle Larsson",
-    0.081,
+    0.08,
     null,
     false,
     null
@@ -29424,7 +29424,7 @@
     null
    ]
   },
-  "tip_home": 0.586
+  "tip_home": 0.599
  },
  "401910095": {
   "away": "MIN",
@@ -29513,7 +29513,7 @@
     null
    ]
   },
-  "tip_home": 0.319
+  "tip_home": 0.32
  },
  "401910096": {
   "away": "DEN",
@@ -29602,7 +29602,7 @@
     "fanduel"
    ]
   },
-  "tip_home": 0.484
+  "tip_home": 0.485
  },
  "401910097": {
   "away": "ATL",
@@ -31906,6 +31906,11 @@
     false,
     "thescore"
    ]
+  },
+  "result": {
+   "scorer": "4066261",
+   "team": "MIA",
+   "tip": "MIA"
   },
   "tip_home": 0.513
  },

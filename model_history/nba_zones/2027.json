@@ -43676,11 +43676,23 @@
   "date": "2026-12-10",
   "points": [
    [
+    "3202",
+    "Kevin Durant",
+    "HOU",
+    "LAC",
+    0.0509,
+    "over",
+    false,
+    20.5,
+    100,
+    "prophetx"
+   ],
+   [
     "4065778",
     "Max Strus",
     "LAC",
     "HOU",
-    -0.0586,
+    -0.0579,
     "under",
     false,
     7.5,
@@ -43692,12 +43704,12 @@
     "Darius Garland",
     "LAC",
     "HOU",
-    0.0551,
+    0.0545,
     "over",
     false,
     17.5,
     -112,
-    "prophetx"
+    "novig"
    ],
    [
     "4684740",
@@ -43708,8 +43720,8 @@
     "over",
     false,
     16.5,
-    102,
-    "pinnacle"
+    103,
+    "novig"
    ]
   ],
   "threes": [
@@ -43718,7 +43730,7 @@
     "Brook Lopez",
     "LAC",
     "HOU",
-    -0.0617,
+    -0.0638,
     "under",
     false,
     1.5,
@@ -43730,19 +43742,19 @@
     "Derrick Jones Jr.",
     "LAC",
     "HOU",
-    -0.084,
+    -0.0832,
     "under",
     false,
     0.5,
-    140,
-    "fliff"
+    155,
+    "4cx"
    ],
    [
     "4065778",
     "Max Strus",
     "LAC",
     "HOU",
-    -0.128,
+    -0.1273,
     "under",
     true,
     1.5,
@@ -43754,11 +43766,11 @@
     "Rui Hachimura",
     "LAC",
     "HOU",
-    -0.0996,
+    -0.0988,
     "under",
     false,
     1.5,
-    114,
+    116,
     "novig"
    ],
    [
@@ -43766,7 +43778,7 @@
     "Alperen Sengun",
     "HOU",
     "LAC",
-    -0.3003,
+    -0.3019,
     "under",
     true,
     0.5,
@@ -43778,11 +43790,11 @@
     "Keaton Wagler",
     "LAC",
     "HOU",
-    -0.0568,
+    -0.0573,
     "under",
     false,
     0.5,
-    131,
+    137,
     "novig"
    ]
   ]
