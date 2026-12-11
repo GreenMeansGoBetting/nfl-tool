@@ -29055,7 +29055,7 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.098,
+    0.097,
     null,
     false,
     null
@@ -29068,12 +29068,12 @@
     null
    ]
   },
-  "tip_home": 0.503
+  "tip_home": 0.504
  },
  "401910091": {
   "away": "CHA",
   "date": "2026-12-12",
-  "first_home": 0.549,
+  "first_home": 0.542,
   "home": "WSH",
   "jumpers": [
    [
@@ -29088,28 +29088,28 @@
   "players": {
    "3032979": [
     "Dennis Schroder",
-    0.095,
+    0.097,
     null,
     false,
     null
    ],
    "4277905": [
     "Trae Young",
-    0.096,
+    0.095,
     null,
     false,
     null
    ],
    "4396971": [
     "Naz Reid",
-    0.106,
+    0.108,
     null,
     false,
     null
    ],
    "4433249": [
     "Moussa Diabate",
-    0.085,
+    0.086,
     null,
     false,
     null
@@ -29123,46 +29123,46 @@
    ],
    "4602025": [
     "Sion James",
-    0.063,
+    0.064,
     null,
     false,
     null
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.11,
+    0.109,
     null,
     false,
     null
    ],
    "5160992": [
     "Alex Sarr",
-    0.096,
+    0.095,
     null,
     false,
     null
    ],
    "5174563": [
     "Kyshawn George",
-    0.096,
+    0.095,
     null,
     false,
     null
    ],
    "6583": [
     "Anthony Davis",
-    0.129,
+    0.127,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.646
+  "tip_home": 0.627
  },
  "401910092": {
   "away": "ORL",
   "date": "2026-12-12",
-  "first_home": 0.502,
+  "first_home": 0.509,
   "home": "PHI",
   "jumpers": [
    [
@@ -29177,76 +29177,76 @@
   "players": {
    "1966": [
     "LeBron James",
-    0.098,
+    0.1,
     null,
     false,
     null
    ],
    "3059318": [
     "Joel Embiid",
-    0.092,
+    0.094,
     null,
     false,
     null
    ],
    "4066320": [
     "Desmond Bane",
-    0.104,
+    0.106,
     null,
     false,
     null
    ],
    "4277847": [
     "Wendell Carter Jr.",
-    0.091,
+    0.089,
     null,
     false,
     null
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.118,
+    0.12,
     null,
     false,
     null
    ],
    "4432165": [
     "Jalen Suggs",
-    0.071,
+    0.069,
     null,
     false,
     null
    ],
    "4566434": [
     "Franz Wagner",
-    0.134,
+    0.131,
     null,
     false,
     null
    ],
    "4712849": [
     "Anthony Black",
-    0.078,
+    0.077,
     null,
     false,
     null
    ],
    "4870562": [
     "Dominick Barlow",
-    0.096,
+    0.097,
     null,
     false,
     null
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.077,
+    0.078,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.506
+  "tip_home": 0.526
  },
  "401910093": {
   "away": "GS",
@@ -29340,7 +29340,7 @@
  "401910094": {
   "away": "NY",
   "date": "2026-12-12",
-  "first_home": 0.523,
+  "first_home": 0.528,
   "home": "MIA",
   "jumpers": [
    [
@@ -29355,76 +29355,76 @@
   "players": {
    "3032977": [
     "Giannis Antetokounmpo",
-    0.126,
+    0.127,
     null,
     false,
     null
    ],
    "3062679": [
     "Josh Hart",
-    0.067,
+    0.065,
     null,
     false,
     null
    ],
    "3136195": [
     "Karl-Anthony Towns",
-    0.09,
+    0.088,
     null,
     false,
     null
    ],
    "3147657": [
     "Mikal Bridges",
-    0.075,
+    0.074,
     null,
     false,
     null
    ],
    "3914044": [
     "Landry Shamet",
-    0.107,
+    0.11,
     null,
     false,
     null
    ],
    "3934672": [
     "Jalen Brunson",
-    0.119,
+    0.116,
     null,
     false,
     null
    ],
    "4066261": [
     "Bam Adebayo",
-    0.117,
+    0.118,
     null,
     false,
     null
    ],
    "4278053": [
     "Davion Mitchell",
-    0.09,
+    0.091,
     null,
     false,
     null
    ],
    "4601025": [
     "Pelle Larsson",
-    0.08,
+    0.081,
     null,
     false,
     null
    ],
    "6475": [
     "Klay Thompson",
-    0.089,
+    0.09,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.568
+  "tip_home": 0.586
  },
  "401910095": {
   "away": "MIN",
@@ -29451,7 +29451,7 @@
    ],
    "3136193": [
     "Devin Booker",
-    0.109,
+    0.11,
     null,
     false,
     null
@@ -29513,7 +29513,7 @@
     null
    ]
   },
-  "tip_home": 0.318
+  "tip_home": 0.319
  },
  "401910096": {
   "away": "DEN",
@@ -29547,7 +29547,7 @@
    ],
    "3138196": [
     "Cameron Johnson",
-    0.098,
+    0.099,
     1000,
     false,
     "fanduel"
@@ -29602,7 +29602,7 @@
     "fanduel"
    ]
   },
-  "tip_home": 0.485
+  "tip_home": 0.484
  },
  "401910097": {
   "away": "ATL",
@@ -29691,7 +29691,7 @@
     null
    ]
   },
-  "tip_home": 0.669
+  "tip_home": 0.668
  },
  "401910098": {
   "away": "BOS",
@@ -31536,6 +31536,11 @@
     null
    ]
   },
+  "result": {
+   "scorer": "3914044",
+   "team": "NY",
+   "tip": "CHA"
+  },
   "tip_home": 0.36
  },
  "401937108": {
@@ -31624,6 +31629,11 @@
     true,
     "bet365"
    ]
+  },
+  "result": {
+   "scorer": "4066320",
+   "team": "ORL",
+   "tip": "CHI"
   },
   "tip_home": 0.697
  },
@@ -32080,7 +32090,7 @@
  "401937114": {
   "away": "DEN",
   "date": "2026-12-10",
-  "first_home": 0.432,
+  "first_home": 0.431,
   "home": "GS",
   "jumpers": [
    [
@@ -32137,7 +32147,7 @@
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.105,
+    0.104,
     890,
     false,
     "draftkings"
@@ -32164,7 +32174,7 @@
     "fliff"
    ]
   },
-  "tip_home": 0.294
+  "tip_home": 0.293
  },
  "401937115": {
   "away": "UTAH",
@@ -32253,7 +32263,7 @@
     "thescore"
    ]
   },
-  "tip_home": 0.663
+  "tip_home": 0.664
  },
  "401937116": {
   "away": "MIN",
@@ -32301,7 +32311,7 @@
    ],
    "4431671": [
     "Jaden McDaniels",
-    0.116,
+    0.115,
     600,
     false,
     "fanduel"
@@ -32431,7 +32441,7 @@
     "bet365"
    ]
   },
-  "tip_home": 0.548
+  "tip_home": 0.549
  },
  "401938680": {
   "away": "DET",
