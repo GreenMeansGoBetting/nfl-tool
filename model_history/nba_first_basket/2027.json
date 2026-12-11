@@ -6155,7 +6155,7 @@
  "401909456": {
   "away": "SA",
   "date": "2026-12-11",
-  "first_home": 0.381,
+  "first_home": 0.382,
   "home": "BOS",
   "jumpers": [
    [
@@ -29055,7 +29055,7 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.097,
+    0.098,
     null,
     false,
     null
@@ -29073,7 +29073,7 @@
  "401910091": {
   "away": "CHA",
   "date": "2026-12-12",
-  "first_home": 0.544,
+  "first_home": 0.549,
   "home": "WSH",
   "jumpers": [
    [
@@ -29088,21 +29088,21 @@
   "players": {
    "3032979": [
     "Dennis Schroder",
-    0.096,
+    0.095,
     null,
     false,
     null
    ],
    "4277905": [
     "Trae Young",
-    0.089,
+    0.096,
     null,
     false,
     null
    ],
    "4396971": [
     "Naz Reid",
-    0.107,
+    0.106,
     null,
     false,
     null
@@ -29116,7 +29116,7 @@
    ],
    "4433287": [
     "Brandon Miller",
-    0.086,
+    0.085,
     null,
     false,
     null
@@ -29130,14 +29130,14 @@
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.111,
+    0.11,
     null,
     false,
     null
    ],
    "5160992": [
     "Alex Sarr",
-    0.097,
+    0.096,
     null,
     false,
     null
@@ -29151,18 +29151,18 @@
    ],
    "6583": [
     "Anthony Davis",
-    0.13,
+    0.129,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.632
+  "tip_home": 0.646
  },
  "401910092": {
   "away": "ORL",
   "date": "2026-12-12",
-  "first_home": 0.498,
+  "first_home": 0.502,
   "home": "PHI",
   "jumpers": [
    [
@@ -29177,14 +29177,14 @@
   "players": {
    "1966": [
     "LeBron James",
-    0.099,
+    0.098,
     null,
     false,
     null
    ],
    "3059318": [
     "Joel Embiid",
-    0.093,
+    0.092,
     null,
     false,
     null
@@ -29198,28 +29198,28 @@
    ],
    "4277847": [
     "Wendell Carter Jr.",
-    0.092,
+    0.091,
     null,
     false,
     null
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.119,
+    0.118,
     null,
     false,
     null
    ],
    "4432165": [
     "Jalen Suggs",
-    0.072,
+    0.071,
     null,
     false,
     null
    ],
    "4566434": [
     "Franz Wagner",
-    0.135,
+    0.134,
     null,
     false,
     null
@@ -29233,20 +29233,20 @@
    ],
    "4870562": [
     "Dominick Barlow",
-    0.088,
+    0.096,
     null,
     false,
     null
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.078,
+    0.077,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.495
+  "tip_home": 0.506
  },
  "401910093": {
   "away": "GS",
@@ -29273,7 +29273,7 @@
    ],
    "3975": [
     "Stephen Curry",
-    0.101,
+    0.104,
     null,
     false,
     null
@@ -29288,13 +29288,6 @@
    "4066328": [
     "Jarrett Allen",
     0.115,
-    null,
-    false,
-    null
-   ],
-   "4066436": [
-    "De'Anthony Melton",
-    0.069,
     null,
     false,
     null
@@ -29315,21 +29308,28 @@
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.096,
+    0.099,
+    null,
+    false,
+    null
+   ],
+   "4997536": [
+    "Gui Santos",
+    0.059,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.074,
+    0.076,
     null,
     false,
     null
    ],
    "6589": [
     "Draymond Green",
-    0.053,
+    0.055,
     null,
     false,
     null
@@ -29383,7 +29383,7 @@
    ],
    "3914044": [
     "Landry Shamet",
-    0.106,
+    0.107,
     null,
     false,
     null
@@ -29424,7 +29424,7 @@
     null
    ]
   },
-  "tip_home": 0.569
+  "tip_home": 0.568
  },
  "401910095": {
   "away": "MIN",
@@ -31714,6 +31714,11 @@
     "draftkings"
    ]
   },
+  "result": {
+   "scorer": "4277905",
+   "team": "WSH",
+   "tip": "WSH"
+  },
   "tip_home": 0.443
  },
  "401937110": {
@@ -32118,17 +32123,10 @@
    ],
    "3975": [
     "Stephen Curry",
-    0.106,
+    0.109,
     625,
     false,
     "bet365"
-   ],
-   "4066436": [
-    "De'Anthony Melton",
-    0.073,
-    null,
-    false,
-    null
    ],
    "4431767": [
     "Christian Braun",
@@ -32139,21 +32137,28 @@
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.101,
+    0.105,
     890,
     false,
     "draftkings"
    ],
+   "4997536": [
+    "Gui Santos",
+    0.063,
+    1300,
+    false,
+    "fanduel"
+   ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.078,
+    0.08,
     750,
     false,
     "fanduel"
    ],
    "6589": [
     "Draymond Green",
-    0.056,
+    0.058,
     1610,
     false,
     "fliff"
@@ -32514,6 +32519,11 @@
     false,
     "bet365"
    ]
+  },
+  "result": {
+   "scorer": "4870562",
+   "team": "PHI",
+   "tip": "PHI"
   },
   "tip_home": 0.651
  },
