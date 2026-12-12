@@ -29256,12 +29256,12 @@
  "401910093": {
   "away": "GS",
   "date": "2026-12-12",
-  "first_home": 0.587,
+  "first_home": 0.518,
   "home": "CLE",
   "jumpers": [
    [
-    "6589",
-    "Draymond Green"
+    "4397886",
+    "Charles Bassey"
    ],
    [
     "4066328",
@@ -29271,76 +29271,76 @@
   "players": {
    "3908809": [
     "Donovan Mitchell",
-    0.139,
+    0.122,
     500,
     false,
     "fanduel"
    ],
    "3975": [
     "Stephen Curry",
-    0.099,
+    0.115,
     700,
     false,
     "fanduel"
    ],
    "3992": [
     "James Harden",
-    0.1,
+    0.088,
     740,
     false,
     "draftkings"
    ],
    "4066328": [
     "Jarrett Allen",
-    0.113,
+    0.1,
     525,
     false,
     "fliff"
    ],
    "4066436": [
     "De'Anthony Melton",
-    0.07,
+    0.081,
     null,
     false,
     null
    ],
    "4432158": [
     "Evan Mobley",
-    0.12,
+    0.106,
     625,
     false,
     "fliff"
    ],
    "4576087": [
     "Peyton Watson",
-    0.092,
+    0.081,
     1000,
     false,
     "thescore"
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.095,
+    0.109,
     1000,
-    false,
+    true,
+    "fanduel"
+   ],
+   "4997536": [
+    "Gui Santos",
+    0.067,
+    1600,
+    true,
     "fanduel"
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.079,
+    0.09,
     900,
     false,
     "fanduel"
-   ],
-   "6589": [
-    "Draymond Green",
-    0.054,
-    1400,
-    false,
-    "hard_rock"
    ]
   },
-  "tip_home": 0.762
+  "tip_home": 0.556
  },
  "401910094": {
   "away": "NY",
@@ -30769,12 +30769,12 @@
  "401910110": {
   "away": "GS",
   "date": "2026-12-14",
-  "first_home": 0.57,
+  "first_home": 0.496,
   "home": "MEM",
   "jumpers": [
    [
-    "6589",
-    "Draymond Green"
+    "4397886",
+    "Charles Bassey"
    ],
    [
     "4600663",
@@ -30784,76 +30784,76 @@
   "players": {
    "3975": [
     "Stephen Curry",
-    0.104,
+    0.12,
     null,
     false,
     null
    ],
    "4066436": [
     "De'Anthony Melton",
-    0.073,
+    0.085,
     null,
     false,
     null
    ],
    "4432810": [
     "Isaiah Stewart",
-    0.112,
+    0.097,
     null,
     false,
     null
    ],
    "4433083": [
     "Cam Spencer",
-    0.101,
+    0.088,
     null,
     false,
     null
    ],
    "4600663": [
     "Zach Edey",
-    0.112,
+    0.098,
     null,
     false,
     null
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.099,
+    0.115,
     null,
     false,
     null
    ],
    "4903027": [
     "Cedric Coward",
-    0.118,
+    0.103,
+    null,
+    false,
+    null
+   ],
+   "4997536": [
+    "Gui Santos",
+    0.07,
     null,
     false,
     null
    ],
    "5112087": [
     "Jaylen Wells",
-    0.104,
+    0.09,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.082,
-    null,
-    false,
-    null
-   ],
-   "6589": [
-    "Draymond Green",
-    0.056,
+    0.094,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.71
+  "tip_home": 0.489
  },
  "401910111": {
   "away": "NY",
