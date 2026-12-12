@@ -29981,13 +29981,6 @@
    ]
   ],
   "players": {
-   "2595516": [
-    "Norman Powell",
-    0.09,
-    null,
-    false,
-    null
-   ],
    "2991230": [
     "Fred VanVleet",
     0.096,
@@ -30002,9 +29995,16 @@
     false,
     null
    ],
+   "4278067": [
+    "Nic Claxton",
+    0.076,
+    null,
+    false,
+    null
+   ],
    "4397189": [
     "Jalen Smith",
-    0.097,
+    0.1,
     null,
     false,
     null
@@ -30018,7 +30018,7 @@
    ],
    "4432822": [
     "Isaac Okoro",
-    0.064,
+    0.067,
     null,
     false,
     null
@@ -30032,7 +30032,7 @@
    ],
    "4711294": [
     "Matas Buzelis",
-    0.075,
+    0.078,
     null,
     false,
     null
@@ -30046,7 +30046,7 @@
    ],
    "4871145": [
     "Josh Giddey",
-    0.09,
+    0.094,
     null,
     false,
     null
@@ -30604,13 +30604,6 @@
    ]
   ],
   "players": {
-   "2595516": [
-    "Norman Powell",
-    0.087,
-    null,
-    false,
-    null
-   ],
    "3032977": [
     "Giannis Antetokounmpo",
     0.137,
@@ -30639,30 +30632,37 @@
     false,
     null
    ],
+   "4278067": [
+    "Nic Claxton",
+    0.073,
+    null,
+    false,
+    null
+   ],
    "4397189": [
     "Jalen Smith",
-    0.093,
+    0.097,
     null,
     false,
     null
    ],
    "4432822": [
     "Isaac Okoro",
-    0.062,
+    0.065,
     null,
     false,
     null
    ],
    "4711294": [
     "Matas Buzelis",
-    0.072,
+    0.076,
     null,
     false,
     null
    ],
    "4871145": [
     "Josh Giddey",
-    0.087,
+    0.09,
     null,
     false,
     null
