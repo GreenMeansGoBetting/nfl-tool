@@ -6239,6 +6239,11 @@
     "bet365"
    ]
   },
+  "result": {
+   "scorer": "4395630",
+   "team": "SA",
+   "tip": "SA"
+  },
   "tip_home": 0.143
  },
  "401909843": {
@@ -29240,7 +29245,7 @@
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.079,
+    0.078,
     null,
     false,
     null
@@ -29602,7 +29607,7 @@
     "fanduel"
    ]
   },
-  "tip_home": 0.466
+  "tip_home": 0.467
  },
  "401910097": {
   "away": "ATL",
@@ -29691,12 +29696,12 @@
     null
    ]
   },
-  "tip_home": 0.678
+  "tip_home": 0.679
  },
  "401910098": {
   "away": "BOS",
   "date": "2026-12-13",
-  "first_home": 0.525,
+  "first_home": 0.526,
   "home": "BKN",
   "jumpers": [
    [
@@ -29718,35 +29723,35 @@
    ],
    "3078576": [
     "Derrick White",
-    0.089,
+    0.088,
     null,
     false,
     null
    ],
    "4065648": [
     "Jayson Tatum",
-    0.124,
+    0.122,
     null,
     false,
     null
    ],
    "4251": [
     "Paul George",
-    0.124,
+    0.121,
     null,
     false,
     null
    ],
    "4278104": [
     "Michael Porter Jr.",
-    0.107,
+    0.108,
     null,
     false,
     null
    ],
    "4397424": [
     "Neemias Queta",
-    0.062,
+    0.067,
     null,
     false,
     null
@@ -29760,7 +29765,7 @@
    ],
    "4683689": [
     "Jordan Walsh",
-    0.058,
+    0.056,
     null,
     false,
     null
@@ -29780,7 +29785,7 @@
     null
    ]
   },
-  "tip_home": 0.575
+  "tip_home": 0.579
  },
  "401910099": {
   "away": "TOR",
@@ -30052,7 +30057,7 @@
  "401910102": {
   "away": "LAC",
   "date": "2026-12-13",
-  "first_home": 0.573,
+  "first_home": 0.574,
   "home": "SA",
   "jumpers": [
    [
@@ -30095,14 +30100,14 @@
    ],
    "4395630": [
     "Devin Vassell",
-    0.093,
+    0.098,
     null,
     false,
     null
    ],
    "4396907": [
     "Darius Garland",
-    0.102,
+    0.101,
     null,
     false,
     null
@@ -30116,27 +30121,27 @@
    ],
    "4845367": [
     "Stephon Castle",
-    0.101,
+    0.1,
     null,
     false,
     null
    ],
    "5037871": [
     "Dylan Harper",
-    0.093,
+    0.092,
     null,
     false,
     null
    ],
    "5104157": [
     "Victor Wembanyama",
-    0.145,
+    0.143,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.72
+  "tip_home": 0.724
  },
  "401910103": {
   "away": "NO",
