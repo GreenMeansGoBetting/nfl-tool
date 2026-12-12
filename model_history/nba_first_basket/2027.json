@@ -29360,8 +29360,15 @@
   "players": {
    "3032977": [
     "Giannis Antetokounmpo",
-    0.127,
+    0.126,
     450,
+    false,
+    "fanduel"
+   ],
+   "3059319": [
+    "Andrew Wiggins",
+    0.084,
+    1000,
     false,
     "fanduel"
    ],
@@ -29402,28 +29409,21 @@
    ],
    "4066261": [
     "Bam Adebayo",
-    0.124,
+    0.122,
     550,
     false,
     "fanduel"
    ],
    "4278053": [
     "Davion Mitchell",
-    0.091,
+    0.09,
     950,
     false,
     "draftkings"
    ],
-   "4601025": [
-    "Pelle Larsson",
-    0.08,
-    null,
-    false,
-    null
-   ],
    "6475": [
     "Klay Thompson",
-    0.09,
+    0.089,
     910,
     false,
     "draftkings"
@@ -30613,21 +30613,28 @@
    ],
    "3032977": [
     "Giannis Antetokounmpo",
-    0.139,
+    0.137,
+    null,
+    false,
+    null
+   ],
+   "3059319": [
+    "Andrew Wiggins",
+    0.092,
     null,
     false,
     null
    ],
    "4066261": [
     "Bam Adebayo",
-    0.135,
+    0.134,
     null,
     false,
     null
    ],
    "4278053": [
     "Davion Mitchell",
-    0.099,
+    0.098,
     null,
     false,
     null
@@ -30642,13 +30649,6 @@
    "4432822": [
     "Isaac Okoro",
     0.062,
-    null,
-    false,
-    null
-   ],
-   "4601025": [
-    "Pelle Larsson",
-    0.088,
     null,
     false,
     null
@@ -30669,7 +30669,7 @@
    ],
    "6475": [
     "Klay Thompson",
-    0.099,
+    0.098,
     null,
     false,
     null
