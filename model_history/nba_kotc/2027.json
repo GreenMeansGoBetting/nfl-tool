@@ -19230,14 +19230,14 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.2062,
+    "lead": 0.2066,
     "name": "Giannis Antetokounmpo",
     "proj": 45.5,
     "team": "MIA"
    },
    {
     "id": "3112335",
-    "lead": 0.1351,
+    "lead": 0.1356,
     "name": "Nikola Jokic",
     "proj": 43.0,
     "team": "DEN"
@@ -19251,30 +19251,30 @@
    },
    {
     "id": "4683021",
-    "lead": 0.0777,
+    "lead": 0.0784,
     "name": "Deni Avdija",
     "proj": 38.9,
     "team": "POR"
    },
    {
     "id": "3975",
-    "lead": 0.0702,
+    "lead": 0.0703,
     "name": "Stephen Curry",
     "proj": 38.4,
     "team": "GS"
    },
    {
     "id": "3136195",
-    "lead": 0.0689,
+    "lead": 0.0693,
     "name": "Karl-Anthony Towns",
     "proj": 38.7,
     "team": "NY"
    },
    {
     "id": "6583",
-    "lead": 0.0544,
+    "lead": 0.0532,
     "name": "Anthony Davis",
-    "proj": 37.6,
+    "proj": 37.5,
     "team": "WSH"
    },
    {
@@ -19286,7 +19286,7 @@
    },
    {
     "id": "3934672",
-    "lead": 0.0373,
+    "lead": 0.0376,
     "name": "Jalen Brunson",
     "proj": 35.4,
     "team": "NY"
@@ -19300,7 +19300,7 @@
    },
    {
     "id": "3908809",
-    "lead": 0.0305,
+    "lead": 0.0307,
     "name": "Donovan Mitchell",
     "proj": 35.4,
     "team": "CLE"
@@ -19334,13 +19334,6 @@
     "team": "PHX"
    },
    {
-    "id": "3992",
-    "lead": 0.0112,
-    "name": "James Harden",
-    "proj": 31.4,
-    "team": "CLE"
-   },
-   {
     "id": "3059318",
     "lead": 0.0108,
     "name": "Joel Embiid",
@@ -19348,17 +19341,24 @@
     "team": "PHI"
    },
    {
+    "id": "3992",
+    "lead": 0.0103,
+    "name": "James Harden",
+    "proj": 31.3,
+    "team": "CLE"
+   },
+   {
     "id": "5175737",
-    "lead": 0.01,
+    "lead": 0.0101,
     "name": "Yaxel Lendeborg",
     "proj": 31.0,
     "team": "GS"
    },
    {
     "id": "4396971",
-    "lead": 0.0091,
+    "lead": 0.0087,
     "name": "Naz Reid",
-    "proj": 30.7,
+    "proj": 30.6,
     "team": "CHA"
    },
    {
@@ -19370,9 +19370,9 @@
    },
    {
     "id": "5142718",
-    "lead": 0.0063,
+    "lead": 0.0057,
     "name": "AJ Dybantsa",
-    "proj": 29.3,
+    "proj": 29.2,
     "team": "WSH"
    },
    {
@@ -19407,7 +19407,7 @@
     "id": "4433287",
     "lead": 0.0039,
     "name": "Brandon Miller",
-    "proj": 26.5,
+    "proj": 26.4,
     "team": "CHA"
    },
    {
@@ -19419,9 +19419,9 @@
    },
    {
     "id": "4395651",
-    "lead": 0.003,
+    "lead": 0.0029,
     "name": "Coby White",
-    "proj": 26.8,
+    "proj": 26.7,
     "team": "CHA"
    },
    {
@@ -19440,7 +19440,7 @@
    },
    {
     "id": "5174563",
-    "lead": 0.0018,
+    "lead": 0.0019,
     "name": "Kyshawn George",
     "proj": 26.8,
     "team": "WSH"
@@ -19454,9 +19454,9 @@
    },
    {
     "id": "4433249",
-    "lead": 0.0015,
+    "lead": 0.0014,
     "name": "Moussa Diabate",
-    "proj": 26.0,
+    "proj": 25.9,
     "team": "CHA"
    },
    {
@@ -19484,7 +19484,7 @@
     "id": "5124612",
     "lead": 0.0009,
     "name": "VJ Edgecombe",
-    "proj": 23.7,
+    "proj": 23.6,
     "team": "PHI"
    },
    {
@@ -19554,7 +19554,7 @@
     "id": "4869342",
     "lead": 0.0003,
     "name": "Dyson Daniels",
-    "proj": 23.8,
+    "proj": 23.7,
     "team": "ATL"
    },
    {
@@ -19575,7 +19575,7 @@
     "id": "4397886",
     "lead": 0.0003,
     "name": "Charles Bassey",
-    "proj": 20.4,
+    "proj": 20.3,
     "team": "GS"
    },
    {
@@ -19614,6 +19614,13 @@
     "team": "MIL"
    },
    {
+    "id": "3062679",
+    "lead": 0.0002,
+    "name": "Josh Hart",
+    "proj": 21.0,
+    "team": "NY"
+   },
+   {
     "id": "3907497",
     "lead": 0.0002,
     "name": "Dejounte Murray",
@@ -19633,13 +19640,6 @@
     "name": "Ryan Rollins",
     "proj": 19.7,
     "team": "MIL"
-   },
-   {
-    "id": "3062679",
-    "lead": 0.0001,
-    "name": "Josh Hart",
-    "proj": 21.0,
-    "team": "NY"
    },
    {
     "id": "4432847",
@@ -20021,7 +20021,7 @@
     "id": "4395712",
     "lead": 0.0,
     "name": "Andrew Nembhard",
-    "proj": 19.9,
+    "proj": 20.0,
     "team": "IND"
    },
    {
