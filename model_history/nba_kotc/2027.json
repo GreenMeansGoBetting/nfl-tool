@@ -19251,7 +19251,7 @@
    },
    {
     "id": "4683021",
-    "lead": 0.0775,
+    "lead": 0.0777,
     "name": "Deni Avdija",
     "proj": 38.9,
     "team": "POR"
@@ -19272,17 +19272,10 @@
    },
    {
     "id": "6583",
-    "lead": 0.0543,
+    "lead": 0.0544,
     "name": "Anthony Davis",
     "proj": 37.6,
     "team": "WSH"
-   },
-   {
-    "id": "3934672",
-    "lead": 0.0382,
-    "name": "Jalen Brunson",
-    "proj": 35.5,
-    "team": "NY"
    },
    {
     "id": "3936299",
@@ -19290,6 +19283,13 @@
     "name": "Jamal Murray",
     "proj": 36.0,
     "team": "DEN"
+   },
+   {
+    "id": "3934672",
+    "lead": 0.0373,
+    "name": "Jalen Brunson",
+    "proj": 35.4,
+    "team": "NY"
    },
    {
     "id": "4701230",
@@ -19342,7 +19342,7 @@
    },
    {
     "id": "3059318",
-    "lead": 0.0106,
+    "lead": 0.0108,
     "name": "Joel Embiid",
     "proj": 31.5,
     "team": "PHI"
@@ -19391,7 +19391,7 @@
    },
    {
     "id": "4066261",
-    "lead": 0.0041,
+    "lead": 0.0042,
     "name": "Bam Adebayo",
     "proj": 28.3,
     "team": "MIA"
@@ -19405,7 +19405,7 @@
    },
    {
     "id": "4433287",
-    "lead": 0.0038,
+    "lead": 0.0039,
     "name": "Brandon Miller",
     "proj": 26.5,
     "team": "CHA"
@@ -19505,7 +19505,7 @@
     "id": "3934719",
     "lead": 0.0006,
     "name": "OG Anunoby",
-    "proj": 24.2,
+    "proj": 24.1,
     "team": "NY"
    },
    {
