@@ -29934,14 +29934,14 @@
   "players": {
    "3133603": [
     "Kelly Oubre Jr.",
-    0.11,
+    0.107,
     null,
     false,
     null
    ],
    "3149673": [
     "Pascal Siakam",
-    0.135,
+    0.13,
     600,
     false,
     "fanduel"
@@ -29960,6 +29960,13 @@
     false,
     "bet365"
    ],
+   "4017837": [
+    "Ivica Zubac",
+    0.11,
+    600,
+    false,
+    "hard_rock"
+   ],
    "4066372": [
     "Kevin Huerter",
     0.086,
@@ -29969,24 +29976,17 @@
    ],
    "4395712": [
     "Andrew Nembhard",
-    0.113,
+    0.11,
     1000,
     true,
     "bet365"
    ],
    "4396909": [
     "Aaron Nesmith",
-    0.084,
+    0.085,
     1100,
     false,
     "fanduel"
-   ],
-   "4396993": [
-    "Tyrese Haliburton",
-    0.1,
-    800,
-    false,
-    "bet365"
    ],
    "4684742": [
     "Ausar Thompson",
