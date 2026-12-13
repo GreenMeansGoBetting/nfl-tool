@@ -42772,36 +42772,36 @@
     "Luke Kornet",
     "SA",
     "LAC",
-    0.1739,
+    0.1736,
     "over",
     true,
-    7.5,
-    -103,
-    "novig"
+    6.5,
+    105,
+    "fliff"
    ],
    [
     "3936099",
     "Derrick Jones Jr.",
     "LAC",
     "SA",
-    -0.0953,
+    -0.0944,
     "under",
     false,
     8.5,
-    -111,
-    "prophetx"
+    -113,
+    "fanduel"
    ],
    [
     "4592479",
     "Julian Champagnie",
     "SA",
     "LAC",
-    0.053,
+    0.0525,
     "over",
     false,
-    12.5,
-    107,
-    "novig"
+    11.5,
+    101,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -42810,11 +42810,11 @@
     "Brandon Ingram",
     "LAC",
     "SA",
-    -0.0597,
+    -0.0606,
     "under",
     false,
     1.5,
-    102,
+    -111,
     "fanduel"
    ],
    [
@@ -42822,23 +42822,23 @@
     "Darius Garland",
     "LAC",
     "SA",
-    -0.069,
+    -0.07,
     "under",
     false,
     2.5,
-    -130,
-    "fanduel"
+    -153,
+    "draftkings"
    ],
    [
     "4592479",
     "Julian Champagnie",
     "SA",
     "LAC",
-    0.0714,
+    0.0701,
     "over",
     false,
     2.5,
-    -134,
+    -123,
     "novig"
    ],
    [
@@ -42846,24 +42846,24 @@
     "Victor Wembanyama",
     "SA",
     "LAC",
-    -0.3858,
+    -0.3843,
     "under",
     true,
     2.5,
-    -185,
-    "fliff"
+    -131,
+    "novig"
    ],
    [
     "5254165",
     "Keaton Wagler",
     "LAC",
     "SA",
-    -0.0561,
+    -0.0568,
     "under",
     false,
     0.5,
-    160,
-    "betmgm"
+    148,
+    "draftkings"
    ]
   ]
  },
@@ -42875,47 +42875,47 @@
     "Zach LaVine",
     "SAC",
     "NO",
-    -0.1545,
+    -0.1543,
     "under",
     true,
     14.5,
-    113,
-    "prophetx"
+    114,
+    "novig"
    ],
    [
     "4065732",
     "De'Andre Hunter",
     "SAC",
     "NO",
-    0.0871,
+    0.0866,
     "over",
     false,
     15.5,
-    -105,
-    "novig"
+    -106,
+    "prophetx"
    ],
    [
     "4277813",
     "Herbert Jones",
     "NO",
     "SAC",
-    0.0732,
+    0.0737,
     "over",
     false,
     5.5,
-    -116,
-    "prophetx"
+    -114,
+    "novig"
    ],
    [
     "4431679",
     "Precious Achiuwa",
     "SAC",
     "NO",
-    -0.116,
+    -0.1153,
     "under",
     false,
     10.5,
-    -102,
+    -106,
     "caesars"
    ],
    [
@@ -42923,7 +42923,7 @@
     "Keegan Murray",
     "SAC",
     "NO",
-    -0.1402,
+    -0.1396,
     "under",
     true,
     13.5,
@@ -42935,11 +42935,11 @@
     "Darius Acuff Jr.",
     "SAC",
     "NO",
-    0.1279,
+    0.1277,
     "over",
     true,
     25.5,
-    -104,
+    -102,
     "fanduel"
    ]
   ],
@@ -42949,23 +42949,23 @@
     "Zach LaVine",
     "SAC",
     "NO",
-    -0.0739,
+    -0.0752,
     "under",
     false,
     1.5,
-    146,
-    "prophetx"
+    149,
+    "novig"
    ],
    [
     "4065732",
     "De'Andre Hunter",
     "SAC",
     "NO",
-    0.0665,
+    0.0655,
     "over",
     false,
     1.5,
-    -148,
+    -155,
     "novig"
    ],
    [
@@ -42973,11 +42973,11 @@
     "Herbert Jones",
     "NO",
     "SAC",
-    0.0551,
+    0.0547,
     "over",
     false,
     0.5,
-    -187,
+    -191,
     "novig"
    ],
    [
@@ -42985,11 +42985,11 @@
     "Zion Williamson",
     "NO",
     "SAC",
-    0.1467,
+    0.1458,
     "over",
     true,
     0.5,
-    180,
+    176,
     "novig"
    ],
    [
@@ -42997,7 +42997,7 @@
     "Darius Acuff Jr.",
     "SAC",
     "NO",
-    0.1156,
+    0.1145,
     "over",
     false,
     2.5,
