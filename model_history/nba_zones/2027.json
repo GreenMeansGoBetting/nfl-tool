@@ -41969,21 +41969,21 @@
     "Robert Williams III",
     "POR",
     "ATL",
-    0.1071,
+    0.1064,
     "over",
     false,
     6.5,
-    126,
-    "novig"
+    115,
+    "betmgm"
    ],
    [
     "4278039",
     "Nickeil Alexander-Walker",
     "ATL",
     "POR",
-    -0.12,
+    -0.1196,
     "under",
-    true,
+    false,
     20.5,
     -113,
     "pinnacle"
@@ -41993,31 +41993,31 @@
     "Corey Kispert",
     "ATL",
     "POR",
-    -0.1403,
+    -0.1399,
     "under",
     true,
     9.5,
-    -101,
-    "novig"
+    -104,
+    "fanduel"
    ],
    [
     "4397183",
     "Aaron Wiggins",
     "ATL",
     "POR",
-    -0.0869,
+    -0.0866,
     "under",
     false,
     14.5,
-    -101,
-    "novig"
+    -109,
+    "draftkings"
    ],
    [
     "4701230",
     "Jalen Johnson",
     "ATL",
     "POR",
-    -0.0694,
+    -0.069,
     "under",
     false,
     21.5,
@@ -42029,7 +42029,7 @@
     "Dyson Daniels",
     "ATL",
     "POR",
-    -0.085,
+    -0.0845,
     "under",
     false,
     10.5,
@@ -42041,23 +42041,23 @@
     "Donovan Clingan",
     "POR",
     "ATL",
-    0.0723,
+    0.072,
     "over",
     false,
     12.5,
-    121,
-    "novig"
+    105,
+    "prophetx"
    ],
    [
     "5106262",
     "Zuby Ejiofor",
     "ATL",
     "POR",
-    -0.0567,
+    -0.0558,
     "under",
     false,
     4.5,
-    -160,
+    -166,
     "4cx"
    ],
    [
@@ -42065,12 +42065,12 @@
     "Kingston Flemings",
     "ATL",
     "POR",
-    -0.0756,
+    -0.0752,
     "under",
     false,
     7.5,
-    101,
-    "draftkings"
+    103,
+    "prophetx"
    ]
   ],
   "threes": [
@@ -42083,7 +42083,7 @@
     "under",
     true,
     2.5,
-    120,
+    122,
     "fanduel"
    ],
    [
@@ -42091,12 +42091,12 @@
     "Ja Morant",
     "POR",
     "ATL",
-    -0.1538,
+    -0.1537,
     "under",
     true,
     1.5,
-    -116,
-    "novig"
+    -121,
+    "draftkings"
    ],
    [
     "4280151",
@@ -42115,11 +42115,11 @@
     "Aaron Wiggins",
     "ATL",
     "POR",
-    -0.1449,
+    -0.145,
     "under",
     true,
     2.5,
-    -102,
+    -107,
     "draftkings"
    ],
    [
@@ -42127,7 +42127,7 @@
     "Onyeka Okongwu",
     "ATL",
     "POR",
-    0.1081,
+    0.109,
     "over",
     false,
     1.5,
@@ -42143,39 +42143,39 @@
     "under",
     true,
     1.5,
-    129,
-    "novig"
+    126,
+    "pinnacle"
    ],
    [
     "4701230",
     "Jalen Johnson",
     "ATL",
     "POR",
-    -0.0762,
+    -0.0759,
     "under",
     false,
     1.5,
-    -153,
-    "prophetx"
+    -155,
+    "betmgm"
    ],
    [
     "5081727",
     "Sidy Cissoko",
     "POR",
     "ATL",
-    -0.0939,
+    -0.0936,
     "under",
     false,
     1.5,
-    -155,
-    "novig"
+    -168,
+    "4cx"
    ],
    [
     "5149077",
     "Kingston Flemings",
     "ATL",
     "POR",
-    -0.1838,
+    -0.1836,
     "under",
     true,
     0.5,
