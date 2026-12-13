@@ -30164,16 +30164,23 @@
    ]
   ],
   "players": {
+   "3064440": [
+    "Zach LaVine",
+    0.09,
+    null,
+    false,
+    null
+   ],
    "3155942": [
     "Domantas Sabonis",
-    0.114,
+    0.115,
     560,
     false,
     "draftkings"
    ],
    "4065732": [
     "De'Andre Hunter",
-    0.093,
+    0.092,
     810,
     false,
     "draftkings"
@@ -30199,13 +30206,6 @@
     false,
     null
    ],
-   "4431679": [
-    "Precious Achiuwa",
-    0.087,
-    null,
-    false,
-    null
-   ],
    "4437244": [
     "Jalen Green",
     0.1,
@@ -30215,14 +30215,14 @@
    ],
    "4594327": [
     "Keegan Murray",
-    0.08,
+    0.078,
     900,
     false,
     "thescore"
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.108,
+    0.107,
     850,
     false,
     "bet365"
