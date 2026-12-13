@@ -19655,56 +19655,56 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.3075,
+    "lead": 0.3061,
     "name": "Victor Wembanyama",
     "proj": 49.2,
     "team": "SA"
    },
    {
     "id": "4433134",
-    "lead": 0.1491,
+    "lead": 0.1508,
     "name": "Scottie Barnes",
-    "proj": 43.0,
+    "proj": 43.1,
     "team": "TOR"
    },
    {
     "id": "4278073",
-    "lead": 0.1234,
+    "lead": 0.1251,
     "name": "Shai Gilgeous-Alexander",
-    "proj": 41.6,
+    "proj": 41.7,
     "team": "OKC"
    },
    {
     "id": "4871144",
-    "lead": 0.1009,
+    "lead": 0.1007,
     "name": "Alperen Sengun",
     "proj": 40.4,
     "team": "HOU"
    },
    {
     "id": "4065648",
-    "lead": 0.0894,
+    "lead": 0.0887,
     "name": "Jayson Tatum",
     "proj": 39.7,
     "team": "BOS"
    },
    {
     "id": "5142620",
-    "lead": 0.0583,
+    "lead": 0.058,
     "name": "Darius Acuff Jr.",
     "proj": 37.2,
     "team": "SAC"
    },
    {
     "id": "4395628",
-    "lead": 0.0309,
+    "lead": 0.0307,
     "name": "Zion Williamson",
     "proj": 33.9,
     "team": "NO"
    },
    {
     "id": "3155942",
-    "lead": 0.0198,
+    "lead": 0.0197,
     "name": "Domantas Sabonis",
     "proj": 32.5,
     "team": "SAC"
@@ -19718,7 +19718,7 @@
    },
    {
     "id": "3064514",
-    "lead": 0.0164,
+    "lead": 0.0163,
     "name": "Julius Randle",
     "proj": 32.5,
     "team": "BKN"
@@ -19732,14 +19732,14 @@
    },
    {
     "id": "4395625",
-    "lead": 0.0131,
+    "lead": 0.013,
     "name": "RJ Barrett",
     "proj": 31.9,
     "team": "TOR"
    },
    {
     "id": "3149673",
-    "lead": 0.0102,
+    "lead": 0.0101,
     "name": "Pascal Siakam",
     "proj": 30.7,
     "team": "IND"
@@ -19774,7 +19774,7 @@
    },
    {
     "id": "3913176",
-    "lead": 0.0045,
+    "lead": 0.0044,
     "name": "Brandon Ingram",
     "proj": 27.5,
     "team": "LAC"
@@ -19844,9 +19844,9 @@
    },
    {
     "id": "5107199",
-    "lead": 0.0008,
+    "lead": 0.0007,
     "name": "Daniss Jenkins",
-    "proj": 22.6,
+    "proj": 22.5,
     "team": "DET"
    },
    {
@@ -19892,13 +19892,6 @@
     "team": "BOS"
    },
    {
-    "id": "2991230",
-    "lead": 0.0003,
-    "name": "Fred VanVleet",
-    "proj": 21.7,
-    "team": "HOU"
-   },
-   {
     "id": "4397136",
     "lead": 0.0003,
     "name": "Saddiq Bey",
@@ -19911,6 +19904,13 @@
     "name": "De'Andre Hunter",
     "proj": 23.0,
     "team": "SAC"
+   },
+   {
+    "id": "2991230",
+    "lead": 0.0002,
+    "name": "Fred VanVleet",
+    "proj": 21.7,
+    "team": "HOU"
    },
    {
     "id": "4869780",
@@ -19930,7 +19930,7 @@
     "id": "4017837",
     "lead": 0.0001,
     "name": "Ivica Zubac",
-    "proj": 23.1,
+    "proj": 23.0,
     "team": "IND"
    },
    {
@@ -19958,7 +19958,7 @@
     "id": "4395712",
     "lead": 0.0,
     "name": "Andrew Nembhard",
-    "proj": 19.9,
+    "proj": 19.8,
     "team": "IND"
    },
    {
@@ -19993,7 +19993,7 @@
     "id": "3157465",
     "lead": 0.0,
     "name": "Duncan Robinson",
-    "proj": 19.2,
+    "proj": 19.1,
     "team": "DET"
    },
    {
