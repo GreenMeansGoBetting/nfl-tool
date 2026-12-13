@@ -19830,9 +19830,9 @@
    },
    {
     "id": "4397688",
-    "lead": 0.0013,
+    "lead": 0.0014,
     "name": "Trey Murphy III",
-    "proj": 24.6,
+    "proj": 24.7,
     "team": "BKN"
    },
    {
@@ -19871,13 +19871,6 @@
     "team": "NO"
    },
    {
-    "id": "4017837",
-    "lead": 0.0003,
-    "name": "Ivica Zubac",
-    "proj": 23.0,
-    "team": "IND"
-   },
-   {
     "id": "5174983",
     "lead": 0.0003,
     "name": "Aday Mara",
@@ -19897,6 +19890,13 @@
     "name": "Fred VanVleet",
     "proj": 21.7,
     "team": "HOU"
+   },
+   {
+    "id": "4017837",
+    "lead": 0.0002,
+    "name": "Ivica Zubac",
+    "proj": 23.0,
+    "team": "IND"
    },
    {
     "id": "5107199",
@@ -19993,7 +19993,7 @@
     "id": "4066354",
     "lead": 0.0,
     "name": "Payton Pritchard",
-    "proj": 20.2,
+    "proj": 20.3,
     "team": "BOS"
    },
    {
