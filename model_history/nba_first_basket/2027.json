@@ -29261,6 +29261,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "4432165",
+   "team": "ORL",
+   "tip": "ORL"
+  },
   "tip_home": 0.526
  },
  "401910093": {
@@ -29349,6 +29354,11 @@
     false,
     "fanduel"
    ]
+  },
+  "result": {
+   "scorer": "4997536",
+   "team": "GS",
+   "tip": "GS"
   },
   "tip_home": 0.555
  },
@@ -29711,7 +29721,7 @@
  "401910098": {
   "away": "BOS",
   "date": "2026-12-13",
-  "first_home": 0.527,
+  "first_home": 0.526,
   "home": "BKN",
   "jumpers": [
    [
@@ -29733,7 +29743,7 @@
    ],
    "3078576": [
     "Derrick White",
-    0.087,
+    0.088,
     null,
     false,
     null
@@ -29747,7 +29757,7 @@
    ],
    "4251": [
     "Paul George",
-    0.121,
+    0.122,
     null,
     false,
     null
@@ -29795,7 +29805,7 @@
     null
    ]
   },
-  "tip_home": 0.58
+  "tip_home": 0.579
  },
  "401910099": {
   "away": "TOR",
@@ -29884,12 +29894,12 @@
     null
    ]
   },
-  "tip_home": 0.428
+  "tip_home": 0.427
  },
  "401910100": {
   "away": "DET",
   "date": "2026-12-13",
-  "first_home": 0.566,
+  "first_home": 0.565,
   "home": "IND",
   "jumpers": [
    [
@@ -29946,7 +29956,7 @@
    ],
    "4396909": [
     "Aaron Nesmith",
-    0.085,
+    0.084,
     null,
     false,
     null
@@ -29973,12 +29983,12 @@
     null
    ]
   },
-  "tip_home": 0.699
+  "tip_home": 0.697
  },
  "401910101": {
   "away": "HOU",
   "date": "2026-12-13",
-  "first_home": 0.433,
+  "first_home": 0.432,
   "home": "CHI",
   "jumpers": [
    [
@@ -30062,7 +30072,7 @@
     null
    ]
   },
-  "tip_home": 0.297
+  "tip_home": 0.296
  },
  "401910102": {
   "away": "LAC",
@@ -30240,7 +30250,7 @@
     "draftkings"
    ]
   },
-  "tip_home": 0.508
+  "tip_home": 0.509
  },
  "401910104": {
   "away": "TOR",
@@ -30260,7 +30270,7 @@
   "players": {
    "3032979": [
     "Dennis Schroder",
-    0.092,
+    0.091,
     null,
     false,
     null
@@ -30281,7 +30291,7 @@
    ],
    "4395651": [
     "Coby White",
-    0.11,
+    0.109,
     null,
     false,
     null
@@ -30334,7 +30344,7 @@
  "401910105": {
   "away": "BKN",
   "date": "2026-12-14",
-  "first_home": 0.473,
+  "first_home": 0.474,
   "home": "DET",
   "jumpers": [
    [
@@ -30391,7 +30401,7 @@
    ],
    "4684742": [
     "Ausar Thompson",
-    0.093,
+    0.094,
     null,
     false,
     null
@@ -30418,12 +30428,12 @@
     null
    ]
   },
-  "tip_home": 0.419
+  "tip_home": 0.42
  },
  "401910106": {
   "away": "PHI",
   "date": "2026-12-14",
-  "first_home": 0.491,
+  "first_home": 0.495,
   "home": "ORL",
   "jumpers": [
    [
@@ -30438,42 +30448,42 @@
   "players": {
    "1966": [
     "LeBron James",
-    0.1,
+    0.098,
     null,
     false,
     null
    ],
    "3059318": [
     "Joel Embiid",
-    0.094,
+    0.098,
     null,
     false,
     null
    ],
    "4066320": [
     "Desmond Bane",
-    0.122,
+    0.119,
     null,
     false,
     null
    ],
    "4277847": [
     "Wendell Carter Jr.",
-    0.102,
+    0.099,
     null,
     false,
     null
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.12,
+    0.118,
     null,
     false,
     null
    ],
    "4432165": [
     "Jalen Suggs",
-    0.07,
+    0.08,
     null,
     false,
     null
@@ -30494,25 +30504,25 @@
    ],
    "4870562": [
     "Dominick Barlow",
-    0.097,
+    0.094,
     null,
     false,
     null
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.079,
+    0.077,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.473
+  "tip_home": 0.484
  },
  "401910107": {
   "away": "WSH",
   "date": "2026-12-14",
-  "first_home": 0.445,
+  "first_home": 0.446,
   "home": "BOS",
   "jumpers": [
    [
@@ -30596,7 +30606,7 @@
     null
    ]
   },
-  "tip_home": 0.336
+  "tip_home": 0.337
  },
  "401910108": {
   "away": "MIA",
@@ -30774,12 +30784,12 @@
     null
    ]
   },
-  "tip_home": 0.338
+  "tip_home": 0.339
  },
  "401910110": {
   "away": "GS",
   "date": "2026-12-14",
-  "first_home": 0.491,
+  "first_home": 0.483,
   "home": "MEM",
   "jumpers": [
    [
@@ -30794,76 +30804,76 @@
   "players": {
    "3975": [
     "Stephen Curry",
-    0.121,
+    0.12,
     null,
     false,
     null
    ],
    "4066436": [
     "De'Anthony Melton",
-    0.085,
+    0.086,
     null,
     false,
     null
    ],
    "4432810": [
     "Isaiah Stewart",
-    0.096,
+    0.094,
     null,
     false,
     null
    ],
    "4433083": [
     "Cam Spencer",
-    0.087,
+    0.085,
     null,
     false,
     null
    ],
    "4600663": [
     "Zach Edey",
-    0.101,
+    0.099,
     null,
     false,
     null
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.116,
+    0.115,
     null,
     false,
     null
    ],
    "4903027": [
     "Cedric Coward",
-    0.1,
+    0.099,
     null,
     false,
     null
    ],
    "4997536": [
     "Gui Santos",
-    0.071,
+    0.079,
     null,
     false,
     null
    ],
    "5112087": [
     "Jaylen Wells",
-    0.088,
+    0.086,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.095,
+    0.096,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.474
+  "tip_home": 0.448
  },
  "401910111": {
   "away": "NY",
@@ -30897,7 +30907,7 @@
    ],
    "3136195": [
     "Karl-Anthony Towns",
-    0.094,
+    0.093,
     null,
     false,
     null
@@ -30952,7 +30962,7 @@
     null
    ]
   },
-  "tip_home": 0.541
+  "tip_home": 0.542
  },
  "401910112": {
   "away": "ATL",
@@ -31000,53 +31010,53 @@
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
-    0.111,
+    0.12,
+    null,
+    false,
+    null
+   ],
+   "4397183": [
+    "Aaron Wiggins",
+    0.098,
     null,
     false,
     null
    ],
    "4431680": [
     "Onyeka Okongwu",
-    0.088,
+    0.094,
     null,
     false,
     null
    ],
    "4601023": [
     "Oso Ighodaro",
-    0.074,
-    null,
-    false,
-    null
-   ],
-   "4701230": [
-    "Jalen Johnson",
-    0.127,
+    0.075,
     null,
     false,
     null
    ],
    "4869342": [
     "Dyson Daniels",
-    0.093,
+    0.102,
     null,
     false,
     null
    ],
    "5149077": [
     "Kingston Flemings",
-    0.076,
+    0.08,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.454
+  "tip_home": 0.455
  },
  "401910113": {
   "away": "MIN",
   "date": "2026-12-14",
-  "first_home": 0.47,
+  "first_home": 0.471,
   "home": "UTAH",
   "jumpers": [
    [
@@ -31082,7 +31092,7 @@
    ],
    "4397002": [
     "Ayo Dosunmu",
-    0.107,
+    0.106,
     null,
     false,
     null
@@ -31130,7 +31140,7 @@
     null
    ]
   },
-  "tip_home": 0.41
+  "tip_home": 0.411
  },
  "401910114": {
   "away": "NO",
