@@ -19655,24 +19655,31 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.3143,
+    "lead": 0.3146,
     "name": "Victor Wembanyama",
     "proj": 49.5,
     "team": "SA"
    },
    {
     "id": "4433134",
-    "lead": 0.149,
+    "lead": 0.1492,
     "name": "Scottie Barnes",
     "proj": 43.3,
     "team": "TOR"
    },
    {
     "id": "4278073",
-    "lead": 0.1247,
+    "lead": 0.1248,
     "name": "Shai Gilgeous-Alexander",
     "proj": 41.8,
     "team": "OKC"
+   },
+   {
+    "id": "4871144",
+    "lead": 0.0939,
+    "name": "Alperen Sengun",
+    "proj": 40.4,
+    "team": "HOU"
    },
    {
     "id": "4065648",
@@ -19680,13 +19687,6 @@
     "name": "Jayson Tatum",
     "proj": 40.3,
     "team": "BOS"
-   },
-   {
-    "id": "4871144",
-    "lead": 0.0936,
-    "name": "Alperen Sengun",
-    "proj": 40.4,
-    "team": "HOU"
    },
    {
     "id": "5142620",
@@ -19697,14 +19697,14 @@
    },
    {
     "id": "4395628",
-    "lead": 0.0264,
+    "lead": 0.0265,
     "name": "Zion Williamson",
     "proj": 33.8,
     "team": "NO"
    },
    {
     "id": "4845367",
-    "lead": 0.0227,
+    "lead": 0.0229,
     "name": "Stephon Castle",
     "proj": 32.6,
     "team": "SA"
@@ -19732,23 +19732,23 @@
    },
    {
     "id": "3202",
-    "lead": 0.0134,
+    "lead": 0.0135,
     "name": "Kevin Durant",
     "proj": 31.4,
     "team": "HOU"
    },
    {
     "id": "3149673",
-    "lead": 0.0119,
+    "lead": 0.0112,
     "name": "Pascal Siakam",
-    "proj": 30.9,
+    "proj": 30.7,
     "team": "IND"
    },
    {
     "id": "4396993",
-    "lead": 0.0072,
+    "lead": 0.0068,
     "name": "Tyrese Haliburton",
-    "proj": 30.3,
+    "proj": 30.1,
     "team": "IND"
    },
    {
@@ -19823,9 +19823,9 @@
    },
    {
     "id": "4684742",
-    "lead": 0.0016,
+    "lead": 0.0015,
     "name": "Ausar Thompson",
-    "proj": 25.9,
+    "proj": 25.6,
     "team": "DET"
    },
    {
@@ -19867,7 +19867,7 @@
     "id": "5107199",
     "lead": 0.0003,
     "name": "Daniss Jenkins",
-    "proj": 22.7,
+    "proj": 22.5,
     "team": "DET"
    },
    {
@@ -19930,7 +19930,7 @@
     "id": "4017837",
     "lead": 0.0,
     "name": "Ivica Zubac",
-    "proj": 23.2,
+    "proj": 23.0,
     "team": "IND"
    },
    {
@@ -19951,7 +19951,7 @@
     "id": "4395702",
     "lead": 0.0,
     "name": "Isaiah Joe",
-    "proj": 21.6,
+    "proj": 21.4,
     "team": "DET"
    },
    {
@@ -19972,7 +19972,7 @@
     "id": "4395712",
     "lead": 0.0,
     "name": "Andrew Nembhard",
-    "proj": 20.0,
+    "proj": 19.8,
     "team": "IND"
    },
    {
@@ -20014,14 +20014,14 @@
     "id": "3157465",
     "lead": 0.0,
     "name": "Duncan Robinson",
-    "proj": 19.3,
+    "proj": 19.1,
     "team": "DET"
    },
    {
     "id": "3908845",
     "lead": 0.0,
     "name": "John Collins",
-    "proj": 19.2,
+    "proj": 19.0,
     "team": "DET"
    },
    {
@@ -20049,7 +20049,7 @@
     "id": "3133603",
     "lead": 0.0,
     "name": "Kelly Oubre Jr.",
-    "proj": 18.0,
+    "proj": 17.9,
     "team": "IND"
    },
    {
