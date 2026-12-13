@@ -29073,6 +29073,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "4591725",
+   "team": "MIL",
+   "tip": "MIL"
+  },
   "tip_home": 0.473
  },
  "401910091": {
@@ -29320,7 +29325,7 @@
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.109,
+    0.11,
     1000,
     true,
     "fanduel"
@@ -29340,7 +29345,7 @@
     "fanduel"
    ]
   },
-  "tip_home": 0.556
+  "tip_home": 0.555
  },
  "401910094": {
   "away": "NY",
@@ -29498,7 +29503,7 @@
    ],
    "4431671": [
     "Jaden McDaniels",
-    0.12,
+    0.119,
     750,
     false,
     "fanduel"
@@ -29518,7 +29523,7 @@
     null
    ]
   },
-  "tip_home": 0.314
+  "tip_home": 0.315
  },
  "401910096": {
   "away": "DEN",
@@ -29607,7 +29612,7 @@
     "draftkings"
    ]
   },
-  "tip_home": 0.467
+  "tip_home": 0.466
  },
  "401910097": {
   "away": "ATL",
@@ -29790,7 +29795,7 @@
  "401910099": {
   "away": "TOR",
   "date": "2026-12-13",
-  "first_home": 0.477,
+  "first_home": 0.476,
   "home": "OKC",
   "jumpers": [
    [
@@ -30217,7 +30222,7 @@
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.109,
+    0.108,
     850,
     false,
     "bet365"
@@ -30278,7 +30283,7 @@
    ],
    "4396971": [
     "Naz Reid",
-    0.111,
+    0.11,
     null,
     false,
     null
@@ -30360,7 +30365,7 @@
    ],
    "4066372": [
     "Kevin Huerter",
-    0.094,
+    0.093,
     null,
     false,
     null
@@ -30408,7 +30413,7 @@
     null
    ]
   },
-  "tip_home": 0.422
+  "tip_home": 0.421
  },
  "401910106": {
   "away": "PHI",
@@ -30586,7 +30591,7 @@
     null
    ]
   },
-  "tip_home": 0.319
+  "tip_home": 0.32
  },
  "401910108": {
   "away": "MIA",
@@ -30680,7 +30685,7 @@
  "401910109": {
   "away": "MIL",
   "date": "2026-12-14",
-  "first_home": 0.454,
+  "first_home": 0.446,
   "home": "DAL",
   "jumpers": [
    [
@@ -30695,21 +30700,21 @@
   "players": {
    "3138160": [
     "Caleb Martin",
-    0.068,
+    0.067,
     null,
     false,
     null
    ],
    "4278049": [
     "Daniel Gafford",
-    0.082,
+    0.08,
     null,
     false,
     null
    ],
    "4278078": [
     "P.J. Washington",
-    0.082,
+    0.08,
     null,
     false,
     null
@@ -30723,53 +30728,53 @@
    ],
    "4432848": [
     "Jaime Jaquez Jr.",
-    0.117,
+    0.118,
     null,
     false,
     null
    ],
    "4591725": [
     "Ryan Rollins",
-    0.087,
+    0.092,
     null,
     false,
     null
    ],
    "5041939": [
     "Cooper Flagg",
-    0.107,
+    0.106,
     null,
     false,
     null
    ],
    "5082206": [
     "Brayden Burries",
-    0.104,
+    0.105,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.097,
+    0.096,
     null,
     false,
     null
    ],
    "6442": [
     "Kyrie Irving",
-    0.097,
+    0.095,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.36
+  "tip_home": 0.338
  },
  "401910110": {
   "away": "GS",
   "date": "2026-12-14",
-  "first_home": 0.496,
+  "first_home": 0.491,
   "home": "MEM",
   "jumpers": [
    [
@@ -30784,7 +30789,7 @@
   "players": {
    "3975": [
     "Stephen Curry",
-    0.12,
+    0.121,
     null,
     false,
     null
@@ -30798,62 +30803,62 @@
    ],
    "4432810": [
     "Isaiah Stewart",
-    0.097,
+    0.096,
     null,
     false,
     null
    ],
    "4433083": [
     "Cam Spencer",
-    0.088,
+    0.087,
     null,
     false,
     null
    ],
    "4600663": [
     "Zach Edey",
-    0.098,
+    0.101,
     null,
     false,
     null
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.115,
+    0.116,
     null,
     false,
     null
    ],
    "4903027": [
     "Cedric Coward",
-    0.103,
+    0.1,
     null,
     false,
     null
    ],
    "4997536": [
     "Gui Santos",
-    0.07,
+    0.071,
     null,
     false,
     null
    ],
    "5112087": [
     "Jaylen Wells",
-    0.09,
+    0.088,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.094,
+    0.095,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.489
+  "tip_home": 0.474
  },
  "401910111": {
   "away": "NY",
@@ -31120,7 +31125,7 @@
     null
    ]
   },
-  "tip_home": 0.41
+  "tip_home": 0.411
  },
  "401910114": {
   "away": "NO",
@@ -31154,7 +31159,7 @@
    ],
    "4066457": [
     "Austin Reaves",
-    0.132,
+    0.133,
     null,
     false,
     null
@@ -31209,7 +31214,7 @@
     null
    ]
   },
-  "tip_home": 0.763
+  "tip_home": 0.764
  },
  "401937079": {
   "away": "BOS",
