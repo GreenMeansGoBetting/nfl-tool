@@ -29639,7 +29639,7 @@
    ],
    "4279888": [
     "Ja Morant",
-    0.111,
+    0.119,
     650,
     false,
     "fanduel"
@@ -29653,14 +29653,14 @@
    ],
    "4431736": [
     "Toumani Camara",
-    0.082,
+    0.089,
     900,
     false,
     "fanduel"
    ],
    "4683021": [
     "Deni Avdija",
-    0.131,
+    0.146,
     500,
     false,
     "fanduel"
@@ -29679,9 +29679,16 @@
     false,
     "draftkings"
    ],
+   "5081727": [
+    "Sidy Cissoko",
+    0.084,
+    935,
+    false,
+    "fliff"
+   ],
    "5105565": [
     "Donovan Clingan",
-    0.091,
+    0.099,
     700,
     false,
     "fanduel"
@@ -29692,13 +29699,6 @@
     1000,
     false,
     "draftkings"
-   ],
-   "6606": [
-    "Damian Lillard",
-    0.122,
-    null,
-    false,
-    null
    ]
   },
   "tip_home": 0.679
