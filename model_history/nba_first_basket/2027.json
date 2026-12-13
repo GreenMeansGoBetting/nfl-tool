@@ -29637,6 +29637,11 @@
     "draftkings"
    ]
   },
+  "result": {
+   "scorer": "4431767",
+   "team": "DEN",
+   "tip": "DEN"
+  },
   "tip_home": 0.466
  },
  "401910097": {
@@ -29815,7 +29820,7 @@
     "draftkings"
    ]
   },
-  "tip_home": 0.58
+  "tip_home": 0.579
  },
  "401910099": {
   "away": "TOR",
@@ -29904,12 +29909,12 @@
     "fanduel"
    ]
   },
-  "tip_home": 0.425
+  "tip_home": 0.424
  },
  "401910100": {
   "away": "DET",
   "date": "2026-12-13",
-  "first_home": 0.565,
+  "first_home": 0.566,
   "home": "IND",
   "jumpers": [
    [
@@ -29993,7 +29998,7 @@
     "bet365"
    ]
   },
-  "tip_home": 0.697
+  "tip_home": 0.698
  },
  "401910101": {
   "away": "HOU",
@@ -30020,7 +30025,7 @@
    ],
    "3202": [
     "Kevin Durant",
-    0.131,
+    0.132,
     650,
     false,
     "fanduel"
@@ -30034,7 +30039,7 @@
    ],
    "4397189": [
     "Jalen Smith",
-    0.101,
+    0.1,
     700,
     false,
     "fanduel"
@@ -30055,7 +30060,7 @@
    ],
    "4684740": [
     "Amen Thompson",
-    0.115,
+    0.116,
     605,
     false,
     "fliff"
@@ -30069,7 +30074,7 @@
    ],
    "4871144": [
     "Alperen Sengun",
-    0.106,
+    0.107,
     465,
     false,
     "fliff"
@@ -30240,7 +30245,7 @@
    ],
    "4594327": [
     "Keegan Murray",
-    0.079,
+    0.078,
     1000,
     false,
     "bet365"
@@ -30265,7 +30270,7 @@
  "401910104": {
   "away": "TOR",
   "date": "2026-12-14",
-  "first_home": 0.475,
+  "first_home": 0.474,
   "home": "CHA",
   "jumpers": [
    [
@@ -30616,7 +30621,7 @@
     null
    ]
   },
-  "tip_home": 0.336
+  "tip_home": 0.337
  },
  "401910108": {
   "away": "MIA",
@@ -30705,12 +30710,12 @@
     null
    ]
   },
-  "tip_home": 0.264
+  "tip_home": 0.265
  },
  "401910109": {
   "away": "MIL",
   "date": "2026-12-14",
-  "first_home": 0.446,
+  "first_home": 0.447,
   "home": "DAL",
   "jumpers": [
    [
@@ -30739,7 +30744,7 @@
    ],
    "4278078": [
     "P.J. Washington",
-    0.08,
+    0.081,
     null,
     false,
     null
@@ -30753,7 +30758,7 @@
    ],
    "4432848": [
     "Jaime Jaquez Jr.",
-    0.118,
+    0.117,
     null,
     false,
     null
@@ -30794,7 +30799,7 @@
     null
    ]
   },
-  "tip_home": 0.339
+  "tip_home": 0.341
  },
  "401910110": {
   "away": "GS",
@@ -30883,7 +30888,7 @@
     null
    ]
   },
-  "tip_home": 0.449
+  "tip_home": 0.45
  },
  "401910111": {
   "away": "NY",
@@ -30972,7 +30977,7 @@
     null
    ]
   },
-  "tip_home": 0.523
+  "tip_home": 0.524
  },
  "401910112": {
   "away": "ATL",
@@ -31095,7 +31100,7 @@
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.101,
+    0.1,
     null,
     false,
     null
@@ -31130,7 +31135,7 @@
    ],
    "4433627": [
     "Keyonte George",
-    0.1,
+    0.101,
     null,
     false,
     null
@@ -31239,7 +31244,185 @@
     null
    ]
   },
-  "tip_home": 0.763
+  "tip_home": 0.762
+ },
+ "401910115": {
+  "away": "SA",
+  "date": "2026-12-15",
+  "first_home": 0.422,
+  "home": "CLE",
+  "jumpers": [
+   [
+    "5104157",
+    "Victor Wembanyama"
+   ],
+   [
+    "4066328",
+    "Jarrett Allen"
+   ]
+  ],
+  "players": {
+   "3908809": [
+    "Donovan Mitchell",
+    0.098,
+    null,
+    false,
+    null
+   ],
+   "3992": [
+    "James Harden",
+    0.071,
+    null,
+    false,
+    null
+   ],
+   "4066328": [
+    "Jarrett Allen",
+    0.079,
+    null,
+    false,
+    null
+   ],
+   "4395630": [
+    "Devin Vassell",
+    0.099,
+    null,
+    false,
+    null
+   ],
+   "4432158": [
+    "Evan Mobley",
+    0.091,
+    null,
+    false,
+    null
+   ],
+   "4576087": [
+    "Peyton Watson",
+    0.066,
+    null,
+    false,
+    null
+   ],
+   "4592479": [
+    "Julian Champagnie",
+    0.119,
+    null,
+    false,
+    null
+   ],
+   "4845367": [
+    "Stephon Castle",
+    0.101,
+    null,
+    false,
+    null
+   ],
+   "5037871": [
+    "Dylan Harper",
+    0.092,
+    null,
+    false,
+    null
+   ],
+   "5104157": [
+    "Victor Wembanyama",
+    0.143,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.266
+ },
+ "401910116": {
+  "away": "DEN",
+  "date": "2026-12-15",
+  "first_home": 0.526,
+  "home": "POR",
+  "jumpers": [
+   [
+    "3112335",
+    "Nikola Jokic"
+   ],
+   [
+    "5105565",
+    "Donovan Clingan"
+   ]
+  ],
+  "players": {
+   "3064290": [
+    "Aaron Gordon",
+    0.08,
+    null,
+    false,
+    null
+   ],
+   "3112335": [
+    "Nikola Jokic",
+    0.11,
+    null,
+    false,
+    null
+   ],
+   "3138196": [
+    "Cameron Johnson",
+    0.09,
+    null,
+    false,
+    null
+   ],
+   "3936299": [
+    "Jamal Murray",
+    0.092,
+    null,
+    false,
+    null
+   ],
+   "4279888": [
+    "Ja Morant",
+    0.112,
+    null,
+    false,
+    null
+   ],
+   "4431736": [
+    "Toumani Camara",
+    0.083,
+    null,
+    false,
+    null
+   ],
+   "4431767": [
+    "Christian Braun",
+    0.083,
+    null,
+    false,
+    null
+   ],
+   "4683021": [
+    "Deni Avdija",
+    0.137,
+    null,
+    false,
+    null
+   ],
+   "5081727": [
+    "Sidy Cissoko",
+    0.079,
+    null,
+    false,
+    null
+   ],
+   "5105565": [
+    "Donovan Clingan",
+    0.093,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.578
  },
  "401937079": {
   "away": "BOS",
