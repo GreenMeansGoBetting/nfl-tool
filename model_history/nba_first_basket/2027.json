@@ -30743,6 +30743,13 @@
    ]
   ],
   "players": {
+   "3134907": [
+    "Kyle Kuzma",
+    0.08,
+    null,
+    false,
+    null
+   ],
    "3138160": [
     "Caleb Martin",
     0.067,
@@ -30766,21 +30773,21 @@
    ],
    "4395725": [
     "Tyler Herro",
-    0.121,
+    0.126,
     null,
     false,
     null
    ],
    "4432848": [
     "Jaime Jaquez Jr.",
-    0.117,
+    0.124,
     null,
     false,
     null
    ],
    "4591725": [
     "Ryan Rollins",
-    0.092,
+    0.093,
     null,
     false,
     null
@@ -30794,14 +30801,7 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.105,
-    null,
-    false,
-    null
-   ],
-   "5105623": [
-    "Kel'el Ware",
-    0.096,
+    0.108,
     null,
     false,
     null
