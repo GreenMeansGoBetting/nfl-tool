@@ -42228,11 +42228,11 @@
     "Jordan Walsh",
     "BOS",
     "BKN",
-    0.1365,
+    0.1366,
     "over",
     true,
     3.5,
-    -282,
+    -268,
     "4cx"
    ],
    [
@@ -42254,7 +42254,7 @@
     "Derrick White",
     "BOS",
     "BKN",
-    0.1031,
+    0.1032,
     "over",
     false,
     2.5,
@@ -42287,8 +42287,8 @@
     "over",
     false,
     7.5,
-    -120,
-    "fanatics"
+    -122,
+    "fanduel"
    ],
    [
     "3134908",
@@ -42319,12 +42319,12 @@
     "Scottie Barnes",
     "TOR",
     "OKC",
-    -0.1069,
+    -0.107,
     "under",
     false,
     25.5,
-    -121,
-    "novig"
+    -125,
+    "fliff"
    ],
    [
     "5093267",
@@ -42345,7 +42345,7 @@
     "RJ Barrett",
     "TOR",
     "OKC",
-    0.2291,
+    0.229,
     "over",
     true,
     1.5,
@@ -42361,7 +42361,7 @@
     "over",
     false,
     2.5,
-    -141,
+    -139,
     "prophetx"
    ],
    [
@@ -42381,23 +42381,23 @@
     "Ja'Kobe Walter",
     "TOR",
     "OKC",
-    0.103,
+    0.1031,
     "over",
     false,
     1.5,
-    -176,
-    "prophetx"
+    -171,
+    "4cx"
    ],
    [
     "5149115",
     "Allen Graves",
     "TOR",
     "OKC",
-    0.372,
+    0.3719,
     "over",
     true,
     1.5,
-    150,
+    152,
     "draftkings"
    ]
   ]
@@ -42414,8 +42414,8 @@
     "under",
     false,
     13.5,
-    -130,
-    "caesars"
+    -113,
+    "draftkings"
    ],
    [
     "4017837",
@@ -42426,20 +42426,20 @@
     "over",
     false,
     11.5,
-    -118,
-    "fanduel"
+    -113,
+    "draftkings"
    ],
    [
     "4395712",
     "Andrew Nembhard",
     "IND",
     "DET",
-    -0.1147,
+    -0.1146,
     "under",
     false,
     11.5,
-    -114,
-    "caesars"
+    -103,
+    "draftkings"
    ],
    [
     "4396909",
@@ -42470,7 +42470,7 @@
     "Ausar Thompson",
     "DET",
     "IND",
-    0.0535,
+    0.0534,
     "over",
     false,
     11.5,
@@ -42484,12 +42484,12 @@
     "Pascal Siakam",
     "IND",
     "DET",
-    -0.2279,
+    -0.228,
     "under",
     true,
     1.5,
-    -143,
-    "caesars"
+    -140,
+    "draftkings"
    ],
    [
     "3157465",
@@ -42499,9 +42499,9 @@
     -0.1044,
     "under",
     false,
-    3.5,
-    -166,
-    "fanduel"
+    2.5,
+    132,
+    "4cx"
    ],
    [
     "3908845",
@@ -42536,7 +42536,7 @@
     "over",
     false,
     3.5,
-    105,
+    100,
     "fanatics"
    ],
    [
@@ -42568,24 +42568,24 @@
     "Tyrese Haliburton",
     "IND",
     "DET",
-    -0.1752,
+    -0.1751,
     "under",
     true,
     1.5,
-    140,
-    "fanduel"
+    142,
+    "draftkings"
    ],
    [
     "5107199",
     "Daniss Jenkins",
     "DET",
     "IND",
-    0.1538,
+    0.1539,
     "over",
     true,
     1.5,
-    -171,
-    "4cx"
+    -170,
+    "draftkings"
    ]
   ]
  },
@@ -42609,7 +42609,7 @@
     "Amen Thompson",
     "HOU",
     "CHI",
-    0.2407,
+    0.2408,
     "over",
     true,
     16.5,
@@ -42647,7 +42647,7 @@
     "Isaac Okoro",
     "CHI",
     "HOU",
-    -0.1322,
+    -0.1323,
     "under",
     true,
     1.5,
@@ -42662,9 +42662,9 @@
     -0.1412,
     "under",
     true,
-    1.5,
-    169,
-    "novig"
+    2.5,
+    -197,
+    "caesars"
    ]
   ]
  },
@@ -42690,12 +42690,12 @@
     "Brandon Ingram",
     "LAC",
     "SA",
-    -0.0597,
+    -0.0596,
     "under",
     false,
     1.5,
-    -115,
-    "fliff"
+    -105,
+    "fanatics"
    ],
    [
     "4396907",
@@ -42755,7 +42755,7 @@
     "De'Andre Hunter",
     "SAC",
     "NO",
-    0.087,
+    0.0871,
     "over",
     false,
     15.5,
@@ -42767,7 +42767,7 @@
     "Keegan Murray",
     "SAC",
     "NO",
-    -0.1405,
+    -0.1406,
     "under",
     true,
     12.5,
@@ -42783,8 +42783,8 @@
     "over",
     true,
     24.5,
-    -110,
-    "fanatics"
+    -115,
+    "fliff"
    ]
   ],
   "threes": [
@@ -42805,7 +42805,7 @@
     "De'Andre Hunter",
     "SAC",
     "NO",
-    0.0664,
+    0.0665,
     "over",
     false,
     1.5,
