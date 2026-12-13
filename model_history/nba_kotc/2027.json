@@ -19655,14 +19655,14 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.306,
+    "lead": 0.3059,
     "name": "Victor Wembanyama",
     "proj": 49.3,
     "team": "SA"
    },
    {
     "id": "4433134",
-    "lead": 0.1499,
+    "lead": 0.1498,
     "name": "Scottie Barnes",
     "proj": 43.1,
     "team": "TOR"
@@ -19676,7 +19676,7 @@
    },
    {
     "id": "4871144",
-    "lead": 0.0951,
+    "lead": 0.095,
     "name": "Alperen Sengun",
     "proj": 40.4,
     "team": "HOU"
@@ -19767,9 +19767,9 @@
    },
    {
     "id": "4278104",
-    "lead": 0.0057,
+    "lead": 0.006,
     "name": "Michael Porter Jr.",
-    "proj": 28.6,
+    "proj": 28.7,
     "team": "NO"
    },
    {
@@ -19874,7 +19874,7 @@
     "id": "4437244",
     "lead": 0.0004,
     "name": "Jalen Green",
-    "proj": 22.2,
+    "proj": 22.3,
     "team": "NO"
    },
    {
