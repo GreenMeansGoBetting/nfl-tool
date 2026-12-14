@@ -20087,7 +20087,7 @@
    },
    {
     "id": "4065648",
-    "lead": 0.1328,
+    "lead": 0.1331,
     "name": "Jayson Tatum",
     "proj": 43.1,
     "team": "BOS"
@@ -20122,16 +20122,16 @@
    },
    {
     "id": "3136195",
-    "lead": 0.0391,
+    "lead": 0.0392,
     "name": "Karl-Anthony Towns",
     "proj": 36.0,
     "team": "NY"
    },
    {
     "id": "4066457",
-    "lead": 0.0299,
+    "lead": 0.0292,
     "name": "Austin Reaves",
-    "proj": 35.1,
+    "proj": 35.0,
     "team": "LAL"
    },
    {
@@ -20143,7 +20143,7 @@
    },
    {
     "id": "3064514",
-    "lead": 0.0229,
+    "lead": 0.023,
     "name": "Julius Randle",
     "proj": 34.4,
     "team": "BKN"
@@ -20199,7 +20199,7 @@
    },
    {
     "id": "3136193",
-    "lead": 0.0067,
+    "lead": 0.0068,
     "name": "Devin Booker",
     "proj": 30.5,
     "team": "PHX"
@@ -20255,7 +20255,7 @@
    },
    {
     "id": "5175737",
-    "lead": 0.0037,
+    "lead": 0.0038,
     "name": "Yaxel Lendeborg",
     "proj": 29.0,
     "team": "GS"
@@ -20324,18 +20324,18 @@
     "team": "CHI"
    },
    {
-    "id": "4433136",
-    "lead": 0.0016,
-    "name": "Walker Kessler",
-    "proj": 27.1,
-    "team": "LAL"
-   },
-   {
     "id": "4431671",
-    "lead": 0.0016,
+    "lead": 0.0017,
     "name": "Jaden McDaniels",
     "proj": 26.7,
     "team": "MIN"
+   },
+   {
+    "id": "4433136",
+    "lead": 0.0016,
+    "name": "Walker Kessler",
+    "proj": 27.0,
+    "team": "LAL"
    },
    {
     "id": "5174563",
@@ -20359,18 +20359,18 @@
     "team": "CHA"
    },
    {
-    "id": "5144091",
-    "lead": 0.0013,
-    "name": "Jeremiah Fears",
-    "proj": 25.6,
-    "team": "NO"
-   },
-   {
     "id": "4066320",
     "lead": 0.0013,
     "name": "Desmond Bane",
     "proj": 25.1,
     "team": "ORL"
+   },
+   {
+    "id": "5144091",
+    "lead": 0.0012,
+    "name": "Jeremiah Fears",
+    "proj": 25.5,
+    "team": "NO"
    },
    {
     "id": "4684740",
