@@ -30327,15 +30327,8 @@
    ],
    "3134908": [
     "Jakob Poeltl",
-    0.078,
+    0.079,
     670,
-    false,
-    "draftkings"
-   ],
-   "4395625": [
-    "RJ Barrett",
-    0.114,
-    770,
     false,
     "draftkings"
    ],
@@ -30362,7 +30355,7 @@
    ],
    "4433134": [
     "Scottie Barnes",
-    0.142,
+    0.146,
     538,
     false,
     "draftkings"
@@ -30383,10 +30376,17 @@
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.093,
+    0.096,
     1000,
     false,
     "thescore"
+   ],
+   "6450": [
+    "Kawhi Leonard",
+    0.105,
+    null,
+    false,
+    null
    ]
   },
   "tip_home": 0.405
@@ -30587,21 +30587,21 @@
   "players": {
    "3078576": [
     "Derrick White",
-    0.085,
+    0.09,
     950,
     false,
     "bet365"
    ],
-   "4066354": [
-    "Payton Pritchard",
-    0.105,
-    null,
+   "4065804": [
+    "Sam Hauser",
+    0.087,
+    1100,
     false,
-    null
+    "fanduel"
    ],
    "4251": [
     "Paul George",
-    0.121,
+    0.128,
     650,
     false,
     "bet365"
@@ -30615,14 +30615,14 @@
    ],
    "4397424": [
     "Neemias Queta",
-    0.065,
+    0.068,
     750,
     false,
     "fanduel"
    ],
    "4683689": [
     "Jordan Walsh",
-    0.052,
+    0.055,
     1340,
     false,
     "draftkings"
@@ -31477,21 +31477,21 @@
   "players": {
    "3078576": [
     "Derrick White",
-    0.085,
+    0.09,
     950,
     false,
     "bet365"
    ],
-   "4066354": [
-    "Payton Pritchard",
-    0.105,
-    null,
+   "4065804": [
+    "Sam Hauser",
+    0.087,
+    1100,
     false,
-    null
+    "fanduel"
    ],
    "4251": [
     "Paul George",
-    0.121,
+    0.128,
     650,
     false,
     "bet365"
@@ -31505,14 +31505,14 @@
    ],
    "4397424": [
     "Neemias Queta",
-    0.065,
+    0.068,
     750,
     false,
     "fanduel"
    ],
    "4683689": [
     "Jordan Walsh",
-    0.052,
+    0.055,
     1340,
     false,
     "draftkings"
@@ -32011,14 +32011,7 @@
   "players": {
    "3134908": [
     "Jakob Poeltl",
-    0.061,
-    null,
-    false,
-    null
-   ],
-   "4395625": [
-    "RJ Barrett",
-    0.089,
+    0.062,
     null,
     false,
     null
@@ -32039,7 +32032,7 @@
    ],
    "4433134": [
     "Scottie Barnes",
-    0.11,
+    0.113,
     null,
     false,
     null
@@ -32053,7 +32046,7 @@
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.072,
+    0.074,
     null,
     false,
     null
@@ -32075,6 +32068,13 @@
    "5104157": [
     "Victor Wembanyama",
     0.144,
+    null,
+    false,
+    null
+   ],
+   "6450": [
+    "Kawhi Leonard",
+    0.082,
     null,
     false,
     null
