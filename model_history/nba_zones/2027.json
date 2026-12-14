@@ -42875,35 +42875,35 @@
     "Zach LaVine",
     "SAC",
     "NO",
-    -0.1543,
+    -0.1537,
     "under",
     true,
-    14.5,
-    114,
-    "novig"
+    15.5,
+    -113,
+    "draftkings"
    ],
    [
     "4065732",
     "De'Andre Hunter",
     "SAC",
     "NO",
-    0.0866,
+    0.0869,
     "over",
     false,
     15.5,
-    -109,
-    "novig"
+    -106,
+    "prophetx"
    ],
    [
     "4277813",
     "Herbert Jones",
     "NO",
     "SAC",
-    0.0737,
+    0.0734,
     "over",
     false,
     5.5,
-    -116,
+    -119,
     "novig"
    ],
    [
@@ -42911,19 +42911,19 @@
     "Precious Achiuwa",
     "SAC",
     "NO",
-    -0.1153,
+    -0.1149,
     "under",
     false,
     10.5,
-    -106,
-    "caesars"
+    -104,
+    "draftkings"
    ],
    [
     "4594327",
     "Keegan Murray",
     "SAC",
     "NO",
-    -0.1396,
+    -0.1395,
     "under",
     true,
     13.5,
@@ -42935,12 +42935,12 @@
     "Darius Acuff Jr.",
     "SAC",
     "NO",
-    0.1277,
+    0.128,
     "over",
     true,
     25.5,
-    -101,
-    "novig"
+    -104,
+    "fanduel"
    ]
   ],
   "threes": [
@@ -42953,7 +42953,7 @@
     "under",
     false,
     1.5,
-    150,
+    152,
     "prophetx"
    ],
    [
@@ -42961,11 +42961,11 @@
     "De'Andre Hunter",
     "SAC",
     "NO",
-    0.0655,
+    0.0656,
     "over",
     false,
     1.5,
-    -158,
+    -155,
     "novig"
    ],
    [
@@ -42973,7 +42973,7 @@
     "Herbert Jones",
     "NO",
     "SAC",
-    0.0547,
+    0.0534,
     "over",
     false,
     0.5,
@@ -42985,7 +42985,7 @@
     "Zion Williamson",
     "NO",
     "SAC",
-    0.1458,
+    0.1447,
     "over",
     true,
     0.5,
@@ -42997,7 +42997,7 @@
     "Darius Acuff Jr.",
     "SAC",
     "NO",
-    0.1145,
+    0.114,
     "over",
     false,
     2.5,
