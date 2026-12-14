@@ -4143,6 +4143,68 @@
   "updated": "2026-12-13T04:45Z",
   "week": 14
  },
+ "2026_14_BUF_GB": {
+  "away": "BUF",
+  "away_pts": 25.8,
+  "date": "2026-12-13",
+  "final": [
+   40,
+   37
+  ],
+  "frozen": true,
+  "home": "GB",
+  "home_pts": 22.6,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": 0.708,
+     "explosive": 0.343,
+     "passing": -0.454,
+     "penalties": 0.347,
+     "redzone": 1.957,
+     "rushing": 1.772,
+     "sacks": -0.046,
+     "scheme": 0.086,
+     "third": 2.124,
+     "trenches": 0.92,
+     "turnovers": -2.704
+    },
+    "r": 3.78,
+    "s": 4.662,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": -0.402,
+     "explosive": -0.036,
+     "passing": 0.099,
+     "penalties": 0.107,
+     "redzone": 0.237,
+     "rushing": -1.949,
+     "sacks": 0.331,
+     "scheme": -1.211,
+     "third": -1.966,
+     "trenches": -1.49,
+     "turnovers": -0.95
+    },
+    "r": 0.9,
+    "s": -1.166,
+    "t": 1.0
+   },
+   "league": 22.954
+  },
+  "qb_out": [],
+  "spread": 2.5,
+  "spread_edge": 0.7,
+  "spread_pick": "away",
+  "spread_result": "win",
+  "total": 51.5,
+  "total_edge": 3.1,
+  "total_pick": "under",
+  "total_result": "loss",
+  "updated": "2026-12-13T21:53Z",
+  "week": 14
+ },
  "2026_14_CHI_MIA": {
   "away": "CHI",
   "away_pts": 27.6,
@@ -4461,6 +4523,10 @@
   "away": "LAC",
   "away_pts": 21.2,
   "date": "2026-12-13",
+  "final": [
+   41,
+   18
+  ],
   "frozen": true,
   "home": "LV",
   "home_pts": 23.2,
@@ -4507,9 +4573,11 @@
   "spread": -3.5,
   "spread_edge": 1.5,
   "spread_pick": "away",
+  "spread_result": "win",
   "total": 43.5,
   "total_edge": 0.9,
   "total_pick": "over",
+  "total_result": "win",
   "updated": "2026-12-13T04:45Z",
   "week": 14
  },
@@ -4517,6 +4585,10 @@
   "away": "LA",
   "away_pts": 22.5,
   "date": "2026-12-13",
+  "final": [
+   12,
+   27
+  ],
   "frozen": true,
   "home": "SF",
   "home_pts": 28.0,
@@ -4563,9 +4635,11 @@
   "spread": -5.5,
   "spread_edge": 0.0,
   "spread_pick": "home",
+  "spread_result": "win",
   "total": 46.5,
   "total_edge": 4.0,
   "total_pick": "over",
+  "total_result": "loss",
   "updated": "2026-12-13T04:45Z",
   "week": 14
  },
@@ -4701,6 +4775,10 @@
   "away": "NYG",
   "away_pts": 14.9,
   "date": "2026-12-13",
+  "final": [
+   10,
+   38
+  ],
   "frozen": true,
   "home": "SEA",
   "home_pts": 24.3,
@@ -4747,9 +4825,11 @@
   "spread": -8.5,
   "spread_edge": 0.9,
   "spread_pick": "home",
+  "spread_result": "win",
   "total": 40.5,
   "total_edge": 1.3,
   "total_pick": "under",
+  "total_result": "loss",
   "updated": "2026-12-13T04:45Z",
   "week": 14
  },

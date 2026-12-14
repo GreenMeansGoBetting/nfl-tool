@@ -20080,42 +20080,42 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.2407,
+    "lead": 0.2428,
     "name": "Giannis Antetokounmpo",
-    "proj": 48.0,
+    "proj": 48.1,
     "team": "MIA"
    },
    {
     "id": "4065648",
-    "lead": 0.1326,
+    "lead": 0.1324,
     "name": "Jayson Tatum",
     "proj": 43.1,
     "team": "BOS"
    },
    {
     "id": "5041939",
-    "lead": 0.1261,
+    "lead": 0.1257,
     "name": "Cooper Flagg",
     "proj": 42.5,
     "team": "DAL"
    },
    {
     "id": "4433134",
-    "lead": 0.1096,
+    "lead": 0.1089,
     "name": "Scottie Barnes",
     "proj": 41.8,
     "team": "TOR"
    },
    {
     "id": "6583",
-    "lead": 0.0409,
+    "lead": 0.0407,
     "name": "Anthony Davis",
     "proj": 36.6,
     "team": "WSH"
    },
    {
     "id": "3975",
-    "lead": 0.0407,
+    "lead": 0.0405,
     "name": "Stephen Curry",
     "proj": 36.3,
     "team": "GS"
@@ -20136,28 +20136,28 @@
    },
    {
     "id": "3064514",
-    "lead": 0.0274,
+    "lead": 0.0279,
     "name": "Julius Randle",
-    "proj": 34.3,
+    "proj": 34.4,
     "team": "BKN"
    },
    {
     "id": "4066457",
-    "lead": 0.027,
+    "lead": 0.0268,
     "name": "Austin Reaves",
     "proj": 35.1,
     "team": "LAL"
    },
    {
     "id": "4066261",
-    "lead": 0.0209,
+    "lead": 0.0207,
     "name": "Bam Adebayo",
     "proj": 34.0,
     "team": "MIA"
    },
    {
     "id": "4395725",
-    "lead": 0.018,
+    "lead": 0.0179,
     "name": "Tyler Herro",
     "proj": 33.2,
     "team": "MIL"
@@ -20171,21 +20171,21 @@
    },
    {
     "id": "4395628",
-    "lead": 0.0153,
+    "lead": 0.0151,
     "name": "Zion Williamson",
     "proj": 32.7,
     "team": "NO"
    },
    {
     "id": "1966",
-    "lead": 0.0119,
+    "lead": 0.0118,
     "name": "LeBron James",
     "proj": 31.9,
     "team": "PHI"
    },
    {
     "id": "3059318",
-    "lead": 0.0104,
+    "lead": 0.0103,
     "name": "Joel Embiid",
     "proj": 31.3,
     "team": "PHI"
@@ -20206,9 +20206,9 @@
    },
    {
     "id": "3202",
-    "lead": 0.0064,
+    "lead": 0.0066,
     "name": "Kevin Durant",
-    "proj": 30.0,
+    "proj": 30.1,
     "team": "HOU"
    },
    {
@@ -20234,7 +20234,7 @@
    },
    {
     "id": "4432816",
-    "lead": 0.0053,
+    "lead": 0.0052,
     "name": "LaMelo Ball",
     "proj": 29.1,
     "team": "MIN"
@@ -20401,13 +20401,6 @@
     "team": "ORL"
    },
    {
-    "id": "4066383",
-    "lead": 0.0007,
-    "name": "Miles Bridges",
-    "proj": 24.7,
-    "team": "PHX"
-   },
-   {
     "id": "4433083",
     "lead": 0.0007,
     "name": "Cam Spencer",
@@ -20415,17 +20408,24 @@
     "team": "MEM"
    },
    {
-    "id": "4711294",
+    "id": "4066383",
     "lead": 0.0006,
-    "name": "Matas Buzelis",
-    "proj": 24.3,
-    "team": "CHI"
+    "name": "Miles Bridges",
+    "proj": 24.7,
+    "team": "PHX"
    },
    {
     "id": "4397189",
     "lead": 0.0005,
     "name": "Jalen Smith",
     "proj": 24.5,
+    "team": "CHI"
+   },
+   {
+    "id": "4711294",
+    "lead": 0.0005,
+    "name": "Matas Buzelis",
+    "proj": 24.3,
     "team": "CHI"
    },
    {
@@ -20474,7 +20474,7 @@
     "id": "4432639",
     "lead": 0.0003,
     "name": "Jabari Smith Jr.",
-    "proj": 23.1,
+    "proj": 23.2,
     "team": "HOU"
    },
    {
