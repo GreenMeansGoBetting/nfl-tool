@@ -30587,21 +30587,21 @@
   "players": {
    "3078576": [
     "Derrick White",
-    0.083,
+    0.085,
     950,
     false,
     "bet365"
    ],
-   "4065648": [
-    "Jayson Tatum",
-    0.115,
-    750,
+   "4066354": [
+    "Payton Pritchard",
+    0.105,
+    null,
     false,
-    "bet365"
+    null
    ],
    "4251": [
     "Paul George",
-    0.115,
+    0.121,
     650,
     false,
     "bet365"
@@ -30615,7 +30615,7 @@
    ],
    "4397424": [
     "Neemias Queta",
-    0.063,
+    0.065,
     750,
     false,
     "fanduel"
@@ -31477,21 +31477,21 @@
   "players": {
    "3078576": [
     "Derrick White",
-    0.083,
+    0.085,
     950,
     false,
     "bet365"
    ],
-   "4065648": [
-    "Jayson Tatum",
-    0.115,
-    750,
+   "4066354": [
+    "Payton Pritchard",
+    0.105,
+    null,
     false,
-    "bet365"
+    null
    ],
    "4251": [
     "Paul George",
-    0.115,
+    0.121,
     650,
     false,
     "bet365"
@@ -31505,7 +31505,7 @@
    ],
    "4397424": [
     "Neemias Queta",
-    0.063,
+    0.065,
     750,
     false,
     "fanduel"
