@@ -20101,7 +20101,7 @@
    },
    {
     "id": "4433134",
-    "lead": 0.1116,
+    "lead": 0.1115,
     "name": "Scottie Barnes",
     "proj": 41.8,
     "team": "TOR"
@@ -20220,9 +20220,9 @@
    },
    {
     "id": "4433627",
-    "lead": 0.0051,
+    "lead": 0.0053,
     "name": "Keyonte George",
-    "proj": 29.4,
+    "proj": 29.5,
     "team": "UTAH"
    },
    {
@@ -20241,7 +20241,7 @@
    },
    {
     "id": "4395724",
-    "lead": 0.0047,
+    "lead": 0.0046,
     "name": "Immanuel Quickley",
     "proj": 28.4,
     "team": "TOR"
@@ -20296,17 +20296,17 @@
     "team": "BOS"
    },
    {
+    "id": "4431671",
+    "lead": 0.0026,
+    "name": "Jaden McDaniels",
+    "proj": 26.7,
+    "team": "MIN"
+   },
+   {
     "id": "4397002",
     "lead": 0.0025,
     "name": "Ayo Dosunmu",
     "proj": 27.3,
-    "team": "MIN"
-   },
-   {
-    "id": "4431671",
-    "lead": 0.0025,
-    "name": "Jaden McDaniels",
-    "proj": 26.6,
     "team": "MIN"
    },
    {
@@ -20360,7 +20360,7 @@
    },
    {
     "id": "5144091",
-    "lead": 0.0015,
+    "lead": 0.0014,
     "name": "Jeremiah Fears",
     "proj": 25.6,
     "team": "NO"
@@ -20397,7 +20397,7 @@
     "id": "5041955",
     "lead": 0.0008,
     "name": "Darryn Peterson",
-    "proj": 23.5,
+    "proj": 23.6,
     "team": "UTAH"
    },
    {
