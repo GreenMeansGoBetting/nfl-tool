@@ -31297,13 +31297,6 @@
    ]
   ],
   "players": {
-   "3064560": [
-    "Luke Kornet",
-    0.093,
-    null,
-    false,
-    null
-   ],
    "3908809": [
     "Donovan Mitchell",
     0.098,
@@ -31318,6 +31311,13 @@
     false,
     null
    ],
+   "4066259": [
+    "De'Aaron Fox",
+    0.117,
+    null,
+    false,
+    null
+   ],
    "4066328": [
     "Jarrett Allen",
     0.079,
@@ -31327,7 +31327,7 @@
    ],
    "4395630": [
     "Devin Vassell",
-    0.098,
+    0.1,
     null,
     false,
     null
@@ -31346,23 +31346,23 @@
     false,
     null
    ],
-   "4592479": [
-    "Julian Champagnie",
-    0.124,
+   "4845367": [
+    "Stephon Castle",
+    0.102,
     null,
     false,
     null
    ],
-   "4845367": [
-    "Stephon Castle",
-    0.101,
+   "5037871": [
+    "Dylan Harper",
+    0.093,
     null,
     false,
     null
    ],
    "5104157": [
     "Victor Wembanyama",
-    0.142,
+    0.146,
     null,
     false,
     null
@@ -32009,16 +32009,16 @@
    ]
   ],
   "players": {
-   "3064560": [
-    "Luke Kornet",
-    0.094,
+   "3134908": [
+    "Jakob Poeltl",
+    0.061,
     null,
     false,
     null
    ],
-   "3134908": [
-    "Jakob Poeltl",
-    0.061,
+   "4066259": [
+    "De'Aaron Fox",
+    0.118,
     null,
     false,
     null
@@ -32032,7 +32032,7 @@
    ],
    "4395630": [
     "Devin Vassell",
-    0.099,
+    0.101,
     null,
     false,
     null
@@ -32051,13 +32051,6 @@
     false,
     null
    ],
-   "4592479": [
-    "Julian Champagnie",
-    0.125,
-    null,
-    false,
-    null
-   ],
    "4684272": [
     "Ja'Kobe Walter",
     0.072,
@@ -32072,9 +32065,16 @@
     false,
     null
    ],
+   "5037871": [
+    "Dylan Harper",
+    0.094,
+    null,
+    false,
+    null
+   ],
    "5104157": [
     "Victor Wembanyama",
-    0.144,
+    0.148,
     null,
     false,
     null
@@ -32374,14 +32374,14 @@
    ],
    "3155942": [
     "Domantas Sabonis",
-    0.104,
+    0.108,
     null,
     false,
     null
    ],
    "4065732": [
     "De'Andre Hunter",
-    0.091,
+    0.092,
     null,
     false,
     null
@@ -32400,9 +32400,9 @@
     false,
     null
    ],
-   "4431679": [
-    "Precious Achiuwa",
-    0.081,
+   "4594327": [
+    "Keegan Murray",
+    0.075,
     null,
     false,
     null
@@ -32423,7 +32423,7 @@
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.1,
+    0.101,
     null,
     false,
     null
