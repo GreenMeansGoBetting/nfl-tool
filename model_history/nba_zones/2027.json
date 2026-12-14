@@ -43006,6 +43006,504 @@
    ]
   ]
  },
+ "401910104": {
+  "date": "2026-12-14",
+  "points": [],
+  "threes": []
+ },
+ "401910105": {
+  "date": "2026-12-14",
+  "points": [],
+  "threes": [
+   [
+    "4395702",
+    "Isaiah Joe",
+    "DET",
+    "BKN",
+    0.1034,
+    "over",
+    false,
+    3.5,
+    -105,
+    "fanatics"
+   ]
+  ]
+ },
+ "401910106": {
+  "date": "2026-12-14",
+  "points": [
+   [
+    "2581018",
+    "Kentavious Caldwell-Pope",
+    "PHI",
+    "ORL",
+    0.1157,
+    "over",
+    false,
+    6.5,
+    -105,
+    "novig"
+   ],
+   [
+    "4348700",
+    "Goga Bitadze",
+    "ORL",
+    "PHI",
+    0.0963,
+    "over",
+    false,
+    8.5,
+    100,
+    "fliff"
+   ],
+   [
+    "4351851",
+    "Anfernee Simons",
+    "PHI",
+    "ORL",
+    0.0703,
+    "over",
+    false,
+    9.5,
+    103,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "2581018",
+    "Kentavious Caldwell-Pope",
+    "PHI",
+    "ORL",
+    0.2043,
+    "over",
+    true,
+    1.5,
+    152,
+    "novig"
+   ],
+   [
+    "4277847",
+    "Wendell Carter Jr.",
+    "ORL",
+    "PHI",
+    -0.0802,
+    "under",
+    false,
+    0.5,
+    108,
+    "fanduel"
+   ],
+   [
+    "4351851",
+    "Anfernee Simons",
+    "PHI",
+    "ORL",
+    0.1216,
+    "over",
+    true,
+    1.5,
+    -158,
+    "novig"
+   ],
+   [
+    "4702382",
+    "Tristan da Silva",
+    "ORL",
+    "PHI",
+    -0.066,
+    "under",
+    false,
+    2.5,
+    -101,
+    "novig"
+   ],
+   [
+    "5124612",
+    "VJ Edgecombe",
+    "PHI",
+    "ORL",
+    0.15,
+    "over",
+    true,
+    1.5,
+    109,
+    "novig"
+   ]
+  ]
+ },
+ "401910107": {
+  "date": "2026-12-14",
+  "points": [
+   [
+    "4277905",
+    "Trae Young",
+    "WSH",
+    "BOS",
+    -0.0728,
+    "under",
+    false,
+    15.5,
+    -109,
+    "novig"
+   ],
+   [
+    "5142718",
+    "AJ Dybantsa",
+    "WSH",
+    "BOS",
+    -0.0618,
+    "under",
+    false,
+    16.5,
+    -112,
+    "novig"
+   ],
+   [
+    "5174563",
+    "Kyshawn George",
+    "WSH",
+    "BOS",
+    -0.0667,
+    "under",
+    false,
+    14.5,
+    -112,
+    "novig"
+   ],
+   [
+    "6583",
+    "Anthony Davis",
+    "WSH",
+    "BOS",
+    -0.0823,
+    "under",
+    false,
+    20.5,
+    -109,
+    "novig"
+   ]
+  ],
+  "threes": []
+ },
+ "401910108": {
+  "date": "2026-12-14",
+  "points": [
+   [
+    "2595516",
+    "Norman Powell",
+    "CHI",
+    "MIA",
+    0.0808,
+    "over",
+    false,
+    18.5,
+    -108,
+    "caesars"
+   ],
+   [
+    "4397189",
+    "Jalen Smith",
+    "CHI",
+    "MIA",
+    0.112,
+    "over",
+    false,
+    12.5,
+    -104,
+    "fanduel"
+   ],
+   [
+    "4432822",
+    "Isaac Okoro",
+    "CHI",
+    "MIA",
+    -0.0508,
+    "under",
+    false,
+    8.5,
+    -118,
+    "fanduel"
+   ],
+   [
+    "4711294",
+    "Matas Buzelis",
+    "CHI",
+    "MIA",
+    -0.0557,
+    "under",
+    false,
+    16.5,
+    -125,
+    "fanduel"
+   ],
+   [
+    "4871145",
+    "Josh Giddey",
+    "CHI",
+    "MIA",
+    0.0681,
+    "over",
+    false,
+    12.5,
+    -102,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "2595516",
+    "Norman Powell",
+    "CHI",
+    "MIA",
+    0.1381,
+    "over",
+    true,
+    1.5,
+    -190,
+    "fliff"
+   ],
+   [
+    "3032977",
+    "Giannis Antetokounmpo",
+    "MIA",
+    "CHI",
+    -0.1876,
+    "under",
+    true,
+    0.5,
+    -174,
+    "fanduel"
+   ],
+   [
+    "4397189",
+    "Jalen Smith",
+    "CHI",
+    "MIA",
+    0.1877,
+    "over",
+    true,
+    1.5,
+    -150,
+    "fanatics"
+   ],
+   [
+    "4871145",
+    "Josh Giddey",
+    "CHI",
+    "MIA",
+    0.1505,
+    "over",
+    true,
+    1.5,
+    123,
+    "caesars"
+   ]
+  ]
+ },
+ "401910109": {
+  "date": "2026-12-14",
+  "points": [],
+  "threes": [
+   [
+    "4278078",
+    "P.J. Washington",
+    "DAL",
+    "MIL",
+    0.143,
+    "over",
+    true,
+    2.5,
+    124,
+    "novig"
+   ],
+   [
+    "4278594",
+    "Naji Marshall",
+    "DAL",
+    "MIL",
+    0.1666,
+    "over",
+    true,
+    0.5,
+    -183,
+    "novig"
+   ],
+   [
+    "5041939",
+    "Cooper Flagg",
+    "DAL",
+    "MIL",
+    0.2118,
+    "over",
+    true,
+    1.5,
+    -131,
+    "novig"
+   ],
+   [
+    "5105623",
+    "Kel'el Ware",
+    "MIL",
+    "DAL",
+    -0.4028,
+    "under",
+    true,
+    1.5,
+    -178,
+    "draftkings"
+   ]
+  ]
+ },
+ "401910110": {
+  "date": "2026-12-14",
+  "points": [
+   [
+    "3975",
+    "Stephen Curry",
+    "GS",
+    "MEM",
+    -0.0797,
+    "under",
+    false,
+    23.5,
+    -115,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "4594326",
+    "Kris Murray",
+    "MEM",
+    "GS",
+    0.1672,
+    "over",
+    true,
+    0.5,
+    -168,
+    "novig"
+   ],
+   [
+    "4684806",
+    "Taylor Hendricks",
+    "MEM",
+    "GS",
+    0.0975,
+    "over",
+    false,
+    0.5,
+    -219,
+    "novig"
+   ],
+   [
+    "5175737",
+    "Yaxel Lendeborg",
+    "GS",
+    "MEM",
+    -0.2286,
+    "under",
+    true,
+    1.5,
+    -134,
+    "novig"
+   ]
+  ]
+ },
+ "401910111": {
+  "date": "2026-12-14",
+  "points": [],
+  "threes": []
+ },
+ "401910112": {
+  "date": "2026-12-14",
+  "points": [
+   [
+    "3136193",
+    "Devin Booker",
+    "PHX",
+    "ATL",
+    -0.0915,
+    "under",
+    false,
+    24.5,
+    100,
+    "fanduel"
+   ],
+   [
+    "4278585",
+    "Collin Gillespie",
+    "PHX",
+    "ATL",
+    -0.0813,
+    "under",
+    false,
+    10.5,
+    -130,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "3136193",
+    "Devin Booker",
+    "PHX",
+    "ATL",
+    -0.1742,
+    "under",
+    true,
+    1.5,
+    108,
+    "caesars"
+   ],
+   [
+    "4278039",
+    "Nickeil Alexander-Walker",
+    "ATL",
+    "PHX",
+    0.064,
+    "over",
+    false,
+    3.5,
+    129,
+    "novig"
+   ],
+   [
+    "4278585",
+    "Collin Gillespie",
+    "PHX",
+    "ATL",
+    -0.134,
+    "under",
+    true,
+    2.5,
+    -176,
+    "caesars"
+   ],
+   [
+    "4397183",
+    "Aaron Wiggins",
+    "ATL",
+    "PHX",
+    0.1042,
+    "over",
+    false,
+    2.5,
+    -139,
+    "novig"
+   ]
+  ]
+ },
+ "401910113": {
+  "date": "2026-12-14",
+  "points": [],
+  "threes": []
+ },
+ "401910114": {
+  "date": "2026-12-14",
+  "points": [],
+  "threes": []
+ },
  "401937079": {
   "date": "2026-12-08",
   "points": [
