@@ -30763,13 +30763,6 @@
    ]
   ],
   "players": {
-   "3134907": [
-    "Kyle Kuzma",
-    0.08,
-    1100,
-    false,
-    "bet365"
-   ],
    "3138160": [
     "Caleb Martin",
     0.067,
@@ -30793,21 +30786,21 @@
    ],
    "4395725": [
     "Tyler Herro",
-    0.126,
+    0.131,
     650,
     false,
     "bet365"
    ],
-   "4432848": [
-    "Jaime Jaquez Jr.",
-    0.124,
-    655,
+   "4397233": [
+    "Pete Nance",
+    0.09,
+    null,
     false,
-    "fliff"
+    null
    ],
    "4591725": [
     "Ryan Rollins",
-    0.093,
+    0.097,
     800,
     false,
     "bet365"
@@ -30821,10 +30814,17 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.108,
+    0.112,
     null,
     false,
     null
+   ],
+   "5105623": [
+    "Kel'el Ware",
+    0.101,
+    800,
+    false,
+    "fanduel"
    ],
    "6442": [
     "Kyrie Irving",
@@ -30941,13 +30941,6 @@
    ]
   ],
   "players": {
-   "2991230": [
-    "Fred VanVleet",
-    0.085,
-    null,
-    false,
-    null
-   ],
    "3062679": [
     "Josh Hart",
     0.066,
@@ -30992,10 +30985,17 @@
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.084,
+    0.085,
     1200,
-    false,
+    true,
     "fanduel"
+   ],
+   "4433192": [
+    "Tari Eason",
+    0.082,
+    null,
+    false,
+    null
    ],
    "4684740": [
     "Amen Thompson",
@@ -31006,7 +31006,7 @@
    ],
    "4871144": [
     "Alperen Sengun",
-    0.095,
+    0.096,
     700,
     false,
     "bet365"
@@ -32454,51 +32454,44 @@
    ]
   ],
   "players": {
-   "2991230": [
-    "Fred VanVleet",
-    0.084,
-    null,
-    false,
-    null
-   ],
-   "3134907": [
-    "Kyle Kuzma",
-    0.072,
-    null,
-    false,
-    null
-   ],
    "3202": [
     "Kevin Durant",
-    0.115,
+    0.116,
     null,
     false,
     null
    ],
    "4395725": [
     "Tyler Herro",
-    0.114,
+    0.118,
+    null,
+    false,
+    null
+   ],
+   "4397233": [
+    "Pete Nance",
+    0.081,
     null,
     false,
     null
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.083,
+    0.084,
     null,
     false,
     null
    ],
-   "4432848": [
-    "Jaime Jaquez Jr.",
-    0.111,
+   "4433192": [
+    "Tari Eason",
+    0.081,
     null,
     false,
     null
    ],
    "4591725": [
     "Ryan Rollins",
-    0.084,
+    0.087,
     null,
     false,
     null
@@ -32512,14 +32505,21 @@
    ],
    "4871144": [
     "Alperen Sengun",
-    0.093,
+    0.094,
     null,
     false,
     null
    ],
    "5082206": [
     "Brayden Burries",
-    0.097,
+    0.101,
+    null,
+    false,
+    null
+   ],
+   "5105623": [
+    "Kel'el Ware",
+    0.091,
     null,
     false,
     null
