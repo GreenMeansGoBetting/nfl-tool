@@ -20080,7 +20080,7 @@
   "board": [
    {
     "id": "3032977",
-    "lead": 0.265,
+    "lead": 0.2651,
     "name": "Giannis Antetokounmpo",
     "proj": 48.1,
     "team": "MIA"
@@ -20122,7 +20122,7 @@
    },
    {
     "id": "4066457",
-    "lead": 0.0352,
+    "lead": 0.0353,
     "name": "Austin Reaves",
     "proj": 35.0,
     "team": "LAL"
@@ -20157,7 +20157,7 @@
    },
    {
     "id": "4395725",
-    "lead": 0.0176,
+    "lead": 0.0177,
     "name": "Tyler Herro",
     "proj": 33.2,
     "team": "MIL"
@@ -20234,7 +20234,7 @@
    },
    {
     "id": "4903027",
-    "lead": 0.0058,
+    "lead": 0.0059,
     "name": "Cedric Coward",
     "proj": 28.8,
     "team": "MEM"
@@ -20261,18 +20261,18 @@
     "team": "CHA"
    },
    {
-    "id": "4251",
-    "lead": 0.0046,
-    "name": "Paul George",
-    "proj": 28.1,
-    "team": "BOS"
-   },
-   {
     "id": "5175737",
     "lead": 0.0043,
     "name": "Yaxel Lendeborg",
     "proj": 29.0,
     "team": "GS"
+   },
+   {
+    "id": "4251",
+    "lead": 0.0043,
+    "name": "Paul George",
+    "proj": 28.0,
+    "team": "BOS"
    },
    {
     "id": "4871145",
@@ -20311,9 +20311,9 @@
    },
    {
     "id": "4277905",
-    "lead": 0.0026,
+    "lead": 0.0025,
     "name": "Trae Young",
-    "proj": 26.7,
+    "proj": 26.6,
     "team": "WSH"
    },
    {
@@ -20415,6 +20415,13 @@
     "team": "CHA"
    },
    {
+    "id": "4066383",
+    "lead": 0.0006,
+    "name": "Miles Bridges",
+    "proj": 24.7,
+    "team": "PHX"
+   },
+   {
     "id": "4433083",
     "lead": 0.0006,
     "name": "Cam Spencer",
@@ -20434,13 +20441,6 @@
     "name": "Jabari Smith Jr.",
     "proj": 23.2,
     "team": "HOU"
-   },
-   {
-    "id": "4066383",
-    "lead": 0.0005,
-    "name": "Miles Bridges",
-    "proj": 24.7,
-    "team": "PHX"
    },
    {
     "id": "4711294",
