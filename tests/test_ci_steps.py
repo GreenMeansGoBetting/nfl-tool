@@ -122,6 +122,8 @@ class TestLane(unittest.TestCase):
         self.assertEqual(ci_steps.test_plan("push", ["nfl_tool/nhl/build_nhl.py", "nfl_tool/nba/build_nba.py"])[0], "nba nhl")
         self.assertEqual(ci_steps.test_plan("push", ["nfl_tool/gmg_model.py"])[0], "nfl")
         self.assertEqual(ci_steps.test_plan("push", ["nfl_tool/nfl_props.py"])[0], "nfl")
+        # the bots' records for the other sports, saved since the last deploy, don't add their tests (2026-12-14)
+        self.assertEqual(ci_steps.test_plan("push", ["nfl_tool/nfl_props.py", "model_history/nba_sim/2027.json", "model_history/nhl_goals/2026-12.json"])[0], "nfl")
 
     def test_shared_files_and_non_pushes_run_every_test(self):
         for path in ("nfl_tool/site/sync.js", "nfl_tool/site/style.css", "nfl_tool/site/common.js", "nfl_tool/site/app.js",
@@ -162,7 +164,7 @@ class FastLane(unittest.TestCase):
 
     def test_login_code_and_tools_make_no_data(self):
         """The owner, 2026-10-22: a login-code push rebuilt all three sports."""
-        for path in ("nfl_tool/functions/_middleware.js", "tools/ci_steps.py", "tools/check_site.py"):
+        for path in ("nfl_tool/functions/_middleware.js", "tools/ci_steps.py", "tools/check_site.py", ".github/workflows/deploy.yml"):
             self.assertEqual(ci_steps.build_plan("push", ["nfl_tool/site/app.js", path])[0], [], path)
 
     def test_a_sports_build_code_rebuilds_only_that_sport(self):
@@ -187,7 +189,7 @@ class FastLane(unittest.TestCase):
 
     def test_shared_or_unknown_files_rebuild_every_sport(self):
         """smartstake.py and the Novig query feed more than one sport's build."""
-        for path in ("nfl_tool/smartstake.py", ".github/workflows/deploy.yml", "nfl_tool/requirements.txt", "nfl_tool/novig_event_markets.graphql", ".gitignore", "workers/nhl-timer/index.js"):
+        for path in ("nfl_tool/smartstake.py", "nfl_tool/requirements.txt", "nfl_tool/novig_event_markets.graphql", ".gitignore", "workers/nhl-timer/index.js"):
             self.assertEqual(ci_steps.build_plan("push", ["nfl_tool/site/app.js", path])[0], ["nfl", "nba", "nhl"], path)
             self.assertEqual(ci_steps.lane_decision("push", [path])[0], "full", path)
 
@@ -220,6 +222,31 @@ class FastLane(unittest.TestCase):
         self.assertEqual(ci_steps.lane_decision("workflow_dispatch", page)[0], "full")
         self.assertEqual(ci_steps.lane_decision("push", None)[0], "full")
         self.assertEqual(ci_steps.lane_decision("push", [])[0], "full")
+
+    def test_a_manual_refresh_leaves_the_other_sports_alone(self):
+        """The owner, 2026-12-14, after an NFL stats refresh took 30 minutes:
+        "The update for nfl this morning has NOTHING to do with NHL". The bots'
+        NBA / NHL record commits are always there and must not count."""
+        bots = ["model_history/nba_sim/2027.json", "model_history/nhl_goals/2026-12.json", "model_history/gmg_model.json"]
+        for sport in ci_steps.SPORTS:
+            for changed in ([], bots):
+                self.assertEqual(ci_steps.build_plan("workflow_dispatch", changed, sport=sport)[0], [sport])
+                self.assertEqual(ci_steps.test_plan("workflow_dispatch", changed, sport)[0], sport)
+                self.assertEqual(ci_steps.lane_decision("workflow_dispatch", changed, sport=sport)[0], "partial")
+        # New build code that isn't live yet still brings its own sport along.
+        nhl = bots + ["nfl_tool/nhl/build_nhl.py"]
+        self.assertEqual(ci_steps.build_plan("workflow_dispatch", nhl, sport="nfl")[0], ["nfl", "nhl"])
+        self.assertEqual(ci_steps.test_plan("workflow_dispatch", nhl, "nfl")[0], "nfl nhl")
+        self.assertEqual(ci_steps.test_plan("workflow_dispatch", ["nfl_tool/site/sync.js"], "nfl")[0], "all")
+        # "all", a schedule, or not knowing what is live: everything.
+        for event, changed, sport in (("workflow_dispatch", bots, "all"), ("schedule", bots, ""), ("workflow_dispatch", None, "nfl")):
+            self.assertEqual(ci_steps.build_plan(event, changed, sport=sport)[0], ["nfl", "nba", "nhl"])
+            self.assertEqual(ci_steps.test_plan(event, changed, sport)[0], "all")
+
+    def test_the_button_offers_the_sports_and_the_lane_reads_it(self):
+        deploy = (ROOT / ".github" / "workflows" / "deploy.yml").read_text(encoding="utf-8")
+        self.assertIn("        default: nfl\n        options: [nfl, nba, nhl, all]\n", deploy)
+        self.assertIn("          SPORT: ${{ inputs.sport }}\n        run: python tools/ci_steps.py lane\n", deploy)
 
 
 class VersionNote(unittest.TestCase):

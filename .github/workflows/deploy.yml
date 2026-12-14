@@ -11,7 +11,15 @@ on:
     # whole day was missed outright) -- a few minutes off the hour avoids
     # the worst of that contention.
     - cron: "17 */6 * * *"
-  workflow_dispatch: {}  # manual "Run workflow" button, for on-demand refresh
+  # The manual "Run workflow" button: refreshes ONE sport, NFL unless another is
+  # picked (2026-12-14: an NFL refresh used to rebuild and test NBA and NHL too).
+  workflow_dispatch:
+    inputs:
+      sport:
+        description: "Which sport to refresh (the others are left alone)"
+        type: choice
+        default: nfl
+        options: [nfl, nba, nhl, all]
   # Every push to main runs the deploy, whatever it touched (2026-10-15).
   # The repo is public, so build minutes are free; the old "only these
   # folders" filter once left a fix to a failed deploy unpublished. A push that
@@ -88,6 +96,8 @@ jobs:
       # download fails, every build below runs as usual.
       - name: Choose the lane
         id: lane
+        env:
+          SPORT: ${{ inputs.sport }}
         run: python tools/ci_steps.py lane
 
       # The tests (2026-10-13): every rule and past bug the suite pins (the GMG
@@ -102,7 +112,7 @@ jobs:
       # Which tests (2026-11-17): a push that changed only one sport's own
       # files runs that sport's tests plus every test that names it
       # (run_tests.py --deploy, read from the test files: no hand-kept list).
-      # A shared file, a schedule or "Run workflow" runs every test.
+      # "Run workflow" runs the picked sport's; a shared file or a schedule, every test.
       - name: Run the tests
         env:
           TESTS: ${{ steps.lane.outputs.tests || 'all' }}

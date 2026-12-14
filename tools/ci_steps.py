@@ -170,7 +170,11 @@ def cmd_mark(args):
 # A file this can't place rebuilds everything, and every test and the gate
 # still run on every push (they are what catch a shared file, like sync.js,
 # breaking another sport's pages).
-PAGE_ONLY = ("nfl_tool/site/", "nfl_tool/functions/", "tools/", "tests/", "docs/", ".claude/", "model_history/")
+#
+# The workflows make no data either (2026-12-14): a change to how the deploy
+# runs publishes with the live data. If a build's own COMMAND changes (the
+# season bump), refresh that sport with "Run workflow" or wait for the schedule.
+PAGE_ONLY = ("nfl_tool/site/", "nfl_tool/functions/", "tools/", "tests/", "docs/", ".claude/", "model_history/", ".github/workflows/")
 PAGE_ONLY_FILES = ("CLAUDE.md", "README.md")
 SPORTS = ("nfl", "nba", "nhl")
 # Build code per sport. build_nba.py / build_nhl.py import only their own
@@ -237,9 +241,17 @@ def changed_since(sha):
     return None if out is None else [line for line in out.splitlines() if line.strip()]
 
 
-def build_plan(event, changed, gitignore=None):
-    """(sports to rebuild, why). Only a push can skip a rebuild: the
-    schedule and "Run workflow" are there to refresh the data."""
+def build_plan(event, changed, gitignore=None, sport=""):
+    """(sports to rebuild, why). The schedule refreshes every sport. "Run
+    workflow" refreshes the sport picked there (2026-12-14, the owner after
+    an NFL refresh also rebuilt NBA and NHL: "The update for nfl this morning
+    has NOTHING to do with NHL"), plus any sport whose build code changed
+    since the live version, so new code never goes out with old data."""
+    if event == "workflow_dispatch" and sport in SPORTS:
+        if changed is None:
+            return list(SPORTS), "couldn't tell what changed since the live version"
+        build = {sport} | {s for f in changed for s in sports_for(f, gitignore)}
+        return [s for s in SPORTS if s in build], f"a manual {sport.upper()} refresh"
     if event != "push":
         return list(SPORTS), "a scheduled or manual run refreshes the data"
     if changed is None:
@@ -261,46 +273,52 @@ def build_plan(event, changed, gitignore=None):
 # (site/ root files like sync.js / style.css / common.js, the login code,
 # tools/, workflows, tests/helpers, fixtures) or unknown runs every test.
 TEST_SPORT = (
-    ("nfl_tool/nba/", "nba"), ("nfl_tool/site/nba/", "nba"), ("tests/test_nba_", "nba"), ("model_history/nba_", "nba"),
-    ("nfl_tool/nhl/", "nhl"), ("nfl_tool/site/nhl/", "nhl"), ("tests/test_nhl_", "nhl"), ("model_history/nhl_", "nhl"),
+    ("nfl_tool/nba/", "nba"), ("nfl_tool/site/nba/", "nba"), ("tests/test_nba_", "nba"),
+    ("nfl_tool/nhl/", "nhl"), ("nfl_tool/site/nhl/", "nhl"), ("tests/test_nhl_", "nhl"),
     ("nfl_tool/build_stats.py", "nfl"), ("nfl_tool/nfl_", "nfl"), ("nfl_tool/gmg_model.py", "nfl"), ("nfl_tool/line_grades.py", "nfl"),
-    ("nfl_tool/best_plays_record.py", "nfl"), ("model_history/nfl_", "nfl"), ("model_history/gmg_model", "nfl"),
+    ("nfl_tool/best_plays_record.py", "nfl"),
 )
-TEST_NONE = ("docs/", ".claude/", "CLAUDE.md", "README.md")
+# The records are notes too (2026-12-14): the bots commit NBA and NHL records
+# all day, which had made every NFL push run the NBA and NHL tests as well.
+TEST_NONE = ("docs/", ".claude/", "CLAUDE.md", "README.md", "model_history/")
 
 
-def test_plan(event, changed):
-    """("all" or "nba" / "nba nhl" ..., why): the tests the deploy runs."""
-    if event != "push" or not changed:
+def test_plan(event, changed, sport=""):
+    """("all" or "nba" / "nba nhl" ..., why): the tests the deploy runs. A
+    manual refresh of one sport runs that sport's, plus whatever a push of
+    the same changes would run."""
+    manual = event == "workflow_dispatch" and sport in SPORTS
+    if changed is None or not (manual or (event == "push" and changed)):
         return "all", "not a push, or couldn't tell what changed"
-    sports = set()
+    sports = {sport} if manual else set()
     for path in changed:
         if path.startswith(TEST_NONE):
             continue
-        sport = next((s for prefix, s in TEST_SPORT if path.startswith(prefix)), None)
-        if sport is None:
+        own = next((s for prefix, s in TEST_SPORT if path.startswith(prefix)), None)
+        if own is None:
             return "all", f"a shared file changed ({path})"
-        sports.add(sport)
+        sports.add(own)
     if not sports:
         return "all", "only notes changed"
     keep = [s for s in SPORTS if s in sports]
-    return " ".join(keep), "only " + ", ".join(s.upper() for s in keep) + " files changed"
+    return " ".join(keep), "only " + ", ".join(s.upper() for s in keep) + (" refreshed or changed" if manual else " files changed")
 
 
-def lane_decision(event, changed, gitignore=None):
+def lane_decision(event, changed, gitignore=None, sport=""):
     """("pages", "full" or "partial", why): what version.json's "lane" says."""
-    sports, why = build_plan(event, changed, gitignore)
+    sports, why = build_plan(event, changed, gitignore, sport)
     return ("pages" if not sports else "full" if len(sports) == len(SPORTS) else "partial"), why
 
 
 def cmd_lane(args):
     event, sha = os.environ.get("GITHUB_EVENT_NAME", ""), live_sha(live_version())
+    sport = os.environ.get("SPORT", "")  # "Run workflow": the sport picked there
     changed = changed_since(sha)
     gitignore = gitignore_sports(git("diff", sha, "HEAD", "--", ".gitignore")) if changed and ".gitignore" in changed else None
-    sports, why = build_plan(event, changed, gitignore)
-    lane, _ = lane_decision(event, changed, gitignore)
+    sports, why = build_plan(event, changed, gitignore, sport)
+    lane, _ = lane_decision(event, changed, gitignore, sport)
     # build: the sports to rebuild; live: the ones published with their live data.
-    tests, tests_why = test_plan(event, changed)
+    tests, tests_why = test_plan(event, changed, sport)
     output(lane=lane, build=" ".join(sports), live=" ".join(s for s in SPORTS if s not in sports), tests=tests)
     summary(f"Lane: {lane} ({why}). Tests: {tests} ({tests_why}).")
     return 0

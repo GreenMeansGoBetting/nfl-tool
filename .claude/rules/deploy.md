@@ -88,21 +88,30 @@ the Cloudflare upkeep, the publish, the live check. About 6.5 to 8 minutes from 
   `ci_steps.py build_plan`: each changed file names the sports whose DATA it can change
   (`sports_for`): pages, notes, tests, `model_history/`, the login code (`nfl_tool/functions/`)
   and `tools/` change none; `nfl_tool/nba/` = NBA, `nfl_tool/nhl/` = NHL, `build_stats.py`,
-  `nfl_*.py` (its job files and `nfl_odds.py`; an entry ending in `/` or `_` matches by start), `gmg_model.py`, `line_grades.py` = NFL; `smartstake.py` (the shared SmartStake plumbing only since 2026-11-21: each sport's odds code is in its own file, nfl-odds.md), the Novig query, requirements, the
-  workflows and anything unknown = every sport. The lane step outputs `build` and `live`; the
+  `nfl_*.py` (its job files and `nfl_odds.py`; an entry ending in `/` or `_` matches by start), `gmg_model.py`, `line_grades.py` = NFL; `smartstake.py` (the shared SmartStake plumbing only since 2026-11-21: each sport's odds code is in its own file, nfl-odds.md), the Novig query, requirements
+  and anything unknown = every sport. The lane step outputs `build` and `live`; the
   sports in `live` are downloaded (`fetch_live_data.py --only $LIVE --need $LIVE`), and if that
   fails every sport is built. `lane` in version.json: `pages` / `partial` / `full`. A test checks
   the NBA / NHL builds import no root file except ones mapped to every sport. **The gate still
   opens every page on every push.**
+- **"Run workflow" refreshes ONE sport (2026-12-14).** The owner, after an NFL stats refresh spent
+  30+ minutes rebuilding NBA and NHL too: "The update for nfl this morning has NOTHING to do with
+  NHL". The button asks which sport (`inputs.sport`: nfl by default, nba, nhl, all; `SPORT` to
+  `ci_steps.py lane`): only that sport is built and tested, the others publish with their live
+  data. A sport whose build code changed since the live version comes along. The schedule still
+  does all three. Two more leaks closed with it: the bots' `model_history/` commits no longer count
+  as "NBA / NHL changed" when choosing tests (they had added both sports' tests to NFL pushes), and
+  a `.github/workflows/` change rebuilds no data (if a build's own command changes, e.g. the season
+  bump, press the button for that sport).
 - **Tests by lane (2026-11-17).** The owner, after an NBA-only push spent 4 minutes on every
   sport's tests: "IF I MAKE AN NBA CHANGE JUST DONT TOUCH NHL. JUST LEAVE NHL AND NFL ALONE."
   The lane step now runs BEFORE the tests and outputs `tests` (`ci_steps.test_plan`): a push whose
   files are all one sport's own (`nfl_tool/nba/`, `site/nba/`, `tests/test_nba_*`,
-  `model_history/nba_*`; same for NHL; NFL = its build files) runs `run_tests.py --deploy nba`:
+  same for NHL; NFL = its build files) runs `run_tests.py --deploy nba`:
   that sport's tests plus every shared test whose CODE reaches it (`nba/`, `"nba"`, `.nba`;
   comments don't count), never another sport's own tests. Notes are ignored; any shared or unknown
-  file (site/ root files, the login code, tools/, workflows, tests/helpers, fixtures), a schedule
-  or "Run workflow" = every test. Nothing is hand-listed, so a new test file needs no registering
+  file (site/ root files, the login code, tools/, workflows, tests/helpers, fixtures) or a schedule
+  = every test; "Run workflow" = the picked sport's. Nothing is hand-listed, so a new test file needs no registering
   (the 2026-10-15 failure below). NBA-only: ~550 tests, ~1.5 min instead of ~4.
 
 - **Why** (2026-10-13 to 10-15 it was the other way): while the repo was private (2,000 free

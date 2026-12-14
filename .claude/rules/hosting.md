@@ -60,8 +60,8 @@ Split from the old `members-and-hosting.md` (2026-11-23); `members.md`, `hosting
     to see those builds from outside.
 - It runs on a cron every 6 h, on **every push to main** (whatever it touched; the bot's
   model-record commits don't start one; nor does a push that changes ONLY the SmartStake probe files,
-  `paths-ignore`, 2026-10-21), and on manual dispatch. Every run is the same: every
-  test, all three sports built fresh, every page checked ("Every run does everything" below). There is no Update Odds button any more (removed 2026-10-17: the owner said the odds update on
+  `paths-ignore`, 2026-10-21), and on manual dispatch. The schedule builds and
+  tests all three sports; a push only what it changed; the button only the sport picked (deploy.md). Every page is checked every time. There is no Update Odds button any more (removed 2026-10-17: the owner said the odds update on
   their own and he will ask Claude); "Run workflow" on the Actions page still starts a run. A
   re-run of a failed run uses that run's OLD commit, never newer fixes. Odds
   (SmartStake, Novig) and ESPN are fetched fresh on every build.
