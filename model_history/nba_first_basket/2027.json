@@ -31311,13 +31311,6 @@
     false,
     null
    ],
-   "4066259": [
-    "De'Aaron Fox",
-    0.117,
-    null,
-    false,
-    null
-   ],
    "4066328": [
     "Jarrett Allen",
     0.079,
@@ -31327,7 +31320,7 @@
    ],
    "4395630": [
     "Devin Vassell",
-    0.1,
+    0.098,
     null,
     false,
     null
@@ -31346,23 +31339,30 @@
     false,
     null
    ],
+   "4592479": [
+    "Julian Champagnie",
+    0.126,
+    null,
+    false,
+    null
+   ],
    "4845367": [
     "Stephon Castle",
-    0.102,
+    0.1,
     null,
     false,
     null
    ],
    "5037871": [
     "Dylan Harper",
-    0.093,
+    0.092,
     null,
     false,
     null
    ],
    "5104157": [
     "Victor Wembanyama",
-    0.146,
+    0.142,
     null,
     false,
     null
@@ -32016,13 +32016,6 @@
     false,
     null
    ],
-   "4066259": [
-    "De'Aaron Fox",
-    0.118,
-    null,
-    false,
-    null
-   ],
    "4395625": [
     "RJ Barrett",
     0.089,
@@ -32032,7 +32025,7 @@
    ],
    "4395630": [
     "Devin Vassell",
-    0.101,
+    0.099,
     null,
     false,
     null
@@ -32051,6 +32044,13 @@
     false,
     null
    ],
+   "4592479": [
+    "Julian Champagnie",
+    0.127,
+    null,
+    false,
+    null
+   ],
    "4684272": [
     "Ja'Kobe Walter",
     0.072,
@@ -32060,7 +32060,7 @@
    ],
    "4845367": [
     "Stephon Castle",
-    0.103,
+    0.101,
     null,
     false,
     null
@@ -32074,7 +32074,7 @@
    ],
    "5104157": [
     "Victor Wembanyama",
-    0.148,
+    0.144,
     null,
     false,
     null
