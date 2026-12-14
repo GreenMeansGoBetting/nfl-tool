@@ -43008,8 +43008,82 @@
  },
  "401910104": {
   "date": "2026-12-14",
-  "points": [],
-  "threes": []
+  "points": [
+   [
+    "4395625",
+    "RJ Barrett",
+    "TOR",
+    "CHA",
+    0.0962,
+    "over",
+    false,
+    19.5,
+    -115,
+    "fliff"
+   ],
+   [
+    "4395724",
+    "Immanuel Quickley",
+    "TOR",
+    "CHA",
+    0.0848,
+    "over",
+    false,
+    16.5,
+    -104,
+    "draftkings"
+   ],
+   [
+    "4433134",
+    "Scottie Barnes",
+    "TOR",
+    "CHA",
+    0.1245,
+    "over",
+    true,
+    26.5,
+    -107,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "4395625",
+    "RJ Barrett",
+    "TOR",
+    "CHA",
+    0.154,
+    "over",
+    true,
+    1.5,
+    -125,
+    "fliff"
+   ],
+   [
+    "4395724",
+    "Immanuel Quickley",
+    "TOR",
+    "CHA",
+    0.1406,
+    "over",
+    true,
+    2.5,
+    -109,
+    "novig"
+   ],
+   [
+    "4433134",
+    "Scottie Barnes",
+    "TOR",
+    "CHA",
+    0.0917,
+    "over",
+    false,
+    0.5,
+    -158,
+    "novig"
+   ]
+  ]
  },
  "401910105": {
   "date": "2026-12-14",
@@ -43023,8 +43097,8 @@
     "over",
     false,
     14.5,
-    -130,
-    "fliff"
+    -103,
+    "novig"
    ],
    [
     "4397688",
@@ -43034,9 +43108,9 @@
     -0.1257,
     "under",
     true,
-    16.5,
-    -145,
-    "fliff"
+    15.5,
+    -103,
+    "draftkings"
    ],
    [
     "5101761",
@@ -43046,9 +43120,9 @@
     -0.1168,
     "under",
     false,
-    17.5,
-    -135,
-    "fliff"
+    14.5,
+    -105,
+    "novig"
    ]
   ],
   "threes": [
@@ -43061,8 +43135,8 @@
     "under",
     true,
     1.5,
-    -110,
-    "fliff"
+    -129,
+    "novig"
    ],
    [
     "3157465",
@@ -43073,8 +43147,8 @@
     "over",
     false,
     3.5,
-    115,
-    "fliff"
+    146,
+    "novig"
    ],
    [
     "3908845",
@@ -43085,8 +43159,20 @@
     "under",
     false,
     1.5,
-    -105,
-    "fanatics"
+    -119,
+    "prophetx"
+   ],
+   [
+    "4066372",
+    "Kevin Huerter",
+    "DET",
+    "BKN",
+    0.0944,
+    "over",
+    false,
+    1.5,
+    107,
+    "novig"
    ],
    [
     "4395702",
@@ -43097,8 +43183,8 @@
     "over",
     false,
     3.5,
-    100,
-    "fanatics"
+    105,
+    "novig"
    ],
    [
     "4397688",
@@ -43109,8 +43195,8 @@
     "under",
     true,
     2.5,
-    -125,
-    "fliff"
+    -168,
+    "draftkings"
    ],
    [
     "5101761",
@@ -43121,8 +43207,20 @@
     "under",
     true,
     2.5,
-    -130,
-    "fliff"
+    -136,
+    "draftkings"
+   ],
+   [
+    "5107199",
+    "Daniss Jenkins",
+    "DET",
+    "BKN",
+    0.156,
+    "over",
+    true,
+    1.5,
+    -155,
+    "novig"
    ]
   ]
  },
@@ -43138,8 +43236,8 @@
     "over",
     false,
     6.5,
-    -105,
-    "novig"
+    105,
+    "draftkings"
    ],
    [
     "4348700",
@@ -43150,8 +43248,8 @@
     "over",
     false,
     8.5,
-    107,
-    "draftkings"
+    124,
+    "novig"
    ],
    [
     "4351851",
@@ -43162,8 +43260,8 @@
     "over",
     false,
     9.5,
-    103,
-    "novig"
+    -102,
+    "4cx"
    ]
   ],
   "threes": [
@@ -43176,7 +43274,7 @@
     "over",
     true,
     1.5,
-    152,
+    155,
     "novig"
    ],
    [
@@ -43188,8 +43286,8 @@
     "under",
     false,
     0.5,
-    108,
-    "fanduel"
+    106,
+    "draftkings"
    ],
    [
     "4351851",
@@ -43200,8 +43298,8 @@
     "over",
     true,
     1.5,
-    -158,
-    "novig"
+    -153,
+    "draftkings"
    ],
    [
     "4702382",
@@ -43212,8 +43310,8 @@
     "under",
     false,
     2.5,
-    103,
-    "novig"
+    108,
+    "fanduel"
    ],
    [
     "5124612",
@@ -43253,7 +43351,7 @@
     "under",
     false,
     16.5,
-    -107,
+    -109,
     "novig"
    ],
    [
@@ -43264,9 +43362,9 @@
     -0.0667,
     "under",
     false,
-    14.5,
-    -112,
-    "novig"
+    15.5,
+    -115,
+    "prophetx"
    ],
    [
     "6583",
@@ -43277,7 +43375,7 @@
     "under",
     false,
     20.5,
-    -103,
+    -101,
     "novig"
    ]
   ],
@@ -43295,8 +43393,8 @@
     "over",
     false,
     17.5,
-    -128,
-    "fanduel"
+    -121,
+    "draftkings"
    ],
    [
     "4397189",
@@ -43307,8 +43405,8 @@
     "over",
     false,
     12.5,
-    -104,
-    "fanduel"
+    -110,
+    "betmgm"
    ],
    [
     "4432822",
@@ -43331,8 +43429,8 @@
     "under",
     false,
     16.5,
-    -125,
-    "fliff"
+    -122,
+    "fanduel"
    ],
    [
     "4871145",
@@ -43343,8 +43441,8 @@
     "over",
     false,
     11.5,
-    -128,
-    "fanduel"
+    -104,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -43356,9 +43454,9 @@
     0.1381,
     "over",
     true,
-    1.5,
-    -190,
-    "fliff"
+    2.5,
+    140,
+    "draftkings"
    ],
    [
     "3032977",
@@ -43369,8 +43467,8 @@
     "under",
     true,
     0.5,
-    -174,
-    "fanduel"
+    -151,
+    "draftkings"
    ],
    [
     "4397189",
@@ -43381,8 +43479,8 @@
     "over",
     true,
     1.5,
-    -150,
-    "fanatics"
+    -148,
+    "novig"
    ],
    [
     "4871145",
@@ -43393,8 +43491,8 @@
     "over",
     true,
     1.5,
-    123,
-    "caesars"
+    145,
+    "betmgm"
    ]
   ]
  },
@@ -43411,8 +43509,8 @@
     "over",
     true,
     2.5,
-    124,
-    "novig"
+    125,
+    "draftkings"
    ],
    [
     "4278594",
@@ -43423,8 +43521,8 @@
     "over",
     true,
     0.5,
-    -185,
-    "4cx"
+    -174,
+    "prophetx"
    ],
    [
     "5041939",
@@ -43435,8 +43533,8 @@
     "over",
     true,
     1.5,
-    -129,
-    "novig"
+    -115,
+    "prophetx"
    ],
    [
     "5105623",
@@ -43447,7 +43545,7 @@
     "under",
     true,
     1.5,
-    -178,
+    -184,
     "draftkings"
    ]
   ]
@@ -43463,9 +43561,9 @@
     -0.0797,
     "under",
     false,
-    23.5,
-    -115,
-    "draftkings"
+    24.5,
+    -119,
+    "novig"
    ]
   ],
   "threes": [
@@ -43478,7 +43576,7 @@
     "over",
     true,
     0.5,
-    -168,
+    -172,
     "novig"
    ],
    [
@@ -43490,8 +43588,20 @@
     "over",
     false,
     1.5,
-    165,
-    "caesars"
+    184,
+    "novig"
+   ],
+   [
+    "4997536",
+    "Gui Santos",
+    "GS",
+    "MEM",
+    -0.1924,
+    "under",
+    true,
+    1.5,
+    -220,
+    "fanduel"
    ],
    [
     "5175737",
@@ -43503,14 +43613,88 @@
     true,
     1.5,
     -134,
-    "novig"
+    "caesars"
    ]
   ]
  },
  "401910111": {
   "date": "2026-12-14",
-  "points": [],
-  "threes": []
+  "points": [
+   [
+    "3934672",
+    "Jalen Brunson",
+    "NY",
+    "HOU",
+    0.0592,
+    "over",
+    false,
+    24.5,
+    -114,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "3062679",
+    "Josh Hart",
+    "NY",
+    "HOU",
+    -0.0758,
+    "under",
+    false,
+    1.5,
+    -145,
+    "novig"
+   ],
+   [
+    "3136195",
+    "Karl-Anthony Towns",
+    "NY",
+    "HOU",
+    -0.1496,
+    "under",
+    true,
+    1.5,
+    126,
+    "fanduel"
+   ],
+   [
+    "3147657",
+    "Mikal Bridges",
+    "NY",
+    "HOU",
+    -0.0999,
+    "under",
+    false,
+    1.5,
+    -114,
+    "fanduel"
+   ],
+   [
+    "3934719",
+    "OG Anunoby",
+    "NY",
+    "HOU",
+    -0.1135,
+    "under",
+    false,
+    1.5,
+    146,
+    "prophetx"
+   ],
+   [
+    "4871144",
+    "Alperen Sengun",
+    "HOU",
+    "NY",
+    0.4168,
+    "over",
+    true,
+    0.5,
+    -103,
+    "novig"
+   ]
+  ]
  },
  "401910112": {
   "date": "2026-12-14",
@@ -43524,8 +43708,8 @@
     "under",
     false,
     25.5,
-    -127,
-    "caesars"
+    -110,
+    "betmgm"
    ],
    [
     "4278585",
@@ -43536,7 +43720,7 @@
     "under",
     false,
     9.5,
-    100,
+    -102,
     "caesars"
    ]
   ],
@@ -43550,8 +43734,20 @@
     "under",
     true,
     1.5,
-    108,
-    "fanduel"
+    135,
+    "draftkings"
+   ],
+   [
+    "3907497",
+    "Dejounte Murray",
+    "PHX",
+    "ATL",
+    -0.097,
+    "under",
+    false,
+    0.5,
+    125,
+    "betmgm"
    ],
    [
     "4278039",
@@ -43562,8 +43758,8 @@
     "over",
     false,
     3.5,
-    129,
-    "4cx"
+    149,
+    "novig"
    ],
    [
     "4278585",
@@ -43574,8 +43770,8 @@
     "under",
     true,
     2.5,
-    -176,
-    "caesars"
+    -170,
+    "prophetx"
    ],
    [
     "4397183",
@@ -43586,20 +43782,240 @@
     "over",
     false,
     2.5,
-    -134,
-    "novig"
+    -128,
+    "prophetx"
    ]
   ]
  },
  "401910113": {
   "date": "2026-12-14",
-  "points": [],
-  "threes": []
+  "points": [
+   [
+    "3032976",
+    "Rudy Gobert",
+    "MIN",
+    "UTAH",
+    -0.1024,
+    "under",
+    false,
+    9.5,
+    -115,
+    "prophetx"
+   ],
+   [
+    "3102530",
+    "Jusuf Nurkic",
+    "UTAH",
+    "MIN",
+    -0.1167,
+    "under",
+    false,
+    6.5,
+    109,
+    "prophetx"
+   ],
+   [
+    "4277961",
+    "Jaren Jackson Jr.",
+    "UTAH",
+    "MIN",
+    -0.149,
+    "under",
+    true,
+    16.5,
+    -128,
+    "fanduel"
+   ],
+   [
+    "4433247",
+    "Jonathan Kuminga",
+    "MIN",
+    "UTAH",
+    -0.0535,
+    "under",
+    false,
+    14.5,
+    100,
+    "fanduel"
+   ],
+   [
+    "4433627",
+    "Keyonte George",
+    "UTAH",
+    "MIN",
+    -0.0716,
+    "under",
+    false,
+    18.5,
+    -105,
+    "novig"
+   ],
+   [
+    "5041955",
+    "Darryn Peterson",
+    "UTAH",
+    "MIN",
+    -0.0944,
+    "under",
+    false,
+    15.5,
+    -122,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "4277961",
+    "Jaren Jackson Jr.",
+    "UTAH",
+    "MIN",
+    -0.2014,
+    "under",
+    true,
+    1.5,
+    -245,
+    "fanduel"
+   ]
+  ]
  },
  "401910114": {
   "date": "2026-12-14",
-  "points": [],
-  "threes": []
+  "points": [
+   [
+    "4066457",
+    "Austin Reaves",
+    "LAL",
+    "NO",
+    0.0988,
+    "over",
+    false,
+    29.5,
+    -105,
+    "novig"
+   ],
+   [
+    "4277811",
+    "Collin Sexton",
+    "LAL",
+    "NO",
+    0.0953,
+    "over",
+    false,
+    14.5,
+    -105,
+    "draftkings"
+   ],
+   [
+    "4278580",
+    "Sandro Mamukelashvili",
+    "LAL",
+    "NO",
+    0.061,
+    "over",
+    false,
+    8.5,
+    -106,
+    "fanduel"
+   ],
+   [
+    "4397014",
+    "Quentin Grimes",
+    "LAL",
+    "NO",
+    0.0951,
+    "over",
+    false,
+    16.5,
+    -108,
+    "fanduel"
+   ],
+   [
+    "4437244",
+    "Jalen Green",
+    "NO",
+    "LAL",
+    -0.0575,
+    "under",
+    false,
+    14.5,
+    -114,
+    "fanduel"
+   ],
+   [
+    "5144091",
+    "Jeremiah Fears",
+    "NO",
+    "LAL",
+    -0.0718,
+    "under",
+    false,
+    13.5,
+    -110,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "4066457",
+    "Austin Reaves",
+    "LAL",
+    "NO",
+    0.1188,
+    "over",
+    false,
+    2.5,
+    -133,
+    "prophetx"
+   ],
+   [
+    "4277811",
+    "Collin Sexton",
+    "LAL",
+    "NO",
+    0.0939,
+    "over",
+    false,
+    1.5,
+    126,
+    "novig"
+   ],
+   [
+    "4278104",
+    "Michael Porter Jr.",
+    "NO",
+    "LAL",
+    0.09,
+    "over",
+    false,
+    2.5,
+    -139,
+    "prophetx"
+   ],
+   [
+    "4278580",
+    "Sandro Mamukelashvili",
+    "LAL",
+    "NO",
+    0.0907,
+    "over",
+    false,
+    1.5,
+    165,
+    "draftkings"
+   ],
+   [
+    "4397014",
+    "Quentin Grimes",
+    "LAL",
+    "NO",
+    0.0815,
+    "over",
+    false,
+    1.5,
+    -179,
+    "novig"
+   ]
+  ]
  },
  "401937079": {
   "date": "2026-12-08",
