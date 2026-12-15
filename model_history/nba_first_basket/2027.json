@@ -30765,6 +30765,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "4066261",
+   "team": "MIA",
+   "tip": "MIA"
+  },
   "tip_home": 0.257
  },
  "401910109": {
@@ -31410,7 +31415,7 @@
   "players": {
    "3064290": [
     "Aaron Gordon",
-    0.08,
+    0.079,
     null,
     false,
     null
@@ -31801,7 +31806,7 @@
    ],
    "4396909": [
     "Aaron Nesmith",
-    0.088,
+    0.087,
     null,
     false,
     null
@@ -32107,7 +32112,7 @@
  "401910124": {
   "away": "UTAH",
   "date": "2026-12-16",
-  "first_home": 0.471,
+  "first_home": 0.469,
   "home": "CHI",
   "jumpers": [
    [
@@ -32122,35 +32127,35 @@
   "players": {
    "2595516": [
     "Norman Powell",
-    0.097,
+    0.103,
     null,
     false,
     null
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.108,
+    0.109,
     null,
     false,
     null
    ],
    "4277961": [
     "Jaren Jackson Jr.",
-    0.099,
+    0.1,
     null,
     false,
     null
    ],
    "4397189": [
     "Jalen Smith",
-    0.103,
+    0.1,
     null,
     false,
     null
    ],
    "4432822": [
     "Isaac Okoro",
-    0.076,
+    0.075,
     null,
     false,
     null
@@ -32164,14 +32169,14 @@
    ],
    "4711294": [
     "Matas Buzelis",
-    0.08,
+    0.078,
     null,
     false,
     null
    ],
    "4871145": [
     "Josh Giddey",
-    0.096,
+    0.094,
     null,
     false,
     null
@@ -32185,18 +32190,18 @@
    ],
    "5041955": [
     "Darryn Peterson",
-    0.093,
+    0.094,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.413
+  "tip_home": 0.405
  },
  "401910125": {
   "away": "MIA",
   "date": "2026-12-16",
-  "first_home": 0.467,
+  "first_home": 0.465,
   "home": "MEM",
   "jumpers": [
    [
@@ -32211,21 +32216,21 @@
   "players": {
    "3032977": [
     "Giannis Antetokounmpo",
-    0.131,
+    0.13,
     null,
     false,
     null
    ],
    "4066261": [
     "Bam Adebayo",
-    0.122,
+    0.127,
     null,
     false,
     null
    ],
    "4278053": [
     "Davion Mitchell",
-    0.09,
+    0.089,
     null,
     false,
     null
@@ -32239,21 +32244,21 @@
    ],
    "4433083": [
     "Cam Spencer",
-    0.083,
+    0.082,
     null,
     false,
     null
    ],
    "4600663": [
     "Zach Edey",
-    0.096,
+    0.095,
     null,
     false,
     null
    ],
    "4601025": [
     "Pelle Larsson",
-    0.08,
+    0.079,
     null,
     false,
     null
@@ -32280,7 +32285,7 @@
     null
    ]
   },
-  "tip_home": 0.401
+  "tip_home": 0.394
  },
  "401910126": {
   "away": "NY",
