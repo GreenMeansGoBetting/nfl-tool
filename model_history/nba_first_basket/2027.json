@@ -30765,21 +30765,21 @@
   "players": {
    "3138160": [
     "Caleb Martin",
-    0.067,
+    0.07,
     1300,
     false,
     "hard_rock"
    ],
    "4278049": [
     "Daniel Gafford",
-    0.081,
+    0.085,
     780,
     false,
     "draftkings"
    ],
    "4278078": [
     "P.J. Washington",
-    0.081,
+    0.085,
     820,
     false,
     "draftkings"
@@ -30807,7 +30807,7 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.106,
+    0.113,
     596,
     false,
     "draftkings"
@@ -30826,12 +30826,12 @@
     false,
     "fanduel"
    ],
-   "6442": [
-    "Kyrie Irving",
-    0.095,
-    null,
+   "5211175": [
+    "Zaccharie Risacher",
+    0.076,
+    1040,
     false,
-    null
+    "draftkings"
    ]
   },
   "tip_home": 0.342
@@ -31929,21 +31929,21 @@
    ],
    "3138160": [
     "Caleb Martin",
-    0.072,
+    0.076,
     null,
     false,
     null
    ],
    "4278049": [
     "Daniel Gafford",
-    0.087,
+    0.091,
     null,
     false,
     null
    ],
    "4278078": [
     "P.J. Washington",
-    0.087,
+    0.092,
     null,
     false,
     null
@@ -31964,7 +31964,7 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.114,
+    0.121,
     null,
     false,
     null
@@ -31983,9 +31983,9 @@
     false,
     null
    ],
-   "6442": [
-    "Kyrie Irving",
-    0.103,
+   "5211175": [
+    "Zaccharie Risacher",
+    0.082,
     null,
     false,
     null
