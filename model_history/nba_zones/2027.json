@@ -44138,6 +44138,176 @@
    ]
   ]
  },
+ "401910115": {
+  "date": "2026-12-15",
+  "points": [
+   [
+    "3992",
+    "James Harden",
+    "CLE",
+    "SA",
+    -0.0734,
+    "under",
+    false,
+    16.5,
+    -102,
+    "fanduel"
+   ],
+   [
+    "4066757",
+    "Sam Merrill",
+    "CLE",
+    "SA",
+    -0.1036,
+    "under",
+    false,
+    7.5,
+    -128,
+    "draftkings"
+   ],
+   [
+    "4432158",
+    "Evan Mobley",
+    "CLE",
+    "SA",
+    -0.073,
+    "under",
+    false,
+    15.5,
+    -114,
+    "fanduel"
+   ],
+   [
+    "4576087",
+    "Peyton Watson",
+    "CLE",
+    "SA",
+    -0.0617,
+    "under",
+    false,
+    10.5,
+    -114,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "3908809",
+    "Donovan Mitchell",
+    "CLE",
+    "SA",
+    -0.1011,
+    "under",
+    false,
+    2.5,
+    -148,
+    "caesars"
+   ],
+   [
+    "3992",
+    "James Harden",
+    "CLE",
+    "SA",
+    -0.1178,
+    "under",
+    false,
+    2.5,
+    -148,
+    "novig"
+   ],
+   [
+    "4066757",
+    "Sam Merrill",
+    "CLE",
+    "SA",
+    -0.1119,
+    "under",
+    false,
+    1.5,
+    -117,
+    "caesars"
+   ],
+   [
+    "5104157",
+    "Victor Wembanyama",
+    "SA",
+    "CLE",
+    0.3882,
+    "over",
+    true,
+    2.5,
+    155,
+    "novig"
+   ]
+  ]
+ },
+ "401910116": {
+  "date": "2026-12-15",
+  "points": [
+   [
+    "3064290",
+    "Aaron Gordon",
+    "DEN",
+    "POR",
+    -0.0598,
+    "under",
+    false,
+    9.5,
+    -110,
+    "draftkings"
+   ],
+   [
+    "4431767",
+    "Christian Braun",
+    "DEN",
+    "POR",
+    -0.1528,
+    "under",
+    true,
+    11.5,
+    -104,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "3112335",
+    "Nikola Jokic",
+    "DEN",
+    "POR",
+    0.4161,
+    "over",
+    true,
+    1.5,
+    119,
+    "draftkings"
+   ],
+   [
+    "3936299",
+    "Jamal Murray",
+    "DEN",
+    "POR",
+    -0.1478,
+    "under",
+    true,
+    2.5,
+    108,
+    "draftkings"
+   ],
+   [
+    "4431767",
+    "Christian Braun",
+    "DEN",
+    "POR",
+    -0.2014,
+    "under",
+    true,
+    1.5,
+    -150,
+    "caesars"
+   ]
+  ]
+ },
  "401937079": {
   "date": "2026-12-08",
   "points": [

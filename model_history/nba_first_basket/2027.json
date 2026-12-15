@@ -31463,14 +31463,14 @@
    ],
    "4279888": [
     "Ja Morant",
-    0.112,
+    0.103,
     null,
     false,
     null
    ],
    "4431736": [
     "Toumani Camara",
-    0.084,
+    0.078,
     null,
     false,
     null
@@ -31484,21 +31484,21 @@
    ],
    "4683021": [
     "Deni Avdija",
-    0.138,
-    null,
-    false,
-    null
-   ],
-   "5081727": [
-    "Sidy Cissoko",
-    0.08,
+    0.124,
     null,
     false,
     null
    ],
    "5105565": [
     "Donovan Clingan",
-    0.094,
+    0.085,
+    null,
+    false,
+    null
+   ],
+   "6606": [
+    "Damian Lillard",
+    0.117,
     null,
     false,
     null
@@ -32662,6 +32662,273 @@
    ]
   },
   "tip_home": 0.469
+ },
+ "401910130": {
+  "away": "POR",
+  "date": "2026-12-17",
+  "first_home": 0.48,
+  "home": "IND",
+  "jumpers": [
+   [
+    "5105565",
+    "Donovan Clingan"
+   ],
+   [
+    "4017837",
+    "Ivica Zubac"
+   ]
+  ],
+  "players": {
+   "3133603": [
+    "Kelly Oubre Jr.",
+    0.094,
+    null,
+    false,
+    null
+   ],
+   "3149673": [
+    "Pascal Siakam",
+    0.115,
+    null,
+    false,
+    null
+   ],
+   "4279888": [
+    "Ja Morant",
+    0.101,
+    null,
+    false,
+    null
+   ],
+   "4395712": [
+    "Andrew Nembhard",
+    0.096,
+    null,
+    false,
+    null
+   ],
+   "4396909": [
+    "Aaron Nesmith",
+    0.072,
+    null,
+    false,
+    null
+   ],
+   "4396993": [
+    "Tyrese Haliburton",
+    0.085,
+    null,
+    false,
+    null
+   ],
+   "4431736": [
+    "Toumani Camara",
+    0.077,
+    null,
+    false,
+    null
+   ],
+   "4683021": [
+    "Deni Avdija",
+    0.122,
+    null,
+    false,
+    null
+   ],
+   "5105565": [
+    "Donovan Clingan",
+    0.084,
+    null,
+    false,
+    null
+   ],
+   "6606": [
+    "Damian Lillard",
+    0.115,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.441
+ },
+ "401910131": {
+  "away": "DAL",
+  "date": "2026-12-17",
+  "first_home": 0.542,
+  "home": "PHI",
+  "jumpers": [
+   [
+    "4278049",
+    "Daniel Gafford"
+   ],
+   [
+    "3059318",
+    "Joel Embiid"
+   ]
+  ],
+  "players": {
+   "1966": [
+    "LeBron James",
+    0.105,
+    null,
+    false,
+    null
+   ],
+   "3059318": [
+    "Joel Embiid",
+    0.105,
+    null,
+    false,
+    null
+   ],
+   "3138160": [
+    "Caleb Martin",
+    0.068,
+    null,
+    false,
+    null
+   ],
+   "4278049": [
+    "Daniel Gafford",
+    0.086,
+    null,
+    false,
+    null
+   ],
+   "4278078": [
+    "P.J. Washington",
+    0.081,
+    null,
+    false,
+    null
+   ],
+   "4431678": [
+    "Tyrese Maxey",
+    0.126,
+    null,
+    false,
+    null
+   ],
+   "4870562": [
+    "Dominick Barlow",
+    0.101,
+    null,
+    false,
+    null
+   ],
+   "5041939": [
+    "Cooper Flagg",
+    0.107,
+    null,
+    false,
+    null
+   ],
+   "5124612": [
+    "VJ Edgecombe",
+    0.083,
+    null,
+    false,
+    null
+   ],
+   "6442": [
+    "Kyrie Irving",
+    0.097,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.627
+ },
+ "401910132": {
+  "away": "ATL",
+  "date": "2026-12-17",
+  "first_home": 0.542,
+  "home": "DEN",
+  "jumpers": [
+   [
+    "4431680",
+    "Onyeka Okongwu"
+   ],
+   [
+    "3112335",
+    "Nikola Jokic"
+   ]
+  ],
+  "players": {
+   "3064290": [
+    "Aaron Gordon",
+    0.091,
+    null,
+    false,
+    null
+   ],
+   "3112335": [
+    "Nikola Jokic",
+    0.126,
+    null,
+    false,
+    null
+   ],
+   "3138196": [
+    "Cameron Johnson",
+    0.103,
+    null,
+    false,
+    null
+   ],
+   "3936299": [
+    "Jamal Murray",
+    0.105,
+    null,
+    false,
+    null
+   ],
+   "4278039": [
+    "Nickeil Alexander-Walker",
+    0.103,
+    null,
+    false,
+    null
+   ],
+   "4397183": [
+    "Aaron Wiggins",
+    0.087,
+    null,
+    false,
+    null
+   ],
+   "4431680": [
+    "Onyeka Okongwu",
+    0.081,
+    null,
+    false,
+    null
+   ],
+   "4431767": [
+    "Christian Braun",
+    0.095,
+    null,
+    false,
+    null
+   ],
+   "4869342": [
+    "Dyson Daniels",
+    0.098,
+    null,
+    false,
+    null
+   ],
+   "5149077": [
+    "Kingston Flemings",
+    0.07,
+    null,
+    false,
+    null
+   ]
+  },
+  "tip_home": 0.626
  },
  "401937079": {
   "away": "BOS",
