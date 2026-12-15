@@ -20505,7 +20505,7 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.4564,
+    "lead": 0.4563,
     "name": "Victor Wembanyama",
     "proj": 51.7,
     "team": "SA"
@@ -20526,7 +20526,7 @@
    },
    {
     "id": "3908809",
-    "lead": 0.0531,
+    "lead": 0.053,
     "name": "Donovan Mitchell",
     "proj": 35.4,
     "team": "CLE"
@@ -20540,7 +20540,7 @@
    },
    {
     "id": "4845367",
-    "lead": 0.0287,
+    "lead": 0.0286,
     "name": "Stephon Castle",
     "proj": 32.3,
     "team": "SA"
@@ -20568,9 +20568,9 @@
    },
    {
     "id": "5105565",
-    "lead": 0.0098,
+    "lead": 0.0101,
     "name": "Donovan Clingan",
-    "proj": 27.2,
+    "proj": 27.3,
     "team": "POR"
    },
    {
