@@ -4833,6 +4833,68 @@
   "updated": "2026-12-13T04:45Z",
   "week": 14
  },
+ "2026_14_PIT_JAX": {
+  "away": "PIT",
+  "away_pts": 18.2,
+  "date": "2026-12-14",
+  "final": [
+   9,
+   27
+  ],
+  "frozen": true,
+  "home": "JAX",
+  "home_pts": 24.3,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": -1.92,
+     "explosive": -1.819,
+     "passing": -1.559,
+     "penalties": -0.43,
+     "redzone": -2.168,
+     "rushing": -1.215,
+     "sacks": 1.066,
+     "scheme": -1.456,
+     "third": -1.201,
+     "trenches": 0.75,
+     "turnovers": 0.233
+    },
+    "r": -2.18,
+    "s": -5.198,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": 0.352,
+     "explosive": -1.294,
+     "passing": 0.212,
+     "penalties": -2.275,
+     "redzone": -1.172,
+     "rushing": -0.949,
+     "sacks": 0.873,
+     "scheme": -0.062,
+     "third": -0.3,
+     "trenches": -0.08,
+     "turnovers": -0.333
+    },
+    "r": 0.99,
+    "s": -0.296,
+    "t": 1.0
+   },
+   "league": 23.173
+  },
+  "qb_out": [],
+  "spread": -6.5,
+  "spread_edge": 0.4,
+  "spread_pick": "away",
+  "spread_result": "loss",
+  "total": 37.5,
+  "total_edge": 5.0,
+  "total_pick": "over",
+  "total_result": "loss",
+  "updated": "2026-12-14T14:34Z",
+  "week": 14
+ },
  "2026_14_TB_BAL": {
   "away": "TB",
   "away_pts": 22.4,
