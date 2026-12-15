@@ -31393,31 +31393,31 @@
    ],
    "4592479": [
     "Julian Champagnie",
-    0.126,
+    0.122,
     1060,
     true,
     "draftkings"
    ],
    "4845367": [
     "Stephon Castle",
-    0.1,
+    0.102,
     800,
     false,
     "thescore"
    ],
-   "5037871": [
-    "Dylan Harper",
-    0.092,
-    770,
-    false,
-    "draftkings"
-   ],
    "5104157": [
     "Victor Wembanyama",
-    0.143,
+    0.142,
     375,
     false,
     "bet365"
+   ],
+   "6578": [
+    "Harrison Barnes",
+    0.095,
+    null,
+    false,
+    null
    ]
   },
   "tip_home": 0.254
@@ -32098,7 +32098,7 @@
    ],
    "4592479": [
     "Julian Champagnie",
-    0.127,
+    0.123,
     null,
     false,
     null
@@ -32112,21 +32112,21 @@
    ],
    "4845367": [
     "Stephon Castle",
-    0.101,
-    null,
-    false,
-    null
-   ],
-   "5037871": [
-    "Dylan Harper",
-    0.093,
+    0.102,
     null,
     false,
     null
    ],
    "5104157": [
     "Victor Wembanyama",
-    0.143,
+    0.142,
+    null,
+    false,
+    null
+   ],
+   "6578": [
+    "Harrison Barnes",
+    0.096,
     null,
     false,
     null
@@ -32515,7 +32515,7 @@
    ],
    "3134907": [
     "Kyle Kuzma",
-    0.073,
+    0.076,
     null,
     false,
     null
@@ -32529,7 +32529,7 @@
    ],
    "4395725": [
     "Tyler Herro",
-    0.114,
+    0.125,
     null,
     false,
     null
@@ -32541,16 +32541,9 @@
     false,
     null
    ],
-   "4432848": [
-    "Jaime Jaquez Jr.",
-    0.113,
-    null,
-    false,
-    null
-   ],
    "4591725": [
     "Ryan Rollins",
-    0.084,
+    0.088,
     null,
     false,
     null
@@ -32571,7 +32564,14 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.099,
+    0.105,
+    null,
+    false,
+    null
+   ],
+   "5105623": [
+    "Kel'el Ware",
+    0.09,
     null,
     false,
     null
