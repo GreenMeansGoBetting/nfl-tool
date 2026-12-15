@@ -30928,66 +30928,70 @@
  "401910111": {
   "away": "NY",
   "date": "2026-12-14",
-  "first_home": 0.512,
+  "first_home": 0.5,
   "home": "HOU",
   "jumpers": [
    [
     "3136195",
     "Karl-Anthony Towns"
    ],
-   [
-    "4871144",
-    "Alperen Sengun"
-   ]
+   null
   ],
   "players": {
+   "2990992": [
+    "Marcus Smart",
+    0.097,
+    1200,
+    true,
+    "bet365"
+   ],
    "3062679": [
     "Josh Hart",
-    0.066,
+    0.068,
     1250,
     false,
     "bet365"
    ],
    "3136195": [
     "Karl-Anthony Towns",
-    0.093,
+    0.095,
     700,
     false,
     "fanduel"
    ],
    "3147657": [
     "Mikal Bridges",
-    0.085,
+    0.087,
     950,
     false,
     "bet365"
    ],
    "3202": [
     "Kevin Durant",
-    0.118,
+    0.113,
     650,
     false,
     "bet365"
    ],
    "3934672": [
     "Jalen Brunson",
-    0.125,
+    0.128,
     600,
     false,
     "bet365"
    ],
    "3934719": [
     "OG Anunoby",
-    0.1,
+    0.102,
     900,
     false,
     "fanduel"
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.085,
+    0.084,
     1200,
-    true,
+    false,
     "fanduel"
    ],
    "4433192": [
@@ -30999,20 +31003,13 @@
    ],
    "4684740": [
     "Amen Thompson",
-    0.109,
+    0.104,
     850,
     false,
     "fanduel"
-   ],
-   "4871144": [
-    "Alperen Sengun",
-    0.096,
-    700,
-    false,
-    "bet365"
    ]
   },
-  "tip_home": 0.535
+  "tip_home": 0.5
  },
  "401910112": {
   "away": "ATL",
@@ -32441,29 +32438,33 @@
  "401910128": {
   "away": "MIL",
   "date": "2026-12-16",
-  "first_home": 0.502,
+  "first_home": 0.5,
   "home": "HOU",
   "jumpers": [
    [
     "5105623",
     "Kel'el Ware"
    ],
-   [
-    "4871144",
-    "Alperen Sengun"
-   ]
+   null
   ],
   "players": {
+   "2990992": [
+    "Marcus Smart",
+    0.097,
+    null,
+    false,
+    null
+   ],
    "3202": [
     "Kevin Durant",
-    0.116,
+    0.113,
     null,
     false,
     null
    ],
    "4395725": [
     "Tyler Herro",
-    0.118,
+    0.119,
     null,
     false,
     null
@@ -32484,28 +32485,21 @@
    ],
    "4433192": [
     "Tari Eason",
-    0.081,
+    0.082,
     null,
     false,
     null
    ],
    "4591725": [
     "Ryan Rollins",
-    0.087,
+    0.088,
     null,
     false,
     null
    ],
    "4684740": [
     "Amen Thompson",
-    0.107,
-    null,
-    false,
-    null
-   ],
-   "4871144": [
-    "Alperen Sengun",
-    0.094,
+    0.104,
     null,
     false,
     null
@@ -32525,7 +32519,7 @@
     null
    ]
   },
-  "tip_home": 0.506
+  "tip_home": 0.5
  },
  "401910129": {
   "away": "LAL",
