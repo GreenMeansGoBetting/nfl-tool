@@ -20505,56 +20505,56 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.4561,
+    "lead": 0.4551,
     "name": "Victor Wembanyama",
     "proj": 51.7,
     "team": "SA"
    },
    {
     "id": "3112335",
-    "lead": 0.2389,
+    "lead": 0.2409,
     "name": "Nikola Jokic",
-    "proj": 45.1,
+    "proj": 45.2,
     "team": "DEN"
    },
    {
     "id": "4683021",
-    "lead": 0.1226,
+    "lead": 0.122,
     "name": "Deni Avdija",
     "proj": 40.1,
     "team": "POR"
    },
    {
     "id": "3908809",
-    "lead": 0.053,
+    "lead": 0.0527,
     "name": "Donovan Mitchell",
     "proj": 35.4,
     "team": "CLE"
    },
    {
     "id": "3936299",
-    "lead": 0.042,
+    "lead": 0.0426,
     "name": "Jamal Murray",
-    "proj": 34.0,
+    "proj": 34.1,
     "team": "DEN"
    },
    {
     "id": "4845367",
-    "lead": 0.0278,
+    "lead": 0.0275,
     "name": "Stephon Castle",
     "proj": 32.2,
     "team": "SA"
    },
    {
     "id": "3992",
-    "lead": 0.0206,
+    "lead": 0.0205,
     "name": "James Harden",
     "proj": 30.8,
     "team": "CLE"
    },
    {
     "id": "5037871",
-    "lead": 0.0112,
+    "lead": 0.0111,
     "name": "Dylan Harper",
     "proj": 28.5,
     "team": "SA"
@@ -20575,16 +20575,16 @@
    },
    {
     "id": "4432158",
-    "lead": 0.0026,
+    "lead": 0.0025,
     "name": "Evan Mobley",
     "proj": 24.9,
     "team": "CLE"
    },
    {
     "id": "4279888",
-    "lead": 0.0024,
+    "lead": 0.0023,
     "name": "Ja Morant",
-    "proj": 24.2,
+    "proj": 24.3,
     "team": "POR"
    },
    {
