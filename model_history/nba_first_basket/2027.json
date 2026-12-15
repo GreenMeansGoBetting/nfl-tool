@@ -32137,12 +32137,12 @@
  "401910124": {
   "away": "UTAH",
   "date": "2026-12-16",
-  "first_home": 0.468,
+  "first_home": 0.445,
   "home": "CHI",
   "jumpers": [
    [
-    "4277961",
-    "Jaren Jackson Jr."
+    "4397077",
+    "Jaxson Hayes"
    ],
    [
     "4397189",
@@ -32152,76 +32152,76 @@
   "players": {
    "2595516": [
     "Norman Powell",
-    0.103,
+    0.098,
     null,
     false,
     null
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.114,
+    0.123,
     null,
     false,
     null
    ],
    "4277961": [
     "Jaren Jackson Jr.",
-    0.1,
+    0.108,
+    null,
+    false,
+    null
+   ],
+   "4397077": [
+    "Jaxson Hayes",
+    0.079,
     null,
     false,
     null
    ],
    "4397189": [
     "Jalen Smith",
-    0.1,
+    0.095,
     null,
     false,
     null
    ],
    "4432822": [
     "Isaac Okoro",
-    0.075,
+    0.071,
     null,
     false,
     null
    ],
    "4433627": [
     "Keyonte George",
-    0.107,
+    0.116,
     null,
     false,
     null
    ],
    "4711294": [
     "Matas Buzelis",
-    0.078,
+    0.075,
     null,
     false,
     null
    ],
    "4871145": [
     "Josh Giddey",
-    0.093,
+    0.089,
     null,
     false,
     null
    ],
    "4873138": [
     "Ace Bailey",
-    0.098,
-    null,
-    false,
-    null
-   ],
-   "5041955": [
-    "Darryn Peterson",
-    0.092,
+    0.107,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.403
+  "tip_home": 0.335
  },
  "401910125": {
   "away": "MIA",
