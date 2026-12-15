@@ -44146,48 +44146,48 @@
     "James Harden",
     "CLE",
     "SA",
-    -0.0734,
+    -0.0735,
     "under",
     false,
     16.5,
-    -102,
-    "fanduel"
+    -103,
+    "draftkings"
    ],
    [
     "4066757",
     "Sam Merrill",
     "CLE",
     "SA",
-    -0.1036,
+    -0.1037,
     "under",
     false,
     7.5,
-    -127,
-    "draftkings"
+    -110,
+    "betmgm"
    ],
    [
     "4432158",
     "Evan Mobley",
     "CLE",
     "SA",
-    -0.073,
+    -0.0729,
     "under",
     false,
     15.5,
-    -114,
-    "fanduel"
+    -112,
+    "pinnacle"
    ],
    [
     "4576087",
     "Peyton Watson",
     "CLE",
     "SA",
-    -0.0617,
+    -0.0614,
     "under",
     false,
     10.5,
-    -114,
-    "fanduel"
+    -110,
+    "caesars"
    ]
   ],
   "threes": [
@@ -44196,47 +44196,47 @@
     "Donovan Mitchell",
     "CLE",
     "SA",
-    -0.1011,
+    -0.1008,
     "under",
     false,
     2.5,
-    -148,
-    "caesars"
+    -115,
+    "4cx"
    ],
    [
     "3992",
     "James Harden",
     "CLE",
     "SA",
-    -0.1178,
+    -0.1176,
     "under",
     false,
     2.5,
-    -148,
-    "novig"
+    -125,
+    "betmgm"
    ],
    [
     "4066757",
     "Sam Merrill",
     "CLE",
     "SA",
-    -0.1119,
+    -0.1118,
     "under",
     false,
     1.5,
-    -117,
-    "caesars"
+    -109,
+    "novig"
    ],
    [
     "5104157",
     "Victor Wembanyama",
     "SA",
     "CLE",
-    0.3882,
+    0.3926,
     "over",
     true,
     2.5,
-    155,
+    137,
     "novig"
    ]
   ]
@@ -44253,20 +44253,32 @@
     "under",
     false,
     9.5,
-    -110,
-    "draftkings"
+    110,
+    "4cx"
    ],
    [
     "4431767",
     "Christian Braun",
     "DEN",
     "POR",
-    -0.1528,
+    -0.153,
     "under",
     true,
     11.5,
-    -104,
-    "fanduel"
+    -103,
+    "novig"
+   ],
+   [
+    "4432181",
+    "Julian Strawther",
+    "DEN",
+    "POR",
+    -0.0999,
+    "under",
+    false,
+    8.5,
+    -111,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -44275,11 +44287,11 @@
     "Nikola Jokic",
     "DEN",
     "POR",
-    0.4161,
+    0.4213,
     "over",
     true,
     1.5,
-    114,
+    105,
     "novig"
    ],
    [
@@ -44287,12 +44299,12 @@
     "Jamal Murray",
     "DEN",
     "POR",
-    -0.1478,
+    -0.1475,
     "under",
     true,
     2.5,
-    108,
-    "draftkings"
+    103,
+    "novig"
    ],
    [
     "4431767",
@@ -44303,20 +44315,32 @@
     "under",
     true,
     1.5,
-    -150,
-    "caesars"
+    -151,
+    "novig"
+   ],
+   [
+    "4432181",
+    "Julian Strawther",
+    "DEN",
+    "POR",
+    -0.1727,
+    "under",
+    true,
+    1.5,
+    -134,
+    "novig"
    ],
    [
     "5105565",
     "Donovan Clingan",
     "POR",
     "DEN",
-    0.3706,
+    0.3757,
     "over",
     true,
     0.5,
-    -195,
-    "fliff"
+    -183,
+    "novig"
    ]
   ]
  },
