@@ -31103,7 +31103,7 @@
  "401910113": {
   "away": "MIN",
   "date": "2026-12-14",
-  "first_home": 0.465,
+  "first_home": 0.443,
   "home": "UTAH",
   "jumpers": [
    [
@@ -31111,83 +31111,83 @@
     "Rudy Gobert"
    ],
    [
-    "4397077",
-    "Jaxson Hayes"
+    "4277961",
+    "Jaren Jackson Jr."
    ]
   ],
   "players": {
    "3032976": [
     "Rudy Gobert",
-    0.086,
+    0.089,
     950,
     false,
     "fanduel"
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.1,
+    0.091,
     700,
     false,
     "bet365"
    ],
+   "4277961": [
+    "Jaren Jackson Jr.",
+    0.083,
+    700,
+    false,
+    "fanduel"
+   ],
    "4397002": [
     "Ayo Dosunmu",
-    0.102,
+    0.106,
     1000,
     true,
     "bet365"
    ],
-   "4397077": [
-    "Jaxson Hayes",
-    0.066,
-    null,
-    false,
-    null
-   ],
    "4431671": [
     "Jaden McDaniels",
-    0.107,
+    0.111,
     800,
     false,
     "fanduel"
    ],
    "4432816": [
     "LaMelo Ball",
-    0.119,
+    0.124,
     750,
     false,
     "fanduel"
    ],
    "4433247": [
     "Jonathan Kuminga",
-    0.099,
+    0.104,
     800,
     false,
     "fanduel"
    ],
    "4433627": [
     "Keyonte George",
-    0.101,
+    0.09,
     1000,
-    true,
+    false,
     "bet365"
    ],
    "4873138": [
     "Ace Bailey",
-    0.093,
+    0.083,
     750,
     false,
     "bet365"
    ],
    "5041955": [
     "Darryn Peterson",
-    0.087,
+    0.078,
     1000,
     false,
     "bet365"
    ]
   },
-  "tip_home": 0.396
+  "tip_home": 0.329
  },
  "401910114": {
   "away": "NO",
@@ -32082,12 +32082,12 @@
  "401910124": {
   "away": "UTAH",
   "date": "2026-12-16",
-  "first_home": 0.45,
+  "first_home": 0.472,
   "home": "CHI",
   "jumpers": [
    [
-    "4397077",
-    "Jaxson Hayes"
+    "4277961",
+    "Jaren Jackson Jr."
    ],
    [
     "4397189",
@@ -32097,76 +32097,76 @@
   "players": {
    "2595516": [
     "Norman Powell",
-    0.093,
+    0.098,
     null,
     false,
     null
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.119,
+    0.108,
     null,
     false,
     null
    ],
-   "4397077": [
-    "Jaxson Hayes",
-    0.078,
+   "4277961": [
+    "Jaren Jackson Jr.",
+    0.099,
     null,
     false,
     null
    ],
    "4397189": [
     "Jalen Smith",
-    0.098,
+    0.103,
     null,
     false,
     null
    ],
    "4432822": [
     "Isaac Okoro",
-    0.073,
+    0.076,
     null,
     false,
     null
    ],
    "4433627": [
     "Keyonte George",
-    0.119,
+    0.107,
     null,
     false,
     null
    ],
    "4711294": [
     "Matas Buzelis",
-    0.077,
+    0.08,
     null,
     false,
     null
    ],
    "4871145": [
     "Josh Giddey",
-    0.091,
+    0.096,
     null,
     false,
     null
    ],
    "4873138": [
     "Ace Bailey",
-    0.11,
+    0.099,
     null,
     false,
     null
    ],
    "5041955": [
     "Darryn Peterson",
-    0.103,
+    0.093,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.348
+  "tip_home": 0.416
  },
  "401910125": {
   "away": "MIA",
