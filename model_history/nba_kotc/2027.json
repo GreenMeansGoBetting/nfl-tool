@@ -20720,65 +20720,65 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.1736,
+    "lead": 0.1721,
     "name": "Victor Wembanyama",
-    "proj": 48.7,
+    "proj": 48.6,
     "team": "SA"
    },
    {
     "id": "3945274",
-    "lead": 0.1456,
+    "lead": 0.1461,
     "name": "Luka Doncic",
     "proj": 47.1,
     "team": "LAL"
    },
    {
     "id": "4278073",
-    "lead": 0.0903,
+    "lead": 0.0905,
     "name": "Shai Gilgeous-Alexander",
     "proj": 43.9,
     "team": "OKC"
    },
    {
     "id": "4065648",
-    "lead": 0.0857,
+    "lead": 0.0847,
     "name": "Jayson Tatum",
-    "proj": 43.3,
+    "proj": 43.2,
     "team": "BOS"
    },
    {
     "id": "3032977",
-    "lead": 0.0824,
+    "lead": 0.0827,
     "name": "Giannis Antetokounmpo",
     "proj": 43.2,
     "team": "MIA"
    },
    {
     "id": "4871144",
-    "lead": 0.0735,
+    "lead": 0.0737,
     "name": "Alperen Sengun",
     "proj": 42.7,
     "team": "HOU"
    },
    {
     "id": "5041939",
-    "lead": 0.0636,
+    "lead": 0.0638,
     "name": "Cooper Flagg",
     "proj": 41.6,
     "team": "DAL"
    },
    {
     "id": "4433134",
-    "lead": 0.0534,
+    "lead": 0.0536,
     "name": "Scottie Barnes",
     "proj": 41.2,
     "team": "TOR"
    },
    {
     "id": "3136195",
-    "lead": 0.0455,
+    "lead": 0.0462,
     "name": "Karl-Anthony Towns",
-    "proj": 40.2,
+    "proj": 40.3,
     "team": "NY"
    },
    {
@@ -20790,21 +20790,21 @@
    },
    {
     "id": "3975",
-    "lead": 0.0233,
+    "lead": 0.0234,
     "name": "Stephen Curry",
     "proj": 37.1,
     "team": "GS"
    },
    {
     "id": "3064514",
-    "lead": 0.0161,
+    "lead": 0.0162,
     "name": "Julius Randle",
     "proj": 35.6,
     "team": "BKN"
    },
    {
     "id": "3934672",
-    "lead": 0.0132,
+    "lead": 0.0133,
     "name": "Jalen Brunson",
     "proj": 34.4,
     "team": "NY"
@@ -20824,6 +20824,13 @@
     "team": "NO"
    },
    {
+    "id": "4066457",
+    "lead": 0.0083,
+    "name": "Austin Reaves",
+    "proj": 33.3,
+    "team": "LAL"
+   },
+   {
     "id": "3908809",
     "lead": 0.0083,
     "name": "Donovan Mitchell",
@@ -20831,15 +20838,8 @@
     "team": "CLE"
    },
    {
-    "id": "4066457",
-    "lead": 0.0082,
-    "name": "Austin Reaves",
-    "proj": 33.3,
-    "team": "LAL"
-   },
-   {
     "id": "3202",
-    "lead": 0.0079,
+    "lead": 0.008,
     "name": "Kevin Durant",
     "proj": 33.4,
     "team": "HOU"
@@ -20855,14 +20855,14 @@
     "id": "4845367",
     "lead": 0.0049,
     "name": "Stephon Castle",
-    "proj": 32.1,
+    "proj": 32.0,
     "team": "SA"
    },
    {
     "id": "4396993",
-    "lead": 0.0047,
+    "lead": 0.0046,
     "name": "Tyrese Haliburton",
-    "proj": 32.2,
+    "proj": 32.1,
     "team": "IND"
    },
    {
@@ -20874,16 +20874,16 @@
    },
    {
     "id": "5175737",
-    "lead": 0.0037,
+    "lead": 0.0036,
     "name": "Yaxel Lendeborg",
-    "proj": 31.0,
+    "proj": 30.9,
     "team": "GS"
    },
    {
     "id": "4903027",
     "lead": 0.0033,
     "name": "Cedric Coward",
-    "proj": 31.0,
+    "proj": 30.9,
     "team": "MEM"
    },
    {
@@ -20895,9 +20895,9 @@
    },
    {
     "id": "3992",
-    "lead": 0.0029,
+    "lead": 0.0028,
     "name": "James Harden",
-    "proj": 29.9,
+    "proj": 29.8,
     "team": "CLE"
    },
    {
@@ -20911,7 +20911,7 @@
     "id": "4066261",
     "lead": 0.0027,
     "name": "Bam Adebayo",
-    "proj": 30.5,
+    "proj": 30.4,
     "team": "MIA"
    },
    {
@@ -21030,7 +21030,7 @@
     "id": "4017837",
     "lead": 0.0006,
     "name": "Ivica Zubac",
-    "proj": 26.5,
+    "proj": 26.4,
     "team": "IND"
    },
    {
@@ -21114,7 +21114,7 @@
     "id": "5142718",
     "lead": 0.0002,
     "name": "AJ Dybantsa",
-    "proj": 28.0,
+    "proj": 27.9,
     "team": "WSH"
    },
    {
@@ -21132,11 +21132,11 @@
     "team": "UTAH"
    },
    {
-    "id": "4433083",
+    "id": "4432158",
     "lead": 0.0002,
-    "name": "Cam Spencer",
-    "proj": 25.3,
-    "team": "MEM"
+    "name": "Evan Mobley",
+    "proj": 25.0,
+    "team": "CLE"
    }
   ],
   "season_used": "2026-27"
