@@ -20720,14 +20720,14 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.1823,
+    "lead": 0.1826,
     "name": "Victor Wembanyama",
     "proj": 48.6,
     "team": "SA"
    },
    {
     "id": "3945274",
-    "lead": 0.1483,
+    "lead": 0.1485,
     "name": "Luka Doncic",
     "proj": 47.1,
     "team": "LAL"
@@ -20741,49 +20741,49 @@
    },
    {
     "id": "3032977",
-    "lead": 0.0842,
+    "lead": 0.0831,
     "name": "Giannis Antetokounmpo",
-    "proj": 43.4,
+    "proj": 43.3,
     "team": "MIA"
    },
    {
     "id": "4065648",
-    "lead": 0.0801,
+    "lead": 0.0802,
     "name": "Jayson Tatum",
     "proj": 43.2,
     "team": "BOS"
    },
    {
     "id": "4871144",
-    "lead": 0.0724,
+    "lead": 0.0725,
     "name": "Alperen Sengun",
     "proj": 42.7,
     "team": "HOU"
    },
    {
     "id": "5041939",
-    "lead": 0.0604,
+    "lead": 0.0606,
     "name": "Cooper Flagg",
     "proj": 41.6,
     "team": "DAL"
    },
    {
     "id": "4433134",
-    "lead": 0.0584,
+    "lead": 0.0585,
     "name": "Scottie Barnes",
     "proj": 41.5,
     "team": "TOR"
    },
    {
     "id": "3136195",
-    "lead": 0.0445,
+    "lead": 0.0446,
     "name": "Karl-Anthony Towns",
     "proj": 40.2,
     "team": "NY"
    },
    {
     "id": "6583",
-    "lead": 0.0235,
+    "lead": 0.0236,
     "name": "Anthony Davis",
     "proj": 37.5,
     "team": "WSH"
@@ -20876,7 +20876,7 @@
     "id": "4066261",
     "lead": 0.0038,
     "name": "Bam Adebayo",
-    "proj": 30.6,
+    "proj": 30.5,
     "team": "MIA"
    },
    {
@@ -20902,9 +20902,9 @@
    },
    {
     "id": "4903027",
-    "lead": 0.0032,
+    "lead": 0.0031,
     "name": "Cedric Coward",
-    "proj": 31.1,
+    "proj": 31.0,
     "team": "MEM"
    },
    {

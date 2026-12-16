@@ -44253,7 +44253,7 @@
     "under",
     false,
     9.5,
-    -107,
+    -105,
     "novig"
    ],
    [
@@ -44289,8 +44289,8 @@
     "under",
     false,
     4.5,
-    106,
-    "fanduel"
+    107,
+    "prophetx"
    ]
   ],
   "threes": [
@@ -44303,8 +44303,8 @@
     "over",
     true,
     1.5,
-    -111,
-    "prophetx"
+    -107,
+    "novig"
    ],
    [
     "3936299",
@@ -44327,8 +44327,8 @@
     "under",
     true,
     1.5,
-    -170,
-    "fanduel"
+    -171,
+    "draftkings"
    ],
    [
     "4432181",
