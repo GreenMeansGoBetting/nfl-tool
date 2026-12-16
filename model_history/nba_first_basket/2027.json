@@ -31731,7 +31731,7 @@
    ],
    "3157465": [
     "Duncan Robinson",
-    0.081,
+    0.082,
     1100,
     false,
     "draftkings"
@@ -31745,17 +31745,10 @@
    ],
    "3908845": [
     "John Collins",
-    0.094,
+    0.097,
     950,
     false,
     "fanduel"
-   ],
-   "4066372": [
-    "Kevin Huerter",
-    0.097,
-    null,
-    false,
-    null
    ],
    "4066383": [
     "Miles Bridges",
@@ -31763,6 +31756,13 @@
     960,
     true,
     "draftkings"
+   ],
+   "4433621": [
+    "Jalen Duren",
+    0.089,
+    700,
+    false,
+    "fanduel"
    ],
    "4601023": [
     "Oso Ighodaro",
@@ -31773,14 +31773,14 @@
    ],
    "4684742": [
     "Ausar Thompson",
-    0.105,
+    0.108,
     940,
-    false,
+    true,
     "draftkings"
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.097,
+    0.099,
     950,
     false,
     "bet365"
@@ -33408,7 +33408,7 @@
   "players": {
    "3157465": [
     "Duncan Robinson",
-    0.072,
+    0.073,
     null,
     false,
     null
@@ -33422,7 +33422,7 @@
    ],
    "3908845": [
     "John Collins",
-    0.084,
+    0.087,
     null,
     false,
     null
@@ -33441,16 +33441,16 @@
     false,
     null
    ],
-   "4066372": [
-    "Kevin Huerter",
-    0.087,
+   "4432158": [
+    "Evan Mobley",
+    0.117,
     null,
     false,
     null
    ],
-   "4432158": [
-    "Evan Mobley",
-    0.117,
+   "4433621": [
+    "Jalen Duren",
+    0.079,
     null,
     false,
     null
@@ -33464,14 +33464,14 @@
    ],
    "4684742": [
     "Ausar Thompson",
-    0.094,
+    0.096,
     null,
     false,
     null
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.087,
+    0.089,
     null,
     false,
     null
