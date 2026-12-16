@@ -31468,14 +31468,14 @@
    ],
    "4279888": [
     "Ja Morant",
-    0.103,
+    0.112,
     700,
     false,
     "thescore"
    ],
    "4431736": [
     "Toumani Camara",
-    0.078,
+    0.084,
     900,
     false,
     "fanduel"
@@ -31489,24 +31489,24 @@
    ],
    "4683021": [
     "Deni Avdija",
-    0.124,
+    0.139,
     600,
     false,
     "bet365"
    ],
-   "5105565": [
-    "Donovan Clingan",
-    0.086,
-    800,
+   "5081727": [
+    "Sidy Cissoko",
+    0.08,
+    1200,
     false,
     "fanduel"
    ],
-   "6606": [
-    "Damian Lillard",
-    0.117,
-    null,
+   "5105565": [
+    "Donovan Clingan",
+    0.094,
+    800,
     false,
-    null
+    "fanduel"
    ]
   },
   "tip_home": 0.589
@@ -32700,7 +32700,7 @@
    ],
    "4279888": [
     "Ja Morant",
-    0.102,
+    0.11,
     null,
     false,
     null
@@ -32728,28 +32728,28 @@
    ],
    "4431736": [
     "Toumani Camara",
-    0.077,
+    0.083,
     null,
     false,
     null
    ],
    "4683021": [
     "Deni Avdija",
-    0.122,
+    0.136,
+    null,
+    false,
+    null
+   ],
+   "5081727": [
+    "Sidy Cissoko",
+    0.078,
     null,
     false,
     null
    ],
    "5105565": [
     "Donovan Clingan",
-    0.084,
-    null,
-    false,
-    null
-   ],
-   "6606": [
-    "Damian Lillard",
-    0.115,
+    0.092,
     null,
     false,
     null
