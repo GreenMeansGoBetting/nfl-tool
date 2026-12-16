@@ -20720,7 +20720,7 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.1782,
+    "lead": 0.1781,
     "name": "Victor Wembanyama",
     "proj": 48.6,
     "team": "SA"
@@ -20734,23 +20734,23 @@
    },
    {
     "id": "4278073",
-    "lead": 0.0947,
+    "lead": 0.0946,
     "name": "Shai Gilgeous-Alexander",
     "proj": 43.9,
     "team": "OKC"
    },
    {
     "id": "3032977",
-    "lead": 0.082,
+    "lead": 0.0819,
     "name": "Giannis Antetokounmpo",
     "proj": 43.2,
     "team": "MIA"
    },
    {
     "id": "4065648",
-    "lead": 0.0763,
+    "lead": 0.0774,
     "name": "Jayson Tatum",
-    "proj": 43.2,
+    "proj": 43.3,
     "team": "BOS"
    },
    {
@@ -20762,28 +20762,28 @@
    },
    {
     "id": "5041939",
-    "lead": 0.057,
+    "lead": 0.0569,
     "name": "Cooper Flagg",
     "proj": 41.6,
     "team": "DAL"
    },
    {
     "id": "4433134",
-    "lead": 0.0536,
+    "lead": 0.0535,
     "name": "Scottie Barnes",
     "proj": 41.1,
     "team": "TOR"
    },
    {
     "id": "3136195",
-    "lead": 0.0474,
+    "lead": 0.0473,
     "name": "Karl-Anthony Towns",
     "proj": 40.3,
     "team": "NY"
    },
    {
     "id": "6583",
-    "lead": 0.0265,
+    "lead": 0.0262,
     "name": "Anthony Davis",
     "proj": 37.5,
     "team": "WSH"
@@ -20804,7 +20804,7 @@
    },
    {
     "id": "3934672",
-    "lead": 0.0146,
+    "lead": 0.0145,
     "name": "Jalen Brunson",
     "proj": 34.4,
     "team": "NY"
@@ -20825,14 +20825,14 @@
    },
    {
     "id": "4066457",
-    "lead": 0.0092,
+    "lead": 0.0091,
     "name": "Austin Reaves",
     "proj": 33.3,
     "team": "LAL"
    },
    {
     "id": "3202",
-    "lead": 0.0085,
+    "lead": 0.0084,
     "name": "Kevin Durant",
     "proj": 33.4,
     "team": "HOU"
@@ -20902,7 +20902,7 @@
    },
    {
     "id": "4871145",
-    "lead": 0.0028,
+    "lead": 0.0027,
     "name": "Josh Giddey",
     "proj": 29.2,
     "team": "CHI"
@@ -21062,6 +21062,13 @@
     "team": "HOU"
    },
    {
+    "id": "5142718",
+    "lead": 0.0004,
+    "name": "AJ Dybantsa",
+    "proj": 28.0,
+    "team": "WSH"
+   },
+   {
     "id": "3064440",
     "lead": 0.0004,
     "name": "Zach LaVine",
@@ -21074,13 +21081,6 @@
     "name": "Anthony Black",
     "proj": 23.6,
     "team": "ORL"
-   },
-   {
-    "id": "5142718",
-    "lead": 0.0003,
-    "name": "AJ Dybantsa",
-    "proj": 27.9,
-    "team": "WSH"
    },
    {
     "id": "5037871",
