@@ -20720,14 +20720,14 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.1824,
+    "lead": 0.1825,
     "name": "Victor Wembanyama",
     "proj": 48.6,
     "team": "SA"
    },
    {
     "id": "3945274",
-    "lead": 0.15,
+    "lead": 0.1502,
     "name": "Luka Doncic",
     "proj": 47.2,
     "team": "LAL"
@@ -20748,7 +20748,7 @@
    },
    {
     "id": "4065648",
-    "lead": 0.0802,
+    "lead": 0.0803,
     "name": "Jayson Tatum",
     "proj": 43.2,
     "team": "BOS"
@@ -20762,7 +20762,7 @@
    },
    {
     "id": "5041939",
-    "lead": 0.0604,
+    "lead": 0.0605,
     "name": "Cooper Flagg",
     "proj": 41.6,
     "team": "DAL"
@@ -20790,9 +20790,9 @@
    },
    {
     "id": "3975",
-    "lead": 0.0226,
+    "lead": 0.0221,
     "name": "Stephen Curry",
-    "proj": 37.3,
+    "proj": 37.2,
     "team": "GS"
    },
    {
@@ -20804,7 +20804,7 @@
    },
    {
     "id": "3934672",
-    "lead": 0.014,
+    "lead": 0.0141,
     "name": "Jalen Brunson",
     "proj": 34.3,
     "team": "NY"
@@ -20848,7 +20848,7 @@
     "id": "5175737",
     "lead": 0.005,
     "name": "Yaxel Lendeborg",
-    "proj": 31.1,
+    "proj": 31.0,
     "team": "GS"
    },
    {
@@ -20860,9 +20860,9 @@
    },
    {
     "id": "4396993",
-    "lead": 0.0041,
+    "lead": 0.0039,
     "name": "Tyrese Haliburton",
-    "proj": 32.3,
+    "proj": 32.2,
     "team": "IND"
    },
    {
@@ -20880,18 +20880,18 @@
     "team": "MIA"
    },
    {
+    "id": "4395725",
+    "lead": 0.0036,
+    "name": "Tyler Herro",
+    "proj": 31.2,
+    "team": "MIL"
+   },
+   {
     "id": "4845367",
     "lead": 0.0035,
     "name": "Stephon Castle",
     "proj": 31.2,
     "team": "SA"
-   },
-   {
-    "id": "4395725",
-    "lead": 0.0035,
-    "name": "Tyler Herro",
-    "proj": 31.2,
-    "team": "MIL"
    },
    {
     "id": "4903027",
