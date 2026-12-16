@@ -31539,22 +31539,22 @@
   "players": {
    "4065648": [
     "Jayson Tatum",
-    0.11,
+    0.124,
     528,
     false,
     "draftkings"
    ],
+   "4065804": [
+    "Sam Hauser",
+    0.083,
+    null,
+    false,
+    null
+   ],
    "4066354": [
     "Payton Pritchard",
-    0.102,
-    770,
-    false,
-    "draftkings"
-   ],
-   "4251": [
-    "Paul George",
     0.108,
-    553,
+    770,
     false,
     "draftkings"
    ],
@@ -31567,14 +31567,14 @@
    ],
    "4397424": [
     "Neemias Queta",
-    0.062,
+    0.066,
     800,
     false,
     "draftkings"
    ],
    "4683689": [
     "Jordan Walsh",
-    0.057,
+    0.06,
     1200,
     false,
     "draftkings"
@@ -31804,6 +31804,13 @@
    ]
   ],
   "players": {
+   "2990969": [
+    "Georges Niang",
+    0.079,
+    null,
+    false,
+    null
+   ],
    "3133603": [
     "Kelly Oubre Jr.",
     0.115,
@@ -31817,13 +31824,6 @@
     550,
     false,
     "fanduel"
-   ],
-   "4066436": [
-    "De'Anthony Melton",
-    0.076,
-    null,
-    false,
-    null
    ],
    "4395712": [
     "Andrew Nembhard",
@@ -31848,7 +31848,7 @@
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.104,
+    0.102,
     900,
     false,
     "fanduel"
@@ -31869,7 +31869,7 @@
    ],
    "6589": [
     "Draymond Green",
-    0.065,
+    0.063,
     1170,
     false,
     "fliff"
@@ -33230,7 +33230,14 @@
   "players": {
    "4065648": [
     "Jayson Tatum",
-    0.111,
+    0.125,
+    null,
+    false,
+    null
+   ],
+   "4065804": [
+    "Sam Hauser",
+    0.083,
     null,
     false,
     null
@@ -33244,13 +33251,6 @@
    ],
    "4066354": [
     "Payton Pritchard",
-    0.103,
-    null,
-    false,
-    null
-   ],
-   "4251": [
-    "Paul George",
     0.109,
     null,
     false,
@@ -33272,7 +33272,7 @@
    ],
    "4397424": [
     "Neemias Queta",
-    0.063,
+    0.066,
     null,
     false,
     null
@@ -33286,7 +33286,7 @@
    ],
    "4683689": [
     "Jordan Walsh",
-    0.057,
+    0.061,
     null,
     false,
     null
@@ -33495,16 +33495,16 @@
    ]
   ],
   "players": {
-   "3134908": [
-    "Jakob Poeltl",
-    0.083,
+   "2990969": [
+    "Georges Niang",
+    0.081,
     null,
     false,
     null
    ],
-   "4066436": [
-    "De'Anthony Melton",
-    0.078,
+   "3134908": [
+    "Jakob Poeltl",
+    0.083,
     null,
     false,
     null
@@ -33539,14 +33539,14 @@
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.106,
+    0.103,
     null,
     false,
     null
    ],
    "4997536": [
     "Gui Santos",
-    0.069,
+    0.07,
     null,
     false,
     null
@@ -33560,7 +33560,7 @@
    ],
    "6589": [
     "Draymond Green",
-    0.066,
+    0.065,
     null,
     false,
     null
