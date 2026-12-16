@@ -31991,24 +31991,17 @@
    ],
    "3138160": [
     "Caleb Martin",
-    0.072,
+    0.073,
     1300,
     false,
     "hard_rock"
    ],
    "4278049": [
     "Daniel Gafford",
-    0.091,
+    0.092,
     650,
     false,
     "fanduel"
-   ],
-   "4278078": [
-    "P.J. Washington",
-    0.086,
-    null,
-    false,
-    null
    ],
    "4397688": [
     "Trey Murphy III",
@@ -32026,7 +32019,7 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.114,
+    0.116,
     500,
     false,
     "fanduel"
@@ -32045,9 +32038,16 @@
     false,
     "draftkings"
    ],
+   "5211175": [
+    "Zaccharie Risacher",
+    0.08,
+    1100,
+    false,
+    "fanduel"
+   ],
    "6442": [
     "Kyrie Irving",
-    0.103,
+    0.105,
     900,
     false,
     "fanduel"
@@ -32799,21 +32799,14 @@
    ],
    "3138160": [
     "Caleb Martin",
-    0.068,
+    0.069,
     null,
     false,
     null
    ],
    "4278049": [
     "Daniel Gafford",
-    0.086,
-    null,
-    false,
-    null
-   ],
-   "4278078": [
-    "P.J. Washington",
-    0.081,
+    0.087,
     null,
     false,
     null
@@ -32834,7 +32827,7 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.107,
+    0.109,
     null,
     false,
     null
@@ -32846,9 +32839,16 @@
     false,
     null
    ],
+   "5211175": [
+    "Zaccharie Risacher",
+    0.075,
+    null,
+    false,
+    null
+   ],
    "6442": [
     "Kyrie Irving",
-    0.098,
+    0.099,
     null,
     false,
     null
