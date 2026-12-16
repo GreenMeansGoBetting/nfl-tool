@@ -31537,23 +31537,23 @@
    ]
   ],
   "players": {
-   "3078576": [
-    "Derrick White",
-    0.084,
-    null,
-    false,
-    null
-   ],
    "4065648": [
     "Jayson Tatum",
-    0.117,
+    0.11,
     750,
+    false,
+    "bet365"
+   ],
+   "4066354": [
+    "Payton Pritchard",
+    0.102,
+    800,
     false,
     "bet365"
    ],
    "4251": [
     "Paul George",
-    0.116,
+    0.108,
     700,
     false,
     "bet365"
@@ -31567,14 +31567,14 @@
    ],
    "4397424": [
     "Neemias Queta",
-    0.064,
+    0.062,
     750,
     false,
     "bet365"
    ],
    "4683689": [
     "Jordan Walsh",
-    0.059,
+    0.057,
     1500,
     false,
     "draftkings"
@@ -33228,16 +33228,9 @@
    ]
   ],
   "players": {
-   "3078576": [
-    "Derrick White",
-    0.085,
-    null,
-    false,
-    null
-   ],
    "4065648": [
     "Jayson Tatum",
-    0.118,
+    0.111,
     null,
     false,
     null
@@ -33249,9 +33242,16 @@
     false,
     null
    ],
+   "4066354": [
+    "Payton Pritchard",
+    0.103,
+    null,
+    false,
+    null
+   ],
    "4251": [
     "Paul George",
-    0.117,
+    0.109,
     null,
     false,
     null
@@ -33272,7 +33272,7 @@
    ],
    "4397424": [
     "Neemias Queta",
-    0.065,
+    0.063,
     null,
     false,
     null
@@ -33286,7 +33286,7 @@
    ],
    "4683689": [
     "Jordan Walsh",
-    0.06,
+    0.057,
     null,
     false,
     null
