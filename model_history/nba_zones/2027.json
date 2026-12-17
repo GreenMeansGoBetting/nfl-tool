@@ -45847,7 +45847,7 @@
     "Kelly Oubre Jr.",
     "IND",
     "POR",
-    -0.1762,
+    -0.1785,
     "under",
     true,
     13.5,
@@ -45859,7 +45859,7 @@
     "Pascal Siakam",
     "IND",
     "POR",
-    -0.0514,
+    -0.0526,
     "under",
     false,
     22.5,
@@ -45883,7 +45883,7 @@
     "Obi Toppin",
     "IND",
     "POR",
-    -0.0763,
+    -0.0765,
     "under",
     false,
     10.5,
@@ -45895,11 +45895,11 @@
     "Sidy Cissoko",
     "POR",
     "IND",
-    0.1498,
+    0.1245,
     "over",
     true,
     7.5,
-    105,
+    107,
     "novig"
    ],
    [
@@ -45921,23 +45921,23 @@
     "Kelly Oubre Jr.",
     "IND",
     "POR",
-    -0.2539,
+    -0.2581,
     "under",
     true,
     1.5,
-    -112,
-    "draftkings"
+    -109,
+    "novig"
    ],
    [
     "4279888",
     "Ja Morant",
     "POR",
     "IND",
-    0.0922,
+    0.0699,
     "over",
     false,
     1.5,
-    -112,
+    -114,
     "novig"
    ],
    [
@@ -45945,7 +45945,7 @@
     "Andrew Nembhard",
     "IND",
     "POR",
-    -0.1626,
+    -0.1628,
     "under",
     true,
     1.5,
@@ -45957,7 +45957,7 @@
     "Toumani Camara",
     "POR",
     "IND",
-    -0.0986,
+    -0.0605,
     "under",
     false,
     2.5,
@@ -45969,9 +45969,9 @@
     "Deni Avdija",
     "POR",
     "IND",
-    -0.1402,
+    -0.1151,
     "under",
-    true,
+    false,
     2.5,
     -164,
     "draftkings"
@@ -45981,23 +45981,23 @@
     "Scoot Henderson",
     "POR",
     "IND",
-    0.1554,
+    0.1255,
     "over",
     true,
-    2.5,
-    155,
-    "novig"
+    1.5,
+    -184,
+    "4cx"
    ],
    [
     "5081727",
     "Sidy Cissoko",
     "POR",
     "IND",
-    0.2516,
+    0.2117,
     "over",
     true,
     1.5,
-    149,
+    162,
     "novig"
    ]
   ]
@@ -46011,12 +46011,12 @@
     "LeBron James",
     "PHI",
     "DAL",
-    0.0601,
+    0.056,
     "over",
     false,
     1.5,
-    -101,
-    "novig"
+    -102,
+    "fanduel"
    ],
    [
     "3059318",
@@ -46035,12 +46035,48 @@
     "Jaylen Brown",
     "PHI",
     "DAL",
-    0.0838,
+    0.0844,
     "over",
     false,
     1.5,
     132,
     "pinnacle"
+   ],
+   [
+    "4278594",
+    "Naji Marshall",
+    "DAL",
+    "PHI",
+    -0.1132,
+    "under",
+    false,
+    1.5,
+    -213,
+    "draftkings"
+   ],
+   [
+    "5041939",
+    "Cooper Flagg",
+    "DAL",
+    "PHI",
+    -0.0651,
+    "under",
+    false,
+    1.5,
+    125,
+    "betmgm"
+   ],
+   [
+    "6442",
+    "Kyrie Irving",
+    "DAL",
+    "PHI",
+    0.0539,
+    "over",
+    false,
+    2.5,
+    -120,
+    "fliff"
    ]
   ]
  },
@@ -46090,12 +46126,12 @@
     "Jamal Murray",
     "DEN",
     "ATL",
-    -0.1007,
+    -0.1092,
     "under",
     false,
     2.5,
     112,
-    "novig"
+    "prophetx"
    ],
    [
     "4431680",
@@ -46107,6 +46143,18 @@
     true,
     1.5,
     -158,
+    "novig"
+   ],
+   [
+    "4431767",
+    "Christian Braun",
+    "DEN",
+    "ATL",
+    -0.0605,
+    "under",
+    false,
+    1.5,
+    -131,
     "novig"
    ]
   ]
