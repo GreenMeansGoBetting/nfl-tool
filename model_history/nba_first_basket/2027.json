@@ -32736,6 +32736,11 @@
     "hard_rock"
    ]
   },
+  "result": {
+   "scorer": "3945274",
+   "team": "LAL",
+   "tip": "LAL"
+  },
   "tip_home": 0.462
  },
  "401910130": {
@@ -32825,7 +32830,7 @@
     null
    ]
   },
-  "tip_home": 0.443
+  "tip_home": 0.444
  },
  "401910131": {
   "away": "DAL",
@@ -33243,7 +33248,7 @@
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.094,
+    0.095,
     null,
     false,
     null
@@ -33270,7 +33275,7 @@
     null
    ]
   },
-  "tip_home": 0.464
+  "tip_home": 0.465
  },
  "401910136": {
   "away": "UTAH",
@@ -33297,7 +33302,7 @@
    ],
    "4065804": [
     "Sam Hauser",
-    0.085,
+    0.086,
     null,
     false,
     null
@@ -33503,7 +33508,7 @@
    ],
    "4432158": [
     "Evan Mobley",
-    0.124,
+    0.123,
     null,
     false,
     null
@@ -33626,7 +33631,7 @@
     null
    ]
   },
-  "tip_home": 0.727
+  "tip_home": 0.726
  },
  "401910140": {
   "away": "HOU",
@@ -33715,7 +33720,7 @@
     null
    ]
   },
-  "tip_home": 0.444
+  "tip_home": 0.443
  },
  "401910141": {
   "away": "PHX",
@@ -33809,7 +33814,7 @@
  "401910142": {
   "away": "LAL",
   "date": "2026-12-18",
-  "first_home": 0.487,
+  "first_home": 0.478,
   "home": "MIN",
   "jumpers": [
    [
@@ -33824,7 +33829,7 @@
   "players": {
    "3032976": [
     "Rudy Gobert",
-    0.077,
+    0.079,
     900,
     false,
     "fanduel"
@@ -33838,35 +33843,35 @@
    ],
    "3945274": [
     "Luka Doncic",
-    0.152,
+    0.159,
     410,
     false,
     "fanduel"
    ],
    "4066457": [
     "Austin Reaves",
-    0.115,
+    0.116,
     650,
     false,
     "fanduel"
    ],
    "4397002": [
     "Ayo Dosunmu",
-    0.092,
+    0.09,
     750,
     false,
     "draftkings"
    ],
    "4431671": [
     "Jaden McDaniels",
-    0.096,
+    0.093,
     750,
     false,
     "draftkings"
    ],
    "4432816": [
     "LaMelo Ball",
-    0.112,
+    0.11,
     700,
     false,
     "fanduel"
@@ -33880,20 +33885,20 @@
    ],
    "4433247": [
     "Jonathan Kuminga",
-    0.09,
+    0.087,
     900,
     false,
     "draftkings"
    ],
    "4592691": [
     "Jake LaRavia",
-    0.071,
+    0.072,
     1500,
     true,
     "hard_rock"
    ]
   },
-  "tip_home": 0.46
+  "tip_home": 0.433
  },
  "401910143": {
   "away": "SAC",
@@ -33962,7 +33967,7 @@
    ],
    "4594327": [
     "Keegan Murray",
-    0.08,
+    0.079,
     null,
     false,
     null
@@ -34249,7 +34254,7 @@
     null
    ]
   },
-  "tip_home": 0.392
+  "tip_home": 0.393
  },
  "401910147": {
   "away": "CHI",
@@ -34343,7 +34348,7 @@
  "401910148": {
   "away": "LAL",
   "date": "2026-12-19",
-  "first_home": 0.46,
+  "first_home": 0.455,
   "home": "DEN",
   "jumpers": [
    [
@@ -34365,35 +34370,35 @@
    ],
    "3112335": [
     "Nikola Jokic",
-    0.106,
+    0.105,
     null,
     false,
     null
    ],
    "3138196": [
     "Cameron Johnson",
-    0.086,
+    0.085,
     null,
     false,
     null
    ],
    "3907498": [
     "Matisse Thybulle",
-    0.084,
+    0.083,
     null,
     false,
     null
    ],
    "3936299": [
     "Jamal Murray",
-    0.088,
+    0.087,
     null,
     false,
     null
    ],
    "3945274": [
     "Luka Doncic",
-    0.16,
+    0.165,
     null,
     false,
     null
@@ -34407,7 +34412,7 @@
    ],
    "4431767": [
     "Christian Braun",
-    0.079,
+    0.078,
     null,
     false,
     null
@@ -34427,7 +34432,7 @@
     null
    ]
   },
-  "tip_home": 0.378
+  "tip_home": 0.365
  },
  "401937079": {
   "away": "BOS",
