@@ -21145,21 +21145,21 @@
   "board": [
    {
     "id": "3112335",
-    "lead": 0.3265,
+    "lead": 0.3291,
     "name": "Nikola Jokic",
     "proj": 44.8,
     "team": "DEN"
    },
    {
     "id": "5041939",
-    "lead": 0.2284,
+    "lead": 0.2251,
     "name": "Cooper Flagg",
     "proj": 41.7,
     "team": "DAL"
    },
    {
     "id": "4683021",
-    "lead": 0.14,
+    "lead": 0.1458,
     "name": "Deni Avdija",
     "proj": 38.6,
     "team": "POR"
@@ -21173,98 +21173,98 @@
    },
    {
     "id": "3059318",
-    "lead": 0.0467,
+    "lead": 0.0417,
     "name": "Joel Embiid",
     "proj": 32.1,
     "team": "PHI"
    },
    {
     "id": "4431678",
-    "lead": 0.0397,
+    "lead": 0.0409,
     "name": "Tyrese Maxey",
     "proj": 31.6,
     "team": "PHI"
    },
    {
     "id": "4396993",
-    "lead": 0.0385,
+    "lead": 0.0402,
     "name": "Tyrese Haliburton",
     "proj": 31.7,
     "team": "IND"
    },
    {
     "id": "1966",
-    "lead": 0.0383,
+    "lead": 0.0399,
     "name": "LeBron James",
     "proj": 32.0,
     "team": "PHI"
    },
    {
     "id": "6442",
-    "lead": 0.0203,
+    "lead": 0.0195,
     "name": "Kyrie Irving",
     "proj": 28.8,
     "team": "DAL"
    },
    {
     "id": "3149673",
-    "lead": 0.019,
+    "lead": 0.0192,
     "name": "Pascal Siakam",
     "proj": 29.3,
     "team": "IND"
    },
    {
     "id": "4017837",
-    "lead": 0.0147,
+    "lead": 0.0143,
     "name": "Ivica Zubac",
     "proj": 27.8,
     "team": "IND"
    },
    {
     "id": "5105565",
-    "lead": 0.0086,
+    "lead": 0.0083,
     "name": "Donovan Clingan",
     "proj": 26.5,
     "team": "POR"
    },
    {
     "id": "4431680",
-    "lead": 0.0066,
+    "lead": 0.0063,
     "name": "Onyeka Okongwu",
     "proj": 25.1,
     "team": "ATL"
    },
    {
     "id": "4279888",
-    "lead": 0.0051,
+    "lead": 0.0059,
     "name": "Ja Morant",
     "proj": 25.0,
     "team": "POR"
    },
    {
-    "id": "5124612",
-    "lead": 0.0051,
-    "name": "VJ Edgecombe",
-    "proj": 23.4,
-    "team": "PHI"
-   },
-   {
     "id": "4278039",
-    "lead": 0.0046,
+    "lead": 0.0041,
     "name": "Nickeil Alexander-Walker",
     "proj": 25.2,
     "team": "ATL"
    },
    {
     "id": "4869342",
-    "lead": 0.0026,
+    "lead": 0.003,
     "name": "Dyson Daniels",
     "proj": 23.7,
     "team": "ATL"
    },
    {
+    "id": "5124612",
+    "lead": 0.0022,
+    "name": "VJ Edgecombe",
+    "proj": 23.4,
+    "team": "PHI"
+   },
+   {
     "id": "4395712",
-    "lead": 0.0014,
+    "lead": 0.0007,
     "name": "Andrew Nembhard",
     "proj": 21.0,
     "team": "IND"
@@ -21277,39 +21277,32 @@
     "team": "DAL"
    },
    {
-    "id": "4431767",
+    "id": "4683678",
     "lead": 0.0006,
-    "name": "Christian Braun",
-    "proj": 20.1,
-    "team": "DEN"
+    "name": "Scoot Henderson",
+    "proj": 19.6,
+    "team": "POR"
    },
    {
     "id": "4431736",
-    "lead": 0.0006,
+    "lead": 0.0005,
     "name": "Toumani Camara",
     "proj": 20.0,
     "team": "POR"
    },
    {
-    "id": "3138196",
-    "lead": 0.0004,
-    "name": "Cameron Johnson",
-    "proj": 18.8,
+    "id": "4431767",
+    "lead": 0.0003,
+    "name": "Christian Braun",
+    "proj": 20.1,
     "team": "DEN"
    },
    {
-    "id": "3133603",
+    "id": "3064290",
     "lead": 0.0003,
-    "name": "Kelly Oubre Jr.",
-    "proj": 18.4,
-    "team": "IND"
-   },
-   {
-    "id": "4683678",
-    "lead": 0.0002,
-    "name": "Scoot Henderson",
-    "proj": 19.6,
-    "team": "POR"
+    "name": "Aaron Gordon",
+    "proj": 17.3,
+    "team": "DEN"
    },
    {
     "id": "4397183",
@@ -21326,11 +21319,25 @@
     "team": "IND"
    },
    {
-    "id": "3064290",
-    "lead": 0.0,
-    "name": "Aaron Gordon",
-    "proj": 17.3,
+    "id": "4278355",
+    "lead": 0.0002,
+    "name": "Obi Toppin",
+    "proj": 15.6,
+    "team": "IND"
+   },
+   {
+    "id": "3138196",
+    "lead": 0.0001,
+    "name": "Cameron Johnson",
+    "proj": 18.8,
     "team": "DEN"
+   },
+   {
+    "id": "3133603",
+    "lead": 0.0,
+    "name": "Kelly Oubre Jr.",
+    "proj": 18.4,
+    "team": "IND"
    },
    {
     "id": "5149077",
@@ -21352,13 +21359,6 @@
     "name": "Dominick Barlow",
     "proj": 15.8,
     "team": "PHI"
-   },
-   {
-    "id": "4278355",
-    "lead": 0.0,
-    "name": "Obi Toppin",
-    "proj": 15.6,
-    "team": "IND"
    },
    {
     "id": "3138160",
@@ -21456,6 +21456,13 @@
     "lead": 0.0,
     "name": "Jarace Walker",
     "proj": 9.0,
+    "team": "IND"
+   },
+   {
+    "id": "5105854",
+    "lead": 0.0,
+    "name": "Braden Smith",
+    "proj": 8.9,
     "team": "IND"
    }
   ],
