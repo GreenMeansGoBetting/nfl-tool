@@ -45839,6 +45839,181 @@
    ]
   ]
  },
+ "401910130": {
+  "date": "2026-12-17",
+  "points": [
+   [
+    "4066211",
+    "Robert Williams III",
+    "POR",
+    "IND",
+    -0.1527,
+    "under",
+    true,
+    4.5,
+    -124,
+    "draftkings"
+   ],
+   [
+    "5081727",
+    "Sidy Cissoko",
+    "POR",
+    "IND",
+    0.1417,
+    "over",
+    true,
+    7.5,
+    -102,
+    "fanduel"
+   ],
+   [
+    "5105565",
+    "Donovan Clingan",
+    "POR",
+    "IND",
+    -0.0869,
+    "under",
+    false,
+    11.5,
+    -102,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "4279888",
+    "Ja Morant",
+    "POR",
+    "IND",
+    0.0857,
+    "over",
+    false,
+    1.5,
+    -141,
+    "caesars"
+   ],
+   [
+    "4431736",
+    "Toumani Camara",
+    "POR",
+    "IND",
+    -0.0883,
+    "under",
+    false,
+    2.5,
+    -104,
+    "prophetx"
+   ],
+   [
+    "4683021",
+    "Deni Avdija",
+    "POR",
+    "IND",
+    -0.1324,
+    "under",
+    true,
+    2.5,
+    -176,
+    "caesars"
+   ],
+   [
+    "4683678",
+    "Scoot Henderson",
+    "POR",
+    "IND",
+    0.1479,
+    "over",
+    true,
+    1.5,
+    -178,
+    "draftkings"
+   ],
+   [
+    "5081727",
+    "Sidy Cissoko",
+    "POR",
+    "IND",
+    0.2397,
+    "over",
+    true,
+    1.5,
+    137,
+    "caesars"
+   ]
+  ]
+ },
+ "401910131": {
+  "date": "2026-12-17",
+  "points": [],
+  "threes": []
+ },
+ "401910132": {
+  "date": "2026-12-17",
+  "points": [
+   [
+    "3112335",
+    "Nikola Jokic",
+    "DEN",
+    "ATL",
+    -0.1037,
+    "under",
+    false,
+    25.5,
+    -110,
+    "caesars"
+   ],
+   [
+    "4431680",
+    "Onyeka Okongwu",
+    "ATL",
+    "DEN",
+    0.1868,
+    "over",
+    true,
+    15.5,
+    100,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "3112335",
+    "Nikola Jokic",
+    "DEN",
+    "ATL",
+    -0.1639,
+    "under",
+    true,
+    1.5,
+    -152,
+    "draftkings"
+   ],
+   [
+    "3936299",
+    "Jamal Murray",
+    "DEN",
+    "ATL",
+    -0.0969,
+    "under",
+    false,
+    2.5,
+    104,
+    "draftkings"
+   ],
+   [
+    "4431680",
+    "Onyeka Okongwu",
+    "ATL",
+    "DEN",
+    0.3705,
+    "over",
+    true,
+    2.5,
+    142,
+    "prophetx"
+   ]
+  ]
+ },
  "401937079": {
   "date": "2026-12-08",
   "points": [
