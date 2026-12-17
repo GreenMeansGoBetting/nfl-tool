@@ -32414,7 +32414,7 @@
  "401910127": {
   "away": "SAC",
   "date": "2026-12-16",
-  "first_home": 0.518,
+  "first_home": 0.558,
   "home": "OKC",
   "jumpers": [
    [
@@ -32422,83 +32422,83 @@
     "Domantas Sabonis"
    ],
    [
-    "4222252",
-    "Isaiah Hartenstein"
+    "5174983",
+    "Aday Mara"
    ]
   ],
   "players": {
+   "2991350": [
+    "Alex Caruso",
+    0.083,
+    960,
+    false,
+    "draftkings"
+   ],
    "3064440": [
     "Zach LaVine",
-    0.085,
+    0.078,
     1200,
-    true,
+    false,
     "draftkings"
    ],
    "3155942": [
     "Domantas Sabonis",
-    0.108,
+    0.099,
     750,
     false,
     "fanduel"
    ],
    "4065732": [
     "De'Andre Hunter",
-    0.093,
+    0.085,
     1100,
-    true,
-    "fanduel"
-   ],
-   "4222252": [
-    "Isaiah Hartenstein",
-    0.088,
-    750,
     false,
     "fanduel"
    ],
    "4278073": [
     "Shai Gilgeous-Alexander",
-    0.106,
+    0.116,
     400,
     false,
     "fanduel"
    ],
    "4594327": [
     "Keegan Murray",
-    0.075,
+    0.069,
     1300,
     false,
     "fanduel"
    ],
    "4683778": [
     "Jared McCain",
-    0.092,
+    0.1,
     700,
     false,
     "fanduel"
    ],
    "4900671": [
     "Ajay Mitchell",
-    0.1,
+    0.111,
     650,
     false,
     "fanduel"
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.101,
+    0.093,
     930,
     false,
     "draftkings"
    ],
    "5174983": [
     "Aday Mara",
-    0.112,
+    0.125,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.556
+  "tip_home": 0.674
  },
  "401910128": {
   "away": "MIL",
@@ -32523,13 +32523,6 @@
     true,
     "fanduel"
    ],
-   "3134907": [
-    "Kyle Kuzma",
-    0.076,
-    1100,
-    false,
-    "fanduel"
-   ],
    "3202": [
     "Kevin Durant",
     0.118,
@@ -32539,10 +32532,17 @@
    ],
    "4395725": [
     "Tyler Herro",
-    0.125,
+    0.12,
     600,
     false,
     "fanduel"
+   ],
+   "4397233": [
+    "Pete Nance",
+    0.082,
+    null,
+    false,
+    null
    ],
    "4432639": [
     "Jabari Smith Jr.",
@@ -32574,7 +32574,7 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.106,
+    0.103,
     1000,
     true,
     "fanduel"
@@ -32948,12 +32948,12 @@
  "401910133": {
   "away": "OKC",
   "date": "2026-12-18",
-  "first_home": 0.493,
+  "first_home": 0.453,
   "home": "CHA",
   "jumpers": [
    [
-    "4222252",
-    "Isaiah Hartenstein"
+    "5174983",
+    "Aday Mara"
    ],
    [
     "4433249",
@@ -32961,78 +32961,78 @@
    ]
   ],
   "players": {
-   "3032979": [
-    "Dennis Schroder",
-    0.095,
+   "2991350": [
+    "Alex Caruso",
+    0.081,
     null,
     false,
     null
    ],
-   "4222252": [
-    "Isaiah Hartenstein",
-    0.086,
+   "3032979": [
+    "Dennis Schroder",
+    0.087,
     null,
     false,
     null
    ],
    "4278073": [
     "Shai Gilgeous-Alexander",
-    0.104,
+    0.114,
     null,
     false,
     null
    ],
    "4395651": [
     "Coby White",
-    0.118,
+    0.108,
     null,
     false,
     null
    ],
    "4396971": [
     "Naz Reid",
-    0.099,
+    0.091,
     null,
     false,
     null
    ],
    "4433249": [
     "Moussa Diabate",
-    0.079,
+    0.072,
     null,
     false,
     null
    ],
    "4433287": [
     "Brandon Miller",
-    0.083,
+    0.076,
     null,
     false,
     null
    ],
    "4683778": [
     "Jared McCain",
-    0.09,
+    0.098,
     null,
     false,
     null
    ],
    "4900671": [
     "Ajay Mitchell",
-    0.098,
+    0.109,
     null,
     false,
     null
    ],
    "5174983": [
     "Aday Mara",
-    0.109,
+    0.123,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.48
+  "tip_home": 0.358
  },
  "401910134": {
   "away": "LAC",
@@ -33673,13 +33673,6 @@
    ]
   ],
   "players": {
-   "3134907": [
-    "Kyle Kuzma",
-    0.084,
-    null,
-    false,
-    null
-   ],
    "3136193": [
     "Devin Booker",
     0.107,
@@ -33710,7 +33703,14 @@
    ],
    "4395725": [
     "Tyler Herro",
-    0.139,
+    0.133,
+    null,
+    false,
+    null
+   ],
+   "4397233": [
+    "Pete Nance",
+    0.092,
     null,
     false,
     null
@@ -33731,14 +33731,14 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.118,
+    0.115,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.1,
+    0.101,
     null,
     false,
     null
