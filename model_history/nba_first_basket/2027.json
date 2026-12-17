@@ -32761,17 +32761,24 @@
   "players": {
    "3133603": [
     "Kelly Oubre Jr.",
-    0.094,
+    0.092,
     1100,
     true,
     "fanduel"
    ],
    "3149673": [
     "Pascal Siakam",
-    0.112,
+    0.109,
     720,
     false,
     "draftkings"
+   ],
+   "4017837": [
+    "Ivica Zubac",
+    0.098,
+    650,
+    false,
+    "fanduel"
    ],
    "4279888": [
     "Ja Morant",
@@ -32782,24 +32789,17 @@
    ],
    "4395712": [
     "Andrew Nembhard",
-    0.093,
+    0.091,
     850,
     false,
     "draftkings"
    ],
    "4396909": [
     "Aaron Nesmith",
-    0.071,
+    0.072,
     1360,
     false,
     "draftkings"
-   ],
-   "4396993": [
-    "Tyrese Haliburton",
-    0.093,
-    null,
-    false,
-    null
    ],
    "4431736": [
     "Toumani Camara",
@@ -32864,7 +32864,7 @@
    ],
    "3138160": [
     "Caleb Martin",
-    0.069,
+    0.07,
     1400,
     false,
     "fanduel"
@@ -32883,6 +32883,13 @@
     false,
     "draftkings"
    ],
+   "4278594": [
+    "Naji Marshall",
+    0.094,
+    920,
+    false,
+    "draftkings"
+   ],
    "4431678": [
     "Tyrese Maxey",
     0.119,
@@ -32892,7 +32899,7 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.114,
+    0.116,
     650,
     false,
     "draftkings"
@@ -32906,17 +32913,10 @@
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.076,
+    0.078,
     1100,
     false,
     "fanduel"
-   ],
-   "6442": [
-    "Kyrie Irving",
-    0.099,
-    null,
-    false,
-    null
    ]
   },
   "tip_home": 0.61
@@ -34281,7 +34281,7 @@
    ],
    "3138160": [
     "Caleb Martin",
-    0.079,
+    0.08,
     null,
     false,
     null
@@ -34289,6 +34289,13 @@
    "4278049": [
     "Daniel Gafford",
     0.1,
+    null,
+    false,
+    null
+   ],
+   "4278594": [
+    "Naji Marshall",
+    0.108,
     null,
     false,
     null
@@ -34323,21 +34330,14 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.131,
+    0.133,
     null,
     false,
     null
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.087,
-    null,
-    false,
-    null
-   ],
-   "6442": [
-    "Kyrie Irving",
-    0.113,
+    0.089,
     null,
     false,
     null
