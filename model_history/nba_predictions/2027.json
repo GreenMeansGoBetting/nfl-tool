@@ -44255,21 +44255,21 @@ null
 "away": "POR",
 "book": {
 "ml": [
--120,
-115
+null,
+null
 ],
 "spread": [
 -1.5,
 1.5
 ],
 "spread_odds": [
--111,
-104
+null,
+null
 ],
-"total": 225.5,
+"total": 226.5,
 "total_odds": [
--111,
-104
+null,
+null
 ]
 },
 "date": "2026-12-17",
@@ -44283,8 +44283,8 @@ null
 0.5454
 ],
 "total": [
-0.5555,
-0.4445
+0.5335,
+0.4665
 ]
 },
 "fair_spread": 0.1,
@@ -44399,21 +44399,21 @@ null
 "away": "DAL",
 "book": {
 "ml": [
-257,
--270
+null,
+null
 ],
 "spread": [
 7.5,
 -7.5
 ],
 "spread_odds": [
-108,
--111
+null,
+null
 ],
-"total": 223.5,
+"total": 224.5,
 "total_odds": [
--106,
-104
+null,
+null
 ]
 },
 "date": "2026-12-17",
@@ -44427,8 +44427,8 @@ null
 0.2587
 ],
 "total": [
-0.5169,
-0.4831
+0.4947,
+0.5053
 ]
 },
 "fair_spread": 0.3,
@@ -44543,21 +44543,21 @@ null
 "away": "ATL",
 "book": {
 "ml": [
-170,
--174
+null,
+null
 ],
 "spread": [
-5.5,
--5.5
+4.5,
+-4.5
 ],
 "spread_odds": [
--108,
-106
+null,
+null
 ],
 "total": 233.5,
 "total_odds": [
--106,
-104
+null,
+null
 ]
 },
 "date": "2026-12-17",
@@ -44567,8 +44567,8 @@ null
 0.5335
 ],
 "spread": [
-0.6459,
-0.3541
+0.6145,
+0.3855
 ],
 "total": [
 0.4632,
@@ -44687,8 +44687,8 @@ null
 "away": "OKC",
 "book": {
 "ml": [
--174,
-167
+null,
+null
 ],
 "spread": [
 null,
@@ -44825,8 +44825,8 @@ null
 "away": "LAC",
 "book": {
 "ml": [
-292,
--317
+null,
+null
 ],
 "spread": [
 null,
@@ -44963,8 +44963,8 @@ null
 "away": "NY",
 "book": {
 "ml": [
--228,
-212
+null,
+null
 ],
 "spread": [
 null,
@@ -45101,8 +45101,8 @@ null
 "away": "UTAH",
 "book": {
 "ml": [
-471,
--506
+null,
+null
 ],
 "spread": [
 null,
@@ -45239,8 +45239,8 @@ null
 "away": "ORL",
 "book": {
 "ml": [
--144,
-130
+null,
+null
 ],
 "spread": [
 null,
@@ -45377,8 +45377,8 @@ null
 "away": "CLE",
 "book": {
 "ml": [
-127,
--130
+null,
+null
 ],
 "spread": [
 null,
@@ -45515,8 +45515,8 @@ null
 "away": "GS",
 "book": {
 "ml": [
--113,
-106
+null,
+null
 ],
 "spread": [
 null,
@@ -45653,8 +45653,8 @@ null
 "away": "HOU",
 "book": {
 "ml": [
--163,
-156
+null,
+null
 ],
 "spread": [
 null,
@@ -45791,8 +45791,8 @@ null
 "away": "PHX",
 "book": {
 "ml": [
--223,
-208
+null,
+null
 ],
 "spread": [
 null,
@@ -45929,8 +45929,8 @@ null
 "away": "LAL",
 "book": {
 "ml": [
--120,
-115
+null,
+null
 ],
 "spread": [
 null,
@@ -46067,8 +46067,8 @@ null
 "away": "SAC",
 "book": {
 "ml": [
-245,
--270
+null,
+null
 ],
 "spread": [
 null,
@@ -46205,8 +46205,8 @@ null
 "away": "CHI",
 "book": {
 "ml": [
-400,
--441
+null,
+null
 ],
 "spread": [
 null,
@@ -46343,8 +46343,8 @@ null
 "away": "POR",
 "book": {
 "ml": [
--156,
-141
+null,
+null
 ],
 "spread": [
 null,
@@ -46481,8 +46481,8 @@ null
 "away": "ORL",
 "book": {
 "ml": [
-138,
--163
+null,
+null
 ],
 "spread": [
 null,
@@ -46619,8 +46619,8 @@ null
 "away": "CHI",
 "book": {
 "ml": [
-190,
--217
+null,
+null
 ],
 "spread": [
 null,
@@ -46757,8 +46757,8 @@ null
 "away": "LAL",
 "book": {
 "ml": [
-120,
--138
+null,
+null
 ],
 "spread": [
 null,

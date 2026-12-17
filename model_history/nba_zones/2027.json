@@ -45847,23 +45847,23 @@
     "Kelly Oubre Jr.",
     "IND",
     "POR",
-    -0.1786,
+    -0.1767,
     "under",
     true,
-    12.5,
-    -102,
-    "fanduel"
+    13.5,
+    -115,
+    "betmgm"
    ],
    [
     "3149673",
     "Pascal Siakam",
     "IND",
     "POR",
-    -0.0688,
+    -0.0691,
     "under",
     false,
     22.5,
-    -113,
+    -118,
     "draftkings"
    ],
    [
@@ -45875,7 +45875,7 @@
     "under",
     true,
     4.5,
-    -114,
+    -118,
     "fanduel"
    ],
    [
@@ -45883,19 +45883,19 @@
     "Obi Toppin",
     "IND",
     "POR",
-    -0.0708,
+    -0.0732,
     "under",
     false,
     11.5,
-    -114,
-    "novig"
+    -124,
+    "pinnacle"
    ],
    [
     "4396909",
     "Aaron Nesmith",
     "IND",
     "POR",
-    -0.0527,
+    -0.0536,
     "under",
     false,
     13.5,
@@ -45907,12 +45907,12 @@
     "Sidy Cissoko",
     "POR",
     "IND",
-    0.1422,
+    0.1453,
     "over",
     true,
     7.5,
-    -102,
-    "fanduel"
+    -101,
+    "draftkings"
    ],
    [
     "5105565",
@@ -45923,8 +45923,8 @@
     "under",
     false,
     11.5,
-    -102,
-    "fanduel"
+    -101,
+    "pinnacle"
    ]
   ],
   "threes": [
@@ -45933,43 +45933,43 @@
     "Kelly Oubre Jr.",
     "IND",
     "POR",
-    -0.2601,
+    -0.259,
     "under",
     true,
     1.5,
-    -111,
-    "draftkings"
+    -114,
+    "pinnacle"
    ],
    [
     "3149673",
     "Pascal Siakam",
     "IND",
     "POR",
-    -0.0689,
+    -0.0673,
     "under",
     false,
     1.5,
-    120,
-    "draftkings"
+    108,
+    "pinnacle"
    ],
    [
     "4279888",
     "Ja Morant",
     "POR",
     "IND",
-    0.0848,
+    0.0846,
     "over",
     false,
     1.5,
-    -119,
-    "novig"
+    -120,
+    "fanatics"
    ],
    [
     "4395712",
     "Andrew Nembhard",
     "IND",
     "POR",
-    -0.1657,
+    -0.1661,
     "under",
     true,
     1.5,
@@ -45981,11 +45981,11 @@
     "Toumani Camara",
     "POR",
     "IND",
-    -0.0886,
+    -0.0891,
     "under",
     false,
     2.5,
-    101,
+    104,
     "draftkings"
    ],
    [
@@ -45993,11 +45993,11 @@
     "Deni Avdija",
     "POR",
     "IND",
-    -0.1329,
+    -0.1289,
     "under",
     true,
     2.5,
-    -173,
+    -166,
     "draftkings"
    ],
    [
@@ -46005,24 +46005,24 @@
     "Scoot Henderson",
     "POR",
     "IND",
-    0.1478,
+    0.1492,
     "over",
     true,
     1.5,
-    -176,
-    "draftkings"
+    -185,
+    "fliff"
    ],
    [
     "5081727",
     "Sidy Cissoko",
     "POR",
     "IND",
-    0.2407,
+    0.2435,
     "over",
     true,
     1.5,
-    149,
-    "novig"
+    139,
+    "draftkings"
    ]
   ]
  },
@@ -46035,12 +46035,24 @@
     "LeBron James",
     "PHI",
     "DAL",
-    0.0708,
+    0.0801,
     "over",
     false,
     1.5,
-    103,
-    "novig"
+    -101,
+    "prophetx"
+   ],
+   [
+    "2581018",
+    "Kentavious Caldwell-Pope",
+    "PHI",
+    "DAL",
+    0.0762,
+    "over",
+    false,
+    1.5,
+    156,
+    "prophetx"
    ],
    [
     "3059318",
@@ -46051,20 +46063,20 @@
     "under",
     true,
     0.5,
-    138,
-    "fanduel"
+    125,
+    "draftkings"
    ],
    [
     "3917376",
     "Jaylen Brown",
     "PHI",
     "DAL",
-    0.0885,
+    0.0962,
     "over",
     false,
     1.5,
-    131,
-    "novig"
+    129,
+    "4cx"
    ]
   ]
  },
@@ -46080,7 +46092,7 @@
     "under",
     false,
     25.5,
-    -108,
+    -114,
     "draftkings"
    ],
    [
@@ -46091,9 +46103,9 @@
     0.1881,
     "over",
     true,
-    14.5,
-    -116,
-    "novig"
+    15.5,
+    -109,
+    "caesars"
    ]
   ],
   "threes": [
@@ -46106,7 +46118,7 @@
     "under",
     true,
     1.5,
-    -150,
+    -145,
     "draftkings"
    ],
    [
@@ -46118,8 +46130,8 @@
     "under",
     false,
     2.5,
-    106,
-    "draftkings"
+    109,
+    "4cx"
    ],
    [
     "4431680",
@@ -46130,8 +46142,8 @@
     "over",
     true,
     2.5,
-    149,
-    "novig"
+    143,
+    "caesars"
    ]
   ]
  },
