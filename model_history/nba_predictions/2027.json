@@ -44255,8 +44255,8 @@ null
 "away": "POR",
 "book": {
 "ml": [
--125,
-122
+-120,
+117
 ],
 "spread": [
 -2.5,
@@ -44264,7 +44264,7 @@ null
 ],
 "spread_odds": [
 108,
--111
+-113
 ],
 "total": 227.5,
 "total_odds": [
@@ -44399,21 +44399,21 @@ null
 "away": "DAL",
 "book": {
 "ml": [
-292,
--300
+270,
+-285
 ],
 "spread": [
 8.5,
 -8.5
 ],
 "spread_odds": [
-106,
--108
+-111,
+106
 ],
 "total": 224.5,
 "total_odds": [
--102,
--104
+104,
+-106
 ]
 },
 "date": "2026-12-17",
@@ -44543,21 +44543,21 @@ null
 "away": "ATL",
 "book": {
 "ml": [
-160,
--163
+163,
+-167
 ],
 "spread": [
 4.5,
 -4.5
 ],
 "spread_odds": [
--108,
-104
+-102,
+-102
 ],
 "total": 234.5,
 "total_odds": [
--102,
--100
+102,
+-104
 ]
 },
 "date": "2026-12-17",
@@ -44687,21 +44687,21 @@ null
 "away": "OKC",
 "book": {
 "ml": [
--156,
-153
+-155,
+145
 ],
 "spread": [
-null,
-null
+-2.5,
+2.5
 ],
 "spread_odds": [
-null,
-null
+-117,
+-100
 ],
-"total": null,
+"total": 213.5,
 "total_odds": [
-null,
-null
+-108,
+-113
 ]
 },
 "date": "2026-12-18",
@@ -44710,8 +44710,14 @@ null
 0.5882,
 0.4118
 ],
-"spread": null,
-"total": null
+"spread": [
+0.5059,
+0.4941
+],
+"total": [
+0.4389,
+0.5611
+]
 },
 "fair_spread": 2.7,
 "home": "CHA",
@@ -44825,8 +44831,8 @@ null
 "away": "LAC",
 "book": {
 "ml": [
-339,
--365
+426,
+-481
 ],
 "spread": [
 null,
@@ -44963,21 +44969,21 @@ null
 "away": "NY",
 "book": {
 "ml": [
--257,
-251
+-233,
+228
 ],
 "spread": [
-null,
-null
+-6.5,
+6.5
 ],
 "spread_odds": [
-null,
-null
+-115,
+102
 ],
-"total": null,
+"total": 219.5,
 "total_odds": [
-null,
-null
+-106,
+-104
 ]
 },
 "date": "2026-12-18",
@@ -44986,8 +44992,14 @@ null
 0.6412,
 0.3588
 ],
-"spread": null,
-"total": null
+"spread": [
+0.4285,
+0.5715
+],
+"total": [
+0.445,
+0.555
+]
 },
 "fair_spread": 4.3,
 "home": "WSH",
@@ -45101,8 +45113,8 @@ null
 "away": "UTAH",
 "book": {
 "ml": [
-456,
--488
+533,
+-567
 ],
 "spread": [
 null,
@@ -45239,21 +45251,21 @@ null
 "away": "ORL",
 "book": {
 "ml": [
--144,
-141
+-147,
+144
 ],
 "spread": [
-null,
-null
+-2.5,
+2.5
 ],
 "spread_odds": [
-null,
-null
+-120,
+-102
 ],
-"total": null,
+"total": 214.5,
 "total_odds": [
-null,
-null
+-104,
+-108
 ]
 },
 "date": "2026-12-18",
@@ -45262,8 +45274,14 @@ null
 0.58,
 0.42
 ],
-"spread": null,
-"total": null
+"spread": [
+0.4975,
+0.5025
+],
+"total": [
+0.6304,
+0.3696
+]
 },
 "fair_spread": 2.4,
 "home": "BKN",
@@ -45377,8 +45395,8 @@ null
 "away": "CLE",
 "book": {
 "ml": [
-111,
--113
+104,
+-111
 ],
 "spread": [
 null,
@@ -45515,8 +45533,8 @@ null
 "away": "GS",
 "book": {
 "ml": [
--108,
-106
+-146,
+134
 ],
 "spread": [
 null,
@@ -45653,21 +45671,21 @@ null
 "away": "HOU",
 "book": {
 "ml": [
--149,
-144
+-162,
+153
 ],
 "spread": [
-null,
-null
+-4.5,
+4.5
 ],
 "spread_odds": [
-null,
-null
+-102,
+-106
 ],
-"total": null,
+"total": 223.5,
 "total_odds": [
-null,
-null
+-111,
+-111
 ]
 },
 "date": "2026-12-18",
@@ -45676,8 +45694,14 @@ null
 0.4844,
 0.5156
 ],
-"spread": null,
-"total": null
+"spread": [
+0.3394,
+0.6606
+],
+"total": [
+0.5788,
+0.4212
+]
 },
 "fair_spread": -0.5,
 "home": "MEM",
@@ -45791,8 +45815,8 @@ null
 "away": "PHX",
 "book": {
 "ml": [
--226,
-217
+-231,
+223
 ],
 "spread": [
 null,
@@ -45929,21 +45953,21 @@ null
 "away": "LAL",
 "book": {
 "ml": [
--102,
--100
+-100,
+-102
 ],
 "spread": [
 -1.5,
 1.5
 ],
 "spread_odds": [
--120,
--9900
+-100,
+-113
 ],
-"total": 223.5,
+"total": 224.5,
 "total_odds": [
--6567,
-111
+-113,
+102
 ]
 },
 "date": "2026-12-18",
@@ -45957,8 +45981,8 @@ null
 0.6718
 ],
 "total": [
-0.6066,
-0.3934
+0.5851,
+0.4149
 ]
 },
 "fair_spread": -3.8,
@@ -46073,7 +46097,7 @@ null
 "away": "SAC",
 "book": {
 "ml": [
-264,
+266,
 -277
 ],
 "spread": [
@@ -46211,8 +46235,8 @@ null
 "away": "CHI",
 "book": {
 "ml": [
-478,
--506
+388,
+-413
 ],
 "spread": [
 null,
@@ -46487,8 +46511,8 @@ null
 "away": "ORL",
 "book": {
 "ml": [
-138,
--178
+141,
+-153
 ],
 "spread": [
 null,
@@ -46626,7 +46650,7 @@ null
 "book": {
 "ml": [
 199,
--203
+-213
 ],
 "spread": [
 null,

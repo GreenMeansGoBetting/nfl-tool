@@ -32937,13 +32937,6 @@
    ]
   ],
   "players": {
-   "3064290": [
-    "Aaron Gordon",
-    0.095,
-    null,
-    false,
-    null
-   ],
    "3112335": [
     "Nikola Jokic",
     0.124,
@@ -32960,7 +32953,7 @@
    ],
    "3936299": [
     "Jamal Murray",
-    0.103,
+    0.102,
     460,
     false,
     "fanduel"
@@ -32992,6 +32985,13 @@
     1000,
     false,
     "fanduel"
+   ],
+   "4432181": [
+    "Julian Strawther",
+    0.096,
+    null,
+    false,
+    null
    ],
    "4869342": [
     "Dyson Daniels",
@@ -33562,7 +33562,7 @@
   "players": {
    "3134908": [
     "Jakob Poeltl",
-    0.09,
+    0.097,
     null,
     false,
     null
@@ -33576,28 +33576,28 @@
    ],
    "4395625": [
     "RJ Barrett",
-    0.121,
+    0.132,
     null,
     false,
     null
    ],
    "4395724": [
     "Immanuel Quickley",
-    0.088,
+    0.092,
     null,
     false,
     null
    ],
-   "4433134": [
-    "Scottie Barnes",
-    0.154,
+   "4432241": [
+    "Jamal Shead",
+    0.124,
     null,
     false,
     null
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.099,
+    0.108,
     null,
     false,
     null
@@ -34361,13 +34361,6 @@
    ]
   ],
   "players": {
-   "3064290": [
-    "Aaron Gordon",
-    0.081,
-    null,
-    false,
-    null
-   ],
    "3112335": [
     "Nikola Jokic",
     0.105,
@@ -34413,6 +34406,13 @@
    "4431767": [
     "Christian Braun",
     0.078,
+    null,
+    false,
+    null
+   ],
+   "4432181": [
+    "Julian Strawther",
+    0.082,
     null,
     false,
     null
