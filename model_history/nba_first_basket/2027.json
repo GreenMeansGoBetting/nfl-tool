@@ -32764,19 +32764,19 @@
     0.094,
     1100,
     true,
-    "draftkings"
+    "fanduel"
    ],
    "3149673": [
     "Pascal Siakam",
     0.112,
-    740,
+    720,
     false,
     "draftkings"
    ],
    "4279888": [
     "Ja Morant",
     0.117,
-    578,
+    600,
     false,
     "draftkings"
    ],
@@ -32785,12 +32785,12 @@
     0.093,
     850,
     false,
-    "fanduel"
+    "draftkings"
    ],
    "4396909": [
     "Aaron Nesmith",
     0.071,
-    1380,
+    1360,
     false,
     "draftkings"
    ],
@@ -32804,7 +32804,7 @@
    "4431736": [
     "Toumani Camara",
     0.082,
-    780,
+    830,
     false,
     "draftkings"
    ],
@@ -32827,7 +32827,7 @@
     0.09,
     650,
     false,
-    "hard_rock"
+    "draftkings"
    ]
   },
   "tip_home": 0.444
@@ -32851,16 +32851,16 @@
    "1966": [
     "LeBron James",
     0.099,
-    710,
+    650,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "3059318": [
     "Joel Embiid",
     0.099,
-    550,
+    559,
     false,
-    "hard_rock"
+    "draftkings"
    ],
    "3138160": [
     "Caleb Martin",
@@ -32872,28 +32872,28 @@
    "3917376": [
     "Jaylen Brown",
     0.119,
-    575,
+    525,
     false,
     "hard_rock"
    ],
    "4278049": [
     "Daniel Gafford",
     0.087,
-    1040,
+    950,
     false,
     "draftkings"
    ],
    "4431678": [
     "Tyrese Maxey",
     0.119,
-    620,
+    660,
     false,
     "draftkings"
    ],
    "5041939": [
     "Cooper Flagg",
     0.114,
-    660,
+    650,
     false,
     "draftkings"
    ],
@@ -32907,7 +32907,7 @@
    "5211175": [
     "Zaccharie Risacher",
     0.076,
-    1200,
+    1100,
     false,
     "fanduel"
    ],
@@ -32949,21 +32949,21 @@
     0.124,
     450,
     false,
-    "hard_rock"
+    "fanduel"
    ],
    "3138196": [
     "Cameron Johnson",
     0.101,
-    910,
+    920,
     false,
     "draftkings"
    ],
    "3936299": [
     "Jamal Murray",
     0.103,
-    575,
+    460,
     false,
-    "bet365"
+    "fanduel"
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
@@ -32982,30 +32982,30 @@
    "4431680": [
     "Onyeka Okongwu",
     0.082,
-    940,
+    900,
     false,
-    "draftkings"
+    "thescore"
    ],
    "4431767": [
     "Christian Braun",
     0.093,
-    800,
+    1000,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "4869342": [
     "Dyson Daniels",
     0.099,
-    1280,
-    true,
+    1000,
+    false,
     "draftkings"
    ],
    "5149077": [
     "Kingston Flemings",
     0.071,
-    1500,
-    true,
-    "bet365"
+    1160,
+    false,
+    "draftkings"
    ]
   },
   "tip_home": 0.614
