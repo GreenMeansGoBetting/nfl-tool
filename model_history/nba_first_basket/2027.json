@@ -33230,14 +33230,14 @@
   "players": {
    "4065648": [
     "Jayson Tatum",
-    0.125,
+    0.127,
     null,
     false,
     null
    ],
    "4065804": [
     "Sam Hauser",
-    0.083,
+    0.086,
     null,
     false,
     null
@@ -33245,13 +33245,6 @@
    "4066336": [
     "Lauri Markkanen",
     0.119,
-    null,
-    false,
-    null
-   ],
-   "4066354": [
-    "Payton Pritchard",
-    0.109,
     null,
     false,
     null
@@ -33272,7 +33265,7 @@
    ],
    "4397424": [
     "Neemias Queta",
-    0.066,
+    0.069,
     null,
     false,
     null
@@ -33284,9 +33277,16 @@
     false,
     null
    ],
+   "4593841": [
+    "Baylor Scheierman",
+    0.1,
+    null,
+    false,
+    null
+   ],
    "4683689": [
     "Jordan Walsh",
-    0.061,
+    0.062,
     null,
     false,
     null
