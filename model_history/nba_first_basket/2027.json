@@ -33562,12 +33562,12 @@
  "401910139": {
   "away": "GS",
   "date": "2026-12-18",
-  "first_home": 0.575,
+  "first_home": 0.562,
   "home": "TOR",
   "jumpers": [
    [
-    "6589",
-    "Draymond Green"
+    "5175737",
+    "Yaxel Lendeborg"
    ],
    [
     "3134908",
@@ -33577,7 +33577,7 @@
   "players": {
    "3134908": [
     "Jakob Poeltl",
-    0.097,
+    0.095,
     700,
     false,
     "fanduel"
@@ -33589,30 +33589,37 @@
     false,
     "draftkings"
    ],
+   "4066436": [
+    "De'Anthony Melton",
+    0.073,
+    null,
+    false,
+    null
+   ],
    "4395625": [
     "RJ Barrett",
-    0.132,
+    0.129,
     680,
     false,
     "draftkings"
    ],
    "4395724": [
     "Immanuel Quickley",
-    0.092,
+    0.09,
     850,
     false,
     "bet365"
    ],
    "4432241": [
     "Jamal Shead",
-    0.124,
+    0.121,
     null,
     false,
     null
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.108,
+    0.106,
     900,
     false,
     "bet365"
@@ -33626,7 +33633,7 @@
    ],
    "4997536": [
     "Gui Santos",
-    0.065,
+    0.066,
     1100,
     false,
     "fanduel"
@@ -33637,16 +33644,9 @@
     1200,
     false,
     "draftkings"
-   ],
-   "6589": [
-    "Draymond Green",
-    0.06,
-    1500,
-    false,
-    "fanduel"
    ]
   },
-  "tip_home": 0.727
+  "tip_home": 0.688
  },
  "401910140": {
   "away": "HOU",
@@ -35164,12 +35164,12 @@
  "401910157": {
   "away": "GS",
   "date": "2026-12-20",
-  "first_home": 0.593,
+  "first_home": 0.581,
   "home": "MIL",
   "jumpers": [
    [
-    "6589",
-    "Draymond Green"
+    "5175737",
+    "Yaxel Lendeborg"
    ],
    [
     "5105623",
@@ -35179,28 +35179,35 @@
   "players": {
    "3134907": [
     "Kyle Kuzma",
-    0.089,
+    0.087,
     null,
     false,
     null
    ],
    "3975": [
     "Stephen Curry",
-    0.098,
+    0.097,
+    null,
+    false,
+    null
+   ],
+   "4066436": [
+    "De'Anthony Melton",
+    0.07,
     null,
     false,
     null
    ],
    "4395725": [
     "Tyler Herro",
-    0.147,
+    0.144,
     null,
     false,
     null
    ],
    "4591725": [
     "Ryan Rollins",
-    0.103,
+    0.101,
     null,
     false,
     null
@@ -35221,34 +35228,27 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.125,
+    0.123,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.105,
+    0.103,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.077,
-    null,
-    false,
-    null
-   ],
-   "6589": [
-    "Draymond Green",
-    0.058,
+    0.076,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.78
+  "tip_home": 0.745
  },
  "401910158": {
   "away": "IND",
