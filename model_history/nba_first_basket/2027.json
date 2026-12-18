@@ -32830,6 +32830,11 @@
     "hard_rock"
    ]
   },
+  "result": {
+   "scorer": "4279888",
+   "team": "POR",
+   "tip": "POR"
+  },
   "tip_home": 0.444
  },
  "401910131": {
@@ -32918,6 +32923,11 @@
     false,
     "fanduel"
    ]
+  },
+  "result": {
+   "scorer": "5041939",
+   "team": "DAL",
+   "tip": "PHI"
   },
   "tip_home": 0.61
  },
@@ -33248,7 +33258,7 @@
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.095,
+    0.094,
     600,
     false,
     "bet365"
@@ -33275,7 +33285,7 @@
     "bet365"
    ]
   },
-  "tip_home": 0.465
+  "tip_home": 0.463
  },
  "401910136": {
   "away": "UTAH",
@@ -33453,7 +33463,7 @@
     null
    ]
   },
-  "tip_home": 0.401
+  "tip_home": 0.4
  },
  "401910138": {
   "away": "CLE",
@@ -33631,7 +33641,7 @@
     null
    ]
   },
-  "tip_home": 0.726
+  "tip_home": 0.727
  },
  "401910140": {
   "away": "HOU",
@@ -33720,12 +33730,12 @@
     null
    ]
   },
-  "tip_home": 0.443
+  "tip_home": 0.444
  },
  "401910141": {
   "away": "PHX",
   "date": "2026-12-18",
-  "first_home": 0.568,
+  "first_home": 0.569,
   "home": "MIL",
   "jumpers": [
    [
@@ -33809,7 +33819,7 @@
     null
    ]
   },
-  "tip_home": 0.706
+  "tip_home": 0.707
  },
  "401910142": {
   "away": "LAL",
@@ -34081,7 +34091,7 @@
  "401910145": {
   "away": "POR",
   "date": "2026-12-19",
-  "first_home": 0.427,
+  "first_home": 0.423,
   "home": "CHA",
   "jumpers": [
    [
@@ -34096,28 +34106,28 @@
   "players": {
    "3032979": [
     "Dennis Schroder",
-    0.093,
+    0.092,
     null,
     false,
     null
    ],
    "4279888": [
     "Ja Morant",
-    0.129,
+    0.137,
     null,
     false,
     null
    ],
    "4396971": [
     "Naz Reid",
-    0.099,
+    0.098,
     null,
     false,
     null
    ],
    "4431736": [
     "Toumani Camara",
-    0.09,
+    0.089,
     null,
     false,
     null
@@ -34145,7 +34155,7 @@
    ],
    "4683021": [
     "Deni Avdija",
-    0.146,
+    0.144,
     null,
     false,
     null
@@ -34159,13 +34169,13 @@
    ],
    "5105565": [
     "Donovan Clingan",
-    0.099,
+    0.098,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.279
+  "tip_home": 0.27
  },
  "401910146": {
   "away": "ORL",
@@ -34199,21 +34209,21 @@
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
-    0.105,
+    0.106,
     null,
     false,
     null
    ],
-   "4397183": [
-    "Aaron Wiggins",
-    0.088,
+   "4397020": [
+    "Luguentz Dort",
+    0.082,
     null,
     false,
     null
    ],
    "4431680": [
     "Onyeka Okongwu",
-    0.083,
+    0.084,
     null,
     false,
     null
@@ -34241,14 +34251,14 @@
    ],
    "4869342": [
     "Dyson Daniels",
-    0.1,
+    0.101,
     null,
     false,
     null
    ],
    "5149077": [
     "Kingston Flemings",
-    0.071,
+    0.072,
     null,
     false,
     null
@@ -34259,7 +34269,7 @@
  "401910147": {
   "away": "CHI",
   "date": "2026-12-19",
-  "first_home": 0.531,
+  "first_home": 0.527,
   "home": "DAL",
   "jumpers": [
    [
@@ -34274,35 +34284,35 @@
   "players": {
    "2595516": [
     "Norman Powell",
-    0.102,
+    0.103,
     null,
     false,
     null
    ],
    "3138160": [
     "Caleb Martin",
-    0.08,
+    0.078,
     null,
     false,
     null
    ],
    "4278049": [
     "Daniel Gafford",
-    0.1,
+    0.098,
     null,
     false,
     null
    ],
    "4278594": [
     "Naji Marshall",
-    0.108,
+    0.107,
     null,
     false,
     null
    ],
    "4397189": [
     "Jalen Smith",
-    0.099,
+    0.1,
     null,
     false,
     null
@@ -34316,34 +34326,34 @@
    ],
    "4711294": [
     "Matas Buzelis",
-    0.078,
+    0.079,
     null,
     false,
     null
    ],
    "4871145": [
     "Josh Giddey",
-    0.098,
+    0.099,
     null,
     false,
     null
    ],
    "5041939": [
     "Cooper Flagg",
-    0.133,
+    0.135,
     null,
     false,
     null
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.089,
+    0.087,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.593
+  "tip_home": 0.582
  },
  "401910148": {
   "away": "LAL",
@@ -34432,7 +34442,7 @@
     null
    ]
   },
-  "tip_home": 0.365
+  "tip_home": 0.364
  },
  "401937079": {
   "away": "BOS",
