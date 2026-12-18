@@ -33137,6 +33137,13 @@
     false,
     "fanduel"
    ],
+   "3064482": [
+    "Bobby Portis",
+    0.084,
+    null,
+    false,
+    null
+   ],
    "3448": [
     "Brook Lopez",
     0.079,
@@ -33160,7 +33167,7 @@
    ],
    "4066261": [
     "Bam Adebayo",
-    0.121,
+    0.12,
     550,
     false,
     "fanduel"
@@ -33168,13 +33175,6 @@
    "4066648": [
     "Rui Hachimura",
     0.102,
-    null,
-    false,
-    null
-   ],
-   "4278053": [
-    "Davion Mitchell",
-    0.085,
     null,
     false,
     null
@@ -33188,7 +33188,7 @@
    ],
    "4601025": [
     "Pelle Larsson",
-    0.075,
+    0.077,
     1100,
     false,
     "fanduel"
@@ -34829,6 +34829,13 @@
     false,
     null
    ],
+   "3064482": [
+    "Bobby Portis",
+    0.094,
+    null,
+    false,
+    null
+   ],
    "3155942": [
     "Domantas Sabonis",
     0.091,
@@ -34845,14 +34852,7 @@
    ],
    "4066261": [
     "Bam Adebayo",
-    0.135,
-    null,
-    false,
-    null
-   ],
-   "4278053": [
-    "Davion Mitchell",
-    0.095,
+    0.134,
     null,
     false,
     null
@@ -34866,7 +34866,7 @@
    ],
    "4601025": [
     "Pelle Larsson",
-    0.084,
+    0.086,
     null,
     false,
     null
@@ -34880,7 +34880,7 @@
    ],
    "6475": [
     "Klay Thompson",
-    0.1,
+    0.101,
     null,
     false,
     null
