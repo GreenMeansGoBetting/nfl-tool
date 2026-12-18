@@ -46160,6 +46160,1372 @@
    ]
   ]
  },
+ "401910133": {
+  "date": "2026-12-18",
+  "points": [
+   [
+    "4066218",
+    "Grant Williams",
+    "CHA",
+    "OKC",
+    0.1496,
+    "over",
+    true,
+    7.5,
+    -108,
+    "draftkings"
+   ],
+   [
+    "4433249",
+    "Moussa Diabate",
+    "CHA",
+    "OKC",
+    -0.164,
+    "under",
+    true,
+    9.5,
+    -109,
+    "novig"
+   ],
+   [
+    "4900671",
+    "Ajay Mitchell",
+    "OKC",
+    "CHA",
+    0.0759,
+    "over",
+    false,
+    16.5,
+    -123,
+    "novig"
+   ],
+   [
+    "5174983",
+    "Aday Mara",
+    "OKC",
+    "CHA",
+    0.097,
+    "over",
+    false,
+    10.5,
+    -114,
+    "caesars"
+   ],
+   [
+    "5241364",
+    "Bennett Stirtz",
+    "OKC",
+    "CHA",
+    0.0652,
+    "over",
+    false,
+    6.5,
+    -127,
+    "prophetx"
+   ]
+  ],
+  "threes": [
+   [
+    "4066218",
+    "Grant Williams",
+    "CHA",
+    "OKC",
+    0.2801,
+    "over",
+    true,
+    1.5,
+    -110,
+    "draftkings"
+   ],
+   [
+    "4278073",
+    "Shai Gilgeous-Alexander",
+    "OKC",
+    "CHA",
+    0.1591,
+    "over",
+    true,
+    1.5,
+    -180,
+    "fliff"
+   ],
+   [
+    "4396971",
+    "Naz Reid",
+    "CHA",
+    "OKC",
+    0.2171,
+    "over",
+    true,
+    2.5,
+    129,
+    "novig"
+   ],
+   [
+    "4433287",
+    "Brandon Miller",
+    "CHA",
+    "OKC",
+    0.1977,
+    "over",
+    true,
+    3.5,
+    109,
+    "novig"
+   ],
+   [
+    "4683778",
+    "Jared McCain",
+    "OKC",
+    "CHA",
+    0.0869,
+    "over",
+    false,
+    2.5,
+    126,
+    "novig"
+   ],
+   [
+    "5241364",
+    "Bennett Stirtz",
+    "OKC",
+    "CHA",
+    0.1259,
+    "over",
+    true,
+    1.5,
+    -103,
+    "novig"
+   ]
+  ]
+ },
+ "401910134": {
+  "date": "2026-12-18",
+  "points": [
+   [
+    "3448",
+    "Brook Lopez",
+    "LAC",
+    "MIA",
+    0.0698,
+    "over",
+    false,
+    9.5,
+    -112,
+    "novig"
+   ],
+   [
+    "3913176",
+    "Brandon Ingram",
+    "LAC",
+    "MIA",
+    0.0605,
+    "over",
+    false,
+    19.5,
+    -114,
+    "novig"
+   ],
+   [
+    "4065778",
+    "Max Strus",
+    "LAC",
+    "MIA",
+    -0.0932,
+    "under",
+    false,
+    8.5,
+    101,
+    "novig"
+   ],
+   [
+    "4278053",
+    "Davion Mitchell",
+    "MIA",
+    "LAC",
+    0.0536,
+    "over",
+    false,
+    13.5,
+    -107,
+    "novig"
+   ],
+   [
+    "4396907",
+    "Darius Garland",
+    "LAC",
+    "MIA",
+    0.107,
+    "over",
+    false,
+    18.5,
+    -103,
+    "novig"
+   ],
+   [
+    "5254165",
+    "Keaton Wagler",
+    "LAC",
+    "MIA",
+    0.1035,
+    "over",
+    false,
+    12.5,
+    101,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "3059319",
+    "Andrew Wiggins",
+    "MIA",
+    "LAC",
+    0.0542,
+    "over",
+    false,
+    0.5,
+    -200,
+    "4cx"
+   ],
+   [
+    "3913176",
+    "Brandon Ingram",
+    "LAC",
+    "MIA",
+    0.116,
+    "over",
+    false,
+    1.5,
+    105,
+    "novig"
+   ],
+   [
+    "4066261",
+    "Bam Adebayo",
+    "MIA",
+    "LAC",
+    -0.457,
+    "under",
+    true,
+    1.5,
+    -235,
+    "caesars"
+   ],
+   [
+    "4396907",
+    "Darius Garland",
+    "LAC",
+    "MIA",
+    0.1727,
+    "over",
+    true,
+    2.5,
+    143,
+    "novig"
+   ],
+   [
+    "5254165",
+    "Keaton Wagler",
+    "LAC",
+    "MIA",
+    0.1499,
+    "over",
+    true,
+    1.5,
+    152,
+    "novig"
+   ]
+  ]
+ },
+ "401910135": {
+  "date": "2026-12-18",
+  "points": [
+   [
+    "4277905",
+    "Trae Young",
+    "WSH",
+    "NY",
+    -0.1057,
+    "under",
+    false,
+    15.5,
+    -102,
+    "prophetx"
+   ],
+   [
+    "5142718",
+    "AJ Dybantsa",
+    "WSH",
+    "NY",
+    -0.0653,
+    "under",
+    false,
+    17.5,
+    -112,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "3934672",
+    "Jalen Brunson",
+    "NY",
+    "WSH",
+    -0.0761,
+    "under",
+    false,
+    1.5,
+    147,
+    "draftkings"
+   ],
+   [
+    "5142718",
+    "AJ Dybantsa",
+    "WSH",
+    "NY",
+    -0.0977,
+    "under",
+    false,
+    1.5,
+    -164,
+    "caesars"
+   ],
+   [
+    "5160992",
+    "Alex Sarr",
+    "WSH",
+    "NY",
+    0.6056,
+    "over",
+    true,
+    1.5,
+    180,
+    "prophetx"
+   ]
+  ]
+ },
+ "401910136": {
+  "date": "2026-12-18",
+  "points": [
+   [
+    "4351852",
+    "Mitchell Robinson",
+    "BOS",
+    "UTAH",
+    -0.1651,
+    "under",
+    true,
+    6.5,
+    -120,
+    "draftkings"
+   ],
+   [
+    "4397077",
+    "Jaxson Hayes",
+    "UTAH",
+    "BOS",
+    -0.1747,
+    "under",
+    true,
+    6.5,
+    100,
+    "fanduel"
+   ],
+   [
+    "4433627",
+    "Keyonte George",
+    "UTAH",
+    "BOS",
+    -0.0787,
+    "under",
+    false,
+    17.5,
+    -103,
+    "novig"
+   ],
+   [
+    "4683689",
+    "Jordan Walsh",
+    "BOS",
+    "UTAH",
+    -0.1708,
+    "under",
+    true,
+    4.5,
+    -303,
+    "4cx"
+   ]
+  ],
+  "threes": [
+   [
+    "3078576",
+    "Derrick White",
+    "BOS",
+    "UTAH",
+    -0.08,
+    "under",
+    false,
+    2.5,
+    -153,
+    "draftkings"
+   ],
+   [
+    "4065648",
+    "Jayson Tatum",
+    "BOS",
+    "UTAH",
+    0.213,
+    "over",
+    true,
+    2.5,
+    -174,
+    "prophetx"
+   ],
+   [
+    "4065804",
+    "Sam Hauser",
+    "BOS",
+    "UTAH",
+    0.0787,
+    "over",
+    false,
+    1.5,
+    -109,
+    "draftkings"
+   ],
+   [
+    "4066354",
+    "Payton Pritchard",
+    "BOS",
+    "UTAH",
+    -0.0563,
+    "under",
+    false,
+    2.5,
+    -188,
+    "draftkings"
+   ],
+   [
+    "4251",
+    "Paul George",
+    "BOS",
+    "UTAH",
+    0.1352,
+    "over",
+    true,
+    2.5,
+    -114,
+    "draftkings"
+   ]
+  ]
+ },
+ "401910137": {
+  "date": "2026-12-18",
+  "points": [
+   [
+    "3064514",
+    "Julius Randle",
+    "BKN",
+    "ORL",
+    0.0631,
+    "over",
+    false,
+    21.5,
+    -103,
+    "novig"
+   ],
+   [
+    "4277847",
+    "Wendell Carter Jr.",
+    "ORL",
+    "BKN",
+    0.0782,
+    "over",
+    false,
+    12.5,
+    -110,
+    "fliff"
+   ],
+   [
+    "4348700",
+    "Goga Bitadze",
+    "ORL",
+    "BKN",
+    0.2017,
+    "over",
+    true,
+    9.5,
+    109,
+    "novig"
+   ],
+   [
+    "4432194",
+    "Day'Ron Sharpe",
+    "BKN",
+    "ORL",
+    -0.0503,
+    "under",
+    false,
+    8.5,
+    107,
+    "prophetx"
+   ],
+   [
+    "4702382",
+    "Tristan da Silva",
+    "ORL",
+    "BKN",
+    0.092,
+    "over",
+    false,
+    13.5,
+    -102,
+    "prophetx"
+   ],
+   [
+    "4712896",
+    "Noah Clowney",
+    "BKN",
+    "ORL",
+    0.0602,
+    "over",
+    false,
+    7.5,
+    -125,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "3064514",
+    "Julius Randle",
+    "BKN",
+    "ORL",
+    0.0889,
+    "over",
+    false,
+    1.5,
+    -115,
+    "fanatics"
+   ],
+   [
+    "4277847",
+    "Wendell Carter Jr.",
+    "ORL",
+    "BKN",
+    0.1319,
+    "over",
+    true,
+    0.5,
+    -137,
+    "draftkings"
+   ],
+   [
+    "4397688",
+    "Trey Murphy III",
+    "BKN",
+    "ORL",
+    0.068,
+    "over",
+    false,
+    2.5,
+    103,
+    "novig"
+   ],
+   [
+    "4702382",
+    "Tristan da Silva",
+    "ORL",
+    "BKN",
+    0.1034,
+    "over",
+    false,
+    2.5,
+    -142,
+    "novig"
+   ],
+   [
+    "4712896",
+    "Noah Clowney",
+    "BKN",
+    "ORL",
+    0.0959,
+    "over",
+    false,
+    1.5,
+    110,
+    "draftkings"
+   ],
+   [
+    "5101761",
+    "Mikel Brown Jr.",
+    "BKN",
+    "ORL",
+    0.0621,
+    "over",
+    false,
+    2.5,
+    -106,
+    "draftkings"
+   ],
+   [
+    "5107173",
+    "Danny Wolf",
+    "BKN",
+    "ORL",
+    0.0678,
+    "over",
+    false,
+    1.5,
+    -112,
+    "novig"
+   ],
+   [
+    "5175643",
+    "Egor Demin",
+    "BKN",
+    "ORL",
+    0.0708,
+    "over",
+    false,
+    1.5,
+    -108,
+    "draftkings"
+   ]
+  ]
+ },
+ "401910138": {
+  "date": "2026-12-18",
+  "points": [
+   [
+    "3157465",
+    "Duncan Robinson",
+    "DET",
+    "CLE",
+    0.0753,
+    "over",
+    false,
+    14.5,
+    105,
+    "novig"
+   ],
+   [
+    "3908809",
+    "Donovan Mitchell",
+    "CLE",
+    "DET",
+    -0.0819,
+    "under",
+    false,
+    23.5,
+    -117,
+    "prophetx"
+   ],
+   [
+    "3992",
+    "James Harden",
+    "CLE",
+    "DET",
+    -0.1107,
+    "under",
+    false,
+    17.5,
+    -132,
+    "prophetx"
+   ],
+   [
+    "4066757",
+    "Sam Merrill",
+    "CLE",
+    "DET",
+    -0.1076,
+    "under",
+    false,
+    8.5,
+    -132,
+    "prophetx"
+   ],
+   [
+    "4433621",
+    "Jalen Duren",
+    "DET",
+    "CLE",
+    -0.1034,
+    "under",
+    false,
+    13.5,
+    -106,
+    "fanduel"
+   ],
+   [
+    "4684742",
+    "Ausar Thompson",
+    "DET",
+    "CLE",
+    0.0679,
+    "over",
+    false,
+    11.5,
+    -132,
+    "pinnacle"
+   ]
+  ],
+  "threes": [
+   [
+    "3908809",
+    "Donovan Mitchell",
+    "CLE",
+    "DET",
+    -0.1746,
+    "under",
+    true,
+    2.5,
+    -157,
+    "caesars"
+   ],
+   [
+    "3992",
+    "James Harden",
+    "CLE",
+    "DET",
+    -0.1927,
+    "under",
+    true,
+    2.5,
+    -143,
+    "caesars"
+   ],
+   [
+    "4066372",
+    "Kevin Huerter",
+    "DET",
+    "CLE",
+    0.0883,
+    "over",
+    false,
+    1.5,
+    126,
+    "draftkings"
+   ],
+   [
+    "4066757",
+    "Sam Merrill",
+    "CLE",
+    "DET",
+    -0.1493,
+    "under",
+    true,
+    1.5,
+    126,
+    "fanduel"
+   ],
+   [
+    "4432158",
+    "Evan Mobley",
+    "CLE",
+    "DET",
+    -0.1763,
+    "under",
+    true,
+    0.5,
+    165,
+    "fliff"
+   ]
+  ]
+ },
+ "401910139": {
+  "date": "2026-12-18",
+  "points": [
+   [
+    "6589",
+    "Draymond Green",
+    "GS",
+    "TOR",
+    0.0528,
+    "over",
+    false,
+    5.5,
+    -108,
+    "draftkings"
+   ]
+  ],
+  "threes": []
+ },
+ "401910140": {
+  "date": "2026-12-18",
+  "points": [
+   [
+    "3202",
+    "Kevin Durant",
+    "HOU",
+    "MEM",
+    -0.1854,
+    "under",
+    true,
+    21.5,
+    -115,
+    "fanatics"
+   ],
+   [
+    "4432639",
+    "Jabari Smith Jr.",
+    "HOU",
+    "MEM",
+    -0.1335,
+    "under",
+    true,
+    13.5,
+    -109,
+    "caesars"
+   ],
+   [
+    "4594326",
+    "Kris Murray",
+    "MEM",
+    "HOU",
+    -0.0999,
+    "under",
+    false,
+    6.5,
+    -136,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "2991070",
+    "Jerami Grant",
+    "MEM",
+    "HOU",
+    -0.088,
+    "under",
+    false,
+    1.5,
+    -114,
+    "fanduel"
+   ],
+   [
+    "2991230",
+    "Fred VanVleet",
+    "HOU",
+    "MEM",
+    -0.0683,
+    "under",
+    false,
+    2.5,
+    -129,
+    "caesars"
+   ],
+   [
+    "3202",
+    "Kevin Durant",
+    "HOU",
+    "MEM",
+    -0.178,
+    "under",
+    true,
+    1.5,
+    -104,
+    "caesars"
+   ],
+   [
+    "4432639",
+    "Jabari Smith Jr.",
+    "HOU",
+    "MEM",
+    -0.175,
+    "under",
+    true,
+    1.5,
+    124,
+    "caesars"
+   ],
+   [
+    "4433192",
+    "Tari Eason",
+    "HOU",
+    "MEM",
+    -0.087,
+    "under",
+    false,
+    1.5,
+    -218,
+    "caesars"
+   ],
+   [
+    "4903027",
+    "Cedric Coward",
+    "MEM",
+    "HOU",
+    -0.0688,
+    "under",
+    false,
+    2.5,
+    -118,
+    "caesars"
+   ],
+   [
+    "5112087",
+    "Jaylen Wells",
+    "MEM",
+    "HOU",
+    -0.0561,
+    "under",
+    false,
+    1.5,
+    -132,
+    "fanduel"
+   ]
+  ]
+ },
+ "401910141": {
+  "date": "2026-12-18",
+  "points": [],
+  "threes": [
+   [
+    "3155526",
+    "Dillon Brooks",
+    "PHX",
+    "MIL",
+    0.1426,
+    "over",
+    true,
+    1.5,
+    -205,
+    "prophetx"
+   ],
+   [
+    "4066383",
+    "Miles Bridges",
+    "PHX",
+    "MIL",
+    0.1076,
+    "over",
+    false,
+    1.5,
+    -135,
+    "fliff"
+   ],
+   [
+    "4278402",
+    "Jordan Goodwin",
+    "PHX",
+    "MIL",
+    0.081,
+    "over",
+    false,
+    1.5,
+    -139,
+    "novig"
+   ],
+   [
+    "4395725",
+    "Tyler Herro",
+    "MIL",
+    "PHX",
+    0.0753,
+    "over",
+    false,
+    2.5,
+    -130,
+    "fliff"
+   ],
+   [
+    "4591725",
+    "Ryan Rollins",
+    "MIL",
+    "PHX",
+    0.069,
+    "over",
+    false,
+    1.5,
+    -175,
+    "fliff"
+   ]
+  ]
+ },
+ "401910142": {
+  "date": "2026-12-18",
+  "points": [
+   [
+    "3907498",
+    "Matisse Thybulle",
+    "LAL",
+    "MIN",
+    -0.0975,
+    "under",
+    false,
+    5.5,
+    -104,
+    "draftkings"
+   ],
+   [
+    "3945274",
+    "Luka Doncic",
+    "LAL",
+    "MIN",
+    -0.0526,
+    "under",
+    false,
+    32.5,
+    -115,
+    "fanatics"
+   ],
+   [
+    "4397014",
+    "Quentin Grimes",
+    "LAL",
+    "MIN",
+    -0.0518,
+    "under",
+    false,
+    11.5,
+    -105,
+    "draftkings"
+   ],
+   [
+    "4592492",
+    "Bones Hyland",
+    "MIN",
+    "LAL",
+    -0.0613,
+    "under",
+    false,
+    12.5,
+    -120,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "3907498",
+    "Matisse Thybulle",
+    "LAL",
+    "MIN",
+    -0.1403,
+    "under",
+    true,
+    1.5,
+    -218,
+    "caesars"
+   ],
+   [
+    "4431671",
+    "Jaden McDaniels",
+    "MIN",
+    "LAL",
+    0.1179,
+    "over",
+    false,
+    1.5,
+    123,
+    "draftkings"
+   ],
+   [
+    "4432816",
+    "LaMelo Ball",
+    "MIN",
+    "LAL",
+    -0.0504,
+    "under",
+    false,
+    3.5,
+    124,
+    "fanduel"
+   ],
+   [
+    "4433247",
+    "Jonathan Kuminga",
+    "MIN",
+    "LAL",
+    0.0849,
+    "over",
+    false,
+    1.5,
+    110,
+    "fanatics"
+   ],
+   [
+    "4592691",
+    "Jake LaRavia",
+    "LAL",
+    "MIN",
+    -0.1219,
+    "under",
+    true,
+    0.5,
+    112,
+    "draftkings"
+   ]
+  ]
+ },
+ "401910143": {
+  "date": "2026-12-18",
+  "points": [
+   [
+    "3064440",
+    "Zach LaVine",
+    "SAC",
+    "NO",
+    0.087,
+    "over",
+    false,
+    17.5,
+    -102,
+    "pinnacle"
+   ],
+   [
+    "3155942",
+    "Domantas Sabonis",
+    "SAC",
+    "NO",
+    0.1253,
+    "over",
+    true,
+    13.5,
+    107,
+    "prophetx"
+   ],
+   [
+    "4065732",
+    "De'Andre Hunter",
+    "SAC",
+    "NO",
+    -0.1179,
+    "under",
+    false,
+    14.5,
+    -102,
+    "pinnacle"
+   ],
+   [
+    "4278104",
+    "Michael Porter Jr.",
+    "NO",
+    "SAC",
+    0.0896,
+    "over",
+    false,
+    19.5,
+    -101,
+    "novig"
+   ],
+   [
+    "4898371",
+    "Maxime Raynaud",
+    "SAC",
+    "NO",
+    0.1438,
+    "over",
+    true,
+    9.5,
+    -102,
+    "prophetx"
+   ],
+   [
+    "5106058",
+    "Emanuel Sharp",
+    "SAC",
+    "NO",
+    0.0618,
+    "over",
+    false,
+    4.5,
+    -235,
+    "novig"
+   ],
+   [
+    "5142620",
+    "Darius Acuff Jr.",
+    "SAC",
+    "NO",
+    0.0959,
+    "over",
+    false,
+    25.5,
+    -102,
+    "pinnacle"
+   ]
+  ],
+  "threes": [
+   [
+    "3064440",
+    "Zach LaVine",
+    "SAC",
+    "NO",
+    0.0785,
+    "over",
+    false,
+    2.5,
+    101,
+    "novig"
+   ],
+   [
+    "5142620",
+    "Darius Acuff Jr.",
+    "SAC",
+    "NO",
+    0.0901,
+    "over",
+    false,
+    3.5,
+    126,
+    "novig"
+   ],
+   [
+    "5144091",
+    "Jeremiah Fears",
+    "NO",
+    "SAC",
+    0.053,
+    "over",
+    false,
+    1.5,
+    134,
+    "novig"
+   ]
+  ]
+ },
+ "401910144": {
+  "date": "2026-12-18",
+  "points": [
+   [
+    "2595516",
+    "Norman Powell",
+    "CHI",
+    "SA",
+    -0.0546,
+    "under",
+    false,
+    20.5,
+    -122,
+    "caesars"
+   ],
+   [
+    "4395626",
+    "Tre Jones",
+    "CHI",
+    "SA",
+    -0.1075,
+    "under",
+    false,
+    10.5,
+    -110,
+    "caesars"
+   ],
+   [
+    "4432822",
+    "Isaac Okoro",
+    "CHI",
+    "SA",
+    -0.1016,
+    "under",
+    false,
+    8.5,
+    -136,
+    "pinnacle"
+   ],
+   [
+    "4871145",
+    "Josh Giddey",
+    "CHI",
+    "SA",
+    -0.0945,
+    "under",
+    false,
+    11.5,
+    -106,
+    "prophetx"
+   ],
+   [
+    "5037871",
+    "Dylan Harper",
+    "SA",
+    "CHI",
+    0.1144,
+    "over",
+    false,
+    19.5,
+    -110,
+    "prophetx"
+   ],
+   [
+    "5104157",
+    "Victor Wembanyama",
+    "SA",
+    "CHI",
+    0.0683,
+    "over",
+    false,
+    32.5,
+    -106,
+    "pinnacle"
+   ]
+  ],
+  "threes": [
+   [
+    "2595516",
+    "Norman Powell",
+    "CHI",
+    "SA",
+    -0.1238,
+    "under",
+    true,
+    2.5,
+    -152,
+    "caesars"
+   ],
+   [
+    "4395630",
+    "Devin Vassell",
+    "SA",
+    "CHI",
+    -0.1565,
+    "under",
+    true,
+    2.5,
+    -200,
+    "fliff"
+   ],
+   [
+    "4397189",
+    "Jalen Smith",
+    "CHI",
+    "SA",
+    0.061,
+    "over",
+    false,
+    1.5,
+    -120,
+    "fanatics"
+   ],
+   [
+    "4871145",
+    "Josh Giddey",
+    "CHI",
+    "SA",
+    -0.1367,
+    "under",
+    true,
+    1.5,
+    -158,
+    "fanduel"
+   ],
+   [
+    "5061568",
+    "Carter Bryant",
+    "SA",
+    "CHI",
+    -0.1393,
+    "under",
+    true,
+    0.5,
+    168,
+    "fanduel"
+   ]
+  ]
+ },
  "401937079": {
   "date": "2026-12-08",
   "points": [
