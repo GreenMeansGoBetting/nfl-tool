@@ -5020,5 +5020,67 @@
   "total_result": "loss",
   "updated": "2026-12-13T04:45Z",
   "week": 14
+ },
+ "2026_15_SF_LAC": {
+  "away": "SF",
+  "away_pts": 32.6,
+  "date": "2026-12-17",
+  "final": [
+   31,
+   21
+  ],
+  "frozen": true,
+  "home": "LAC",
+  "home_pts": 17.0,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": 2.973,
+     "explosive": 3.133,
+     "passing": 3.006,
+     "penalties": 0.036,
+     "redzone": 2.361,
+     "rushing": 1.735,
+     "sacks": 2.191,
+     "scheme": 2.035,
+     "third": 2.699,
+     "trenches": 2.79,
+     "turnovers": 0.894
+    },
+    "r": 7.84,
+    "s": 8.52,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": -2.006,
+     "explosive": -1.674,
+     "passing": -1.504,
+     "penalties": -0.201,
+     "redzone": -1.399,
+     "rushing": -1.84,
+     "sacks": -1.987,
+     "scheme": -1.172,
+     "third": 0.468,
+     "trenches": -0.54,
+     "turnovers": -3.595
+    },
+    "r": -4.54,
+    "s": -6.343,
+    "t": 1.0
+   },
+   "league": 23.142
+  },
+  "qb_out": [],
+  "spread": 10.5,
+  "spread_edge": 5.2,
+  "spread_pick": "away",
+  "spread_result": "loss",
+  "total": 50.5,
+  "total_edge": 0.9,
+  "total_pick": "under",
+  "total_result": "loss",
+  "updated": "2026-12-17T22:23Z",
+  "week": 15
  }
 }
