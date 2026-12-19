@@ -47545,6 +47545,30 @@
   "date": "2026-12-19",
   "points": [
    [
+    "4348700",
+    "Goga Bitadze",
+    "ORL",
+    "ATL",
+    0.1076,
+    "over",
+    false,
+    9.5,
+    -118,
+    "draftkings"
+   ],
+   [
+    "4397140",
+    "Kevin Porter Jr.",
+    "ORL",
+    "ATL",
+    -0.0865,
+    "under",
+    false,
+    12.5,
+    -120,
+    "fliff"
+   ],
+   [
     "5149077",
     "Kingston Flemings",
     "ATL",
@@ -47553,11 +47577,23 @@
     "under",
     false,
     13.5,
-    -127,
-    "caesars"
+    -120,
+    "draftkings"
    ]
   ],
   "threes": [
+   [
+    "4066320",
+    "Desmond Bane",
+    "ORL",
+    "ATL",
+    -0.0908,
+    "under",
+    false,
+    3.5,
+    -114,
+    "fanduel"
+   ],
    [
     "4278039",
     "Nickeil Alexander-Walker",
@@ -47567,8 +47603,20 @@
     "over",
     false,
     3.5,
-    115,
-    "fliff"
+    119,
+    "4cx"
+   ],
+   [
+    "4280151",
+    "Corey Kispert",
+    "ATL",
+    "ORL",
+    0.0846,
+    "over",
+    false,
+    1.5,
+    -165,
+    "novig"
    ],
    [
     "4397020",
@@ -47579,8 +47627,32 @@
     "over",
     false,
     1.5,
-    -185,
-    "fliff"
+    -179,
+    "novig"
+   ],
+   [
+    "4432165",
+    "Jalen Suggs",
+    "ORL",
+    "ATL",
+    -0.0845,
+    "under",
+    false,
+    1.5,
+    142,
+    "fanduel"
+   ],
+   [
+    "4712849",
+    "Anthony Black",
+    "ORL",
+    "ATL",
+    -0.0638,
+    "under",
+    false,
+    1.5,
+    -176,
+    "caesars"
    ],
    [
     "5149077",
@@ -47590,9 +47662,9 @@
     0.0855,
     "over",
     false,
-    1.5,
-    200,
-    "fliff"
+    0.5,
+    -172,
+    "novig"
    ]
   ]
  },
@@ -47619,9 +47691,9 @@
     -0.0541,
     "under",
     false,
-    11.5,
-    -115,
-    "fliff"
+    12.5,
+    -124,
+    "draftkings"
    ],
    [
     "5211175",
@@ -47632,11 +47704,23 @@
     "over",
     false,
     10.5,
-    -135,
-    "fliff"
+    -127,
+    "caesars"
    ]
   ],
   "threes": [
+   [
+    "4278049",
+    "Daniel Gafford",
+    "DAL",
+    "CHI",
+    0.0833,
+    "over",
+    false,
+    0.5,
+    307,
+    "draftkings"
+   ],
    [
     "4397189",
     "Jalen Smith",
@@ -47646,7 +47730,7 @@
     "under",
     false,
     1.5,
-    110,
+    105,
     "fliff"
    ],
    [
@@ -47658,8 +47742,8 @@
     "under",
     true,
     1.5,
-    -155,
-    "fliff"
+    -124,
+    "draftkings"
    ],
    [
     "5041939",
@@ -47670,8 +47754,8 @@
     "under",
     true,
     1.5,
-    -110,
-    "fanatics"
+    -112,
+    "draftkings"
    ]
   ]
  },
@@ -47687,8 +47771,8 @@
     "under",
     true,
     25.5,
-    -110,
-    "draftkings"
+    -112,
+    "fanduel"
    ],
    [
     "3936299",
@@ -47699,8 +47783,8 @@
     "under",
     false,
     24.5,
-    -108,
-    "draftkings"
+    -112,
+    "fanduel"
    ]
   ],
   "threes": [
@@ -47725,8 +47809,8 @@
     "under",
     false,
     2.5,
-    -114,
-    "fanduel"
+    -111,
+    "draftkings"
    ]
   ]
  },
