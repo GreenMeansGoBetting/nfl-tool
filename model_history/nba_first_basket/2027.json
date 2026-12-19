@@ -34331,12 +34331,12 @@
  "401910147": {
   "away": "CHI",
   "date": "2026-12-19",
-  "first_home": 0.527,
+  "first_home": 0.472,
   "home": "DAL",
   "jumpers": [
    [
-    "4397189",
-    "Jalen Smith"
+    "4278067",
+    "Nic Claxton"
    ],
    [
     "4278049",
@@ -34346,76 +34346,76 @@
   "players": {
    "2595516": [
     "Norman Powell",
-    0.101,
+    0.118,
     750,
     false,
     "fanduel"
    ],
    "3138160": [
     "Caleb Martin",
-    0.078,
+    0.07,
     1100,
     false,
     "draftkings"
    ],
    "4278049": [
     "Daniel Gafford",
-    0.098,
+    0.088,
     575,
     false,
     "hard_rock"
    ],
+   "4278067": [
+    "Nic Claxton",
+    0.09,
+    760,
+    false,
+    "draftkings"
+   ],
    "4278594": [
     "Naji Marshall",
-    0.107,
+    0.096,
     null,
     false,
     null
    ],
-   "4397189": [
-    "Jalen Smith",
-    0.098,
-    700,
-    false,
-    "thescore"
-   ],
    "4432822": [
     "Isaac Okoro",
-    0.073,
+    0.085,
     1300,
-    false,
+    true,
     "fanduel"
    ],
    "4711294": [
     "Matas Buzelis",
-    0.078,
+    0.09,
     750,
     false,
     "fanduel"
    ],
    "4871145": [
     "Josh Giddey",
-    0.103,
+    0.123,
     1040,
     true,
     "draftkings"
    ],
    "5041939": [
     "Cooper Flagg",
-    0.135,
+    0.121,
     477,
     false,
     "draftkings"
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.088,
+    0.078,
     800,
     false,
     "fanduel"
    ]
   },
-  "tip_home": 0.582
+  "tip_home": 0.417
  },
  "401910148": {
   "away": "LAL",
@@ -35755,12 +35755,12 @@
  "401910163": {
   "away": "CHI",
   "date": "2026-12-21",
-  "first_home": 0.594,
+  "first_home": 0.549,
   "home": "MIA",
   "jumpers": [
    [
-    "4397189",
-    "Jalen Smith"
+    "4278067",
+    "Nic Claxton"
    ],
    [
     "4066261",
@@ -35770,76 +35770,76 @@
   "players": {
    "2595516": [
     "Norman Powell",
-    0.087,
+    0.101,
     null,
     false,
     null
    ],
    "3032977": [
     "Giannis Antetokounmpo",
-    0.14,
+    0.129,
     null,
     false,
     null
    ],
    "4066261": [
     "Bam Adebayo",
-    0.137,
+    0.127,
     null,
     false,
     null
    ],
    "4278053": [
     "Davion Mitchell",
-    0.098,
+    0.09,
     null,
     false,
     null
    ],
-   "4397189": [
-    "Jalen Smith",
-    0.084,
+   "4278067": [
+    "Nic Claxton",
+    0.077,
     null,
     false,
     null
    ],
    "4432822": [
     "Isaac Okoro",
-    0.063,
+    0.073,
     null,
     false,
     null
    ],
    "4601025": [
     "Pelle Larsson",
-    0.094,
+    0.087,
     null,
     false,
     null
    ],
    "4711294": [
     "Matas Buzelis",
-    0.067,
+    0.077,
     null,
     false,
     null
    ],
    "4871145": [
     "Josh Giddey",
-    0.089,
+    0.105,
     null,
     false,
     null
    ],
    "6475": [
     "Klay Thompson",
-    0.102,
+    0.094,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.782
+  "tip_home": 0.647
  },
  "401910164": {
   "away": "PHX",
