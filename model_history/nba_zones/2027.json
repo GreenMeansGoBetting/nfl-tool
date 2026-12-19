@@ -47536,6 +47536,200 @@
    ]
   ]
  },
+ "401910145": {
+  "date": "2026-12-19",
+  "points": [],
+  "threes": []
+ },
+ "401910146": {
+  "date": "2026-12-19",
+  "points": [
+   [
+    "5149077",
+    "Kingston Flemings",
+    "ATL",
+    "ORL",
+    -0.0503,
+    "under",
+    false,
+    13.5,
+    -127,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "4278039",
+    "Nickeil Alexander-Walker",
+    "ATL",
+    "ORL",
+    0.0951,
+    "over",
+    false,
+    3.5,
+    115,
+    "fliff"
+   ],
+   [
+    "4397020",
+    "Luguentz Dort",
+    "ATL",
+    "ORL",
+    0.0747,
+    "over",
+    false,
+    1.5,
+    -185,
+    "fliff"
+   ],
+   [
+    "5149077",
+    "Kingston Flemings",
+    "ATL",
+    "ORL",
+    0.0855,
+    "over",
+    false,
+    1.5,
+    200,
+    "fliff"
+   ]
+  ]
+ },
+ "401910147": {
+  "date": "2026-12-19",
+  "points": [
+   [
+    "4278049",
+    "Daniel Gafford",
+    "DAL",
+    "CHI",
+    0.0549,
+    "over",
+    false,
+    13.5,
+    -125,
+    "fliff"
+   ],
+   [
+    "4397189",
+    "Jalen Smith",
+    "CHI",
+    "DAL",
+    -0.0541,
+    "under",
+    false,
+    11.5,
+    -115,
+    "fliff"
+   ],
+   [
+    "5211175",
+    "Zaccharie Risacher",
+    "DAL",
+    "CHI",
+    0.1056,
+    "over",
+    false,
+    10.5,
+    -135,
+    "fliff"
+   ]
+  ],
+  "threes": [
+   [
+    "4397189",
+    "Jalen Smith",
+    "CHI",
+    "DAL",
+    -0.0966,
+    "under",
+    false,
+    1.5,
+    110,
+    "fliff"
+   ],
+   [
+    "4593125",
+    "Santi Aldama",
+    "DAL",
+    "CHI",
+    -0.139,
+    "under",
+    true,
+    1.5,
+    -155,
+    "fliff"
+   ],
+   [
+    "5041939",
+    "Cooper Flagg",
+    "DAL",
+    "CHI",
+    -0.158,
+    "under",
+    true,
+    1.5,
+    -110,
+    "fanatics"
+   ]
+  ]
+ },
+ "401910148": {
+  "date": "2026-12-19",
+  "points": [
+   [
+    "3112335",
+    "Nikola Jokic",
+    "DEN",
+    "LAL",
+    -0.1514,
+    "under",
+    true,
+    25.5,
+    -110,
+    "draftkings"
+   ],
+   [
+    "3936299",
+    "Jamal Murray",
+    "DEN",
+    "LAL",
+    -0.0609,
+    "under",
+    false,
+    24.5,
+    -108,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "3112335",
+    "Nikola Jokic",
+    "DEN",
+    "LAL",
+    -0.1513,
+    "under",
+    true,
+    1.5,
+    -152,
+    "caesars"
+   ],
+   [
+    "3936299",
+    "Jamal Murray",
+    "DEN",
+    "LAL",
+    -0.0576,
+    "under",
+    false,
+    2.5,
+    -114,
+    "fanduel"
+   ]
+  ]
+ },
  "401937079": {
   "date": "2026-12-08",
   "points": [
