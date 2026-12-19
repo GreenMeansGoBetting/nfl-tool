@@ -33480,6 +33480,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "4348700",
+   "team": "ORL",
+   "tip": "BKN"
+  },
   "tip_home": 0.5
  },
  "401910138": {
@@ -34219,7 +34224,7 @@
   "players": {
    "4066320": [
     "Desmond Bane",
-    0.123,
+    0.119,
     null,
     false,
     null
@@ -34233,7 +34238,7 @@
    ],
    "4348700": [
     "Goga Bitadze",
-    0.101,
+    0.107,
     null,
     false,
     null
@@ -34254,21 +34259,21 @@
    ],
    "4432165": [
     "Jalen Suggs",
-    0.081,
+    0.082,
     null,
     false,
     null
    ],
    "4702382": [
     "Tristan da Silva",
-    0.093,
+    0.09,
     null,
     false,
     null
    ],
    "4712849": [
     "Anthony Black",
-    0.082,
+    0.081,
     null,
     false,
     null
@@ -34293,7 +34298,7 @@
  "401910147": {
   "away": "CHI",
   "date": "2026-12-19",
-  "first_home": 0.527,
+  "first_home": 0.526,
   "home": "DAL",
   "jumpers": [
    [
@@ -34471,7 +34476,7 @@
  "401910149": {
   "away": "WSH",
   "date": "2026-12-20",
-  "first_home": 0.451,
+  "first_home": 0.455,
   "home": "BKN",
   "jumpers": [
    [
@@ -34493,14 +34498,14 @@
    ],
    "4277905": [
     "Trae Young",
-    0.097,
+    0.096,
     null,
     false,
     null
    ],
    "4397688": [
     "Trey Murphy III",
-    0.098,
+    0.097,
     null,
     false,
     null
@@ -34521,14 +34526,14 @@
    ],
    "5104155": [
     "Bilal Coulibaly",
-    0.115,
+    0.114,
     null,
     false,
     null
    ],
    "5107173": [
     "Danny Wolf",
-    0.059,
+    0.065,
     null,
     false,
     null
@@ -34549,13 +34554,13 @@
    ],
    "5174563": [
     "Kyshawn George",
-    0.102,
+    0.101,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.352
+  "tip_home": 0.365
  },
  "401910150": {
   "away": "HOU",
@@ -34644,7 +34649,7 @@
     null
    ]
   },
-  "tip_home": 0.494
+  "tip_home": 0.495
  },
  "401910151": {
   "away": "PHX",
@@ -34898,7 +34903,7 @@
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.091,
+    0.092,
     null,
     false,
     null
@@ -34916,7 +34921,7 @@
  "401910154": {
   "away": "OKC",
   "date": "2026-12-20",
-  "first_home": 0.505,
+  "first_home": 0.504,
   "home": "ATL",
   "jumpers": [
    [
@@ -34952,7 +34957,7 @@
    ],
    "4397020": [
     "Luguentz Dort",
-    0.099,
+    0.098,
     null,
     false,
     null
@@ -35000,7 +35005,7 @@
     null
    ]
   },
-  "tip_home": 0.514
+  "tip_home": 0.513
  },
  "401910155": {
   "away": "SA",
@@ -35178,7 +35183,7 @@
     null
    ]
   },
-  "tip_home": 0.531
+  "tip_home": 0.53
  },
  "401910157": {
   "away": "GS",
@@ -35356,7 +35361,7 @@
     null
    ]
   },
-  "tip_home": 0.507
+  "tip_home": 0.506
  },
  "401937079": {
   "away": "BOS",
