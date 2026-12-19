@@ -21925,7 +21925,7 @@
    },
    {
     "id": "4066457",
-    "lead": 0.0612,
+    "lead": 0.0611,
     "name": "Austin Reaves",
     "proj": 36.0,
     "team": "LAL"
@@ -22071,18 +22071,18 @@
     "team": "POR"
    },
    {
+    "id": "4395626",
+    "lead": 0.0004,
+    "name": "Tre Jones",
+    "proj": 20.6,
+    "team": "CHI"
+   },
+   {
     "id": "4066648",
     "lead": 0.0003,
     "name": "Rui Hachimura",
     "proj": 21.8,
     "team": "DEN"
-   },
-   {
-    "id": "4395626",
-    "lead": 0.0003,
-    "name": "Tre Jones",
-    "proj": 20.5,
-    "team": "CHI"
    },
    {
     "id": "4683678",
