@@ -34169,49 +34169,49 @@
    "3135045": [
     "Grayson Allen",
     0.082,
-    870,
+    1060,
     false,
     "draftkings"
    ],
    "4279888": [
     "Ja Morant",
     0.136,
-    550,
+    600,
     false,
-    "hard_rock"
+    "fanduel"
    ],
    "4395651": [
     "Coby White",
     0.102,
-    800,
+    900,
     false,
-    "bet365"
+    "fanduel"
    ],
    "4396971": [
     "Naz Reid",
     0.089,
-    850,
+    900,
     false,
     "bet365"
    ],
    "4431736": [
     "Toumani Camara",
     0.088,
-    800,
+    750,
     false,
     "bet365"
    ],
    "4433249": [
     "Moussa Diabate",
     0.067,
-    1140,
+    1200,
     false,
     "draftkings"
    ],
    "4433287": [
     "Brandon Miller",
     0.072,
-    1000,
+    900,
     false,
     "bet365"
    ],
@@ -34232,7 +34232,7 @@
    "5105565": [
     "Donovan Clingan",
     0.097,
-    690,
+    670,
     false,
     "draftkings"
    ]
@@ -34258,51 +34258,51 @@
    "4066320": [
     "Desmond Bane",
     0.134,
-    640,
+    600,
     false,
-    "draftkings"
+    "bet365"
    ],
    "4277847": [
     "Wendell Carter Jr.",
     0.106,
-    800,
+    850,
     false,
     "bet365"
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
     0.105,
-    625,
+    650,
     false,
-    "bet365"
+    "fanduel"
    ],
    "4397020": [
     "Luguentz Dort",
     0.092,
-    1100,
-    true,
+    1000,
+    false,
     "fanduel"
    ],
    "4431680": [
     "Onyeka Okongwu",
     0.083,
-    850,
+    800,
     false,
     "fanduel"
    ],
    "4432165": [
     "Jalen Suggs",
     0.088,
-    750,
+    760,
     false,
-    "bet365"
+    "draftkings"
    ],
    "4702382": [
     "Tristan da Silva",
     0.096,
     1000,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "4712849": [
     "Anthony Black",
@@ -34361,9 +34361,9 @@
    "4278049": [
     "Daniel Gafford",
     0.098,
-    600,
+    575,
     false,
-    "fanduel"
+    "hard_rock"
    ],
    "4278594": [
     "Naji Marshall",
@@ -34377,40 +34377,40 @@
     0.098,
     700,
     false,
-    "fanduel"
+    "thescore"
    ],
    "4432822": [
     "Isaac Okoro",
     0.073,
-    1200,
+    1300,
     false,
     "fanduel"
    ],
    "4711294": [
     "Matas Buzelis",
     0.078,
-    770,
+    750,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "4871145": [
     "Josh Giddey",
     0.103,
-    1000,
+    1040,
     true,
-    "thescore"
+    "draftkings"
    ],
    "5041939": [
     "Cooper Flagg",
     0.135,
-    484,
+    477,
     false,
     "draftkings"
    ],
    "5211175": [
     "Zaccharie Risacher",
     0.088,
-    850,
+    800,
     false,
     "fanduel"
    ]
@@ -34443,7 +34443,7 @@
    "3112335": [
     "Nikola Jokic",
     0.106,
-    541,
+    524,
     false,
     "draftkings"
    ],
@@ -34457,9 +34457,9 @@
    "3907498": [
     "Matisse Thybulle",
     0.101,
-    1300,
+    1100,
     true,
-    "draftkings"
+    "bet365"
    ],
    "3936299": [
     "Jamal Murray",
@@ -34471,16 +34471,16 @@
    "4066457": [
     "Austin Reaves",
     0.154,
-    650,
-    true,
+    460,
+    false,
     "fanduel"
    ],
    "4397014": [
     "Quentin Grimes",
     0.102,
-    900,
+    800,
     false,
-    "fanduel"
+    "bet365"
    ],
    "4431767": [
     "Christian Braun",
@@ -34492,16 +34492,16 @@
    "4433136": [
     "Walker Kessler",
     0.089,
-    860,
+    850,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "4592691": [
     "Jake LaRavia",
     0.086,
-    1500,
+    1400,
     true,
-    "fanduel"
+    "hard_rock"
    ]
   },
   "tip_home": 0.335
@@ -34620,7 +34620,7 @@
    ],
    "3134908": [
     "Jakob Poeltl",
-    0.081,
+    0.088,
     null,
     false,
     null
@@ -34634,14 +34634,14 @@
    ],
    "4395625": [
     "RJ Barrett",
-    0.102,
+    0.111,
     null,
     false,
     null
    ],
    "4395724": [
     "Immanuel Quickley",
-    0.075,
+    0.081,
     null,
     false,
     null
@@ -34653,16 +34653,9 @@
     false,
     null
    ],
-   "4433134": [
-    "Scottie Barnes",
-    0.131,
-    null,
-    false,
-    null
-   ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.084,
+    0.091,
     null,
     false,
     null
@@ -34677,6 +34670,13 @@
    "4871144": [
     "Alperen Sengun",
     0.097,
+    null,
+    false,
+    null
+   ],
+   "5093267": [
+    "Collin Murray-Boyles",
+    0.104,
     null,
     false,
     null

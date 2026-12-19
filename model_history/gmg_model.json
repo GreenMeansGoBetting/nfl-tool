@@ -5021,6 +5021,62 @@
   "updated": "2026-12-13T04:45Z",
   "week": 14
  },
+ "2026_15_SEA_PHI": {
+  "away": "SEA",
+  "away_pts": 25.4,
+  "date": "2026-12-19",
+  "frozen": true,
+  "home": "PHI",
+  "home_pts": 11.0,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": 0.791,
+     "explosive": 0.843,
+     "passing": 1.424,
+     "penalties": -0.676,
+     "redzone": 0.384,
+     "rushing": -0.324,
+     "sacks": -0.634,
+     "scheme": 0.17,
+     "third": 0.637,
+     "trenches": -0.34,
+     "turnovers": 0.932
+    },
+    "r": 1.06,
+    "s": 2.113,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": -3.579,
+     "explosive": -3.898,
+     "passing": -3.656,
+     "penalties": 1.671,
+     "redzone": -2.719,
+     "rushing": -2.113,
+     "sacks": -2.824,
+     "scheme": -2.609,
+     "third": -2.604,
+     "trenches": -4.29,
+     "turnovers": -0.091
+    },
+    "r": -11.56,
+    "s": -10.55,
+    "t": 1.0
+   },
+   "league": 23.151
+  },
+  "qb_out": [],
+  "spread": 11.5,
+  "spread_edge": 3.0,
+  "spread_pick": "away",
+  "total": 39.5,
+  "total_edge": 3.1,
+  "total_pick": "under",
+  "updated": "2026-12-19T17:27Z",
+  "week": 15
+ },
  "2026_15_SF_LAC": {
   "away": "SF",
   "away_pts": 32.6,
