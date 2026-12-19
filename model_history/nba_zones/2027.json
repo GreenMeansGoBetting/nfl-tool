@@ -47553,15 +47553,15 @@
     "over",
     false,
     9.5,
-    -118,
-    "draftkings"
+    -109,
+    "novig"
    ],
    [
     "4397140",
     "Kevin Porter Jr.",
     "ORL",
     "ATL",
-    -0.0865,
+    -0.0869,
     "under",
     false,
     12.5,
@@ -47573,11 +47573,11 @@
     "Kingston Flemings",
     "ATL",
     "ORL",
-    -0.0503,
+    -0.0508,
     "under",
     false,
     13.5,
-    -120,
+    -124,
     "draftkings"
    ]
   ],
@@ -47587,7 +47587,7 @@
     "Desmond Bane",
     "ORL",
     "ATL",
-    -0.0908,
+    -0.0903,
     "under",
     false,
     3.5,
@@ -47599,24 +47599,24 @@
     "Nickeil Alexander-Walker",
     "ATL",
     "ORL",
-    0.0951,
+    0.0967,
     "over",
     false,
     3.5,
-    119,
-    "4cx"
+    121,
+    "novig"
    ],
    [
     "4280151",
     "Corey Kispert",
     "ATL",
     "ORL",
-    0.0846,
+    0.085,
     "over",
     false,
     1.5,
-    -165,
-    "novig"
+    -185,
+    "fliff"
    ],
    [
     "4397020",
@@ -47627,15 +47627,15 @@
     "over",
     false,
     1.5,
-    -179,
-    "novig"
+    -174,
+    "4cx"
    ],
    [
     "4432165",
     "Jalen Suggs",
     "ORL",
     "ATL",
-    -0.0845,
+    -0.0834,
     "under",
     false,
     1.5,
@@ -47647,23 +47647,23 @@
     "Anthony Black",
     "ORL",
     "ATL",
-    -0.0638,
+    -0.0621,
     "under",
     false,
     1.5,
-    -176,
-    "caesars"
+    -174,
+    "fanduel"
    ],
    [
     "5149077",
     "Kingston Flemings",
     "ATL",
     "ORL",
-    0.0855,
+    0.0873,
     "over",
     false,
     0.5,
-    -172,
+    -175,
     "novig"
    ]
   ]
@@ -47691,21 +47691,21 @@
     -0.0541,
     "under",
     false,
-    12.5,
-    -124,
-    "draftkings"
+    11.5,
+    -102,
+    "fanduel"
    ],
    [
     "5211175",
     "Zaccharie Risacher",
     "DAL",
     "CHI",
-    0.1056,
+    0.1065,
     "over",
     false,
     10.5,
-    -127,
-    "caesars"
+    -126,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -47730,19 +47730,19 @@
     "under",
     false,
     1.5,
-    105,
-    "fliff"
+    110,
+    "fanduel"
    ],
    [
     "4593125",
     "Santi Aldama",
     "DAL",
     "CHI",
-    -0.139,
+    -0.1374,
     "under",
     true,
     1.5,
-    -124,
+    -120,
     "draftkings"
    ],
    [
@@ -47750,11 +47750,11 @@
     "Cooper Flagg",
     "DAL",
     "CHI",
-    -0.158,
+    -0.1576,
     "under",
     true,
     1.5,
-    -112,
+    -108,
     "draftkings"
    ]
   ]
@@ -47771,7 +47771,7 @@
     "under",
     true,
     25.5,
-    -112,
+    -110,
     "fanduel"
    ],
    [
@@ -47779,11 +47779,11 @@
     "Jamal Murray",
     "DEN",
     "LAL",
-    -0.0609,
+    -0.061,
     "under",
     false,
     24.5,
-    -112,
+    -110,
     "fanduel"
    ]
   ],
@@ -47805,7 +47805,7 @@
     "Jamal Murray",
     "DEN",
     "LAL",
-    -0.0576,
+    -0.0572,
     "under",
     false,
     2.5,
