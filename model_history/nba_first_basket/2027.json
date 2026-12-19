@@ -34456,7 +34456,7 @@
    ],
    "3907498": [
     "Matisse Thybulle",
-    0.083,
+    0.101,
     1300,
     true,
     "draftkings"
@@ -34468,17 +34468,17 @@
     false,
     "bet365"
    ],
-   "3945274": [
-    "Luka Doncic",
-    0.167,
-    425,
-    false,
-    "bet365"
-   ],
    "4066457": [
     "Austin Reaves",
-    0.128,
+    0.154,
     650,
+    true,
+    "fanduel"
+   ],
+   "4397014": [
+    "Quentin Grimes",
+    0.102,
+    900,
     false,
     "fanduel"
    ],
@@ -34491,14 +34491,14 @@
    ],
    "4433136": [
     "Walker Kessler",
-    0.079,
+    0.089,
     860,
     false,
     "draftkings"
    ],
    "4592691": [
     "Jake LaRavia",
-    0.075,
+    0.086,
     1500,
     true,
     "fanduel"
@@ -36140,14 +36140,7 @@
    ],
    "3907498": [
     "Matisse Thybulle",
-    0.081,
-    null,
-    false,
-    null
-   ],
-   "3945274": [
-    "Luka Doncic",
-    0.161,
+    0.098,
     null,
     false,
     null
@@ -36161,7 +36154,7 @@
    ],
    "4066457": [
     "Austin Reaves",
-    0.124,
+    0.149,
     null,
     false,
     null
@@ -36180,16 +36173,23 @@
     false,
     null
    ],
+   "4397014": [
+    "Quentin Grimes",
+    0.099,
+    null,
+    false,
+    null
+   ],
    "4433136": [
     "Walker Kessler",
-    0.077,
+    0.086,
     null,
     false,
     null
    ],
    "4592691": [
     "Jake LaRavia",
-    0.073,
+    0.083,
     null,
     false,
     null

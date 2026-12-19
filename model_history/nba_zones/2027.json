@@ -47619,9 +47619,9 @@
     -0.0897,
     "under",
     false,
-    7.5,
-    -140,
-    "fliff"
+    6.5,
+    -108,
+    "caesars"
    ]
   ],
   "threes": [
@@ -47694,7 +47694,7 @@
     "under",
     true,
     1.5,
-    -154,
+    -156,
     "draftkings"
    ],
    [
@@ -47724,7 +47724,7 @@
     false,
     9.5,
     105,
-    "prophetx"
+    "novig"
    ],
    [
     "4397140",
@@ -47861,8 +47861,8 @@
     -0.0541,
     "under",
     false,
-    9.5,
-    -103,
+    11.5,
+    108,
     "4cx"
    ],
    [
@@ -47957,6 +47957,18 @@
     "pinnacle"
    ],
    [
+    "4433137",
+    "Ziaire Williams",
+    "LAL",
+    "DEN",
+    0.065,
+    "over",
+    false,
+    8.5,
+    -110,
+    "fanduel"
+   ],
+   [
     "4592691",
     "Jake LaRavia",
     "LAL",
@@ -47991,8 +48003,8 @@
     "under",
     false,
     2.5,
-    100,
-    "prophetx"
+    101,
+    "novig"
    ]
   ]
  },
