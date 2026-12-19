@@ -21890,51 +21890,51 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.3646,
+    "lead": 0.3635,
     "name": "Luka Doncic",
     "proj": 49.1,
     "team": "LAL"
    },
    {
     "id": "5041939",
-    "lead": 0.2344,
+    "lead": 0.2357,
     "name": "Cooper Flagg",
-    "proj": 45.2,
+    "proj": 45.3,
     "team": "DAL"
    },
    {
     "id": "3112335",
-    "lead": 0.1578,
+    "lead": 0.1574,
     "name": "Nikola Jokic",
     "proj": 42.0,
     "team": "DEN"
    },
    {
     "id": "3936299",
-    "lead": 0.0669,
+    "lead": 0.0667,
     "name": "Jamal Murray",
     "proj": 36.6,
     "team": "DEN"
    },
    {
     "id": "4683021",
-    "lead": 0.0649,
+    "lead": 0.065,
     "name": "Deni Avdija",
-    "proj": 36.7,
+    "proj": 36.8,
     "team": "POR"
    },
    {
     "id": "4066457",
-    "lead": 0.0611,
+    "lead": 0.0609,
     "name": "Austin Reaves",
     "proj": 36.0,
     "team": "LAL"
    },
    {
     "id": "4871145",
-    "lead": 0.0068,
+    "lead": 0.0072,
     "name": "Josh Giddey",
-    "proj": 27.8,
+    "proj": 27.9,
     "team": "CHI"
    },
    {
@@ -21955,15 +21955,8 @@
     "id": "2595516",
     "lead": 0.0049,
     "name": "Norman Powell",
-    "proj": 26.3,
+    "proj": 26.4,
     "team": "CHI"
-   },
-   {
-    "id": "4066320",
-    "lead": 0.0031,
-    "name": "Desmond Bane",
-    "proj": 24.4,
-    "team": "ORL"
    },
    {
     "id": "4433136",
@@ -21973,6 +21966,13 @@
     "team": "LAL"
    },
    {
+    "id": "4066320",
+    "lead": 0.003,
+    "name": "Desmond Bane",
+    "proj": 24.4,
+    "team": "ORL"
+   },
+   {
     "id": "4433287",
     "lead": 0.0025,
     "name": "Brandon Miller",
@@ -21980,18 +21980,18 @@
     "team": "CHA"
    },
    {
+    "id": "4278049",
+    "lead": 0.002,
+    "name": "Daniel Gafford",
+    "proj": 22.1,
+    "team": "DAL"
+   },
+   {
     "id": "4279888",
     "lead": 0.0019,
     "name": "Ja Morant",
     "proj": 25.3,
     "team": "POR"
-   },
-   {
-    "id": "4278049",
-    "lead": 0.0018,
-    "name": "Daniel Gafford",
-    "proj": 22.0,
-    "team": "DAL"
    },
    {
     "id": "4278039",
@@ -22044,7 +22044,7 @@
    },
    {
     "id": "4397189",
-    "lead": 0.0009,
+    "lead": 0.0008,
     "name": "Jalen Smith",
     "proj": 22.4,
     "team": "CHI"
@@ -22102,7 +22102,7 @@
     "id": "3135045",
     "lead": 0.0002,
     "name": "Grayson Allen",
-    "proj": 19.6,
+    "proj": 19.7,
     "team": "CHA"
    },
    {
@@ -22151,7 +22151,7 @@
     "id": "4432181",
     "lead": 0.0,
     "name": "Julian Strawther",
-    "proj": 16.5,
+    "proj": 16.6,
     "team": "DEN"
    },
    {
