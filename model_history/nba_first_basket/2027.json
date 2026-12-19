@@ -34967,9 +34967,16 @@
    ]
   ],
   "players": {
+   "3133626": [
+    "Kenrich Williams",
+    0.084,
+    null,
+    false,
+    null
+   ],
    "4222252": [
     "Isaiah Hartenstein",
-    0.082,
+    0.085,
     null,
     false,
     null
@@ -34983,7 +34990,7 @@
    ],
    "4278073": [
     "Shai Gilgeous-Alexander",
-    0.099,
+    0.104,
     null,
     false,
     null
@@ -35004,7 +35011,7 @@
    ],
    "4683778": [
     "Jared McCain",
-    0.085,
+    0.088,
     null,
     false,
     null
@@ -35012,13 +35019,6 @@
    "4869342": [
     "Dyson Daniels",
     0.107,
-    null,
-    false,
-    null
-   ],
-   "4900671": [
-    "Ajay Mitchell",
-    0.097,
     null,
     false,
     null
@@ -35032,7 +35032,7 @@
    ],
    "5174983": [
     "Aday Mara",
-    0.112,
+    0.115,
     null,
     false,
     null
