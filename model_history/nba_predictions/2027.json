@@ -46565,7 +46565,7 @@ null
 "away": "ORL",
 "book": {
 "ml": [
-167,
+163,
 -170
 ],
 "spread": [
@@ -46703,21 +46703,21 @@ null
 "away": "CHI",
 "book": {
 "ml": [
-178,
--182
+199,
+-203
 ],
 "spread": [
-null,
-null
+6.5,
+-6.5
 ],
 "spread_odds": [
-null,
-null
+-138,
+-111
 ],
-"total": null,
+"total": 228.5,
 "total_odds": [
-null,
-null
+115,
+-120
 ]
 },
 "date": "2026-12-19",
@@ -46726,8 +46726,14 @@ null
 0.291,
 0.709
 ],
-"spread": null,
-"total": null
+"spread": [
+0.4965,
+0.5035
+],
+"total": [
+0.6016,
+0.3984
+]
 },
 "fair_spread": -6.6,
 "home": "DAL",
@@ -46841,8 +46847,8 @@ null
 "away": "LAL",
 "book": {
 "ml": [
-217,
--228
+182,
+-194
 ],
 "spread": [
 null,
@@ -47117,7 +47123,7 @@ null
 "away": "HOU",
 "book": {
 "ml": [
--213,
+-238,
 208
 ],
 "spread": [
@@ -47255,8 +47261,8 @@ null
 "away": "PHX",
 "book": {
 "ml": [
-153,
--162
+151,
+-160
 ],
 "spread": [
 null,
@@ -47393,7 +47399,7 @@ null
 "away": "UTAH",
 "book": {
 "ml": [
-212,
+223,
 -245
 ],
 "spread": [
@@ -47669,7 +47675,7 @@ null
 "away": "OKC",
 "book": {
 "ml": [
--153,
+-147,
 144
 ],
 "spread": [
@@ -47946,7 +47952,7 @@ null
 "book": {
 "ml": [
 264,
--292
+-270
 ],
 "spread": [
 null,
@@ -48083,8 +48089,8 @@ null
 "away": "GS",
 "book": {
 "ml": [
--308,
-217
+-239,
+223
 ],
 "spread": [
 null,
@@ -48221,8 +48227,8 @@ null
 "away": "IND",
 "book": {
 "ml": [
--163,
-135
+-160,
+144
 ],
 "spread": [
 null,
