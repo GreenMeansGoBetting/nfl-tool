@@ -33295,6 +33295,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "5174563",
+   "team": "WSH",
+   "tip": "WSH"
+  },
   "tip_home": 0.521
  },
  "401910136": {
@@ -34182,7 +34187,7 @@
     null
    ]
   },
-  "tip_home": 0.284
+  "tip_home": 0.283
  },
  "401910146": {
   "away": "ORL",
@@ -34323,7 +34328,7 @@
    ],
    "4432822": [
     "Isaac Okoro",
-    0.075,
+    0.074,
     null,
     false,
     null
@@ -34357,7 +34362,7 @@
     null
    ]
   },
-  "tip_home": 0.58
+  "tip_home": 0.581
  },
  "401910148": {
   "away": "LAL",
@@ -34451,7 +34456,7 @@
  "401910149": {
   "away": "WSH",
   "date": "2026-12-20",
-  "first_home": 0.459,
+  "first_home": 0.451,
   "home": "BKN",
   "jumpers": [
    [
@@ -34466,7 +34471,7 @@
   "players": {
    "3064514": [
     "Julius Randle",
-    0.097,
+    0.095,
     null,
     false,
     null
@@ -34480,35 +34485,35 @@
    ],
    "4397688": [
     "Trey Murphy III",
-    0.1,
+    0.098,
     null,
     false,
     null
    ],
    "4432194": [
     "Day'Ron Sharpe",
-    0.081,
+    0.079,
     null,
     false,
     null
    ],
    "5101761": [
     "Mikel Brown Jr.",
-    0.103,
+    0.101,
     null,
     false,
     null
    ],
    "5104155": [
     "Bilal Coulibaly",
-    0.114,
+    0.115,
     null,
     false,
     null
    ],
    "5107173": [
     "Danny Wolf",
-    0.061,
+    0.059,
     null,
     false,
     null
@@ -34529,18 +34534,18 @@
    ],
    "5174563": [
     "Kyshawn George",
-    0.096,
+    0.102,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.377
+  "tip_home": 0.353
  },
  "401910150": {
   "away": "HOU",
   "date": "2026-12-20",
-  "first_home": 0.493,
+  "first_home": 0.494,
   "home": "TOR",
   "jumpers": [
    [
@@ -34624,7 +34629,7 @@
     null
    ]
   },
-  "tip_home": 0.48
+  "tip_home": 0.481
  },
  "401910151": {
   "away": "PHX",
@@ -34802,7 +34807,7 @@
     null
    ]
   },
-  "tip_home": 0.569
+  "tip_home": 0.568
  },
  "401910153": {
   "away": "SAC",
@@ -35163,7 +35168,7 @@
  "401910157": {
   "away": "GS",
   "date": "2026-12-20",
-  "first_home": 0.581,
+  "first_home": 0.582,
   "home": "MIL",
   "jumpers": [
    [
@@ -35247,7 +35252,7 @@
     null
    ]
   },
-  "tip_home": 0.745
+  "tip_home": 0.746
  },
  "401910158": {
   "away": "IND",
@@ -35336,7 +35341,7 @@
     null
    ]
   },
-  "tip_home": 0.506
+  "tip_home": 0.507
  },
  "401937079": {
   "away": "BOS",
