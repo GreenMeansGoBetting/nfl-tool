@@ -48526,23 +48526,35 @@
   "date": "2026-12-20",
   "points": [
    [
+    "4397020",
+    "Luguentz Dort",
+    "ATL",
+    "OKC",
+    0.0594,
+    "over",
+    false,
+    12.5,
+    103,
+    "novig"
+   ],
+   [
     "4431680",
     "Onyeka Okongwu",
     "ATL",
     "OKC",
-    -0.1302,
+    -0.1297,
     "under",
     true,
     14.5,
-    103,
-    "pinnacle"
+    105,
+    "novig"
    ],
    [
     "5149077",
     "Kingston Flemings",
     "ATL",
     "OKC",
-    -0.0796,
+    -0.0792,
     "under",
     false,
     12.5,
@@ -48556,11 +48568,11 @@
     "Nickeil Alexander-Walker",
     "ATL",
     "OKC",
-    0.0902,
+    0.0894,
     "over",
     false,
     3.5,
-    116,
+    114,
     "novig"
    ],
    [
@@ -48568,11 +48580,11 @@
     "Shai Gilgeous-Alexander",
     "OKC",
     "ATL",
-    -0.1457,
+    -0.1462,
     "under",
     true,
     1.5,
-    144,
+    146,
     "fanduel"
    ],
    [
@@ -48580,23 +48592,23 @@
     "Corey Kispert",
     "ATL",
     "OKC",
-    0.0756,
+    0.0749,
     "over",
     false,
     2.5,
-    113,
-    "pinnacle"
+    114,
+    "novig"
    ],
    [
     "4397020",
     "Luguentz Dort",
     "ATL",
     "OKC",
-    0.2685,
+    0.2698,
     "over",
     true,
     1.5,
-    -172,
+    -168,
     "novig"
    ],
    [
@@ -48604,7 +48616,7 @@
     "Onyeka Okongwu",
     "ATL",
     "OKC",
-    -0.1817,
+    -0.1811,
     "under",
     true,
     1.5,
@@ -48616,7 +48628,7 @@
     "Jared McCain",
     "OKC",
     "ATL",
-    -0.1097,
+    -0.1104,
     "under",
     false,
     2.5,
@@ -48628,7 +48640,7 @@
     "Kingston Flemings",
     "ATL",
     "OKC",
-    0.0883,
+    0.0874,
     "over",
     false,
     0.5,
@@ -48640,7 +48652,7 @@
     "Bennett Stirtz",
     "OKC",
     "ATL",
-    -0.1091,
+    -0.1097,
     "under",
     false,
     1.5,
@@ -48653,16 +48665,28 @@
   "date": "2026-12-20",
   "points": [
    [
+    "3064560",
+    "Luke Kornet",
+    "SA",
+    "NO",
+    0.1377,
+    "over",
+    true,
+    4.5,
+    -3222,
+    "novig"
+   ],
+   [
     "4277813",
     "Herbert Jones",
     "NO",
     "SA",
-    -0.0654,
+    -0.0652,
     "under",
     false,
     5.5,
-    -109,
-    "prophetx"
+    -113,
+    "pinnacle"
    ],
    [
     "4395628",
@@ -48673,19 +48697,19 @@
     "under",
     true,
     20.5,
-    103,
-    "novig"
+    -102,
+    "draftkings"
    ],
    [
     "4395630",
     "Devin Vassell",
     "SA",
     "NO",
-    -0.0918,
+    -0.0916,
     "under",
     false,
     11.5,
-    105,
+    109,
     "novig"
    ],
    [
@@ -48693,7 +48717,7 @@
     "Jalen Green",
     "NO",
     "SA",
-    -0.0623,
+    -0.0619,
     "under",
     false,
     14.5,
@@ -48705,23 +48729,23 @@
     "Stephon Castle",
     "SA",
     "NO",
-    0.059,
+    0.0592,
     "over",
     false,
     17.5,
-    -101,
-    "novig"
+    102,
+    "fanduel"
    ],
    [
     "5037871",
     "Dylan Harper",
     "SA",
     "NO",
-    0.0736,
+    0.0742,
     "over",
     false,
     19.5,
-    -105,
+    -103,
     "novig"
    ],
    [
@@ -48729,12 +48753,12 @@
     "Yves Missi",
     "NO",
     "SA",
-    0.0719,
+    0.0715,
     "over",
     false,
     4.5,
-    104,
-    "draftkings"
+    105,
+    "betmgm"
    ]
   ],
   "threes": [
@@ -48743,7 +48767,7 @@
     "Michael Porter Jr.",
     "NO",
     "SA",
-    0.0598,
+    0.0609,
     "over",
     false,
     2.5,
@@ -48755,7 +48779,7 @@
     "Zion Williamson",
     "NO",
     "SA",
-    0.0643,
+    0.0654,
     "over",
     false,
     0.5,
@@ -48767,11 +48791,11 @@
     "Saddiq Bey",
     "NO",
     "SA",
-    -0.1649,
+    -0.1651,
     "under",
     true,
     1.5,
-    -105,
+    -110,
     "betmgm"
    ],
    [
@@ -48779,7 +48803,7 @@
     "Jalen Green",
     "NO",
     "SA",
-    -0.1598,
+    -0.1602,
     "under",
     true,
     1.5,
@@ -48791,12 +48815,12 @@
     "Jeremiah Fears",
     "NO",
     "SA",
-    -0.1159,
+    -0.1163,
     "under",
     false,
     0.5,
-    171,
-    "draftkings"
+    168,
+    "pinnacle"
    ]
   ]
  },
@@ -48808,36 +48832,36 @@
     "Derrick White",
     "BOS",
     "DET",
-    -0.0509,
+    -0.0508,
     "under",
     false,
     13.5,
-    -105,
-    "pinnacle"
+    100,
+    "fanduel"
    ],
    [
     "3908845",
     "John Collins",
     "DET",
     "BOS",
-    -0.0628,
+    -0.0625,
     "under",
     false,
     12.5,
-    -109,
-    "prophetx"
+    100,
+    "betmgm"
    ],
    [
     "4065648",
     "Jayson Tatum",
     "BOS",
     "DET",
-    -0.0719,
+    -0.0717,
     "under",
     false,
     26.5,
-    -108,
-    "draftkings"
+    -110,
+    "circa"
    ],
    [
     "4066354",
@@ -48848,7 +48872,7 @@
     "under",
     false,
     13.5,
-    -119,
+    -118,
     "draftkings"
    ],
    [
@@ -48856,7 +48880,7 @@
     "Paul George",
     "BOS",
     "DET",
-    -0.0551,
+    -0.0549,
     "under",
     false,
     17.5,
@@ -48868,19 +48892,19 @@
     "Neemias Queta",
     "BOS",
     "DET",
-    0.0642,
+    0.0645,
     "over",
     false,
-    8.5,
-    -121,
-    "novig"
+    9.5,
+    109,
+    "pinnacle"
    ],
    [
     "4433621",
     "Jalen Duren",
     "DET",
     "BOS",
-    -0.0945,
+    -0.0939,
     "under",
     false,
     14.5,
@@ -48895,9 +48919,9 @@
     -0.1235,
     "under",
     true,
-    11.5,
-    -117,
-    "pinnacle"
+    10.5,
+    114,
+    "novig"
    ]
   ],
   "threes": [
@@ -48906,7 +48930,7 @@
     "Derrick White",
     "BOS",
     "DET",
-    -0.1205,
+    -0.1211,
     "under",
     true,
     2.5,
@@ -48918,35 +48942,35 @@
     "Jayson Tatum",
     "BOS",
     "DET",
-    -0.2164,
+    -0.2154,
     "under",
     true,
     2.5,
-    114,
-    "novig"
+    110,
+    "circa"
    ],
    [
     "4066354",
     "Payton Pritchard",
     "BOS",
     "DET",
-    -0.1545,
+    -0.1551,
     "under",
     true,
     1.5,
-    152,
-    "novig"
+    150,
+    "circa"
    ],
    [
     "4251",
     "Paul George",
     "BOS",
     "DET",
-    -0.1762,
+    -0.1755,
     "under",
     true,
     2.5,
-    -125,
+    -115,
     "betmgm"
    ],
    [
@@ -48954,23 +48978,23 @@
     "Neemias Queta",
     "BOS",
     "DET",
-    -0.2222,
+    -0.2211,
     "under",
     true,
     0.5,
-    -310,
-    "fliff"
+    -862,
+    "4cx"
    ],
    [
     "4593841",
     "Baylor Scheierman",
     "BOS",
     "DET",
-    -0.1285,
+    -0.1276,
     "under",
     true,
     1.5,
-    -148,
+    -122,
     "fanduel"
    ]
   ]
@@ -48984,11 +49008,11 @@
     "Stephen Curry",
     "GS",
     "MIL",
-    0.1038,
+    0.103,
     "over",
     false,
     4.5,
-    116,
+    119,
     "novig"
    ],
    [
@@ -48996,23 +49020,23 @@
     "Ousmane Dieng",
     "MIL",
     "GS",
-    0.0825,
+    0.0835,
     "over",
     false,
     1.5,
-    149,
-    "novig"
+    144,
+    "prophetx"
    ],
    [
     "5175737",
     "Yaxel Lendeborg",
     "GS",
     "MIL",
-    0.1607,
+    0.1618,
     "over",
     true,
     1.5,
-    -112,
+    -114,
     "novig"
    ]
   ]
@@ -49025,12 +49049,12 @@
     "Pascal Siakam",
     "IND",
     "LAC",
-    0.0608,
+    0.061,
     "over",
     false,
     22.5,
-    103,
-    "novig"
+    -105,
+    "betmgm"
    ]
   ],
   "threes": [
@@ -49039,19 +49063,19 @@
     "Pascal Siakam",
     "IND",
     "LAC",
-    0.0545,
+    0.0557,
     "over",
     false,
     1.5,
-    -114,
-    "novig"
+    -116,
+    "prophetx"
    ],
    [
     "3913176",
     "Brandon Ingram",
     "LAC",
     "IND",
-    0.0629,
+    0.0623,
     "over",
     false,
     1.5,
@@ -49063,19 +49087,19 @@
     "Max Strus",
     "LAC",
     "IND",
-    -0.0863,
+    -0.0854,
     "under",
     false,
     2.5,
-    -156,
-    "draftkings"
+    -178,
+    "fanduel"
    ],
    [
     "4702352",
     "Kobe Sanders",
     "LAC",
     "IND",
-    -0.0668,
+    -0.066,
     "under",
     false,
     1.5,
