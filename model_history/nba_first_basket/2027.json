@@ -34618,7 +34618,7 @@
  "401910150": {
   "away": "HOU",
   "date": "2026-12-20",
-  "first_home": 0.495,
+  "first_home": 0.46,
   "home": "TOR",
   "jumpers": [
    [
@@ -34626,83 +34626,83 @@
     "Alperen Sengun"
    ],
    [
-    "3134908",
-    "Jakob Poeltl"
+    "5093267",
+    "Collin Murray-Boyles"
    ]
   ],
   "players": {
    "2991230": [
     "Fred VanVleet",
-    0.082,
+    0.088,
     1300,
     true,
     "fanduel"
    ],
-   "3134908": [
-    "Jakob Poeltl",
-    0.088,
-    700,
-    false,
-    "fanduel"
-   ],
    "3202": [
     "Kevin Durant",
-    0.122,
+    0.13,
     650,
     false,
     "fanduel"
    ],
    "4395625": [
     "RJ Barrett",
-    0.111,
+    0.101,
     730,
     false,
     "draftkings"
    ],
    "4395724": [
     "Immanuel Quickley",
-    0.081,
+    0.073,
     750,
+    false,
+    "fanduel"
+   ],
+   "4432241": [
+    "Jamal Shead",
+    0.091,
+    800,
     false,
     "fanduel"
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.081,
+    0.087,
     950,
     false,
     "fanduel"
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.092,
+    0.083,
     null,
     false,
     null
    ],
    "4684740": [
     "Amen Thompson",
-    0.103,
+    0.11,
     990,
     true,
     "draftkings"
    ],
    "4871144": [
     "Alperen Sengun",
-    0.097,
+    0.103,
     572,
     false,
     "draftkings"
    ],
    "5093267": [
     "Collin Murray-Boyles",
-    0.104,
+    0.094,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.485
+  "tip_home": 0.38
  },
  "401910151": {
   "away": "PHX",
@@ -36309,12 +36309,12 @@
  "401910169": {
   "away": "TOR",
   "date": "2026-12-22",
-  "first_home": 0.48,
+  "first_home": 0.515,
   "home": "WSH",
   "jumpers": [
    [
-    "3134908",
-    "Jakob Poeltl"
+    "5093267",
+    "Collin Murray-Boyles"
    ],
    [
     "6583",
@@ -36322,78 +36322,78 @@
    ]
   ],
   "players": {
-   "3134908": [
-    "Jakob Poeltl",
-    0.093,
-    null,
-    false,
-    null
-   ],
    "4277905": [
     "Trae Young",
-    0.08,
+    0.086,
     null,
     false,
     null
    ],
    "4395625": [
     "RJ Barrett",
-    0.117,
+    0.106,
     null,
     false,
     null
    ],
    "4395724": [
     "Immanuel Quickley",
-    0.085,
+    0.077,
+    null,
+    false,
+    null
+   ],
+   "4432241": [
+    "Jamal Shead",
+    0.096,
     null,
     false,
     null
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.096,
+    0.088,
     null,
     false,
     null
    ],
    "5093267": [
     "Collin Murray-Boyles",
-    0.109,
+    0.099,
     null,
     false,
     null
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.092,
+    0.098,
     null,
     false,
     null
    ],
    "5160992": [
     "Alex Sarr",
-    0.085,
+    0.092,
     null,
     false,
     null
    ],
    "5174563": [
     "Kyshawn George",
-    0.085,
+    0.091,
     null,
     false,
     null
    ],
    "6583": [
     "Anthony Davis",
-    0.119,
+    0.128,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.439
+  "tip_home": 0.546
  },
  "401910170": {
   "away": "DET",
