@@ -34750,14 +34750,21 @@
    ],
    "4433083": [
     "Cam Spencer",
-    0.096,
+    0.103,
     700,
     false,
     "bet365"
    ],
+   "4594326": [
+    "Kris Murray",
+    0.081,
+    1100,
+    false,
+    "fanduel"
+   ],
    "4600663": [
     "Zach Edey",
-    0.099,
+    0.109,
     550,
     false,
     "fanduel"
@@ -34771,21 +34778,14 @@
    ],
    "4903027": [
     "Cedric Coward",
-    0.107,
+    0.117,
     680,
     false,
     "draftkings"
    ],
-   "5041935": [
-    "Cameron Boozer",
-    0.118,
-    null,
-    false,
-    null
-   ],
    "5112087": [
     "Jaylen Wells",
-    0.092,
+    0.101,
     950,
     false,
     "fanduel"
@@ -35775,12 +35775,12 @@
  "401910163": {
   "away": "CHI",
   "date": "2026-12-21",
-  "first_home": 0.56,
+  "first_home": 0.593,
   "home": "MIA",
   "jumpers": [
    [
-    "4278067",
-    "Nic Claxton"
+    "4397189",
+    "Jalen Smith"
    ],
    [
     "4066261",
@@ -35790,76 +35790,76 @@
   "players": {
    "2595516": [
     "Norman Powell",
-    0.097,
+    0.087,
     null,
     false,
     null
    ],
    "3032977": [
     "Giannis Antetokounmpo",
-    0.132,
+    0.14,
     null,
     false,
     null
    ],
    "4066261": [
     "Bam Adebayo",
-    0.129,
+    0.137,
     null,
     false,
     null
    ],
    "4278053": [
     "Davion Mitchell",
-    0.092,
+    0.098,
     null,
     false,
     null
    ],
-   "4278067": [
-    "Nic Claxton",
-    0.082,
+   "4397189": [
+    "Jalen Smith",
+    0.085,
     null,
     false,
     null
    ],
    "4432822": [
     "Isaac Okoro",
-    0.069,
+    0.063,
     null,
     false,
     null
    ],
    "4601025": [
     "Pelle Larsson",
-    0.088,
+    0.094,
     null,
     false,
     null
    ],
    "4711294": [
     "Matas Buzelis",
-    0.074,
+    0.067,
     null,
     false,
     null
    ],
    "4871145": [
     "Josh Giddey",
-    0.1,
+    0.089,
     null,
     false,
     null
    ],
    "6475": [
     "Klay Thompson",
-    0.096,
+    0.102,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.68
+  "tip_home": 0.781
  },
  "401910164": {
   "away": "PHX",
@@ -35989,7 +35989,7 @@
    ],
    "4433083": [
     "Cam Spencer",
-    0.099,
+    0.106,
     null,
     false,
     null
@@ -36001,30 +36001,30 @@
     false,
     null
    ],
+   "4594326": [
+    "Kris Murray",
+    0.084,
+    null,
+    false,
+    null
+   ],
    "4600663": [
     "Zach Edey",
-    0.102,
+    0.112,
     null,
     false,
     null
    ],
    "4903027": [
     "Cedric Coward",
-    0.11,
-    null,
-    false,
-    null
-   ],
-   "5041935": [
-    "Cameron Boozer",
-    0.122,
+    0.121,
     null,
     false,
     null
    ],
    "5112087": [
     "Jaylen Wells",
-    0.095,
+    0.105,
     null,
     false,
     null
@@ -36158,6 +36158,20 @@
     false,
     null
    ],
+   "3907498": [
+    "Matisse Thybulle",
+    0.079,
+    null,
+    false,
+    null
+   ],
+   "3945274": [
+    "Luka Doncic",
+    0.158,
+    null,
+    false,
+    null
+   ],
    "4017837": [
     "Ivica Zubac",
     0.095,
@@ -36167,7 +36181,7 @@
    ],
    "4066457": [
     "Austin Reaves",
-    0.153,
+    0.12,
     null,
     false,
     null
@@ -36186,30 +36200,16 @@
     false,
     null
    ],
-   "4397014": [
-    "Quentin Grimes",
-    0.096,
-    null,
-    false,
-    null
-   ],
    "4433136": [
     "Walker Kessler",
-    0.086,
-    null,
-    false,
-    null
-   ],
-   "4433137": [
-    "Ziaire Williams",
-    0.078,
+    0.074,
     null,
     false,
     null
    ],
    "4592691": [
     "Jake LaRavia",
-    0.094,
+    0.077,
     null,
     false,
     null
@@ -36502,7 +36502,7 @@
   "players": {
    "3138160": [
     "Caleb Martin",
-    0.08,
+    0.078,
     null,
     false,
     null
@@ -36517,13 +36517,6 @@
    "4278049": [
     "Daniel Gafford",
     0.099,
-    null,
-    false,
-    null
-   ],
-   "4278594": [
-    "Naji Marshall",
-    0.109,
     null,
     false,
     null
@@ -36544,7 +36537,7 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.142,
+    0.14,
     null,
     false,
     null
@@ -36558,7 +36551,14 @@
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.088,
+    0.086,
+    null,
+    false,
+    null
+   ],
+   "6442": [
+    "Kyrie Irving",
+    0.115,
     null,
     false,
     null
