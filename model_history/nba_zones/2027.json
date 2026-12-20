@@ -47925,12 +47925,12 @@
     "Nikola Jokic",
     "DEN",
     "LAL",
-    -0.1514,
+    -0.151,
     "under",
     true,
     25.5,
-    -108,
-    "fanduel"
+    -109,
+    "pinnacle"
    ],
    [
     "3936299",
@@ -47949,11 +47949,11 @@
     "Ziaire Williams",
     "LAL",
     "DEN",
-    0.065,
+    0.0649,
     "over",
     false,
     9.5,
-    100,
+    -104,
     "fanduel"
    ],
    [
@@ -47961,7 +47961,7 @@
     "Jake LaRavia",
     "LAL",
     "DEN",
-    0.0655,
+    0.0654,
     "over",
     false,
     7.5,
@@ -47975,7 +47975,7 @@
     "Nikola Jokic",
     "DEN",
     "LAL",
-    -0.1513,
+    -0.15,
     "under",
     true,
     1.5,
@@ -47987,11 +47987,23 @@
     "Jamal Murray",
     "DEN",
     "LAL",
-    -0.0576,
+    -0.0577,
     "under",
     false,
     2.5,
     101,
+    "novig"
+   ],
+   [
+    "4278580",
+    "Sandro Mamukelashvili",
+    "LAL",
+    "DEN",
+    0.2041,
+    "over",
+    true,
+    0.5,
+    -486,
     "novig"
    ]
   ]
