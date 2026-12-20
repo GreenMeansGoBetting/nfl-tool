@@ -35241,12 +35241,12 @@
  "401910157": {
   "away": "GS",
   "date": "2026-12-20",
-  "first_home": 0.598,
+  "first_home": 0.587,
   "home": "MIL",
   "jumpers": [
    [
-    "6589",
-    "Draymond Green"
+    "5175737",
+    "Yaxel Lendeborg"
    ],
    [
     "5105623",
@@ -35256,7 +35256,7 @@
   "players": {
    "3134907": [
     "Kyle Kuzma",
-    0.088,
+    0.086,
     850,
     false,
     "bet365"
@@ -35268,16 +35268,23 @@
     false,
     "bet365"
    ],
+   "4066436": [
+    "De'Anthony Melton",
+    0.069,
+    null,
+    false,
+    null
+   ],
    "4395725": [
     "Tyler Herro",
-    0.145,
+    0.142,
     625,
     false,
     "bet365"
    ],
    "4591725": [
     "Ryan Rollins",
-    0.102,
+    0.1,
     750,
     false,
     "thescore"
@@ -35298,34 +35305,27 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.123,
+    0.12,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.116,
+    0.114,
     700,
     false,
     "fanduel"
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.075,
+    0.074,
     820,
     false,
     "draftkings"
-   ],
-   "6589": [
-    "Draymond Green",
-    0.057,
-    1300,
-    false,
-    "bet365"
    ]
   },
-  "tip_home": 0.794
+  "tip_home": 0.761
  },
  "401910158": {
   "away": "IND",
@@ -36487,7 +36487,7 @@
  "401910171": {
   "away": "DAL",
   "date": "2026-12-22",
-  "first_home": 0.46,
+  "first_home": 0.475,
   "home": "GS",
   "jumpers": [
    [
@@ -36495,14 +36495,14 @@
     "Daniel Gafford"
    ],
    [
-    "6589",
-    "Draymond Green"
+    "5175737",
+    "Yaxel Lendeborg"
    ]
   ],
   "players": {
    "3138160": [
     "Caleb Martin",
-    0.078,
+    0.076,
     null,
     false,
     null
@@ -36514,9 +36514,16 @@
     false,
     null
    ],
+   "4066436": [
+    "De'Anthony Melton",
+    0.079,
+    null,
+    false,
+    null
+   ],
    "4278049": [
     "Daniel Gafford",
-    0.099,
+    0.096,
     null,
     false,
     null
@@ -36537,41 +36544,34 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.14,
+    0.136,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.086,
+    0.085,
     null,
     false,
     null
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.086,
+    0.084,
     null,
     false,
     null
    ],
    "6442": [
     "Kyrie Irving",
-    0.115,
-    null,
-    false,
-    null
-   ],
-   "6589": [
-    "Draymond Green",
-    0.065,
+    0.111,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.379
+  "tip_home": 0.426
  },
  "401937079": {
   "away": "BOS",
