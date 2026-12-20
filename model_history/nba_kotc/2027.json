@@ -22315,21 +22315,21 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.2601,
+    "lead": 0.2603,
     "name": "Victor Wembanyama",
     "proj": 49.3,
     "team": "SA"
    },
    {
     "id": "3032977",
-    "lead": 0.1653,
+    "lead": 0.1654,
     "name": "Giannis Antetokounmpo",
     "proj": 45.4,
     "team": "MIA"
    },
    {
     "id": "4065648",
-    "lead": 0.097,
+    "lead": 0.0971,
     "name": "Jayson Tatum",
     "proj": 41.9,
     "team": "BOS"
@@ -22350,14 +22350,14 @@
    },
    {
     "id": "4871144",
-    "lead": 0.0462,
+    "lead": 0.0456,
     "name": "Alperen Sengun",
-    "proj": 38.1,
+    "proj": 38.0,
     "team": "HOU"
    },
    {
     "id": "3975",
-    "lead": 0.0439,
+    "lead": 0.044,
     "name": "Stephen Curry",
     "proj": 37.6,
     "team": "GS"
@@ -22378,7 +22378,7 @@
    },
    {
     "id": "5142620",
-    "lead": 0.0305,
+    "lead": 0.0306,
     "name": "Darius Acuff Jr.",
     "proj": 36.2,
     "team": "SAC"
@@ -22455,21 +22455,21 @@
    },
    {
     "id": "4277905",
-    "lead": 0.0048,
+    "lead": 0.0049,
     "name": "Trae Young",
     "proj": 29.4,
     "team": "WSH"
    },
    {
     "id": "4395625",
-    "lead": 0.0046,
+    "lead": 0.0044,
     "name": "RJ Barrett",
-    "proj": 28.7,
+    "proj": 28.5,
     "team": "TOR"
    },
    {
     "id": "4903027",
-    "lead": 0.0033,
+    "lead": 0.0034,
     "name": "Cedric Coward",
     "proj": 28.7,
     "team": "MEM"
@@ -22499,7 +22499,7 @@
     "id": "3202",
     "lead": 0.0022,
     "name": "Kevin Durant",
-    "proj": 28.4,
+    "proj": 28.3,
     "team": "HOU"
    },
    {
@@ -22510,17 +22510,10 @@
     "team": "BOS"
    },
    {
-    "id": "4395724",
-    "lead": 0.0018,
-    "name": "Immanuel Quickley",
-    "proj": 28.5,
-    "team": "TOR"
-   },
-   {
     "id": "4684740",
     "lead": 0.0018,
     "name": "Amen Thompson",
-    "proj": 28.1,
+    "proj": 28.0,
     "team": "HOU"
    },
    {
@@ -22536,6 +22529,13 @@
     "name": "Brandin Podziemski",
     "proj": 27.1,
     "team": "GS"
+   },
+   {
+    "id": "4395724",
+    "lead": 0.0017,
+    "name": "Immanuel Quickley",
+    "proj": 28.4,
+    "team": "TOR"
    },
    {
     "id": "3064440",
@@ -22709,7 +22709,7 @@
     "id": "2991230",
     "lead": 0.0002,
     "name": "Fred VanVleet",
-    "proj": 20.1,
+    "proj": 20.0,
     "team": "HOU"
    },
    {
