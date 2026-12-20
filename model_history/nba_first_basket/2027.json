@@ -34433,13 +34433,6 @@
    ]
   ],
   "players": {
-   "3064290": [
-    "Aaron Gordon",
-    0.079,
-    null,
-    false,
-    null
-   ],
    "3112335": [
     "Nikola Jokic",
     0.106,
@@ -34456,7 +34449,7 @@
    ],
    "3936299": [
     "Jamal Murray",
-    0.085,
+    0.084,
     750,
     false,
     "bet365"
@@ -34481,6 +34474,13 @@
     1300,
     false,
     "fanduel"
+   ],
+   "4432181": [
+    "Julian Strawther",
+    0.08,
+    null,
+    false,
+    null
    ],
    "4433136": [
     "Walker Kessler",
@@ -36213,13 +36213,6 @@
    ]
   ],
   "players": {
-   "3064290": [
-    "Aaron Gordon",
-    0.085,
-    null,
-    false,
-    null
-   ],
    "3112335": [
     "Nikola Jokic",
     0.115,
@@ -36257,7 +36250,7 @@
    ],
    "3936299": [
     "Jamal Murray",
-    0.092,
+    0.091,
     null,
     false,
     null
@@ -36278,7 +36271,14 @@
    ],
    "4431767": [
     "Christian Braun",
-    0.082,
+    0.081,
+    null,
+    false,
+    null
+   ],
+   "4432181": [
+    "Julian Strawther",
+    0.086,
     null,
     false,
     null
