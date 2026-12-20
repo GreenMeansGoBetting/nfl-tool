@@ -34722,28 +34722,21 @@
   "players": {
    "3136193": [
     "Devin Booker",
-    0.117,
+    0.121,
     650,
     false,
     "bet365"
    ],
-   "3155526": [
-    "Dillon Brooks",
-    0.084,
-    null,
-    false,
-    null
-   ],
    "3907497": [
     "Dejounte Murray",
-    0.074,
+    0.077,
     1120,
     false,
     "draftkings"
    ],
    "4066383": [
     "Miles Bridges",
-    0.103,
+    0.106,
     1020,
     true,
     "draftkings"
@@ -34771,7 +34764,7 @@
    ],
    "4601023": [
     "Oso Ighodaro",
-    0.071,
+    0.074,
     null,
     false,
     null
@@ -34789,6 +34782,13 @@
     950,
     false,
     "fanduel"
+   ],
+   "5203685": [
+    "Khaman Maluach",
+    0.071,
+    1420,
+    false,
+    "draftkings"
    ]
   },
   "tip_home": 0.597
@@ -35886,28 +35886,21 @@
    ],
    "3136193": [
     "Devin Booker",
-    0.109,
-    null,
-    false,
-    null
-   ],
-   "3155526": [
-    "Dillon Brooks",
-    0.079,
+    0.113,
     null,
     false,
     null
    ],
    "3907497": [
     "Dejounte Murray",
-    0.069,
+    0.072,
     null,
     false,
     null
    ],
    "4066383": [
     "Miles Bridges",
-    0.096,
+    0.099,
     null,
     false,
     null
@@ -35942,7 +35935,14 @@
    ],
    "4601023": [
     "Oso Ighodaro",
-    0.067,
+    0.069,
+    null,
+    false,
+    null
+   ],
+   "5203685": [
+    "Khaman Maluach",
+    0.066,
     null,
     false,
     null
