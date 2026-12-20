@@ -35419,12 +35419,12 @@
  "401910159": {
   "away": "PHI",
   "date": "2026-12-21",
-  "first_home": 0.469,
+  "first_home": 0.511,
   "home": "CHA",
   "jumpers": [
    [
-    "3059318",
-    "Joel Embiid"
+    "4870562",
+    "Dominick Barlow"
    ],
    [
     "4433249",
@@ -35434,76 +35434,76 @@
   "players": {
    "1966": [
     "LeBron James",
-    0.096,
-    null,
-    false,
-    null
-   ],
-   "3059318": [
-    "Joel Embiid",
-    0.097,
+    0.09,
     null,
     false,
     null
    ],
    "3135045": [
     "Grayson Allen",
-    0.088,
+    0.096,
     null,
     false,
     null
    ],
    "3917376": [
     "Jaylen Brown",
-    0.122,
+    0.112,
     null,
     false,
     null
    ],
    "4395651": [
     "Coby White",
-    0.11,
+    0.12,
     null,
     false,
     null
    ],
    "4396971": [
     "Naz Reid",
-    0.096,
+    0.105,
     null,
     false,
     null
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.116,
+    0.107,
     null,
     false,
     null
    ],
    "4433249": [
     "Moussa Diabate",
-    0.073,
+    0.079,
     null,
     false,
     null
    ],
    "4433287": [
     "Brandon Miller",
-    0.083,
+    0.09,
+    null,
+    false,
+    null
+   ],
+   "4870562": [
+    "Dominick Barlow",
+    0.088,
     null,
     false,
     null
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.077,
+    0.072,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.408
+  "tip_home": 0.533
  },
  "401910160": {
   "away": "NY",
