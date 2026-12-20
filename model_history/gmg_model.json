@@ -5021,10 +5021,76 @@
   "updated": "2026-12-13T04:45Z",
   "week": 14
  },
+ "2026_15_CHI_BUF": {
+  "away": "CHI",
+  "away_pts": 24.0,
+  "date": "2026-12-19",
+  "final": [
+   28,
+   34
+  ],
+  "frozen": true,
+  "home": "BUF",
+  "home_pts": 27.4,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": 0.214,
+     "explosive": -0.352,
+     "passing": -0.097,
+     "penalties": 0.261,
+     "redzone": 0.818,
+     "rushing": 0.76,
+     "sacks": 0.728,
+     "scheme": 0.466,
+     "third": -0.03,
+     "trenches": 0.98,
+     "turnovers": -1.224
+    },
+    "r": 1.63,
+    "s": 3.152,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": 0.678,
+     "explosive": 1.796,
+     "passing": 0.255,
+     "penalties": -0.739,
+     "redzone": 1.161,
+     "rushing": 2.821,
+     "sacks": 0.559,
+     "scheme": 0.1,
+     "third": -0.959,
+     "trenches": 1.73,
+     "turnovers": -0.994
+    },
+    "r": 2.83,
+    "s": 4.068,
+    "t": 1.0
+   },
+   "league": 23.151
+  },
+  "qb_out": [],
+  "spread": -3.5,
+  "spread_edge": 0.1,
+  "spread_pick": "away",
+  "spread_result": "loss",
+  "total": 55.5,
+  "total_edge": 4.1,
+  "total_pick": "under",
+  "total_result": "loss",
+  "updated": "2026-12-19T21:39Z",
+  "week": 15
+ },
  "2026_15_SEA_PHI": {
   "away": "SEA",
   "away_pts": 25.4,
   "date": "2026-12-19",
+  "final": [
+   25,
+   17
+  ],
   "frozen": true,
   "home": "PHI",
   "home_pts": 11.0,
@@ -5071,9 +5137,11 @@
   "spread": 11.5,
   "spread_edge": 3.0,
   "spread_pick": "away",
+  "spread_result": "loss",
   "total": 39.5,
   "total_edge": 3.1,
   "total_pick": "under",
+  "total_result": "loss",
   "updated": "2026-12-19T17:27Z",
   "week": 15
  },
