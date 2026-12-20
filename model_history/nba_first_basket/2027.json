@@ -34454,13 +34454,6 @@
     true,
     "fliff"
    ],
-   "3907498": [
-    "Matisse Thybulle",
-    0.101,
-    1100,
-    true,
-    "bet365"
-   ],
    "3936299": [
     "Jamal Murray",
     0.085,
@@ -34470,7 +34463,7 @@
    ],
    "4066457": [
     "Austin Reaves",
-    0.154,
+    0.165,
     460,
     false,
     "fanduel"
@@ -34491,14 +34484,21 @@
    ],
    "4433136": [
     "Walker Kessler",
-    0.089,
+    0.093,
     850,
     false,
     "fanduel"
    ],
+   "4433137": [
+    "Ziaire Williams",
+    0.084,
+    870,
+    false,
+    "fliff"
+   ],
    "4592691": [
     "Jake LaRavia",
-    0.086,
+    0.089,
     1400,
     true,
     "hard_rock"
@@ -36138,13 +36138,6 @@
     false,
     null
    ],
-   "3907498": [
-    "Matisse Thybulle",
-    0.098,
-    null,
-    false,
-    null
-   ],
    "4017837": [
     "Ivica Zubac",
     0.093,
@@ -36154,7 +36147,7 @@
    ],
    "4066457": [
     "Austin Reaves",
-    0.149,
+    0.16,
     null,
     false,
     null
@@ -36175,21 +36168,28 @@
    ],
    "4397014": [
     "Quentin Grimes",
-    0.099,
+    0.098,
     null,
     false,
     null
    ],
    "4433136": [
     "Walker Kessler",
-    0.086,
+    0.089,
+    null,
+    false,
+    null
+   ],
+   "4433137": [
+    "Ziaire Williams",
+    0.081,
     null,
     false,
     null
    ],
    "4592691": [
     "Jake LaRavia",
-    0.083,
+    0.086,
     null,
     false,
     null

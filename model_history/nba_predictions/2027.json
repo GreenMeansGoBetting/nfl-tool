@@ -46916,7 +46916,7 @@ null
 ],
 "spread_odds": [
 -113,
-110
+108
 ],
 "total": 232.5,
 "total_odds": [
@@ -47052,7 +47052,7 @@ null
 "book": {
 "ml": [
 144,
--156
+-153
 ],
 "spread": [
 null,
@@ -47189,7 +47189,7 @@ null
 "away": "HOU",
 "book": {
 "ml": [
--257,
+-269,
 251
 ],
 "spread": [
@@ -47604,7 +47604,7 @@ null
 "book": {
 "ml": [
 492,
--567
+-545
 ],
 "spread": [
 null,
@@ -47741,7 +47741,7 @@ null
 "away": "OKC",
 "book": {
 "ml": [
--122,
+-120,
 117
 ],
 "spread": [
@@ -48017,7 +48017,7 @@ null
 "away": "DET",
 "book": {
 "ml": [
-213,
+212,
 -228
 ],
 "spread": [
@@ -48155,8 +48155,8 @@ null
 "away": "GS",
 "book": {
 "ml": [
--241,
-204
+-225,
+203
 ],
 "spread": [
 null,
@@ -48707,7 +48707,7 @@ null
 "away": "SAC",
 "book": {
 "ml": [
-376,
+400,
 -441
 ],
 "spread": [
@@ -48845,8 +48845,8 @@ null
 "away": "POR",
 "book": {
 "ml": [
--208,
-194
+-217,
+177
 ],
 "spread": [
 null,
