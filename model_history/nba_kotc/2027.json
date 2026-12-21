@@ -22796,7 +22796,7 @@
    },
    {
     "id": "4066261",
-    "lead": 0.0199,
+    "lead": 0.02,
     "name": "Bam Adebayo",
     "proj": 34.6,
     "team": "MIA"
@@ -23026,18 +23026,18 @@
     "team": "POR"
    },
    {
-    "id": "4432158",
-    "lead": 0.0008,
-    "name": "Evan Mobley",
-    "proj": 23.7,
-    "team": "CLE"
-   },
-   {
     "id": "4017837",
     "lead": 0.0007,
     "name": "Ivica Zubac",
     "proj": 25.6,
     "team": "IND"
+   },
+   {
+    "id": "4432158",
+    "lead": 0.0007,
+    "name": "Evan Mobley",
+    "proj": 23.6,
+    "team": "CLE"
    },
    {
     "id": "5144091",
