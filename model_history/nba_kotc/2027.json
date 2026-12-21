@@ -22747,7 +22747,7 @@
    },
    {
     "id": "3032977",
-    "lead": 0.2384,
+    "lead": 0.2386,
     "name": "Giannis Antetokounmpo",
     "proj": 48.6,
     "team": "MIA"
@@ -22775,21 +22775,21 @@
    },
    {
     "id": "4066457",
-    "lead": 0.0369,
+    "lead": 0.037,
     "name": "Austin Reaves",
     "proj": 36.9,
     "team": "LAL"
    },
    {
     "id": "3936299",
-    "lead": 0.0301,
+    "lead": 0.0295,
     "name": "Jamal Murray",
-    "proj": 36.1,
+    "proj": 36.0,
     "team": "DEN"
    },
    {
     "id": "3136193",
-    "lead": 0.0263,
+    "lead": 0.0264,
     "name": "Devin Booker",
     "proj": 34.6,
     "team": "PHX"
@@ -22896,7 +22896,7 @@
     "id": "3913176",
     "lead": 0.0031,
     "name": "Brandon Ingram",
-    "proj": 27.8,
+    "proj": 27.7,
     "team": "LAC"
    },
    {
@@ -23085,7 +23085,7 @@
     "id": "4066648",
     "lead": 0.0003,
     "name": "Rui Hachimura",
-    "proj": 22.2,
+    "proj": 22.1,
     "team": "DEN"
    },
    {
