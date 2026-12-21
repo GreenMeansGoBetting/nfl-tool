@@ -36280,6 +36280,13 @@
    ]
   ],
   "players": {
+   "3064290": [
+    "Aaron Gordon",
+    0.084,
+    870,
+    false,
+    "draftkings"
+   ],
    "3112335": [
     "Nikola Jokic",
     0.111,
@@ -36287,37 +36294,30 @@
     false,
     "bet365"
    ],
-   "3138196": [
-    "Cameron Johnson",
-    0.086,
-    1100,
-    false,
-    "fanduel"
-   ],
    "3448": [
     "Brook Lopez",
-    0.082,
+    0.088,
     900,
     false,
     "bet365"
    ],
    "3913176": [
     "Brandon Ingram",
-    0.104,
+    0.112,
     700,
     false,
     "bet365"
    ],
    "3936299": [
     "Jamal Murray",
-    0.089,
+    0.09,
     700,
     false,
     "bet365"
    ],
    "4065778": [
     "Max Strus",
-    0.085,
+    0.086,
     1000,
     false,
     "fliff"
@@ -36329,26 +36329,26 @@
     false,
     "fanduel"
    ],
-   "4396907": [
-    "Darius Garland",
-    0.12,
-    750,
-    false,
-    "bet365"
-   ],
    "4431767": [
     "Christian Braun",
-    0.083,
+    0.084,
     1300,
     true,
     "fanduel"
    ],
    "4702352": [
     "Kobe Sanders",
-    0.105,
+    0.113,
     1000,
     true,
     "fanduel"
+   ],
+   "5106258": [
+    "Gradey Dick",
+    0.097,
+    null,
+    false,
+    null
    ]
   },
   "tip_home": 0.553
@@ -37701,16 +37701,16 @@
    ]
   ],
   "players": {
-   "3112335": [
-    "Nikola Jokic",
-    0.105,
+   "3064290": [
+    "Aaron Gordon",
+    0.079,
     null,
     false,
     null
    ],
-   "3138196": [
-    "Cameron Johnson",
-    0.081,
+   "3112335": [
+    "Nikola Jokic",
+    0.105,
     null,
     false,
     null
@@ -37881,14 +37881,14 @@
   "players": {
    "3448": [
     "Brook Lopez",
-    0.094,
+    0.1,
     null,
     false,
     null
    ],
    "3913176": [
     "Brandon Ingram",
-    0.118,
+    0.127,
     null,
     false,
     null
@@ -37907,16 +37907,9 @@
     false,
     null
    ],
-   "4396907": [
-    "Darius Garland",
-    0.136,
-    null,
-    false,
-    null
-   ],
    "4702352": [
     "Kobe Sanders",
-    0.119,
+    0.129,
     null,
     false,
     null
@@ -37931,6 +37924,13 @@
    "4997536": [
     "Gui Santos",
     0.068,
+    null,
+    false,
+    null
+   ],
+   "5106258": [
+    "Gradey Dick",
+    0.11,
     null,
     false,
     null
