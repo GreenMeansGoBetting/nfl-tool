@@ -35269,6 +35269,13 @@
    ]
   ],
   "players": {
+   "2990969": [
+    "Georges Niang",
+    0.073,
+    null,
+    false,
+    null
+   ],
    "3134907": [
     "Kyle Kuzma",
     0.095,
@@ -35278,17 +35285,10 @@
    ],
    "3975": [
     "Stephen Curry",
-    0.094,
+    0.093,
     600,
     false,
     "fanduel"
-   ],
-   "4066436": [
-    "De'Anthony Melton",
-    0.069,
-    null,
-    false,
-    null
    ],
    "4397233": [
     "Pete Nance",
@@ -35306,7 +35306,7 @@
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.093,
+    0.091,
     650,
     false,
     "fliff"
@@ -36515,6 +36515,13 @@
    ]
   ],
   "players": {
+   "2990969": [
+    "Georges Niang",
+    0.083,
+    null,
+    false,
+    null
+   ],
    "3138160": [
     "Caleb Martin",
     0.076,
@@ -36524,14 +36531,7 @@
    ],
    "3975": [
     "Stephen Curry",
-    0.108,
-    null,
-    false,
-    null
-   ],
-   "4066436": [
-    "De'Anthony Melton",
-    0.079,
+    0.107,
     null,
     false,
     null
@@ -36545,7 +36545,7 @@
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.107,
+    0.104,
     null,
     false,
     null
