@@ -3394,7 +3394,8 @@
    "first_price": 2800,
    "first_book": "fanatics",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "ATL_WAS|anytime_td|ATL|olamidezaccheaus": {
    "game": "ATL_WAS",
@@ -3442,7 +3443,8 @@
    "first_price": 800,
    "first_book": "fanatics",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "ATL_WAS|first_td|WAS|rachaadwhite": {
    "game": "ATL_WAS",
@@ -3466,7 +3468,8 @@
    "first_price": 2122,
    "first_book": null,
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "ATL_WAS|passing_attempts|ATL|andydalton": {
    "game": "ATL_WAS",
@@ -3490,7 +3493,8 @@
    "first_price": -116,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "ATL_WAS|passing_completions|ATL|andydalton": {
    "game": "ATL_WAS",
@@ -3514,7 +3518,8 @@
    "first_price": 103,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "ATL_WAS|passing_completions|WAS|jaydendaniels": {
    "game": "ATL_WAS",
@@ -3538,7 +3543,8 @@
    "first_price": -103,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "ATL_WAS|passing_yards|ATL|andydalton": {
    "game": "ATL_WAS",
@@ -3562,7 +3568,8 @@
    "first_price": -113,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "ATL_WAS|passing_yards|WAS|jaydendaniels": {
    "game": "ATL_WAS",
@@ -3586,7 +3593,8 @@
    "first_price": -112,
    "first_book": "novig",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "ATL_WAS|receiving_receptions|WAS|antoniowilliams": {
    "game": "ATL_WAS",
@@ -3610,7 +3618,8 @@
    "first_price": 162,
    "first_book": "novig",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "ATL_WAS|receiving_receptions|WAS|stefondiggs": {
    "game": "ATL_WAS",
@@ -3634,7 +3643,8 @@
    "first_price": -103,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "ATL_WAS|receiving_yards|WAS|jacorycroskeymerritt": {
    "game": "ATL_WAS",
@@ -3658,7 +3668,8 @@
    "first_price": -102,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "ATL_WAS|receiving_yards|WAS|stefondiggs": {
    "game": "ATL_WAS",
@@ -3682,7 +3693,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-17T13:34Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "ATL_WAS|rushing_attempts|ATL|bijanrobinson": {
    "game": "ATL_WAS",
@@ -3706,7 +3718,8 @@
    "first_price": 121,
    "first_book": "novig",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "ATL_WAS|rushing_yards|ATL|bijanrobinson": {
    "game": "ATL_WAS",
@@ -3730,7 +3743,8 @@
    "first_price": 107,
    "first_book": "novig",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "ATL_WAS|rushing_yards|WAS|rachaadwhite": {
    "game": "ATL_WAS",
@@ -3754,7 +3768,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_BUF|anytime_td|BUF|jamescook": {
    "game": "BAL_BUF",
@@ -5328,7 +5343,8 @@
    "first_price": -121,
    "first_book": "kalshi",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "BAL_PIT|anytime_td|PIT|darnellwashington": {
    "game": "BAL_PIT",
@@ -5352,7 +5368,8 @@
    "first_price": 600,
    "first_book": "betrivers",
    "first_seen": "2026-12-19T12:44Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_PIT|anytime_td|PIT|germiebernard": {
    "game": "BAL_PIT",
@@ -5376,7 +5393,8 @@
    "first_price": 500,
    "first_book": "bally_bet",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_PIT|anytime_td|PIT|ricodowdle": {
    "game": "BAL_PIT",
@@ -5400,7 +5418,8 @@
    "first_price": 370,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_PIT|first_td|BAL|derrickhenry": {
    "game": "BAL_PIT",
@@ -5424,7 +5443,8 @@
    "first_price": 488,
    "first_book": null,
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "BAL_PIT|first_td|PIT|ricodowdle": {
    "game": "BAL_PIT",
@@ -5448,7 +5468,8 @@
    "first_price": 1567,
    "first_book": null,
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_PIT|passing_attempts|PIT|masonrudolph": {
    "game": "BAL_PIT",
@@ -5472,7 +5493,8 @@
    "first_price": -123,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_PIT|passing_interceptions|PIT|masonrudolph": {
    "game": "BAL_PIT",
@@ -5496,7 +5518,8 @@
    "first_price": 107,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "BAL_PIT|passing_longestCompletion|PIT|masonrudolph": {
    "game": "BAL_PIT",
@@ -5520,7 +5543,8 @@
    "first_price": -115,
    "first_book": "draftkings",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_PIT|receiving_receptions|BAL|jakobilane": {
    "game": "BAL_PIT",
@@ -5544,7 +5568,8 @@
    "first_price": -114,
    "first_book": "novig",
    "first_seen": "2026-12-17T06:20Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "BAL_PIT|receiving_receptions|BAL|joshcuevas": {
    "game": "BAL_PIT",
@@ -5592,7 +5617,8 @@
    "first_price": -109,
    "first_book": "novig",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_PIT|receiving_receptions|PIT|jaylenwarren": {
    "game": "BAL_PIT",
@@ -5616,7 +5642,8 @@
    "first_price": -171,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "BAL_PIT|receiving_yards|BAL|jakobilane": {
    "game": "BAL_PIT",
@@ -5640,7 +5667,8 @@
    "first_price": 101,
    "first_book": "novig",
    "first_seen": "2026-12-17T06:20Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "BAL_PIT|receiving_yards|PIT|dkmetcalf": {
    "game": "BAL_PIT",
@@ -5664,7 +5692,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-17T13:34Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_PIT|receiving_yards|PIT|michaelpittman": {
    "game": "BAL_PIT",
@@ -5688,7 +5717,8 @@
    "first_price": -113,
    "first_book": "fanduel",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_PIT|receiving_yards|PIT|patfreiermuth": {
    "game": "BAL_PIT",
@@ -5712,7 +5742,8 @@
    "first_price": -113,
    "first_book": "fanduel",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_PIT|rushing+receiving_yards|BAL|derrickhenry": {
    "game": "BAL_PIT",
@@ -5736,7 +5767,8 @@
    "first_price": -113,
    "first_book": "prophetx",
    "first_seen": "2026-12-19T12:44Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "BAL_PIT|rushing+receiving_yards|PIT|ricodowdle": {
    "game": "BAL_PIT",
@@ -5760,7 +5792,8 @@
    "first_price": -113,
    "first_book": "fanduel",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_PIT|rushing_attempts|BAL|derrickhenry": {
    "game": "BAL_PIT",
@@ -5784,7 +5817,8 @@
    "first_price": 101,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "BAL_PIT|rushing_longestRush|BAL|jacobybrissett": {
    "game": "BAL_PIT",
@@ -5808,7 +5842,8 @@
    "first_price": -103,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T13:34Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "BAL_PIT|rushing_longestRush|PIT|masonrudolph": {
    "game": "BAL_PIT",
@@ -5832,7 +5867,8 @@
    "first_price": -105,
    "first_book": "draftkings",
    "first_seen": "2026-12-19T12:44Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_PIT|rushing_yards|BAL|derrickhenry": {
    "game": "BAL_PIT",
@@ -5856,7 +5892,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "BAL_PIT|rushing_yards|BAL|jacobybrissett": {
    "game": "BAL_PIT",
@@ -5880,7 +5917,8 @@
    "first_price": -105,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "BAL_PIT|rushing_yards|BAL|justicehill": {
    "game": "BAL_PIT",
@@ -5904,7 +5942,8 @@
    "first_price": -103,
    "first_book": "novig",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "BAL_PIT|rushing_yards|PIT|masonrudolph": {
    "game": "BAL_PIT",
@@ -5928,7 +5967,8 @@
    "first_price": -106,
    "first_book": "fanduel",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BAL_PIT|rushing_yards|PIT|ricodowdle": {
    "game": "BAL_PIT",
@@ -5952,7 +5992,8 @@
    "first_price": -111,
    "first_book": "caesars",
    "first_seen": "2026-12-19T17:39Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "BUF_GB|anytime_td|BUF|jamescook": {
    "game": "BUF_GB",
@@ -13616,7 +13657,8 @@
    "first_price": 200,
    "first_book": "fanatics",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CIN_CAR|first_td|CAR|jalencoker": {
    "game": "CIN_CAR",
@@ -13640,7 +13682,8 @@
    "first_price": 1438,
    "first_book": null,
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CIN_CAR|first_td|CAR|tetairoamcmillan": {
    "game": "CIN_CAR",
@@ -13664,7 +13707,8 @@
    "first_price": 1329,
    "first_book": null,
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "CIN_CAR|passing+rushing_yards|CIN|joeburrow": {
    "game": "CIN_CAR",
@@ -13688,7 +13732,8 @@
    "first_price": -115,
    "first_book": "betmgm",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "CIN_CAR|passing_yards|CIN|joeburrow": {
    "game": "CIN_CAR",
@@ -13712,7 +13757,8 @@
    "first_price": -113,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "CIN_CAR|receiving_receptions|CIN|teehiggins": {
    "game": "CIN_CAR",
@@ -13736,7 +13782,8 @@
    "first_price": 126,
    "first_book": "novig",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CIN_CAR|receiving_yards|CAR|johnmetchie": {
    "game": "CIN_CAR",
@@ -13760,7 +13807,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "CIN_CAR|receiving_yards|CIN|andreiiosivas": {
    "game": "CIN_CAR",
@@ -13784,7 +13832,8 @@
    "first_price": 102,
    "first_book": "caesars",
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "CIN_CAR|receiving_yards|CIN|teehiggins": {
    "game": "CIN_CAR",
@@ -13808,7 +13857,8 @@
    "first_price": -112,
    "first_book": "prophetx",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CIN_CAR|rushing_attempts|CAR|chubahubbard": {
    "game": "CIN_CAR",
@@ -13832,7 +13882,8 @@
    "first_price": 102,
    "first_book": "prophetx",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "CIN_CAR|rushing_attempts|CIN|chasebrown": {
    "game": "CIN_CAR",
@@ -13856,7 +13907,8 @@
    "first_price": 100,
    "first_book": "betmgm",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "CIN_CAR|rushing_attempts|CIN|samajeperine": {
    "game": "CIN_CAR",
@@ -13880,7 +13932,8 @@
    "first_price": -150,
    "first_book": "novig",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CIN_CAR|rushing_longestRush|CAR|bryceyoung": {
    "game": "CIN_CAR",
@@ -13904,7 +13957,8 @@
    "first_price": -120,
    "first_book": "draftkings",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CIN_CAR|rushing_longestRush|CIN|joeburrow": {
    "game": "CIN_CAR",
@@ -13928,7 +13982,8 @@
    "first_price": -110,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "CIN_CAR|rushing_yards|CAR|bryceyoung": {
    "game": "CIN_CAR",
@@ -13952,7 +14007,8 @@
    "first_price": 112,
    "first_book": "fanduel",
    "first_seen": "2026-12-17T06:20Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CIN_CAR|rushing_yards|CIN|samajeperine": {
    "game": "CIN_CAR",
@@ -13976,7 +14032,8 @@
    "first_price": 121,
    "first_book": "novig",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CIN_CLE|anytime_td|CIN|chasebrown": {
    "game": "CIN_CLE",
@@ -15548,7 +15605,8 @@
    "first_price": 290,
    "first_book": "betmgm",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CLE_NYG|anytime_td|CLE|jerryjeudy": {
    "game": "CLE_NYG",
@@ -15572,7 +15630,8 @@
    "first_price": 605,
    "first_book": "prophetx",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CLE_NYG|anytime_td|CLE|kcconcepcion": {
    "game": "CLE_NYG",
@@ -15596,7 +15655,8 @@
    "first_price": 310,
    "first_book": "betmgm",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CLE_NYG|anytime_td|NYG|camskattebo": {
    "game": "CLE_NYG",
@@ -15620,7 +15680,8 @@
    "first_price": 170,
    "first_book": "circa",
    "first_seen": "2026-12-19T17:39Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "CLE_NYG|anytime_td|NYG|devinsingletary": {
    "game": "CLE_NYG",
@@ -15668,7 +15729,8 @@
    "first_price": 200,
    "first_book": "bally_bet",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CLE_NYG|first_td|CLE|denzelboston": {
    "game": "CLE_NYG",
@@ -15692,7 +15754,8 @@
    "first_price": 1438,
    "first_book": null,
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CLE_NYG|first_td|CLE|jerryjeudy": {
    "game": "CLE_NYG",
@@ -15716,7 +15779,8 @@
    "first_price": 3025,
    "first_book": null,
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CLE_NYG|first_td|NYG|devinsingletary": {
    "game": "CLE_NYG",
@@ -15764,7 +15828,8 @@
    "first_price": -123,
    "first_book": "draftkings",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "CLE_NYG|receiving_receptions|NYG|camskattebo": {
    "game": "CLE_NYG",
@@ -15788,7 +15853,8 @@
    "first_price": 183,
    "first_book": "draftkings",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CLE_NYG|receiving_receptions|NYG|isaiahlikely": {
    "game": "CLE_NYG",
@@ -15812,7 +15878,8 @@
    "first_price": 105,
    "first_book": "prophetx",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CLE_NYG|receiving_receptions|NYG|tyronetracy": {
    "game": "CLE_NYG",
@@ -15836,7 +15903,8 @@
    "first_price": -158,
    "first_book": "novig",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "CLE_NYG|receiving_yards|NYG|malachifields": {
    "game": "CLE_NYG",
@@ -15860,7 +15928,8 @@
    "first_price": -111,
    "first_book": "prophetx",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CLE_NYG|receiving_yards|NYG|tyronetracy": {
    "game": "CLE_NYG",
@@ -15884,7 +15953,8 @@
    "first_price": -103,
    "first_book": "prophetx",
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CLE_NYG|rushing+receiving_yards|NYG|tyronetracy": {
    "game": "CLE_NYG",
@@ -15908,7 +15978,8 @@
    "first_price": -114,
    "first_book": "caesars",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CLE_NYG|rushing_longestRush|NYG|jjmccarthy": {
    "game": "CLE_NYG",
@@ -15932,7 +16003,8 @@
    "first_price": -110,
    "first_book": "fanduel",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "CLE_NYG|rushing_yards|CLE|shedeursanders": {
    "game": "CLE_NYG",
@@ -15956,7 +16028,8 @@
    "first_price": -109,
    "first_book": "prophetx",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CLE_NYG|rushing_yards|NYG|tyronetracy": {
    "game": "CLE_NYG",
@@ -15980,7 +16053,8 @@
    "first_price": -110,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "CLE_PIT|anytime_td|CLE|deshaunwatson": {
    "game": "CLE_PIT",
@@ -17304,7 +17378,8 @@
    "first_price": 105,
    "first_book": "fanatics",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DAL_LA|first_td|LA|cjdaniels": {
    "game": "DAL_LA",
@@ -17328,7 +17403,8 @@
    "first_price": 3471,
    "first_book": null,
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DAL_LA|first_td|LA|kyrenwilliams": {
    "game": "DAL_LA",
@@ -17352,7 +17428,8 @@
    "first_price": 733,
    "first_book": null,
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DAL_LA|passing_attempts|DAL|dakprescott": {
    "game": "DAL_LA",
@@ -17376,7 +17453,8 @@
    "first_price": -116,
    "first_book": "draftkings",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DAL_LA|passing_touchdowns|DAL|dakprescott": {
    "game": "DAL_LA",
@@ -17400,7 +17478,8 @@
    "first_price": 120,
    "first_book": "fanatics",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DAL_LA|receiving_receptions|LA|tutuatwell": {
    "game": "DAL_LA",
@@ -17424,7 +17503,8 @@
    "first_price": 121,
    "first_book": "novig",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DAL_LA|receiving_yards|DAL|ceedeelamb": {
    "game": "DAL_LA",
@@ -17448,7 +17528,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DAL_LA|receiving_yards|LA|tylerhigbee": {
    "game": "DAL_LA",
@@ -17472,7 +17553,8 @@
    "first_price": -110,
    "first_book": "circa",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DAL_LA|rushing_attempts|LA|blakecorum": {
    "game": "DAL_LA",
@@ -17496,7 +17578,8 @@
    "first_price": -108,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DAL_LA|rushing_attempts|LA|kyrenwilliams": {
    "game": "DAL_LA",
@@ -17520,7 +17603,8 @@
    "first_price": -113,
    "first_book": "prophetx",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DAL_LA|rushing_longestRush|DAL|dakprescott": {
    "game": "DAL_LA",
@@ -17544,7 +17628,8 @@
    "first_price": -105,
    "first_book": "draftkings",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DAL_LA|rushing_yards|LA|kyrenwilliams": {
    "game": "DAL_LA",
@@ -17568,7 +17653,8 @@
    "first_price": -109,
    "first_book": "draftkings",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DAL_PHI|anytime_td|PHI|saquonbarkley": {
    "game": "DAL_PHI",
@@ -20142,7 +20228,8 @@
    "first_price": 145,
    "first_book": "fanatics",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DEN_LV|anytime_td|LV|mikewashington": {
    "game": "DEN_LV",
@@ -20166,7 +20253,8 @@
    "first_price": 525,
    "first_book": "betmgm",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_LV|first_td|LV|ashtonjeanty": {
    "game": "DEN_LV",
@@ -20190,7 +20278,8 @@
    "first_price": 900,
    "first_book": null,
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_LV|passing_attempts|DEN|bonix": {
    "game": "DEN_LV",
@@ -20214,7 +20303,8 @@
    "first_price": -110,
    "first_book": "fanduel",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_LV|passing_attempts|LV|fernandomendoza": {
    "game": "DEN_LV",
@@ -20238,7 +20328,8 @@
    "first_price": 109,
    "first_book": "caesars",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_LV|passing_completions|DEN|bonix": {
    "game": "DEN_LV",
@@ -20262,7 +20353,8 @@
    "first_price": -106,
    "first_book": "pinnacle",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_LV|passing_longestCompletion|DEN|bonix": {
    "game": "DEN_LV",
@@ -20286,7 +20378,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DEN_LV|receiving_longestReception|DEN|jaylenwaddle": {
    "game": "DEN_LV",
@@ -20310,7 +20403,8 @@
    "first_price": 114,
    "first_book": "novig",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DEN_LV|receiving_receptions|DEN|evanengram": {
    "game": "DEN_LV",
@@ -20334,7 +20428,8 @@
    "first_price": -146,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DEN_LV|receiving_receptions|DEN|jaylenwaddle": {
    "game": "DEN_LV",
@@ -20358,7 +20453,8 @@
    "first_price": 105,
    "first_book": "novig",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DEN_LV|receiving_receptions|DEN|jonahcoleman": {
    "game": "DEN_LV",
@@ -20382,7 +20478,8 @@
    "first_price": 134,
    "first_book": "fanduel",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DEN_LV|receiving_receptions|DEN|rjharvey": {
    "game": "DEN_LV",
@@ -20406,7 +20503,8 @@
    "first_price": 109,
    "first_book": "novig",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_LV|receiving_receptions|LV|ashtonjeanty": {
    "game": "DEN_LV",
@@ -20430,7 +20528,8 @@
    "first_price": -124,
    "first_book": "caesars",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DEN_LV|receiving_receptions|LV|brockbowers": {
    "game": "DEN_LV",
@@ -20454,7 +20553,8 @@
    "first_price": 109,
    "first_book": "novig",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DEN_LV|receiving_receptions|LV|michaelmayer": {
    "game": "DEN_LV",
@@ -20478,7 +20578,8 @@
    "first_price": -146,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T06:20Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_LV|receiving_receptions|LV|tretucker": {
    "game": "DEN_LV",
@@ -20502,7 +20603,8 @@
    "first_price": 122,
    "first_book": "pinnacle",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_LV|receiving_yards|DEN|adamtrautman": {
    "game": "DEN_LV",
@@ -20526,7 +20628,8 @@
    "first_price": 111,
    "first_book": "pinnacle",
    "first_seen": "2026-12-19T17:39Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DEN_LV|receiving_yards|DEN|jaylenwaddle": {
    "game": "DEN_LV",
@@ -20550,7 +20653,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-17T13:34Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DEN_LV|receiving_yards|DEN|rjharvey": {
    "game": "DEN_LV",
@@ -20574,7 +20678,8 @@
    "first_price": -110,
    "first_book": "betmgm",
    "first_seen": "2026-12-17T06:20Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_LV|receiving_yards|LV|ashtonjeanty": {
    "game": "DEN_LV",
@@ -20598,7 +20703,8 @@
    "first_price": -111,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "DEN_LV|receiving_yards|LV|tretucker": {
    "game": "DEN_LV",
@@ -20622,7 +20728,8 @@
    "first_price": -109,
    "first_book": "novig",
    "first_seen": "2026-12-19T12:44Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_LV|rushing+receiving_yards|DEN|rjharvey": {
    "game": "DEN_LV",
@@ -20646,7 +20753,8 @@
    "first_price": -113,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T12:44Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_LV|rushing_attempts|LV|ashtonjeanty": {
    "game": "DEN_LV",
@@ -20670,7 +20778,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_LV|rushing_longestRush|DEN|rjharvey": {
    "game": "DEN_LV",
@@ -20694,7 +20803,8 @@
    "first_price": 100,
    "first_book": "draftkings",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_LV|rushing_longestRush|LV|fernandomendoza": {
    "game": "DEN_LV",
@@ -20718,7 +20828,8 @@
    "first_price": -112,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T12:44Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "DEN_NYJ|passing+rushing_yards|DEN|bonix": {
    "game": "DEN_NYJ",
@@ -22715,7 +22826,8 @@
    "first_price": 165,
    "first_book": "betmgm",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 0
   },
   "DET_MIN|anytime_td|MIN|taifelton": {
    "game": "DET_MIN",
@@ -22739,7 +22851,8 @@
    "first_price": 1100,
    "first_book": "draftkings",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 0
   },
   "DET_MIN|first_td|MIN|aaronjones": {
    "game": "DET_MIN",
@@ -22763,7 +22876,8 @@
    "first_price": 1011,
    "first_book": null,
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 0
   },
   "DET_MIN|passing_attempts|DET|jaredgoff": {
    "game": "DET_MIN",
@@ -22787,7 +22901,8 @@
    "first_price": -114,
    "first_book": "novig",
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 1
   },
   "DET_MIN|passing_attempts|MIN|kirkcousins": {
    "game": "DET_MIN",
@@ -22811,7 +22926,8 @@
    "first_price": -102,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T17:39Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 1
   },
   "DET_MIN|passing_completions|DET|jaredgoff": {
    "game": "DET_MIN",
@@ -22835,7 +22951,8 @@
    "first_price": -112,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T12:44Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 1
   },
   "DET_MIN|passing_completions|MIN|kirkcousins": {
    "game": "DET_MIN",
@@ -22859,7 +22976,8 @@
    "first_price": 102,
    "first_book": "fanduel",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 1
   },
   "DET_MIN|receiving_receptions|DET|isaacteslaa": {
    "game": "DET_MIN",
@@ -22883,7 +23001,8 @@
    "first_price": -179,
    "first_book": "novig",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 1
   },
   "DET_MIN|receiving_receptions|MIN|jordanaddison": {
    "game": "DET_MIN",
@@ -22907,7 +23026,8 @@
    "first_price": -132,
    "first_book": "fanduel",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 0
   },
   "DET_MIN|receiving_yards|DET|amonrastbrown": {
    "game": "DET_MIN",
@@ -22931,7 +23051,8 @@
    "first_price": 101,
    "first_book": "4cx",
    "first_seen": "2026-12-20T22:06Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 1
   },
   "DET_MIN|receiving_yards|MIN|codywhite": {
    "game": "DET_MIN",
@@ -22955,7 +23076,8 @@
    "first_price": -162,
    "first_book": "fanduel",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 0
   },
   "DET_MIN|receiving_yards|MIN|jordanaddison": {
    "game": "DET_MIN",
@@ -22979,7 +23101,8 @@
    "first_price": -103,
    "first_book": "novig",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 0
   },
   "DET_MIN|rushing_attempts|DET|jahmyrgibbs": {
    "game": "DET_MIN",
@@ -23003,7 +23126,8 @@
    "first_price": -103,
    "first_book": "novig",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 1
   },
   "DET_MIN|rushing_attempts|MIN|jordanmason": {
    "game": "DET_MIN",
@@ -23027,7 +23151,8 @@
    "first_price": -116,
    "first_book": "pinnacle",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 1
   },
   "DET_MIN|rushing_longestRush|DET|jahmyrgibbs": {
    "game": "DET_MIN",
@@ -23051,7 +23176,8 @@
    "first_price": -115,
    "first_book": "fliff",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 1
   },
   "DET_MIN|rushing_yards|DET|jahmyrgibbs": {
    "game": "DET_MIN",
@@ -23075,7 +23201,8 @@
    "first_price": -113,
    "first_book": "fanduel",
    "first_seen": "2026-12-20T22:06Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-20T22:06Z",
+   "won": 1
   },
   "GB_DET|anytime_td|GB|marshawnlloyd": {
    "game": "GB_DET",
@@ -29596,7 +29723,8 @@
    "first_price": 550,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "IND_TEN|anytime_td|TEN|danielbellinger": {
    "game": "IND_TEN",
@@ -29620,7 +29748,8 @@
    "first_price": 700,
    "first_book": "fanatics",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "IND_TEN|first_td|IND|sethmcgowan": {
    "game": "IND_TEN",
@@ -29644,7 +29773,8 @@
    "first_price": 3348,
    "first_book": null,
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "IND_TEN|first_td|IND|tylerwarren": {
    "game": "IND_TEN",
@@ -29668,7 +29798,8 @@
    "first_price": 1900,
    "first_book": null,
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "IND_TEN|passing_completions|IND|anthonyrichardson": {
    "game": "IND_TEN",
@@ -29692,7 +29823,8 @@
    "first_price": -116,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "IND_TEN|passing_yards|IND|anthonyrichardson": {
    "game": "IND_TEN",
@@ -29716,7 +29848,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "IND_TEN|receiving_receptions|IND|anthonygould": {
    "game": "IND_TEN",
@@ -29740,7 +29873,8 @@
    "first_price": -126,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "IND_TEN|receiving_receptions|IND|ashtondulin": {
    "game": "IND_TEN",
@@ -29764,7 +29898,8 @@
    "first_price": -183,
    "first_book": "novig",
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "IND_TEN|receiving_receptions|IND|deionburks": {
    "game": "IND_TEN",
@@ -29788,7 +29923,8 @@
    "first_price": -153,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T06:20Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "IND_TEN|receiving_receptions|IND|laquontreadwell": {
    "game": "IND_TEN",
@@ -29812,7 +29948,8 @@
    "first_price": -103,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "IND_TEN|receiving_receptions|IND|tylerwarren": {
    "game": "IND_TEN",
@@ -29836,7 +29973,8 @@
    "first_price": -151,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "IND_TEN|receiving_receptions|TEN|elicayomanor": {
    "game": "IND_TEN",
@@ -29860,7 +29998,8 @@
    "first_price": -108,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "IND_TEN|receiving_yards|IND|anthonygould": {
    "game": "IND_TEN",
@@ -29884,7 +30023,8 @@
    "first_price": -111,
    "first_book": "caesars",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "IND_TEN|receiving_yards|IND|deionburks": {
    "game": "IND_TEN",
@@ -29908,7 +30048,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-17T06:20Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "IND_TEN|receiving_yards|IND|laquontreadwell": {
    "game": "IND_TEN",
@@ -29932,7 +30073,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "IND_TEN|receiving_yards|IND|tylerwarren": {
    "game": "IND_TEN",
@@ -29956,7 +30098,8 @@
    "first_price": -112,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "IND_TEN|receiving_yards|TEN|calvinridley": {
    "game": "IND_TEN",
@@ -29980,7 +30123,8 @@
    "first_price": -105,
    "first_book": "novig",
    "first_seen": "2026-12-19T17:39Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "IND_TEN|receiving_yards|TEN|elicayomanor": {
    "game": "IND_TEN",
@@ -30004,7 +30148,8 @@
    "first_price": 101,
    "first_book": "novig",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "IND_TEN|rushing_attempts|IND|jonathantaylor": {
    "game": "IND_TEN",
@@ -30028,7 +30173,8 @@
    "first_price": -128,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_BAL|anytime_td|BAL|derrickhenry": {
    "game": "JAX_BAL",
@@ -31425,7 +31571,8 @@
    "first_price": 160,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_HOU|anytime_td|HOU|xavierhutchinson": {
    "game": "JAX_HOU",
@@ -31449,7 +31596,8 @@
    "first_price": 340,
    "first_book": "fanatics",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_HOU|anytime_td|JAX|chrisrodriguez": {
    "game": "JAX_HOU",
@@ -31473,7 +31621,8 @@
    "first_price": 950,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_HOU|first_td|JAX|chrisrodriguez": {
    "game": "JAX_HOU",
@@ -31497,7 +31646,8 @@
    "first_price": 3604,
    "first_book": null,
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_HOU|first_td|JAX|jakobimeyers": {
    "game": "JAX_HOU",
@@ -31521,7 +31671,8 @@
    "first_price": 1941,
    "first_book": null,
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_HOU|passing_attempts|HOU|cjstroud": {
    "game": "JAX_HOU",
@@ -31545,7 +31696,8 @@
    "first_price": -110,
    "first_book": "fliff",
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "JAX_HOU|passing_completions|HOU|cjstroud": {
    "game": "JAX_HOU",
@@ -31569,7 +31721,8 @@
    "first_price": -117,
    "first_book": "caesars",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "JAX_HOU|receiving_longestReception|JAX|jakobimeyers": {
    "game": "JAX_HOU",
@@ -31593,7 +31746,8 @@
    "first_price": -119,
    "first_book": "novig",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_HOU|receiving_receptions|HOU|daltonschultz": {
    "game": "JAX_HOU",
@@ -31617,7 +31771,8 @@
    "first_price": 119,
    "first_book": "novig",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_HOU|receiving_receptions|HOU|marvinharrison": {
    "game": "JAX_HOU",
@@ -31641,7 +31796,8 @@
    "first_price": -109,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "JAX_HOU|receiving_receptions|HOU|woodymarks": {
    "game": "JAX_HOU",
@@ -31665,7 +31821,8 @@
    "first_price": 134,
    "first_book": "novig",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "JAX_HOU|receiving_receptions|JAX|brentonstrange": {
    "game": "JAX_HOU",
@@ -31689,7 +31846,8 @@
    "first_price": 102,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "JAX_HOU|receiving_receptions|JAX|jakobimeyers": {
    "game": "JAX_HOU",
@@ -31713,7 +31871,8 @@
    "first_price": 125,
    "first_book": "draftkings",
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_HOU|receiving_receptions|JAX|joshcameron": {
    "game": "JAX_HOU",
@@ -31737,7 +31896,8 @@
    "first_price": 129,
    "first_book": "novig",
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "JAX_HOU|receiving_receptions|JAX|parkerwashington": {
    "game": "JAX_HOU",
@@ -31761,7 +31921,8 @@
    "first_price": -137,
    "first_book": "caesars",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "JAX_HOU|receiving_yards|HOU|kayshonboutte": {
    "game": "JAX_HOU",
@@ -31809,7 +31970,8 @@
    "first_price": -109,
    "first_book": "caesars",
    "first_seen": "2026-12-19T17:39Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_HOU|receiving_yards|JAX|jakobimeyers": {
    "game": "JAX_HOU",
@@ -31833,7 +31995,8 @@
    "first_price": -110,
    "first_book": "circa",
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_HOU|receiving_yards|JAX|joshcameron": {
    "game": "JAX_HOU",
@@ -31857,7 +32020,8 @@
    "first_price": -110,
    "first_book": "caesars",
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "JAX_HOU|receiving_yards|JAX|parkerwashington": {
    "game": "JAX_HOU",
@@ -31881,7 +32045,8 @@
    "first_price": -110,
    "first_book": "circa",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_HOU|receiving_yards|JAX|travishunter": {
    "game": "JAX_HOU",
@@ -31905,7 +32070,8 @@
    "first_price": -109,
    "first_book": "novig",
    "first_seen": "2026-12-19T12:44Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_HOU|rushing_attempts|HOU|jawharjordan": {
    "game": "JAX_HOU",
@@ -31929,7 +32095,8 @@
    "first_price": -103,
    "first_book": "novig",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_HOU|rushing_longestRush|HOU|cjstroud": {
    "game": "JAX_HOU",
@@ -31953,7 +32120,8 @@
    "first_price": -113,
    "first_book": "draftkings",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "JAX_NYG|anytime_td|JAX|bhayshultuten": {
    "game": "JAX_NYG",
@@ -43272,7 +43440,8 @@
    "first_price": 1000,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "MIA_GB|anytime_td|GB|marshawnlloyd": {
    "game": "MIA_GB",
@@ -43344,7 +43513,8 @@
    "first_price": 3746,
    "first_book": null,
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "MIA_GB|first_td|GB|marshawnlloyd": {
    "game": "MIA_GB",
@@ -43392,7 +43562,8 @@
    "first_price": -111,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "MIA_GB|passing_completions|GB|jordanlove": {
    "game": "MIA_GB",
@@ -43416,7 +43587,8 @@
    "first_price": 102,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "MIA_GB|passing_yards|GB|jordanlove": {
    "game": "MIA_GB",
@@ -43440,7 +43612,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "MIA_GB|receiving_receptions|GB|jonnusmith": {
    "game": "MIA_GB",
@@ -43464,7 +43637,8 @@
    "first_price": -136,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "MIA_GB|receiving_receptions|GB|matthewgolden": {
    "game": "MIA_GB",
@@ -43488,7 +43662,8 @@
    "first_price": -102,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "MIA_GB|receiving_receptions|GB|savionwilliams": {
    "game": "MIA_GB",
@@ -43512,7 +43687,8 @@
    "first_price": -129,
    "first_book": "draftkings",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "MIA_GB|receiving_receptions|MIA|chrisbell": {
    "game": "MIA_GB",
@@ -43536,7 +43712,8 @@
    "first_price": 126,
    "first_book": "novig",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "MIA_GB|receiving_receptions|MIA|gregdulcich": {
    "game": "MIA_GB",
@@ -43560,7 +43737,8 @@
    "first_price": -103,
    "first_book": "novig",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "MIA_GB|receiving_receptions|MIA|jalentolbert": {
    "game": "MIA_GB",
@@ -43584,7 +43762,8 @@
    "first_price": -201,
    "first_book": "prophetx",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "MIA_GB|receiving_yards|GB|christianwatson": {
    "game": "MIA_GB",
@@ -43608,7 +43787,8 @@
    "first_price": -112,
    "first_book": "novig",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "MIA_GB|receiving_yards|GB|jonnusmith": {
    "game": "MIA_GB",
@@ -43632,7 +43812,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "MIA_GB|receiving_yards|GB|matthewgolden": {
    "game": "MIA_GB",
@@ -43656,7 +43837,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T09:11Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "MIA_GB|receiving_yards|MIA|jalentolbert": {
    "game": "MIA_GB",
@@ -43680,7 +43862,8 @@
    "first_price": -109,
    "first_book": "caesars",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "MIA_GB|rushing+receiving_yards|GB|savionwilliams": {
    "game": "MIA_GB",
@@ -43704,7 +43887,8 @@
    "first_price": -112,
    "first_book": "caesars",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "MIA_GB|rushing+receiving_yards|MIA|jaylenwright": {
    "game": "MIA_GB",
@@ -43728,7 +43912,8 @@
    "first_price": -113,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "MIA_GB|rushing_attempts|GB|joshjacobs": {
    "game": "MIA_GB",
@@ -43752,7 +43937,8 @@
    "first_price": 107,
    "first_book": "novig",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "MIA_GB|rushing_attempts|MIA|kaytronallen": {
    "game": "MIA_GB",
@@ -43776,7 +43962,8 @@
    "first_price": -101,
    "first_book": "novig",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "MIA_GB|rushing_longestRush|MIA|jaylenwright": {
    "game": "MIA_GB",
@@ -43800,7 +43987,8 @@
    "first_price": -111,
    "first_book": "draftkings",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "MIA_GB|rushing_longestRush|MIA|kaytronallen": {
    "game": "MIA_GB",
@@ -43824,7 +44012,8 @@
    "first_price": -105,
    "first_book": "draftkings",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "MIA_GB|rushing_yards|MIA|jaylenwright": {
    "game": "MIA_GB",
@@ -43848,7 +44037,8 @@
    "first_price": -110,
    "first_book": "caesars",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "MIA_GB|rushing_yards|MIA|kaytronallen": {
    "game": "MIA_GB",
@@ -43872,7 +44062,8 @@
    "first_price": -112,
    "first_book": "caesars",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "MIA_IND|anytime_td|IND|jonathantaylor": {
    "game": "MIA_IND",
@@ -47887,15 +48078,15 @@
    "bet": "Anytime TD",
    "side": "yes",
    "line": 0.5,
-   "price": 683,
-   "book": "prophetx",
-   "edge": 0.04449648560938291,
-   "chance": 0.172210406426752,
+   "price": 650,
+   "book": "betmgm",
+   "edge": 0.03969832549016081,
+   "chance": 0.17303165882349414,
    "rating": "Lean",
    "first_price": 650,
    "first_book": "draftkings",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|anytime_td|NE|coreykiner": {
    "game": "NE_KC",
@@ -47913,13 +48104,13 @@
    "line": 0.5,
    "price": 1250,
    "book": "bet365",
-   "edge": 0.05805915462898137,
-   "chance": 0.13213322870305544,
+   "edge": 0.05666121856503725,
+   "chance": 0.13073529263911132,
    "rating": "Strong",
    "first_price": 1400,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|first_td|KC|xavierworthy": {
    "game": "NE_KC",
@@ -47935,39 +48126,15 @@
    "bet": "First TD",
    "side": "yes",
    "line": null,
-   "price": 2400,
+   "price": 2532,
    "book": null,
-   "edge": 0.02149136363464907,
-   "chance": 0.06149136363464907,
+   "edge": 0.023726083839185605,
+   "chance": 0.06172000481182998,
    "rating": "Lean",
    "first_price": 2074,
    "first_book": null,
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T22:06Z"
-  },
-  "NE_KC|passing_attempts|KC|patrickmahomes": {
-   "game": "NE_KC",
-   "game_id": "2026_15_NE_KC",
-   "week": 15,
-   "date": "2026-12-21",
-   "team": "KC",
-   "opp": "NE",
-   "name": "Patrick Mahomes",
-   "position": "QB",
-   "group": "pass",
-   "market": "passing_attempts",
-   "bet": "Under 33.5 Pass Att",
-   "side": "under",
-   "line": 33.5,
-   "price": -106,
-   "book": "draftkings",
-   "edge": 0.04067582106750012,
-   "chance": 0.5552389278636166,
-   "rating": "Lean",
-   "first_price": -105,
-   "first_book": "fanatics",
-   "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|passing_attempts|NE|tommydevito": {
    "game": "NE_KC",
@@ -47983,15 +48150,15 @@
    "bet": "Over 29.5 Pass Att",
    "side": "over",
    "line": 29.5,
-   "price": 101,
+   "price": 107,
    "book": "novig",
-   "edge": 0.09846157140064021,
-   "chance": 0.5959740092115855,
+   "edge": 0.09888937212376564,
+   "chance": 0.5819811595633791,
    "rating": "Strong",
    "first_price": 101,
    "first_book": "novig",
    "first_seen": "2026-12-20T22:06Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|passing_completions|NE|tommydevito": {
    "game": "NE_KC",
@@ -48007,15 +48174,15 @@
    "bet": "Over 16.5 Completions",
    "side": "over",
    "line": 16.5,
-   "price": -105,
-   "book": "novig",
-   "edge": 0.0713104130506409,
-   "chance": 0.5835055350018604,
+   "price": -106,
+   "book": "draftkings",
+   "edge": 0.0927841214356474,
+   "chance": 0.6073472282317639,
    "rating": "Strong",
    "first_price": -109,
    "first_book": "caesars",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|passing_yards|NE|tommydevito": {
    "game": "NE_KC",
@@ -48031,15 +48198,39 @@
    "bet": "Over 159.5 Pass Yds",
    "side": "over",
    "line": 159.5,
-   "price": -114,
-   "book": "fanduel",
-   "edge": 0.041080004672809145,
-   "chance": 0.5737902850466409,
+   "price": -105,
+   "book": "caesars",
+   "edge": 0.059878917984623636,
+   "chance": 0.5720740399358432,
    "rating": "Lean",
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T12:44Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
+  },
+  "NE_KC|receiving_longestReception|KC|cyrusallen": {
+   "game": "NE_KC",
+   "game_id": "2026_15_NE_KC",
+   "week": 15,
+   "date": "2026-12-21",
+   "team": "KC",
+   "opp": "NE",
+   "name": "Cyrus Allen",
+   "position": "WR",
+   "group": "rec",
+   "market": "receiving_longestReception",
+   "bet": "Under 14.5 Long Rec",
+   "side": "under",
+   "line": 14.5,
+   "price": -114,
+   "book": "fanduel",
+   "edge": 0.04747932961416468,
+   "chance": 0.5801896099879964,
+   "rating": "Lean",
+   "first_price": -114,
+   "first_book": "fanduel",
+   "first_seen": "2026-12-21T06:16Z",
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|receiving_longestReception|KC|emmettjohnson": {
    "game": "NE_KC",
@@ -48057,13 +48248,13 @@
    "line": 9.5,
    "price": -109,
    "book": "draftkings",
-   "edge": 0.06113743126893034,
-   "chance": 0.5826685317473992,
+   "edge": 0.06268422696456155,
+   "chance": 0.5842153274430304,
    "rating": "Lean",
    "first_price": -119,
    "first_book": "draftkings",
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|receiving_receptions|KC|emmettjohnson": {
    "game": "NE_KC",
@@ -48081,13 +48272,37 @@
    "line": 1.5,
    "price": 114,
    "book": "novig",
-   "edge": 0.04991452076873987,
-   "chance": 0.5172042403949081,
+   "edge": 0.06639049159546068,
+   "chance": 0.5336802112216289,
    "rating": "Lean",
    "first_price": 116,
    "first_book": "fanduel",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
+  },
+  "NE_KC|receiving_receptions|KC|joshdowns": {
+   "game": "NE_KC",
+   "game_id": "2026_15_NE_KC",
+   "week": 15,
+   "date": "2026-12-21",
+   "team": "KC",
+   "opp": "NE",
+   "name": "Josh Downs",
+   "position": "WR",
+   "group": "rec",
+   "market": "receiving_receptions",
+   "bet": "Under 4.5 Receptions",
+   "side": "under",
+   "line": 4.5,
+   "price": -164,
+   "book": "pinnacle",
+   "edge": 0.04914052376339295,
+   "chance": 0.6703526449755142,
+   "rating": "Lean",
+   "first_price": -164,
+   "first_book": "pinnacle",
+   "first_seen": "2026-12-21T06:16Z",
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|receiving_receptions|KC|xavierworthy": {
    "game": "NE_KC",
@@ -48103,39 +48318,15 @@
    "bet": "Over 1.5 Receptions",
    "side": "over",
    "line": 1.5,
-   "price": 154,
-   "book": "fanduel",
-   "edge": 0.08829113402348926,
-   "chance": 0.4819919214250641,
+   "price": 160,
+   "book": "prophetx",
+   "edge": 0.0718559484267895,
+   "chance": 0.45647133304217413,
    "rating": "Strong",
    "first_price": 148,
    "first_book": "fanduel",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T22:06Z"
-  },
-  "NE_KC|receiving_receptions|NE|hunterhenry": {
-   "game": "NE_KC",
-   "game_id": "2026_15_NE_KC",
-   "week": 15,
-   "date": "2026-12-21",
-   "team": "NE",
-   "opp": "KC",
-   "name": "Hunter Henry",
-   "position": "TE",
-   "group": "rec",
-   "market": "receiving_receptions",
-   "bet": "Over 2.5 Receptions",
-   "side": "over",
-   "line": 2.5,
-   "price": -126,
-   "book": "pinnacle",
-   "edge": 0.048677533966456465,
-   "chance": 0.6061996578602618,
-   "rating": "Lean",
-   "first_price": -128,
-   "first_book": "prophetx",
-   "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|receiving_receptions|NE|mackhollins": {
    "game": "NE_KC",
@@ -48151,15 +48342,15 @@
    "bet": "Over 2.5 Receptions",
    "side": "over",
    "line": 2.5,
-   "price": -131,
-   "book": "novig",
-   "edge": 0.06006385777806511,
-   "chance": 0.6271634248776322,
+   "price": -130,
+   "book": "4cx",
+   "edge": 0.05005821170678104,
+   "chance": 0.6152756030111288,
    "rating": "Lean",
    "first_price": -144,
    "first_book": "fanduel",
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|receiving_receptions|NE|romeodoubs": {
    "game": "NE_KC",
@@ -48175,15 +48366,15 @@
    "bet": "Over 2.5 Receptions",
    "side": "over",
    "line": 2.5,
-   "price": 109,
+   "price": 107,
    "book": "novig",
-   "edge": 0.06990174502523067,
-   "chance": 0.5483706445467618,
+   "edge": 0.05234080024408522,
+   "chance": 0.5354325876836987,
    "rating": "Lean",
    "first_price": -103,
    "first_book": "novig",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|receiving_yards|NE|demariodouglas": {
    "game": "NE_KC",
@@ -48199,15 +48390,15 @@
    "bet": "Over 23.5 Rec Yds",
    "side": "over",
    "line": 23.5,
-   "price": 106,
+   "price": 105,
    "book": "pinnacle",
-   "edge": 0.05828503583214917,
-   "chance": 0.5437219290360327,
+   "edge": 0.04332036799476768,
+   "chance": 0.5311252460435482,
    "rating": "Lean",
    "first_price": 106,
    "first_book": "pinnacle",
    "first_seen": "2026-12-20T22:06Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|receiving_yards|NE|romeodoubs": {
    "game": "NE_KC",
@@ -48223,15 +48414,63 @@
    "bet": "Over 27.5 Rec Yds",
    "side": "over",
    "line": 27.5,
-   "price": -111,
-   "book": "betmgm",
-   "edge": 0.05346364612938326,
-   "chance": 0.5795299968402837,
+   "price": -108,
+   "book": "prophetx",
+   "edge": 0.05031919626892689,
+   "chance": 0.5695499654996962,
    "rating": "Lean",
    "first_price": -120,
    "first_book": "fliff",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
+  },
+  "NE_KC|rushing+receiving_yards|NE|rhamondrestevenson": {
+   "game": "NE_KC",
+   "game_id": "2026_15_NE_KC",
+   "week": 15,
+   "date": "2026-12-21",
+   "team": "NE",
+   "opp": "KC",
+   "name": "Rhamondre Stevenson",
+   "position": "RB",
+   "group": "rush",
+   "market": "rushing+receiving_yards",
+   "bet": "Under 75.5 Rush+Rec Yds",
+   "side": "under",
+   "line": 75.5,
+   "price": -114,
+   "book": "draftkings",
+   "edge": 0.045193716507935466,
+   "chance": 0.5779039968817672,
+   "rating": "Lean",
+   "first_price": -114,
+   "first_book": "draftkings",
+   "first_seen": "2026-12-21T06:16Z",
+   "last_seen": "2026-12-21T06:16Z"
+  },
+  "NE_KC|rushing_attempts|KC|kennethwalker": {
+   "game": "NE_KC",
+   "game_id": "2026_15_NE_KC",
+   "week": 15,
+   "date": "2026-12-21",
+   "team": "KC",
+   "opp": "NE",
+   "name": "Kenneth Walker III",
+   "position": "RB",
+   "group": "rush",
+   "market": "rushing_attempts",
+   "bet": "Over 19.5 Rush Att",
+   "side": "over",
+   "line": 19.5,
+   "price": -107,
+   "book": "novig",
+   "edge": 0.04223087882251497,
+   "chance": 0.5591390913829014,
+   "rating": "Lean",
+   "first_price": -107,
+   "first_book": "novig",
+   "first_seen": "2026-12-21T06:16Z",
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|rushing_attempts|NE|rhamondrestevenson": {
    "game": "NE_KC",
@@ -48247,15 +48486,39 @@
    "bet": "Under 14.5 Rush Att",
    "side": "under",
    "line": 14.5,
-   "price": -140,
-   "book": "fanduel",
-   "edge": 0.09722042052734425,
-   "chance": 0.6805537538606776,
+   "price": -119,
+   "book": "novig",
+   "edge": 0.10530063924703603,
+   "chance": 0.648679634680826,
    "rating": "Strong",
    "first_price": -105,
    "first_book": "fliff",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
+  },
+  "NE_KC|rushing_longestRush|KC|kennethwalker": {
+   "game": "NE_KC",
+   "game_id": "2026_15_NE_KC",
+   "week": 15,
+   "date": "2026-12-21",
+   "team": "KC",
+   "opp": "NE",
+   "name": "Kenneth Walker III",
+   "position": "RB",
+   "group": "rush",
+   "market": "rushing_longestRush",
+   "bet": "Over 15.5 Long Rush",
+   "side": "over",
+   "line": 15.5,
+   "price": -114,
+   "book": "draftkings",
+   "edge": 0.06389918726830257,
+   "chance": 0.5966094676421343,
+   "rating": "Lean",
+   "first_price": -114,
+   "first_book": "draftkings",
+   "first_seen": "2026-12-21T06:16Z",
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|rushing_longestRush|KC|patrickmahomes": {
    "game": "NE_KC",
@@ -48271,15 +48534,15 @@
    "bet": "Under 6.5 Long Rush",
    "side": "under",
    "line": 6.5,
-   "price": -115,
+   "price": -111,
    "book": "draftkings",
-   "edge": 0.04161429685182061,
-   "chance": 0.5764980177820531,
-   "rating": "Lean",
+   "edge": 0.08195047209760609,
+   "chance": 0.6080168228085066,
+   "rating": "Strong",
    "first_price": -115,
    "first_book": "draftkings",
    "first_seen": "2026-12-20T22:06Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|rushing_longestRush|NE|tommydevito": {
    "game": "NE_KC",
@@ -48295,15 +48558,39 @@
    "bet": "Under 9.5 Long Rush",
    "side": "under",
    "line": 9.5,
-   "price": -122,
-   "book": "fanduel",
-   "edge": 0.05266048989349381,
-   "chance": 0.6022100394430434,
+   "price": -119,
+   "book": "draftkings",
+   "edge": 0.0672667397168566,
+   "chance": 0.6106457351506466,
    "rating": "Lean",
    "first_price": 100,
    "first_book": "draftkings",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
+  },
+  "NE_KC|rushing_yards|KC|emmettjohnson": {
+   "game": "NE_KC",
+   "game_id": "2026_15_NE_KC",
+   "week": 15,
+   "date": "2026-12-21",
+   "team": "KC",
+   "opp": "NE",
+   "name": "Emmett Johnson",
+   "position": "RB",
+   "group": "rush",
+   "market": "rushing_yards",
+   "bet": "Over 11.5 Rush Yds",
+   "side": "over",
+   "line": 11.5,
+   "price": -108,
+   "book": "pinnacle",
+   "edge": 0.040196028658439076,
+   "chance": 0.5594267978892083,
+   "rating": "Lean",
+   "first_price": -108,
+   "first_book": "pinnacle",
+   "first_seen": "2026-12-21T06:16Z",
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_KC|rushing_yards|NE|rhamondrestevenson": {
    "game": "NE_KC",
@@ -48319,15 +48606,15 @@
    "bet": "Under 52.5 Rush Yds",
    "side": "under",
    "line": 52.5,
-   "price": -114,
+   "price": -113,
    "book": "fanduel",
-   "edge": 0.11542713911276081,
-   "chance": 0.6481374194865925,
+   "edge": 0.09332444666112838,
+   "chance": 0.623840878586011,
    "rating": "Strong",
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-20T22:06Z",
-   "last_seen": "2026-12-20T22:06Z"
+   "last_seen": "2026-12-21T06:16Z"
   },
   "NE_LAC|anytime_td|LAC|keandrelambertsmith": {
    "game": "NE_LAC",
@@ -50820,7 +51107,8 @@
    "first_price": 800,
    "first_book": "fanatics",
    "first_seen": "2026-12-15T14:23Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|anytime_td|NO|juwanjohnson": {
    "game": "NO_TB",
@@ -50844,7 +51132,8 @@
    "first_price": 600,
    "first_book": "draftkings",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|anytime_td|TB|bakermayfield": {
    "game": "NO_TB",
@@ -50868,7 +51157,8 @@
    "first_price": 575,
    "first_book": "betmgm",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|anytime_td|TB|emekaegbuka": {
    "game": "NO_TB",
@@ -50892,7 +51182,8 @@
    "first_price": 190,
    "first_book": "bally_bet",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|anytime_td|TB|tedhurst": {
    "game": "NO_TB",
@@ -50916,7 +51207,8 @@
    "first_price": 270,
    "first_book": "fanatics",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|anytime_td|TB|tezjohnson": {
    "game": "NO_TB",
@@ -50940,7 +51232,8 @@
    "first_price": 1100,
    "first_book": "draftkings",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|first_td|NO|alvinkamara": {
    "game": "NO_TB",
@@ -50964,7 +51257,8 @@
    "first_price": 5163,
    "first_book": null,
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|first_td|NO|devaughnvele": {
    "game": "NO_TB",
@@ -51012,7 +51306,8 @@
    "first_price": 852,
    "first_book": null,
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|first_td|TB|tedhurst": {
    "game": "NO_TB",
@@ -51036,7 +51331,8 @@
    "first_price": 1150,
    "first_book": null,
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|passing_attempts|TB|bakermayfield": {
    "game": "NO_TB",
@@ -51060,7 +51356,8 @@
    "first_price": 105,
    "first_book": "novig",
    "first_seen": "2026-12-19T17:39Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NO_TB|passing_interceptions|NO|spencerrattler": {
    "game": "NO_TB",
@@ -51084,7 +51381,8 @@
    "first_price": -132,
    "first_book": "caesars",
    "first_seen": "2026-12-17T13:34Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NO_TB|passing_longestCompletion|TB|bakermayfield": {
    "game": "NO_TB",
@@ -51108,7 +51406,8 @@
    "first_price": -114,
    "first_book": "caesars",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NO_TB|receiving_longestReception|NO|juwanjohnson": {
    "game": "NO_TB",
@@ -51132,7 +51431,8 @@
    "first_price": -110,
    "first_book": "fliff",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|receiving_receptions|NO|noahfant": {
    "game": "NO_TB",
@@ -51156,7 +51456,8 @@
    "first_price": 173,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T13:34Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NO_TB|receiving_receptions|TB|jalenmcmillan": {
    "game": "NO_TB",
@@ -51180,7 +51481,8 @@
    "first_price": -125,
    "first_book": "draftkings",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|receiving_yards|NO|noahfant": {
    "game": "NO_TB",
@@ -51204,7 +51506,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NO_TB|receiving_yards|TB|emekaegbuka": {
    "game": "NO_TB",
@@ -51228,7 +51531,8 @@
    "first_price": -105,
    "first_book": "novig",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NO_TB|receiving_yards|TB|tedhurst": {
    "game": "NO_TB",
@@ -51252,7 +51556,8 @@
    "first_price": -113,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T13:34Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NO_TB|rushing+receiving_yards|TB|joshwilliams": {
    "game": "NO_TB",
@@ -51276,7 +51581,8 @@
    "first_price": -113,
    "first_book": "fanduel",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|rushing+receiving_yards|TB|seantucker": {
    "game": "NO_TB",
@@ -51300,7 +51606,8 @@
    "first_price": -115,
    "first_book": "fanduel",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NO_TB|rushing_attempts|NO|travisetienne": {
    "game": "NO_TB",
@@ -51324,7 +51631,8 @@
    "first_price": 105,
    "first_book": "draftkings",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|rushing_attempts|TB|seantucker": {
    "game": "NO_TB",
@@ -51348,7 +51656,8 @@
    "first_price": 100,
    "first_book": "betmgm",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NO_TB|rushing_longestRush|NO|spencerrattler": {
    "game": "NO_TB",
@@ -51372,7 +51681,8 @@
    "first_price": -101,
    "first_book": "draftkings",
    "first_seen": "2026-12-19T17:39Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|rushing_longestRush|TB|bakermayfield": {
    "game": "NO_TB",
@@ -51396,7 +51706,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T12:44Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NO_TB|rushing_longestRush|TB|seantucker": {
    "game": "NO_TB",
@@ -51420,7 +51731,8 @@
    "first_price": -108,
    "first_book": "draftkings",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NO_TB|rushing_yards|NO|spencerrattler": {
    "game": "NO_TB",
@@ -51444,7 +51756,8 @@
    "first_price": -110,
    "first_book": "circa",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NO_TB|rushing_yards|TB|seantucker": {
    "game": "NO_TB",
@@ -51468,7 +51781,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-17T13:34Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NYG_HOU|anytime_td|HOU|jaylinnoel": {
    "game": "NYG_HOU",
@@ -54267,7 +54581,8 @@
    "first_price": 159,
    "first_book": "kalshi",
    "first_seen": "2026-12-17T06:20Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|first_td|ARI|treymcbride": {
    "game": "NYJ_ARI",
@@ -54291,7 +54606,8 @@
    "first_price": 1011,
    "first_book": null,
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|first_td|ARI|tylerallgeier": {
    "game": "NYJ_ARI",
@@ -54315,7 +54631,8 @@
    "first_price": 770,
    "first_book": null,
    "first_seen": "2026-12-18T22:38Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|passing_attempts|ARI|kedonslovis": {
    "game": "NYJ_ARI",
@@ -54339,7 +54656,8 @@
    "first_price": -106,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NYJ_ARI|passing_completions|ARI|kedonslovis": {
    "game": "NYJ_ARI",
@@ -54363,7 +54681,8 @@
    "first_price": -118,
    "first_book": "fanduel",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NYJ_ARI|passing_completions|NYJ|genosmith": {
    "game": "NYJ_ARI",
@@ -54387,7 +54706,8 @@
    "first_price": -119,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NYJ_ARI|passing_interceptions|ARI|kedonslovis": {
    "game": "NYJ_ARI",
@@ -54411,7 +54731,8 @@
    "first_price": 140,
    "first_book": "fanduel",
    "first_seen": "2026-12-17T06:20Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|passing_interceptions|NYJ|genosmith": {
    "game": "NYJ_ARI",
@@ -54435,7 +54756,8 @@
    "first_price": -141,
    "first_book": "draftkings",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|passing_yards|NYJ|genosmith": {
    "game": "NYJ_ARI",
@@ -54459,7 +54781,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|receiving_longestReception|ARI|treymcbride": {
    "game": "NYJ_ARI",
@@ -54483,7 +54806,8 @@
    "first_price": -108,
    "first_book": "draftkings",
    "first_seen": "2026-12-18T13:28Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|receiving_receptions|ARI|elijahhiggins": {
    "game": "NYJ_ARI",
@@ -54507,7 +54831,8 @@
    "first_price": 162,
    "first_book": "novig",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|receiving_receptions|ARI|harrisonwallace": {
    "game": "NYJ_ARI",
@@ -54531,7 +54856,8 @@
    "first_price": 134,
    "first_book": "fanduel",
    "first_seen": "2026-12-17T06:20Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NYJ_ARI|receiving_receptions|ARI|simifehoko": {
    "game": "NYJ_ARI",
@@ -54555,7 +54881,8 @@
    "first_price": -140,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NYJ_ARI|receiving_receptions|ARI|treymcbride": {
    "game": "NYJ_ARI",
@@ -54579,7 +54906,8 @@
    "first_price": -150,
    "first_book": "caesars",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NYJ_ARI|receiving_receptions|NYJ|adonaimitchell": {
    "game": "NYJ_ARI",
@@ -54603,7 +54931,8 @@
    "first_price": -119,
    "first_book": "novig",
    "first_seen": "2026-12-19T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NYJ_ARI|receiving_receptions|NYJ|garrettwilson": {
    "game": "NYJ_ARI",
@@ -54627,7 +54956,8 @@
    "first_price": -104,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NYJ_ARI|receiving_receptions|NYJ|kenyonsadiq": {
    "game": "NYJ_ARI",
@@ -54651,7 +54981,8 @@
    "first_price": 112,
    "first_book": "draftkings",
    "first_seen": "2026-12-17T22:37Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|receiving_yards|ARI|elijahhiggins": {
    "game": "NYJ_ARI",
@@ -54675,7 +55006,8 @@
    "first_price": -109,
    "first_book": "novig",
    "first_seen": "2026-12-20T12:50Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NYJ_ARI|receiving_yards|ARI|treymcbride": {
    "game": "NYJ_ARI",
@@ -54699,7 +55031,8 @@
    "first_price": -114,
    "first_book": "caesars",
    "first_seen": "2026-12-17T06:20Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|receiving_yards|NYJ|adonaimitchell": {
    "game": "NYJ_ARI",
@@ -54723,7 +55056,8 @@
    "first_price": -109,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|receiving_yards|NYJ|garrettwilson": {
    "game": "NYJ_ARI",
@@ -54747,7 +55081,8 @@
    "first_price": -114,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|receiving_yards|NYJ|kenyonsadiq": {
    "game": "NYJ_ARI",
@@ -54771,7 +55106,8 @@
    "first_price": -108,
    "first_book": "draftkings",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|rushing_attempts|ARI|tylerallgeier": {
    "game": "NYJ_ARI",
@@ -54795,7 +55131,8 @@
    "first_price": -106,
    "first_book": "fanduel",
    "first_seen": "2026-12-19T21:52Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_ARI|rushing_attempts|NYJ|breecehall": {
    "game": "NYJ_ARI",
@@ -54819,7 +55156,8 @@
    "first_price": -102,
    "first_book": "fanduel",
    "first_seen": "2026-12-16T21:41Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 1
   },
   "NYJ_ARI|rushing_yards|ARI|tylerallgeier": {
    "game": "NYJ_ARI",
@@ -54843,7 +55181,8 @@
    "first_price": -103,
    "first_book": "novig",
    "first_seen": "2026-12-20T05:40Z",
-   "last_seen": "2026-12-20T12:50Z"
+   "last_seen": "2026-12-20T12:50Z",
+   "won": 0
   },
   "NYJ_KC|anytime_td|KC|kennethwalker": {
    "game": "NYJ_KC",
