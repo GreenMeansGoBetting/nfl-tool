@@ -35360,6 +35360,11 @@
     "hard_rock"
    ]
   },
+  "result": {
+   "scorer": "5082206",
+   "team": "MIL",
+   "tip": "MIL"
+  },
   "tip_home": 0.762
  },
  "401910158": {
@@ -35579,7 +35584,7 @@
    ],
    "3908809": [
     "Donovan Mitchell",
-    0.123,
+    0.122,
     null,
     false,
     null
@@ -35627,7 +35632,7 @@
     null
    ]
   },
-  "tip_home": 0.569
+  "tip_home": 0.568
  },
  "401910161": {
   "away": "SAC",
@@ -35736,14 +35741,14 @@
   "players": {
    "3064514": [
     "Julius Randle",
-    0.095,
+    0.094,
     null,
     false,
     null
    ],
    "4279888": [
     "Ja Morant",
-    0.14,
+    0.141,
     null,
     false,
     null
@@ -36072,12 +36077,12 @@
     null
    ]
   },
-  "tip_home": 0.389
+  "tip_home": 0.388
  },
  "401910166": {
   "away": "MIL",
   "date": "2026-12-21",
-  "first_home": 0.562,
+  "first_home": 0.557,
   "home": "SA",
   "jumpers": [
    [
@@ -36092,14 +36097,14 @@
   "players": {
    "3134907": [
     "Kyle Kuzma",
-    0.071,
+    0.07,
     null,
     false,
     null
    ],
    "4395630": [
     "Devin Vassell",
-    0.091,
+    0.09,
     null,
     false,
     null
@@ -36113,60 +36118,60 @@
    ],
    "4591725": [
     "Ryan Rollins",
-    0.084,
+    0.083,
     null,
     false,
     null
    ],
    "4592479": [
     "Julian Champagnie",
-    0.113,
+    0.112,
     null,
     false,
     null
    ],
    "4845367": [
     "Stephon Castle",
-    0.099,
+    0.098,
     null,
     false,
     null
    ],
    "5037871": [
     "Dylan Harper",
-    0.088,
+    0.087,
     null,
     false,
     null
    ],
    "5082206": [
     "Brayden Burries",
-    0.103,
+    0.11,
     null,
     false,
     null
    ],
    "5104157": [
     "Victor Wembanyama",
-    0.149,
+    0.148,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.096,
+    0.094,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.686
+  "tip_home": 0.672
  },
  "401910167": {
   "away": "IND",
   "date": "2026-12-21",
-  "first_home": 0.528,
+  "first_home": 0.529,
   "home": "LAL",
   "jumpers": [
    [
@@ -36250,7 +36255,7 @@
     null
    ]
   },
-  "tip_home": 0.585
+  "tip_home": 0.586
  },
  "401910168": {
   "away": "DEN",
@@ -36339,7 +36344,7 @@
     null
    ]
   },
-  "tip_home": 0.536
+  "tip_home": 0.537
  },
  "401910169": {
   "away": "TOR",
@@ -36522,7 +36527,7 @@
  "401910171": {
   "away": "DAL",
   "date": "2026-12-22",
-  "first_home": 0.476,
+  "first_home": 0.527,
   "home": "GS",
   "jumpers": [
    [
@@ -36530,83 +36535,83 @@
     "Daniel Gafford"
    ],
    [
-    "5175737",
-    "Yaxel Lendeborg"
+    "4397886",
+    "Charles Bassey"
    ]
   ],
   "players": {
-   "2990969": [
-    "Georges Niang",
-    0.084,
-    null,
-    false,
-    null
-   ],
    "3138160": [
     "Caleb Martin",
-    0.076,
+    0.069,
     null,
     false,
     null
    ],
    "3975": [
     "Stephen Curry",
-    0.107,
+    0.116,
     null,
     false,
     null
    ],
    "4278049": [
     "Daniel Gafford",
-    0.096,
+    0.086,
+    null,
+    false,
+    null
+   ],
+   "4397886": [
+    "Charles Bassey",
+    0.1,
     null,
     false,
     null
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.105,
+    0.114,
     null,
     false,
     null
    ],
    "4997536": [
     "Gui Santos",
-    0.077,
+    0.082,
     null,
     false,
     null
    ],
    "5041939": [
     "Cooper Flagg",
-    0.136,
+    0.123,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.085,
+    0.093,
     null,
     false,
     null
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.084,
+    0.076,
     null,
     false,
     null
    ],
    "6442": [
     "Kyrie Irving",
-    0.111,
+    0.1,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.429
+  "tip_home": 0.58
  },
  "401937079": {
   "away": "BOS",
