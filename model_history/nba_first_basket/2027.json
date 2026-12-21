@@ -35271,7 +35271,7 @@
   "players": {
    "3134907": [
     "Kyle Kuzma",
-    0.087,
+    0.095,
     850,
     false,
     "fanduel"
@@ -35290,18 +35290,18 @@
     false,
     null
    ],
-   "4395725": [
-    "Tyler Herro",
-    0.142,
-    550,
+   "4397233": [
+    "Pete Nance",
+    0.09,
+    null,
     false,
-    "fanduel"
+    null
    ],
    "4591725": [
     "Ryan Rollins",
-    0.1,
+    0.112,
     920,
-    false,
+    true,
     "draftkings"
    ],
    "4709138": [
@@ -35320,14 +35320,14 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.12,
+    0.138,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.114,
+    0.128,
     700,
     false,
     "thescore"
@@ -36072,7 +36072,7 @@
   "players": {
    "3134907": [
     "Kyle Kuzma",
-    0.063,
+    0.07,
     null,
     false,
     null
@@ -36084,16 +36084,16 @@
     false,
     null
    ],
-   "4395725": [
-    "Tyler Herro",
-    0.104,
+   "4397233": [
+    "Pete Nance",
+    0.066,
     null,
     false,
     null
    ],
    "4591725": [
     "Ryan Rollins",
-    0.073,
+    0.082,
     null,
     false,
     null
@@ -36121,7 +36121,7 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.088,
+    0.101,
     null,
     false,
     null
@@ -36135,7 +36135,7 @@
    ],
    "5105623": [
     "Kel'el Ware",
-    0.084,
+    0.094,
     null,
     false,
     null

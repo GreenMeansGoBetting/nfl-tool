@@ -48837,7 +48837,7 @@
     false,
     13.5,
     100,
-    "pinnacle"
+    "fanduel"
    ],
    [
     "3908845",
@@ -48848,8 +48848,8 @@
     "under",
     false,
     12.5,
-    -109,
-    "prophetx"
+    -110,
+    "draftkings"
    ],
    [
     "4065648",
@@ -48864,6 +48864,18 @@
     "draftkings"
    ],
    [
+    "4065804",
+    "Sam Hauser",
+    "BOS",
+    "DET",
+    -0.1193,
+    "under",
+    false,
+    6.5,
+    -145,
+    "fliff"
+   ],
+   [
     "4066354",
     "Payton Pritchard",
     "BOS",
@@ -48872,7 +48884,7 @@
     "under",
     false,
     13.5,
-    -112,
+    -108,
     "prophetx"
    ],
    [
@@ -48920,8 +48932,8 @@
     "under",
     true,
     10.5,
-    100,
-    "fanduel"
+    -101,
+    "novig"
    ]
   ],
   "threes": [
@@ -48970,8 +48982,8 @@
     "under",
     true,
     2.5,
-    -122,
-    "fanduel"
+    -121,
+    "draftkings"
    ],
    [
     "4277951",
@@ -48982,7 +48994,7 @@
     "under",
     true,
     0.5,
-    164,
+    162,
     "fanduel"
    ],
    [
@@ -49007,7 +49019,7 @@
     true,
     1.5,
     -145,
-    "draftkings"
+    "novig"
    ]
   ]
  },
@@ -49036,8 +49048,8 @@
     "over",
     false,
     1.5,
-    125,
-    "caesars"
+    124,
+    "novig"
    ],
    [
     "5175737",
@@ -49091,7 +49103,7 @@
     "over",
     false,
     1.5,
-    107,
+    109,
     "novig"
    ],
    [
