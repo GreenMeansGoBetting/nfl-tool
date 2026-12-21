@@ -36037,13 +36037,6 @@
     false,
     "fanduel"
    ],
-   "4433083": [
-    "Cam Spencer",
-    0.103,
-    600,
-    false,
-    "fanduel"
-   ],
    "4437244": [
     "Jalen Green",
     0.096,
@@ -36053,28 +36046,35 @@
    ],
    "4594326": [
     "Kris Murray",
-    0.08,
+    0.078,
     1000,
     false,
     "thescore"
    ],
    "4600663": [
     "Zach Edey",
-    0.108,
+    0.102,
     600,
     false,
     "fanduel"
    ],
    "4903027": [
     "Cedric Coward",
-    0.123,
+    0.117,
     532,
     false,
     "draftkings"
    ],
+   "5041935": [
+    "Cameron Boozer",
+    0.124,
+    null,
+    false,
+    null
+   ],
    "5112087": [
     "Jaylen Wells",
-    0.101,
+    0.096,
     930,
     false,
     "draftkings"
@@ -37366,23 +37366,16 @@
     false,
     null
    ],
-   "4433083": [
-    "Cam Spencer",
-    0.091,
-    null,
-    false,
-    null
-   ],
    "4594326": [
     "Kris Murray",
-    0.071,
+    0.069,
     null,
     false,
     null
    ],
    "4600663": [
     "Zach Edey",
-    0.096,
+    0.09,
     null,
     false,
     null
@@ -37396,7 +37389,14 @@
    ],
    "4903027": [
     "Cedric Coward",
-    0.109,
+    0.103,
+    null,
+    false,
+    null
+   ],
+   "5041935": [
+    "Cameron Boozer",
+    0.11,
     null,
     false,
     null
@@ -37410,7 +37410,7 @@
    ],
    "5112087": [
     "Jaylen Wells",
-    0.089,
+    0.084,
     null,
     false,
     null
