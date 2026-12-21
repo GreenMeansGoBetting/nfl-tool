@@ -35594,7 +35594,7 @@
    ],
    "3908809": [
     "Donovan Mitchell",
-    0.122,
+    0.123,
     700,
     false,
     "fanduel"
@@ -35608,7 +35608,7 @@
    ],
    "3992": [
     "James Harden",
-    0.09,
+    0.091,
     920,
     false,
     "draftkings"
@@ -35620,19 +35620,19 @@
     false,
     "hard_rock"
    ],
+   "4066757": [
+    "Sam Merrill",
+    0.08,
+    1000,
+    false,
+    "thescore"
+   ],
    "4432158": [
     "Evan Mobley",
     0.113,
     540,
     false,
     "fliff"
-   ],
-   "4576087": [
-    "Peyton Watson",
-    0.082,
-    null,
-    false,
-    null
    ],
    "6585": [
     "Andre Drummond",
@@ -36813,14 +36813,14 @@
   "players": {
    "3908809": [
     "Donovan Mitchell",
-    0.123,
+    0.124,
     null,
     false,
     null
    ],
    "3992": [
     "James Harden",
-    0.09,
+    0.092,
     null,
     false,
     null
@@ -36828,6 +36828,13 @@
    "4066328": [
     "Jarrett Allen",
     0.095,
+    null,
+    false,
+    null
+   ],
+   "4066757": [
+    "Sam Merrill",
+    0.081,
     null,
     false,
     null
@@ -36842,13 +36849,6 @@
    "4432158": [
     "Evan Mobley",
     0.114,
-    null,
-    false,
-    null
-   ],
-   "4576087": [
-    "Peyton Watson",
-    0.083,
     null,
     false,
     null
