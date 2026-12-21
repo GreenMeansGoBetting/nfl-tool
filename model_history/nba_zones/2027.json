@@ -49192,6 +49192,524 @@
    ]
   ]
  },
+ "401910159": {
+  "date": "2026-12-21",
+  "points": [
+   [
+    "4433249",
+    "Moussa Diabate",
+    "CHA",
+    "PHI",
+    0.0801,
+    "over",
+    false,
+    9.5,
+    105,
+    "novig"
+   ],
+   [
+    "4433287",
+    "Brandon Miller",
+    "CHA",
+    "PHI",
+    -0.0743,
+    "under",
+    false,
+    19.5,
+    -122,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "4396971",
+    "Naz Reid",
+    "CHA",
+    "PHI",
+    -0.0729,
+    "under",
+    false,
+    1.5,
+    130,
+    "fliff"
+   ],
+   [
+    "4431678",
+    "Tyrese Maxey",
+    "PHI",
+    "CHA",
+    0.1341,
+    "over",
+    true,
+    2.5,
+    -115,
+    "caesars"
+   ],
+   [
+    "4433287",
+    "Brandon Miller",
+    "CHA",
+    "PHI",
+    -0.0826,
+    "under",
+    false,
+    2.5,
+    104,
+    "fanduel"
+   ],
+   [
+    "5124612",
+    "VJ Edgecombe",
+    "PHI",
+    "CHA",
+    0.0847,
+    "over",
+    false,
+    1.5,
+    109,
+    "novig"
+   ]
+  ]
+ },
+ "401910160": {
+  "date": "2026-12-21",
+  "points": [
+   [
+    "3908809",
+    "Donovan Mitchell",
+    "CLE",
+    "NY",
+    -0.0723,
+    "under",
+    false,
+    25.5,
+    -125,
+    "fanduel"
+   ],
+   [
+    "4066757",
+    "Sam Merrill",
+    "CLE",
+    "NY",
+    -0.0668,
+    "under",
+    false,
+    9.5,
+    -106,
+    "fanduel"
+   ],
+   [
+    "4277869",
+    "Jose Alvarado",
+    "NY",
+    "CLE",
+    0.057,
+    "over",
+    false,
+    6.5,
+    -110,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "3062679",
+    "Josh Hart",
+    "NY",
+    "CLE",
+    0.0674,
+    "over",
+    false,
+    1.5,
+    103,
+    "caesars"
+   ],
+   [
+    "3136195",
+    "Karl-Anthony Towns",
+    "NY",
+    "CLE",
+    0.3719,
+    "over",
+    true,
+    1.5,
+    -134,
+    "novig"
+   ],
+   [
+    "4066757",
+    "Sam Merrill",
+    "CLE",
+    "NY",
+    -0.0554,
+    "under",
+    false,
+    2.5,
+    -173,
+    "caesars"
+   ],
+   [
+    "4432158",
+    "Evan Mobley",
+    "CLE",
+    "NY",
+    -0.091,
+    "under",
+    false,
+    1.5,
+    -152,
+    "caesars"
+   ],
+   [
+    "4576087",
+    "Peyton Watson",
+    "CLE",
+    "NY",
+    -0.076,
+    "under",
+    false,
+    1.5,
+    -159,
+    "caesars"
+   ]
+  ]
+ },
+ "401910161": {
+  "date": "2026-12-21",
+  "points": [],
+  "threes": []
+ },
+ "401910162": {
+  "date": "2026-12-21",
+  "points": [
+   [
+    "4397688",
+    "Trey Murphy III",
+    "BKN",
+    "POR",
+    -0.1217,
+    "under",
+    true,
+    16.5,
+    -115,
+    "fliff"
+   ],
+   [
+    "4431736",
+    "Toumani Camara",
+    "POR",
+    "BKN",
+    0.06,
+    "over",
+    false,
+    13.5,
+    -120,
+    "fliff"
+   ],
+   [
+    "5101761",
+    "Mikel Brown Jr.",
+    "BKN",
+    "POR",
+    -0.0613,
+    "under",
+    false,
+    18.5,
+    -125,
+    "fliff"
+   ],
+   [
+    "5175643",
+    "Egor Demin",
+    "BKN",
+    "POR",
+    -0.1175,
+    "under",
+    false,
+    10.5,
+    -115,
+    "fliff"
+   ]
+  ],
+  "threes": [
+   [
+    "4397688",
+    "Trey Murphy III",
+    "BKN",
+    "POR",
+    -0.1372,
+    "under",
+    true,
+    2.5,
+    -110,
+    "fliff"
+   ],
+   [
+    "4431736",
+    "Toumani Camara",
+    "POR",
+    "BKN",
+    0.06,
+    "over",
+    false,
+    3.5,
+    -115,
+    "fliff"
+   ],
+   [
+    "4683021",
+    "Deni Avdija",
+    "POR",
+    "BKN",
+    0.0605,
+    "over",
+    false,
+    2.5,
+    125,
+    "fliff"
+   ],
+   [
+    "5101761",
+    "Mikel Brown Jr.",
+    "BKN",
+    "POR",
+    -0.1359,
+    "under",
+    true,
+    2.5,
+    110,
+    "fliff"
+   ],
+   [
+    "5175643",
+    "Egor Demin",
+    "BKN",
+    "POR",
+    -0.158,
+    "under",
+    true,
+    1.5,
+    125,
+    "fliff"
+   ]
+  ]
+ },
+ "401910163": {
+  "date": "2026-12-21",
+  "points": [
+   [
+    "2595516",
+    "Norman Powell",
+    "CHI",
+    "MIA",
+    0.0704,
+    "over",
+    false,
+    22.5,
+    -105,
+    "novig"
+   ],
+   [
+    "4278053",
+    "Davion Mitchell",
+    "MIA",
+    "CHI",
+    0.0776,
+    "over",
+    false,
+    13.5,
+    -122,
+    "pinnacle"
+   ],
+   [
+    "4431687",
+    "Patrick Williams",
+    "CHI",
+    "MIA",
+    -0.052,
+    "under",
+    false,
+    6.5,
+    -114,
+    "fanduel"
+   ],
+   [
+    "4711294",
+    "Matas Buzelis",
+    "CHI",
+    "MIA",
+    -0.056,
+    "under",
+    false,
+    15.5,
+    -116,
+    "prophetx"
+   ],
+   [
+    "4871145",
+    "Josh Giddey",
+    "CHI",
+    "MIA",
+    0.0761,
+    "over",
+    false,
+    10.5,
+    -133,
+    "prophetx"
+   ]
+  ],
+  "threes": [
+   [
+    "2595516",
+    "Norman Powell",
+    "CHI",
+    "MIA",
+    0.1189,
+    "over",
+    false,
+    2.5,
+    -107,
+    "novig"
+   ],
+   [
+    "4601025",
+    "Pelle Larsson",
+    "MIA",
+    "CHI",
+    -0.2034,
+    "under",
+    true,
+    0.5,
+    164,
+    "fanduel"
+   ],
+   [
+    "4871145",
+    "Josh Giddey",
+    "CHI",
+    "MIA",
+    0.1364,
+    "over",
+    true,
+    1.5,
+    137,
+    "novig"
+   ]
+  ]
+ },
+ "401910164": {
+  "date": "2026-12-21",
+  "points": [
+   [
+    "3032976",
+    "Rudy Gobert",
+    "MIN",
+    "PHX",
+    0.0559,
+    "over",
+    false,
+    10.5,
+    -115,
+    "fliff"
+   ],
+   [
+    "5203685",
+    "Khaman Maluach",
+    "PHX",
+    "MIN",
+    -0.0526,
+    "under",
+    false,
+    8.5,
+    -122,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "3155526",
+    "Dillon Brooks",
+    "PHX",
+    "MIN",
+    -0.0971,
+    "under",
+    false,
+    1.5,
+    -111,
+    "draftkings"
+   ],
+   [
+    "4066383",
+    "Miles Bridges",
+    "PHX",
+    "MIN",
+    -0.1212,
+    "under",
+    true,
+    1.5,
+    -113,
+    "draftkings"
+   ],
+   [
+    "5203685",
+    "Khaman Maluach",
+    "PHX",
+    "MIN",
+    -0.1776,
+    "under",
+    true,
+    0.5,
+    -960,
+    "draftkings"
+   ]
+  ]
+ },
+ "401910165": {
+  "date": "2026-12-21",
+  "points": [],
+  "threes": []
+ },
+ "401910166": {
+  "date": "2026-12-21",
+  "points": [],
+  "threes": []
+ },
+ "401910167": {
+  "date": "2026-12-21",
+  "points": [
+   [
+    "4433136",
+    "Walker Kessler",
+    "LAL",
+    "IND",
+    -0.1574,
+    "under",
+    true,
+    10.5,
+    -108,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "4397014",
+    "Quentin Grimes",
+    "LAL",
+    "IND",
+    0.1214,
+    "over",
+    true,
+    1.5,
+    -137,
+    "novig"
+   ]
+  ]
+ },
+ "401910168": {
+  "date": "2026-12-21",
+  "points": [],
+  "threes": []
+ },
  "401937079": {
   "date": "2026-12-08",
   "points": [
