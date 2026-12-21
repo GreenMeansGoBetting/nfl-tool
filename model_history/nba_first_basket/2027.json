@@ -35751,7 +35751,7 @@
   "players": {
    "3064514": [
     "Julius Randle",
-    0.094,
+    0.1,
     650,
     false,
     "draftkings"
@@ -35763,13 +35763,6 @@
     false,
     "draftkings"
    ],
-   "4397688": [
-    "Trey Murphy III",
-    0.092,
-    1000,
-    false,
-    "thescore"
-   ],
    "4431736": [
     "Toumani Camara",
     0.086,
@@ -35779,7 +35772,7 @@
    ],
    "4432194": [
     "Day'Ron Sharpe",
-    0.075,
+    0.08,
     1040,
     false,
     "draftkings"
@@ -35791,19 +35784,19 @@
     false,
     "fanduel"
    ],
+   "4712896": [
+    "Noah Clowney",
+    0.096,
+    null,
+    false,
+    null
+   ],
    "5081727": [
     "Sidy Cissoko",
     0.084,
     null,
     false,
     null
-   ],
-   "5101761": [
-    "Mikel Brown Jr.",
-    0.095,
-    900,
-    false,
-    "draftkings"
    ],
    "5105565": [
     "Donovan Clingan",
@@ -35814,10 +35807,17 @@
    ],
    "5107173": [
     "Danny Wolf",
-    0.062,
+    0.064,
     1420,
     false,
     "draftkings"
+   ],
+   "5175643": [
+    "Egor Demin",
+    0.079,
+    null,
+    false,
+    null
    ]
   },
   "tip_home": 0.306
@@ -36991,7 +36991,7 @@
   "players": {
    "3064514": [
     "Julius Randle",
-    0.108,
+    0.115,
     null,
     false,
     null
@@ -37003,16 +37003,9 @@
     false,
     null
    ],
-   "4397688": [
-    "Trey Murphy III",
-    0.105,
-    null,
-    false,
-    null
-   ],
    "4432194": [
     "Day'Ron Sharpe",
-    0.086,
+    0.092,
     null,
     false,
     null
@@ -37020,6 +37013,13 @@
    "4592479": [
     "Julian Champagnie",
     0.121,
+    null,
+    false,
+    null
+   ],
+   "4712896": [
+    "Noah Clowney",
+    0.11,
     null,
     false,
     null
@@ -37045,16 +37045,16 @@
     false,
     null
    ],
-   "5101761": [
-    "Mikel Brown Jr.",
-    0.109,
+   "5107173": [
+    "Danny Wolf",
+    0.073,
     null,
     false,
     null
    ],
-   "5107173": [
-    "Danny Wolf",
-    0.071,
+   "5175643": [
+    "Egor Demin",
+    0.09,
     null,
     false,
     null
