@@ -35936,30 +35936,23 @@
    ],
    "3136193": [
     "Devin Booker",
-    0.113,
+    0.117,
     650,
-    false,
-    "bet365"
-   ],
-   "3155526": [
-    "Dillon Brooks",
-    0.079,
-    900,
     false,
     "bet365"
    ],
    "3907497": [
     "Dejounte Murray",
-    0.068,
+    0.072,
     1020,
     false,
     "draftkings"
    ],
    "4066383": [
     "Miles Bridges",
-    0.094,
+    0.097,
     1060,
-    false,
+    true,
     "draftkings"
    ],
    "4397002": [
@@ -35992,10 +35985,17 @@
    ],
    "4601023": [
     "Oso Ighodaro",
-    0.067,
+    0.069,
     null,
     false,
     null
+   ],
+   "5203685": [
+    "Khaman Maluach",
+    0.065,
+    1200,
+    false,
+    "hard_rock"
    ]
   },
   "tip_home": 0.687
@@ -36109,23 +36109,16 @@
     false,
     null
    ],
-   "3134907": [
-    "Kyle Kuzma",
-    0.073,
-    1300,
+   "4397233": [
+    "Pete Nance",
+    0.079,
+    null,
     false,
-    "bet365"
-   ],
-   "4395725": [
-    "Tyler Herro",
-    0.12,
-    950,
-    true,
-    "bet365"
+    null
    ],
    "4591725": [
     "Ryan Rollins",
-    0.084,
+    0.091,
     1100,
     false,
     "fanduel"
@@ -36160,17 +36153,24 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.108,
+    0.115,
     1200,
     true,
     "fanduel"
    ],
    "5105623": [
     "Kel'el Ware",
-    0.095,
+    0.102,
     1000,
-    false,
+    true,
     "fanduel"
+   ],
+   "5164559": [
+    "Nate Ament",
+    0.093,
+    null,
+    false,
+    null
    ]
   },
   "tip_home": 0.5
@@ -37441,23 +37441,16 @@
     false,
     null
    ],
-   "3134907": [
-    "Kyle Kuzma",
-    0.075,
-    null,
-    false,
-    null
-   ],
-   "4395725": [
-    "Tyler Herro",
-    0.124,
-    null,
-    false,
-    null
-   ],
    "4397002": [
     "Ayo Dosunmu",
     0.089,
+    null,
+    false,
+    null
+   ],
+   "4397233": [
+    "Pete Nance",
+    0.082,
     null,
     false,
     null
@@ -37485,21 +37478,28 @@
    ],
    "4591725": [
     "Ryan Rollins",
-    0.087,
+    0.094,
     null,
     false,
     null
    ],
    "5082206": [
     "Brayden Burries",
-    0.112,
+    0.119,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.099,
+    0.106,
+    null,
+    false,
+    null
+   ],
+   "5164559": [
+    "Nate Ament",
+    0.096,
     null,
     false,
     null
@@ -37621,7 +37621,7 @@
    ],
    "3136193": [
     "Devin Booker",
-    0.115,
+    0.119,
     null,
     false,
     null
@@ -37633,16 +37633,9 @@
     false,
     null
    ],
-   "3155526": [
-    "Dillon Brooks",
-    0.08,
-    null,
-    false,
-    null
-   ],
    "3907497": [
     "Dejounte Murray",
-    0.07,
+    0.073,
     null,
     false,
     null
@@ -37656,7 +37649,7 @@
    ],
    "4066383": [
     "Miles Bridges",
-    0.096,
+    0.099,
     null,
     false,
     null
@@ -37677,7 +37670,14 @@
    ],
    "4601023": [
     "Oso Ighodaro",
-    0.068,
+    0.07,
+    null,
+    false,
+    null
+   ],
+   "5203685": [
+    "Khaman Maluach",
+    0.066,
     null,
     false,
     null

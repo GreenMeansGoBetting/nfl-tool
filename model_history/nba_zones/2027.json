@@ -49203,8 +49203,8 @@
     0.0685,
     "over",
     false,
-    16.5,
-    -126,
+    17.5,
+    101,
     "novig"
    ],
    [
@@ -49216,7 +49216,7 @@
     "over",
     false,
     18.5,
-    -112,
+    -114,
     "novig"
    ],
    [
@@ -49224,7 +49224,7 @@
     "Grant Williams",
     "CHA",
     "PHI",
-    -0.1023,
+    -0.1053,
     "under",
     false,
     6.5,
@@ -49248,11 +49248,11 @@
     "Moussa Diabate",
     "CHA",
     "PHI",
-    0.0628,
+    0.0687,
     "over",
     false,
     9.5,
-    105,
+    107,
     "novig"
    ],
    [
@@ -49260,7 +49260,7 @@
     "Brandon Miller",
     "CHA",
     "PHI",
-    -0.0596,
+    -0.0624,
     "under",
     false,
     19.5,
@@ -49276,7 +49276,7 @@
     "over",
     false,
     6.5,
-    -103,
+    -105,
     "novig"
    ]
   ],
@@ -49286,7 +49286,7 @@
     "Grant Williams",
     "CHA",
     "PHI",
-    -0.1315,
+    -0.1347,
     "under",
     true,
     1.5,
@@ -49302,7 +49302,7 @@
     "over",
     true,
     1.5,
-    -112,
+    -116,
     "novig"
    ],
    [
@@ -49314,7 +49314,7 @@
     "over",
     true,
     2.5,
-    109,
+    112,
     "novig"
    ],
    [
@@ -49326,7 +49326,7 @@
     "over",
     false,
     1.5,
-    116,
+    115,
     "prophetx"
    ]
   ]
@@ -49363,7 +49363,7 @@
     "Sam Merrill",
     "CLE",
     "NY",
-    -0.0597,
+    -0.0595,
     "under",
     false,
     9.5,
@@ -49377,7 +49377,7 @@
     "Karl-Anthony Towns",
     "NY",
     "CLE",
-    0.3348,
+    0.334,
     "over",
     true,
     1.5,
@@ -49389,7 +49389,7 @@
     "Evan Mobley",
     "CLE",
     "NY",
-    -0.09,
+    -0.0898,
     "under",
     false,
     1.5,
@@ -49401,11 +49401,11 @@
     "Peyton Watson",
     "CLE",
     "NY",
-    -0.0672,
+    -0.067,
     "under",
     false,
     1.5,
-    -168,
+    -172,
     "novig"
    ]
   ]
@@ -49418,7 +49418,7 @@
     "Domantas Sabonis",
     "SAC",
     "ORL",
-    -0.0653,
+    -0.0654,
     "under",
     false,
     12.5,
@@ -49434,8 +49434,8 @@
     "over",
     false,
     13.5,
-    -106,
-    "prophetx"
+    -103,
+    "draftkings"
    ],
    [
     "4397140",
@@ -49446,7 +49446,7 @@
     "over",
     false,
     12.5,
-    -112,
+    -113,
     "prophetx"
    ]
   ],
@@ -49460,7 +49460,7 @@
     "over",
     false,
     2.5,
-    103,
+    105,
     "novig"
    ],
    [
@@ -49468,7 +49468,7 @@
     "Wendell Carter Jr.",
     "ORL",
     "SAC",
-    -0.1471,
+    -0.1476,
     "under",
     true,
     0.5,
@@ -49509,7 +49509,7 @@
     "Danny Wolf",
     "BKN",
     "POR",
-    -0.0627,
+    -0.0626,
     "under",
     false,
     8.5,
@@ -49525,7 +49525,7 @@
     "under",
     false,
     14.5,
-    -112,
+    -119,
     "novig"
    ]
   ],
@@ -49535,9 +49535,9 @@
     "Donovan Clingan",
     "POR",
     "BKN",
-    -0.1196,
+    -0.1201,
     "under",
-    false,
+    true,
     0.5,
     105,
     "draftkings"
@@ -49551,8 +49551,8 @@
     "under",
     true,
     2.5,
-    -143,
-    "caesars"
+    -135,
+    "betmgm"
    ]
   ]
  },
@@ -49626,7 +49626,7 @@
     "Pelle Larsson",
     "MIA",
     "CHI",
-    -0.1992,
+    -0.1991,
     "under",
     true,
     0.5,
@@ -49655,61 +49655,49 @@
     "Rudy Gobert",
     "MIN",
     "PHX",
-    0.0717,
+    0.0715,
     "over",
     false,
     10.5,
     103,
-    "prophetx"
+    "novig"
    ],
    [
     "3155526",
     "Dillon Brooks",
     "PHX",
     "MIN",
-    -0.0812,
+    -0.0777,
     "under",
     false,
     16.5,
-    -108,
-    "draftkings"
+    -300,
+    "4cx"
    ],
    [
     "4066383",
     "Miles Bridges",
     "PHX",
     "MIN",
-    -0.0531,
+    -0.0532,
     "under",
     false,
     15.5,
-    -110,
-    "betmgm"
+    -107,
+    "novig"
    ]
   ],
   "threes": [
    [
-    "3155526",
-    "Dillon Brooks",
-    "PHX",
-    "MIN",
-    -0.1339,
-    "under",
-    true,
-    1.5,
-    115,
-    "betmgm"
-   ],
-   [
     "4066383",
     "Miles Bridges",
     "PHX",
     "MIN",
-    -0.1527,
+    -0.1534,
     "under",
     true,
     1.5,
-    -107,
+    -105,
     "novig"
    ],
    [
@@ -49729,12 +49717,12 @@
     "Khaman Maluach",
     "PHX",
     "MIN",
-    -0.1111,
+    -0.1094,
     "under",
     false,
     0.5,
-    -940,
-    "draftkings"
+    -1042,
+    "novig"
    ]
   ]
  },
@@ -49746,7 +49734,7 @@
     "Michael Porter Jr.",
     "NO",
     "MEM",
-    -0.1542,
+    -0.1541,
     "under",
     true,
     17.5,
@@ -49770,7 +49758,7 @@
     "Zach Edey",
     "MEM",
     "NO",
-    0.1528,
+    0.1525,
     "over",
     true,
     10.5,
@@ -49796,7 +49784,7 @@
     "Michael Porter Jr.",
     "NO",
     "MEM",
-    -0.1986,
+    -0.1984,
     "under",
     true,
     2.5,
@@ -49808,7 +49796,7 @@
     "Zion Williamson",
     "NO",
     "MEM",
-    -0.2049,
+    -0.2047,
     "under",
     true,
     0.5,
@@ -49820,12 +49808,12 @@
     "Isaiah Stewart",
     "MEM",
     "NO",
-    -0.2095,
+    -0.2099,
     "under",
     true,
     0.5,
-    -101,
-    "novig"
+    -105,
+    "fliff"
    ],
    [
     "4433083",
@@ -49844,11 +49832,11 @@
     "Derik Queen",
     "NO",
     "MEM",
-    0.1469,
+    0.1462,
     "over",
     true,
     0.5,
-    189,
+    187,
     "prophetx"
    ],
    [
@@ -49876,21 +49864,21 @@
     -0.055,
     "under",
     false,
-    18.5,
-    -121,
-    "draftkings"
+    19.5,
+    -160,
+    "4cx"
    ],
    [
     "4432848",
     "Jaime Jaquez Jr.",
     "MIL",
     "SA",
-    -0.0654,
+    -0.0653,
     "under",
     false,
     11.5,
-    -115,
-    "fliff"
+    -508,
+    "prophetx"
    ],
    [
     "4591725",
@@ -49900,9 +49888,9 @@
     -0.0628,
     "under",
     false,
-    13.5,
-    -101,
-    "draftkings"
+    14.5,
+    118,
+    "4cx"
    ]
   ],
   "threes": [
@@ -49915,8 +49903,8 @@
     "under",
     true,
     2.5,
-    -148,
-    "prophetx"
+    -160,
+    "4cx"
    ],
    [
     "4591725",
@@ -49927,7 +49915,7 @@
     "under",
     true,
     1.5,
-    117,
+    137,
     "draftkings"
    ],
    [
@@ -49939,8 +49927,8 @@
     "over",
     false,
     2.5,
-    129,
-    "novig"
+    124,
+    "pinnacle"
    ],
    [
     "5037871",
@@ -49963,8 +49951,8 @@
     "under",
     true,
     1.5,
-    -136,
-    "draftkings"
+    -145,
+    "novig"
    ]
   ]
  },
@@ -49976,7 +49964,7 @@
     "Walker Kessler",
     "LAL",
     "IND",
-    -0.1738,
+    -0.1739,
     "under",
     true,
     10.5,
@@ -50002,7 +49990,7 @@
     "Aaron Nesmith",
     "IND",
     "LAL",
-    0.1421,
+    0.1423,
     "over",
     true,
     2.5,
@@ -50031,11 +50019,11 @@
     "DeMar DeRozan",
     "DEN",
     "LAC",
-    0.1052,
+    0.1049,
     "over",
     false,
     9.5,
-    -132,
+    -125,
     "4cx"
    ]
   ],
@@ -50045,7 +50033,7 @@
     "Nikola Jokic",
     "DEN",
     "LAC",
-    -0.4491,
+    -0.4495,
     "under",
     true,
     1.5,
@@ -50057,7 +50045,7 @@
     "Brook Lopez",
     "LAC",
     "DEN",
-    0.0991,
+    0.0984,
     "over",
     false,
     1.5,
@@ -50085,8 +50073,8 @@
     "under",
     false,
     2.5,
-    -120,
-    "betmgm"
+    -131,
+    "prophetx"
    ]
   ]
  },
