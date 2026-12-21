@@ -22740,42 +22740,42 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.2617,
+    "lead": 0.2623,
     "name": "Victor Wembanyama",
     "proj": 51.4,
     "team": "SA"
    },
    {
     "id": "3945274",
-    "lead": 0.2032,
+    "lead": 0.2041,
     "name": "Luka Doncic",
     "proj": 49.5,
     "team": "LAL"
    },
    {
     "id": "3032977",
-    "lead": 0.1895,
+    "lead": 0.187,
     "name": "Giannis Antetokounmpo",
-    "proj": 48.6,
+    "proj": 48.5,
     "team": "MIA"
    },
    {
     "id": "3112335",
-    "lead": 0.0899,
+    "lead": 0.0902,
     "name": "Nikola Jokic",
     "proj": 43.0,
     "team": "DEN"
    },
    {
     "id": "3136195",
-    "lead": 0.0512,
+    "lead": 0.0513,
     "name": "Karl-Anthony Towns",
     "proj": 39.8,
     "team": "NY"
    },
    {
     "id": "4683021",
-    "lead": 0.0321,
+    "lead": 0.0324,
     "name": "Deni Avdija",
     "proj": 37.3,
     "team": "POR"
@@ -22789,14 +22789,14 @@
    },
    {
     "id": "3936299",
-    "lead": 0.0196,
+    "lead": 0.0198,
     "name": "Jamal Murray",
     "proj": 36.0,
     "team": "DEN"
    },
    {
     "id": "3136193",
-    "lead": 0.0178,
+    "lead": 0.0179,
     "name": "Devin Booker",
     "proj": 34.6,
     "team": "PHX"
@@ -22810,7 +22810,7 @@
    },
    {
     "id": "3908809",
-    "lead": 0.0107,
+    "lead": 0.0108,
     "name": "Donovan Mitchell",
     "proj": 33.1,
     "team": "CLE"
@@ -22838,7 +22838,7 @@
    },
    {
     "id": "4903027",
-    "lead": 0.0059,
+    "lead": 0.006,
     "name": "Cedric Coward",
     "proj": 31.5,
     "team": "MEM"
@@ -22942,25 +22942,18 @@
     "team": "MIN"
    },
    {
-    "id": "4397002",
-    "lead": 0.0013,
-    "name": "Ayo Dosunmu",
-    "proj": 27.3,
-    "team": "MIN"
-   },
-   {
     "id": "3913176",
-    "lead": 0.0012,
+    "lead": 0.0013,
     "name": "Brandon Ingram",
     "proj": 27.7,
     "team": "LAC"
    },
    {
-    "id": "2595516",
-    "lead": 0.001,
-    "name": "Norman Powell",
-    "proj": 27.8,
-    "team": "CHI"
+    "id": "4397002",
+    "lead": 0.0013,
+    "name": "Ayo Dosunmu",
+    "proj": 27.3,
+    "team": "MIN"
    },
    {
     "id": "4433136",
@@ -22975,6 +22968,13 @@
     "name": "Brandon Miller",
     "proj": 26.1,
     "team": "CHA"
+   },
+   {
+    "id": "2595516",
+    "lead": 0.0009,
+    "name": "Norman Powell",
+    "proj": 27.7,
+    "team": "CHI"
    },
    {
     "id": "4396971",
@@ -23019,18 +23019,18 @@
     "team": "MIA"
    },
    {
+    "id": "4433083",
+    "lead": 0.0005,
+    "name": "Cam Spencer",
+    "proj": 26.6,
+    "team": "MEM"
+   },
+   {
     "id": "4433249",
     "lead": 0.0005,
     "name": "Moussa Diabate",
     "proj": 23.0,
     "team": "CHA"
-   },
-   {
-    "id": "4433083",
-    "lead": 0.0004,
-    "name": "Cam Spencer",
-    "proj": 26.6,
-    "team": "MEM"
    },
    {
     "id": "3934719",
