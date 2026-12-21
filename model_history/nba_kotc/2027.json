@@ -22998,6 +22998,13 @@
     "team": "MIA"
    },
    {
+    "id": "4432158",
+    "lead": 0.0009,
+    "name": "Evan Mobley",
+    "proj": 23.7,
+    "team": "CLE"
+   },
+   {
     "id": "4066320",
     "lead": 0.0008,
     "name": "Desmond Bane",
@@ -23019,13 +23026,6 @@
     "team": "NY"
    },
    {
-    "id": "4432158",
-    "lead": 0.0008,
-    "name": "Evan Mobley",
-    "proj": 23.7,
-    "team": "CLE"
-   },
-   {
     "id": "4433136",
     "lead": 0.0007,
     "name": "Walker Kessler",
@@ -23033,18 +23033,18 @@
     "team": "LAL"
    },
    {
-    "id": "4066383",
-    "lead": 0.0007,
-    "name": "Miles Bridges",
-    "proj": 23.7,
-    "team": "PHX"
-   },
-   {
     "id": "3032976",
     "lead": 0.0006,
     "name": "Rudy Gobert",
     "proj": 24.4,
     "team": "MIN"
+   },
+   {
+    "id": "4066383",
+    "lead": 0.0006,
+    "name": "Miles Bridges",
+    "proj": 23.6,
+    "team": "PHX"
    },
    {
     "id": "3064440",
