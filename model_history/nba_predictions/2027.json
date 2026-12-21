@@ -48095,7 +48095,7 @@ null
 -8.5
 ],
 "spread_odds": [
-102,
+104,
 -106
 ],
 "total": 214.5,
@@ -48239,13 +48239,13 @@ null
 8.5
 ],
 "spread_odds": [
--100,
--104
+108,
+-111
 ],
 "total": 233.5,
 "total_odds": [
 -106,
-104
+102
 ]
 },
 "date": "2026-12-20",
@@ -48388,7 +48388,7 @@ null
 ],
 "total": 225.5,
 "total_odds": [
-102,
+-102,
 -104
 ]
 },
@@ -48519,18 +48519,18 @@ null
 "away": "PHI",
 "book": {
 "ml": [
--125,
+-122,
 117
 ],
 "spread": [
-null,
-null
+-2.5,
+2.5
 ],
 "spread_odds": [
 null,
 null
 ],
-"total": null,
+"total": 210.5,
 "total_odds": [
 null,
 null
@@ -48542,8 +48542,14 @@ null
 0.4897,
 0.5103
 ],
-"spread": null,
-"total": null
+"spread": [
+0.4074,
+0.5926
+],
+"total": [
+0.5262,
+0.4738
+]
 },
 "fair_spread": -0.3,
 "home": "CHA",
@@ -48657,7 +48663,7 @@ null
 "away": "NY",
 "book": {
 "ml": [
-138,
+133,
 -149
 ],
 "spread": [
@@ -48934,7 +48940,7 @@ null
 "book": {
 "ml": [
 -238,
-217
+228
 ],
 "spread": [
 null,
@@ -49210,7 +49216,7 @@ null
 "book": {
 "ml": [
 285,
--300
+-298
 ],
 "spread": [
 null,
@@ -49624,7 +49630,7 @@ null
 "book": {
 "ml": [
 335,
--363
+-374
 ],
 "spread": [
 null,
@@ -49900,7 +49906,7 @@ null
 "book": {
 "ml": [
 -135,
-127
+125
 ],
 "spread": [
 null,
