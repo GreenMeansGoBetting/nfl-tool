@@ -22796,7 +22796,7 @@
    },
    {
     "id": "4066261",
-    "lead": 0.0176,
+    "lead": 0.0175,
     "name": "Bam Adebayo",
     "proj": 34.6,
     "team": "MIA"
@@ -23082,6 +23082,13 @@
     "team": "CHI"
    },
    {
+    "id": "5105623",
+    "lead": 0.0003,
+    "name": "Kel'el Ware",
+    "proj": 23.1,
+    "team": "MIL"
+   },
+   {
     "id": "4277847",
     "lead": 0.0003,
     "name": "Wendell Carter Jr.",
@@ -23150,13 +23157,6 @@
     "name": "Brook Lopez",
     "proj": 19.4,
     "team": "LAC"
-   },
-   {
-    "id": "3133603",
-    "lead": 0.0002,
-    "name": "Kelly Oubre Jr.",
-    "proj": 19.3,
-    "team": "IND"
    }
   ],
   "season_used": "2026-27"
