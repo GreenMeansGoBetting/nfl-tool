@@ -22740,14 +22740,14 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.2632,
+    "lead": 0.2634,
     "name": "Victor Wembanyama",
     "proj": 51.7,
     "team": "SA"
    },
    {
     "id": "3945274",
-    "lead": 0.2062,
+    "lead": 0.2064,
     "name": "Luka Doncic",
     "proj": 49.4,
     "team": "LAL"
@@ -22782,28 +22782,28 @@
    },
    {
     "id": "4066457",
-    "lead": 0.0285,
+    "lead": 0.0286,
     "name": "Austin Reaves",
     "proj": 36.9,
     "team": "LAL"
    },
    {
     "id": "3936299",
-    "lead": 0.0193,
+    "lead": 0.0194,
     "name": "Jamal Murray",
     "proj": 35.8,
     "team": "DEN"
    },
    {
     "id": "3136193",
-    "lead": 0.0162,
+    "lead": 0.0157,
     "name": "Devin Booker",
-    "proj": 34.8,
+    "proj": 34.7,
     "team": "PHX"
    },
    {
     "id": "4066261",
-    "lead": 0.0141,
+    "lead": 0.0143,
     "name": "Bam Adebayo",
     "proj": 34.6,
     "team": "MIA"
@@ -22817,7 +22817,7 @@
    },
    {
     "id": "5142620",
-    "lead": 0.0117,
+    "lead": 0.0118,
     "name": "Darius Acuff Jr.",
     "proj": 33.9,
     "team": "SAC"
@@ -22873,9 +22873,9 @@
    },
    {
     "id": "4432816",
-    "lead": 0.0046,
+    "lead": 0.0043,
     "name": "LaMelo Ball",
-    "proj": 30.6,
+    "proj": 30.5,
     "team": "MIN"
    },
    {
@@ -22921,6 +22921,13 @@
     "team": "LAC"
    },
    {
+    "id": "4433136",
+    "lead": 0.0014,
+    "name": "Walker Kessler",
+    "proj": 26.4,
+    "team": "LAL"
+   },
+   {
     "id": "3149673",
     "lead": 0.0013,
     "name": "Pascal Siakam",
@@ -22931,7 +22938,7 @@
     "id": "4397002",
     "lead": 0.0013,
     "name": "Ayo Dosunmu",
-    "proj": 27.4,
+    "proj": 27.3,
     "team": "MIN"
    },
    {
@@ -22940,13 +22947,6 @@
     "name": "Darius Garland",
     "proj": 27.3,
     "team": "LAC"
-   },
-   {
-    "id": "4433136",
-    "lead": 0.0013,
-    "name": "Walker Kessler",
-    "proj": 26.4,
-    "team": "LAL"
    },
    {
     "id": "4395651",
@@ -22963,13 +22963,6 @@
     "team": "ORL"
    },
    {
-    "id": "4431671",
-    "lead": 0.0011,
-    "name": "Jaden McDaniels",
-    "proj": 26.2,
-    "team": "MIN"
-   },
-   {
     "id": "4433287",
     "lead": 0.0011,
     "name": "Brandon Miller",
@@ -22982,6 +22975,13 @@
     "name": "Desmond Bane",
     "proj": 26.4,
     "team": "ORL"
+   },
+   {
+    "id": "4431671",
+    "lead": 0.001,
+    "name": "Jaden McDaniels",
+    "proj": 26.1,
+    "team": "MIN"
    },
    {
     "id": "4871145",
@@ -23033,6 +23033,13 @@
     "team": "MEM"
    },
    {
+    "id": "4017837",
+    "lead": 0.0003,
+    "name": "Ivica Zubac",
+    "proj": 25.4,
+    "team": "IND"
+   },
+   {
     "id": "3934719",
     "lead": 0.0003,
     "name": "OG Anunoby",
@@ -23043,7 +23050,7 @@
     "id": "3032976",
     "lead": 0.0003,
     "name": "Rudy Gobert",
-    "proj": 24.5,
+    "proj": 24.4,
     "team": "MIN"
    },
    {
@@ -23052,13 +23059,6 @@
     "name": "Toumani Camara",
     "proj": 21.4,
     "team": "POR"
-   },
-   {
-    "id": "4017837",
-    "lead": 0.0002,
-    "name": "Ivica Zubac",
-    "proj": 25.4,
-    "team": "IND"
    },
    {
     "id": "4433249",
@@ -23099,7 +23099,7 @@
     "id": "4433247",
     "lead": 0.0001,
     "name": "Jonathan Kuminga",
-    "proj": 22.3,
+    "proj": 22.2,
     "team": "MIN"
    },
    {
@@ -23145,18 +23145,18 @@
     "team": "NO"
    },
    {
-    "id": "4592492",
-    "lead": 0.0,
-    "name": "Bones Hyland",
-    "proj": 22.8,
-    "team": "MIN"
-   },
-   {
     "id": "4277847",
     "lead": 0.0,
     "name": "Wendell Carter Jr.",
     "proj": 22.7,
     "team": "ORL"
+   },
+   {
+    "id": "4432194",
+    "lead": 0.0,
+    "name": "Day'Ron Sharpe",
+    "proj": 22.7,
+    "team": "BKN"
    }
   ],
   "season_used": "2026-27"
