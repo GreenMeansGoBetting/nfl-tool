@@ -35271,6 +35271,11 @@
     "draftkings"
    ]
   },
+  "result": {
+   "scorer": "4065648",
+   "team": "BOS",
+   "tip": "BOS"
+  },
   "tip_home": 0.724
  },
  "401910157": {
@@ -35459,7 +35464,7 @@
  "401910159": {
   "away": "PHI",
   "date": "2026-12-21",
-  "first_home": 0.512,
+  "first_home": 0.511,
   "home": "CHA",
   "jumpers": [
    [
@@ -35474,7 +35479,7 @@
   "players": {
    "1966": [
     "LeBron James",
-    0.089,
+    0.09,
     null,
     false,
     null
@@ -35543,7 +35548,7 @@
     null
    ]
   },
-  "tip_home": 0.535
+  "tip_home": 0.534
  },
  "401910160": {
   "away": "NY",
@@ -35783,7 +35788,7 @@
    ],
    "5081727": [
     "Sidy Cissoko",
-    0.083,
+    0.084,
     null,
     false,
     null
@@ -35899,7 +35904,7 @@
     null
    ]
   },
-  "tip_home": 0.687
+  "tip_home": 0.686
  },
  "401910164": {
   "away": "PHX",
@@ -36166,7 +36171,7 @@
     null
    ]
   },
-  "tip_home": 0.672
+  "tip_home": 0.671
  },
  "401910167": {
   "away": "IND",
@@ -36255,7 +36260,7 @@
     null
    ]
   },
-  "tip_home": 0.586
+  "tip_home": 0.587
  },
  "401910168": {
   "away": "DEN",
@@ -36364,7 +36369,7 @@
   "players": {
    "4277905": [
     "Trae Young",
-    0.088,
+    0.087,
     null,
     false,
     null
@@ -36385,14 +36390,14 @@
    ],
    "4432241": [
     "Jamal Shead",
-    0.09,
+    0.091,
     null,
     false,
     null
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.084,
+    0.085,
     null,
     false,
     null
@@ -36433,12 +36438,12 @@
     null
    ]
   },
-  "tip_home": 0.582
+  "tip_home": 0.581
  },
  "401910170": {
   "away": "DET",
   "date": "2026-12-22",
-  "first_home": 0.513,
+  "first_home": 0.519,
   "home": "OKC",
   "jumpers": [
    [
@@ -36460,69 +36465,69 @@
    ],
    "3157465": [
     "Duncan Robinson",
-    0.082,
+    0.08,
     null,
     false,
     null
    ],
    "3908845": [
     "John Collins",
-    0.09,
+    0.089,
     null,
     false,
     null
    ],
    "4222252": [
     "Isaiah Hartenstein",
-    0.086,
+    0.087,
     null,
     false,
     null
    ],
    "4278073": [
     "Shai Gilgeous-Alexander",
-    0.107,
+    0.108,
     null,
     false,
     null
    ],
    "4395702": [
     "Isaiah Joe",
-    0.104,
+    0.101,
     null,
     false,
     null
    ],
    "4683778": [
     "Jared McCain",
-    0.096,
+    0.097,
     null,
     false,
     null
    ],
    "4684742": [
     "Ausar Thompson",
-    0.099,
+    0.102,
     null,
     false,
     null
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.092,
+    0.09,
     null,
     false,
     null
    ],
    "5174983": [
     "Aday Mara",
-    0.118,
+    0.12,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.541
+  "tip_home": 0.556
  },
  "401910171": {
   "away": "DAL",
@@ -36611,7 +36616,7 @@
     null
    ]
   },
-  "tip_home": 0.58
+  "tip_home": 0.581
  },
  "401937079": {
   "away": "BOS",
