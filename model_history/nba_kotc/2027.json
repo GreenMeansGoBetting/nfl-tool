@@ -22747,7 +22747,7 @@
    },
    {
     "id": "3032977",
-    "lead": 0.2363,
+    "lead": 0.2362,
     "name": "Giannis Antetokounmpo",
     "proj": 48.6,
     "team": "MIA"
@@ -22761,7 +22761,7 @@
    },
    {
     "id": "3136195",
-    "lead": 0.0699,
+    "lead": 0.0697,
     "name": "Karl-Anthony Towns",
     "proj": 39.8,
     "team": "NY"
@@ -22782,9 +22782,9 @@
    },
    {
     "id": "3936299",
-    "lead": 0.0277,
+    "lead": 0.0285,
     "name": "Jamal Murray",
-    "proj": 36.0,
+    "proj": 36.1,
     "team": "DEN"
    },
    {
@@ -22852,7 +22852,7 @@
    },
    {
     "id": "4431678",
-    "lead": 0.008,
+    "lead": 0.0079,
     "name": "Tyrese Maxey",
     "proj": 30.7,
     "team": "PHI"
@@ -22928,13 +22928,6 @@
     "team": "SA"
    },
    {
-    "id": "4397002",
-    "lead": 0.0028,
-    "name": "Ayo Dosunmu",
-    "proj": 27.3,
-    "team": "MIN"
-   },
-   {
     "id": "2595516",
     "lead": 0.0027,
     "name": "Norman Powell",
@@ -22942,18 +22935,25 @@
     "team": "CHI"
    },
    {
+    "id": "4397002",
+    "lead": 0.0027,
+    "name": "Ayo Dosunmu",
+    "proj": 27.3,
+    "team": "MIN"
+   },
+   {
+    "id": "3913176",
+    "lead": 0.0024,
+    "name": "Brandon Ingram",
+    "proj": 27.8,
+    "team": "LAC"
+   },
+   {
     "id": "4278104",
     "lead": 0.0023,
     "name": "Michael Porter Jr.",
     "proj": 28.2,
     "team": "NO"
-   },
-   {
-    "id": "3913176",
-    "lead": 0.0023,
-    "name": "Brandon Ingram",
-    "proj": 27.7,
-    "team": "LAC"
    },
    {
     "id": "4396971",
@@ -23006,7 +23006,7 @@
    },
    {
     "id": "4871145",
-    "lead": 0.0009,
+    "lead": 0.0008,
     "name": "Josh Giddey",
     "proj": 26.5,
     "team": "CHI"
@@ -23033,13 +23033,6 @@
     "team": "NY"
    },
    {
-    "id": "3995",
-    "lead": 0.0005,
-    "name": "Jrue Holiday",
-    "proj": 23.8,
-    "team": "POR"
-   },
-   {
     "id": "4433247",
     "lead": 0.0005,
     "name": "Jonathan Kuminga",
@@ -23052,6 +23045,13 @@
     "name": "Brandon Miller",
     "proj": 26.1,
     "team": "CHA"
+   },
+   {
+    "id": "3995",
+    "lead": 0.0004,
+    "name": "Jrue Holiday",
+    "proj": 23.8,
+    "team": "POR"
    },
    {
     "id": "4066383",
