@@ -49125,8 +49125,20 @@
     "over",
     false,
     22.5,
-    101,
-    "novig"
+    -104,
+    "draftkings"
+   ],
+   [
+    "5075626",
+    "Baba Miller",
+    "LAC",
+    "IND",
+    0.0513,
+    "over",
+    false,
+    7.5,
+    -128,
+    "4cx"
    ]
   ],
   "threes": [
@@ -49135,11 +49147,11 @@
     "Pascal Siakam",
     "IND",
     "LAC",
-    0.0552,
+    0.0549,
     "over",
     false,
     1.5,
-    -116,
+    -112,
     "novig"
    ],
    [
@@ -49147,7 +49159,7 @@
     "Brandon Ingram",
     "LAC",
     "IND",
-    0.0632,
+    0.0633,
     "over",
     false,
     1.5,
@@ -49162,16 +49174,16 @@
     -0.086,
     "under",
     false,
-    2.5,
-    -178,
-    "fanduel"
+    1.5,
+    140,
+    "betmgm"
    ],
    [
     "4702352",
     "Kobe Sanders",
     "LAC",
     "IND",
-    -0.0669,
+    -0.0668,
     "under",
     false,
     1.5,
