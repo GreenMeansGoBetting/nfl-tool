@@ -49125,7 +49125,7 @@
     "over",
     false,
     22.5,
-    105,
+    107,
     "novig"
    ],
    [
@@ -49137,8 +49137,8 @@
     "over",
     false,
     8.5,
-    100,
-    "fanduel"
+    119,
+    "novig"
    ]
   ],
   "threes": [
@@ -49151,15 +49151,15 @@
     "over",
     false,
     1.5,
-    -112,
-    "novig"
+    -115,
+    "prophetx"
    ],
    [
     "3913176",
     "Brandon Ingram",
     "LAC",
     "IND",
-    0.0647,
+    0.0648,
     "over",
     false,
     1.5,
@@ -49187,7 +49187,7 @@
     "under",
     false,
     1.5,
-    120,
+    115,
     "betmgm"
    ]
   ]
