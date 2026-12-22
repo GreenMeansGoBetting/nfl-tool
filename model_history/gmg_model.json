@@ -5711,6 +5711,64 @@
   "updated": "2026-12-20T12:34Z",
   "week": 15
  },
+ "2026_15_NE_KC": {
+  "away": "NE",
+  "away_pts": 13.1,
+  "date": "2026-12-21",
+  "frozen": true,
+  "home": "KC",
+  "home_pts": 26.8,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": -1.17,
+     "explosive": 0.165,
+     "passing": -0.565,
+     "penalties": 2.313,
+     "redzone": -1.903,
+     "rushing": -0.225,
+     "sacks": 0.181,
+     "scheme": -0.445,
+     "third": -0.014,
+     "trenches": -0.06,
+     "turnovers": -1.275
+    },
+    "r": -7.36,
+    "s": -4.374,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": 1.369,
+     "explosive": 1.863,
+     "passing": 1.439,
+     "penalties": 0.32,
+     "redzone": -0.292,
+     "rushing": 0.636,
+     "sacks": 1.962,
+     "scheme": 1.374,
+     "third": 0.129,
+     "trenches": 0.22,
+     "turnovers": 0.816
+    },
+    "r": 2.46,
+    "s": -0.826,
+    "t": 1.0
+   },
+   "league": 23.121
+  },
+  "qb_out": [
+   "NE"
+  ],
+  "spread": -10.5,
+  "spread_edge": 3.2,
+  "spread_pick": "home",
+  "total": 36.5,
+  "total_edge": 3.4,
+  "total_pick": "over",
+  "updated": "2026-12-21T15:43Z",
+  "week": 15
+ },
  "2026_15_NO_TB": {
   "away": "NO",
   "away_pts": 14.2,

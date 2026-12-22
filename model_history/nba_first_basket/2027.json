@@ -35927,16 +35927,16 @@
    "3032976": [
     "Rudy Gobert",
     0.092,
-    850,
+    750,
     false,
-    "bet365"
+    "draftkings"
    ],
    "3136193": [
     "Devin Booker",
     0.117,
-    650,
+    500,
     false,
-    "bet365"
+    "fanduel"
    ],
    "3907497": [
     "Dejounte Murray",
@@ -35948,16 +35948,16 @@
    "4066383": [
     "Miles Bridges",
     0.097,
-    1060,
-    true,
+    940,
+    false,
     "draftkings"
    ],
    "4397002": [
     "Ayo Dosunmu",
     0.104,
-    850,
+    800,
     false,
-    "bet365"
+    "fanduel"
    ],
    "4431671": [
     "Jaden McDaniels",
@@ -35976,9 +35976,9 @@
    "4433247": [
     "Jonathan Kuminga",
     0.101,
-    750,
+    770,
     false,
-    "thescore"
+    "draftkings"
    ],
    "4601023": [
     "Oso Ighodaro",
@@ -35990,7 +35990,7 @@
    "5203685": [
     "Khaman Maluach",
     0.065,
-    1200,
+    1100,
     false,
     "hard_rock"
    ]
@@ -36025,42 +36025,42 @@
     0.084,
     850,
     false,
-    "fanduel"
+    "draftkings"
    ],
    "4395628": [
     "Zion Williamson",
     0.1,
-    750,
+    1000,
     false,
-    "fanduel"
+    "bet365"
    ],
    "4437244": [
     "Jalen Green",
     0.096,
-    850,
-    false,
-    "fanduel"
-   ],
-   "4594326": [
-    "Kris Murray",
-    0.078,
     1000,
     false,
     "thescore"
    ],
+   "4594326": [
+    "Kris Murray",
+    0.078,
+    900,
+    false,
+    "bet365"
+   ],
    "4600663": [
     "Zach Edey",
     0.102,
-    600,
+    525,
     false,
-    "fanduel"
+    "hard_rock"
    ],
    "4903027": [
     "Cedric Coward",
     0.117,
-    532,
+    575,
     false,
-    "draftkings"
+    "bet365"
    ],
    "5041935": [
     "Cameron Boozer",
@@ -36072,16 +36072,16 @@
    "5112087": [
     "Jaylen Wells",
     0.096,
-    930,
+    850,
     false,
-    "draftkings"
+    "hard_rock"
    ],
    "5144091": [
     "Jeremiah Fears",
     0.089,
-    800,
+    980,
     false,
-    "hard_rock"
+    "draftkings"
    ]
   },
   "tip_home": 0.388
@@ -36102,65 +36102,65 @@
    "3064560": [
     "Luke Kornet",
     0.084,
-    null,
+    900,
     false,
-    null
+    "hard_rock"
    ],
    "4397233": [
     "Pete Nance",
     0.079,
-    null,
+    1040,
     false,
-    null
+    "draftkings"
    ],
    "4591725": [
     "Ryan Rollins",
     0.091,
-    1100,
+    800,
     false,
-    "fanduel"
+    "bet365"
    ],
    "4592479": [
     "Julian Champagnie",
     0.121,
-    850,
-    true,
+    800,
+    false,
     "bet365"
    ],
    "4845367": [
     "Stephon Castle",
     0.105,
-    700,
+    625,
     false,
     "bet365"
    ],
    "5037871": [
     "Dylan Harper",
     0.089,
-    750,
+    700,
     false,
     "bet365"
    ],
    "5061568": [
     "Carter Bryant",
     0.081,
-    null,
+    1200,
     false,
-    null
+    "bet365"
    ],
    "5082206": [
     "Brayden Burries",
     0.115,
-    1200,
-    true,
-    "fanduel"
+    700,
+    false,
+    "caesars"
    ],
    "5105623": [
     "Kel'el Ware",
     0.102,
-    1000,
-    true,
-    "fanduel"
+    750,
+    false,
+    "caesars"
    ],
    "5164559": [
     "Nate Ament",
@@ -36191,70 +36191,70 @@
    "3133603": [
     "Kelly Oubre Jr.",
     0.088,
-    null,
+    1100,
     false,
-    null
+    "draftkings"
    ],
    "3149673": [
     "Pascal Siakam",
     0.103,
-    810,
+    840,
     false,
     "draftkings"
    ],
    "3907498": [
     "Matisse Thybulle",
     0.08,
-    1100,
+    1200,
     false,
     "bet365"
    ],
    "3945274": [
     "Luka Doncic",
     0.159,
-    375,
+    380,
     false,
-    "hard_rock"
+    "fanduel"
    ],
    "4017837": [
     "Ivica Zubac",
     0.092,
     800,
     false,
-    "draftkings"
+    "thescore"
    ],
    "4066457": [
     "Austin Reaves",
     0.121,
-    485,
+    480,
     false,
-    "fliff"
+    "fanduel"
    ],
    "4395712": [
     "Andrew Nembhard",
     0.091,
-    1200,
+    1300,
     true,
     "bet365"
    ],
    "4396909": [
     "Aaron Nesmith",
     0.074,
-    1160,
+    1200,
     false,
     "draftkings"
    ],
    "4433136": [
     "Walker Kessler",
     0.075,
-    760,
+    750,
     false,
-    "fliff"
+    "fanduel"
    ],
    "4592691": [
     "Jake LaRavia",
     0.077,
-    1160,
+    1120,
     false,
     "draftkings"
    ]
@@ -36294,7 +36294,7 @@
    "3448": [
     "Brook Lopez",
     0.088,
-    900,
+    850,
     false,
     "bet365"
    ],
@@ -36308,7 +36308,7 @@
    "3936299": [
     "Jamal Murray",
     0.09,
-    700,
+    650,
     false,
     "bet365"
    ],
@@ -36329,8 +36329,8 @@
    "4431767": [
     "Christian Braun",
     0.084,
-    1300,
-    true,
+    1200,
+    false,
     "fanduel"
    ],
    "4702352": [
