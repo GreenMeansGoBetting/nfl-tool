@@ -23973,21 +23973,21 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.3282,
+    "lead": 0.3284,
     "name": "Luka Doncic",
     "proj": 50.7,
     "team": "LAL"
    },
    {
     "id": "3032977",
-    "lead": 0.1442,
+    "lead": 0.1446,
     "name": "Giannis Antetokounmpo",
     "proj": 43.9,
     "team": "MIA"
    },
    {
     "id": "4065648",
-    "lead": 0.1404,
+    "lead": 0.1405,
     "name": "Jayson Tatum",
     "proj": 43.4,
     "team": "BOS"
@@ -24001,14 +24001,14 @@
    },
    {
     "id": "4278073",
-    "lead": 0.0704,
+    "lead": 0.0706,
     "name": "Shai Gilgeous-Alexander",
     "proj": 39.8,
     "team": "OKC"
    },
    {
     "id": "4066457",
-    "lead": 0.0448,
+    "lead": 0.0449,
     "name": "Austin Reaves",
     "proj": 36.9,
     "team": "LAL"
@@ -24022,28 +24022,28 @@
    },
    {
     "id": "3975",
-    "lead": 0.0343,
+    "lead": 0.0334,
     "name": "Stephen Curry",
-    "proj": 36.2,
+    "proj": 36.1,
     "team": "GS"
    },
    {
     "id": "3936299",
-    "lead": 0.0292,
+    "lead": 0.0288,
     "name": "Jamal Murray",
-    "proj": 35.0,
+    "proj": 34.9,
     "team": "DEN"
    },
    {
     "id": "5175737",
-    "lead": 0.0114,
+    "lead": 0.0115,
     "name": "Yaxel Lendeborg",
     "proj": 31.6,
     "team": "GS"
    },
    {
     "id": "4431678",
-    "lead": 0.0109,
+    "lead": 0.011,
     "name": "Tyrese Maxey",
     "proj": 31.3,
     "team": "PHI"
@@ -24085,9 +24085,9 @@
    },
    {
     "id": "4251",
-    "lead": 0.0032,
+    "lead": 0.0033,
     "name": "Paul George",
-    "proj": 27.2,
+    "proj": 27.3,
     "team": "BOS"
    },
    {
@@ -24185,7 +24185,7 @@
     "id": "4066354",
     "lead": 0.0001,
     "name": "Payton Pritchard",
-    "proj": 21.7,
+    "proj": 21.8,
     "team": "BOS"
    },
    {
