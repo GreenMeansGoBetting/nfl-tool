@@ -5715,6 +5715,10 @@
   "away": "NE",
   "away_pts": 13.1,
   "date": "2026-12-21",
+  "final": [
+   23,
+   20
+  ],
   "frozen": true,
   "home": "KC",
   "home_pts": 26.8,
@@ -5763,9 +5767,11 @@
   "spread": -10.5,
   "spread_edge": 3.2,
   "spread_pick": "home",
+  "spread_result": "loss",
   "total": 36.5,
   "total_edge": 3.4,
   "total_pick": "over",
+  "total_result": "win",
   "updated": "2026-12-21T15:43Z",
   "week": 15
  },

@@ -23165,42 +23165,42 @@
   "board": [
    {
     "id": "5041939",
-    "lead": 0.414,
+    "lead": 0.4135,
     "name": "Cooper Flagg",
     "proj": 45.7,
     "team": "DAL"
    },
    {
     "id": "6583",
-    "lead": 0.1339,
+    "lead": 0.1356,
     "name": "Anthony Davis",
-    "proj": 37.0,
+    "proj": 37.1,
     "team": "WSH"
    },
    {
     "id": "4278073",
-    "lead": 0.1331,
+    "lead": 0.1328,
     "name": "Shai Gilgeous-Alexander",
     "proj": 37.2,
     "team": "OKC"
    },
    {
     "id": "3975",
-    "lead": 0.1192,
+    "lead": 0.1189,
     "name": "Stephen Curry",
     "proj": 36.1,
     "team": "GS"
    },
    {
     "id": "4395625",
-    "lead": 0.0448,
+    "lead": 0.0446,
     "name": "RJ Barrett",
     "proj": 30.7,
     "team": "TOR"
    },
    {
     "id": "5175737",
-    "lead": 0.0421,
+    "lead": 0.0419,
     "name": "Yaxel Lendeborg",
     "proj": 30.9,
     "team": "GS"
@@ -23214,21 +23214,21 @@
    },
    {
     "id": "4277905",
-    "lead": 0.0262,
+    "lead": 0.026,
     "name": "Trae Young",
     "proj": 29.1,
     "team": "WSH"
    },
    {
     "id": "4709138",
-    "lead": 0.0143,
+    "lead": 0.0142,
     "name": "Brandin Podziemski",
     "proj": 26.4,
     "team": "GS"
    },
    {
     "id": "5142718",
-    "lead": 0.0121,
+    "lead": 0.012,
     "name": "AJ Dybantsa",
     "proj": 26.3,
     "team": "WSH"
@@ -23314,7 +23314,7 @@
     "id": "5093267",
     "lead": 0.0004,
     "name": "Collin Murray-Boyles",
-    "proj": 19.3,
+    "proj": 19.4,
     "team": "TOR"
    },
    {
