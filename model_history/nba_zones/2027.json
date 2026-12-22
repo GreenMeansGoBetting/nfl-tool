@@ -50230,7 +50230,7 @@
     "Jakob Poeltl",
     "TOR",
     "WSH",
-    0.1157,
+    0.0642,
     "over",
     false,
     11.5,
@@ -50238,25 +50238,73 @@
     "fanduel"
    ],
    [
-    "5144126",
-    "Will Riley",
-    "WSH",
+    "4431893",
+    "Jamison Battle",
     "TOR",
-    0.0719,
+    "WSH",
+    0.056,
     "over",
     false,
-    7.5,
-    112,
-    "novig"
-   ]
-  ],
-  "threes": [
+    8.5,
+    -120,
+    "prophetx"
+   ],
    [
     "5144126",
     "Will Riley",
     "WSH",
     "TOR",
-    0.0925,
+    0.0873,
+    "over",
+    false,
+    7.5,
+    109,
+    "novig"
+   ],
+   [
+    "5160992",
+    "Alex Sarr",
+    "WSH",
+    "TOR",
+    0.0534,
+    "over",
+    false,
+    10.5,
+    -102,
+    "prophetx"
+   ]
+  ],
+  "threes": [
+   [
+    "4395625",
+    "RJ Barrett",
+    "TOR",
+    "WSH",
+    0.0847,
+    "over",
+    false,
+    1.5,
+    -121,
+    "novig"
+   ],
+   [
+    "4431893",
+    "Jamison Battle",
+    "TOR",
+    "WSH",
+    0.0812,
+    "over",
+    false,
+    1.5,
+    -142,
+    "novig"
+   ],
+   [
+    "5144126",
+    "Will Riley",
+    "WSH",
+    "TOR",
+    0.0797,
     "over",
     false,
     0.5,
@@ -50264,16 +50312,28 @@
     "caesars"
    ],
    [
-    "5160992",
-    "Alex Sarr",
-    "WSH",
+    "5149115",
+    "Allen Graves",
     "TOR",
-    0.1055,
+    "WSH",
+    0.0528,
     "over",
     false,
     1.5,
     188,
     "novig"
+   ],
+   [
+    "5160992",
+    "Alex Sarr",
+    "WSH",
+    "TOR",
+    0.123,
+    "over",
+    true,
+    0.5,
+    -235,
+    "betmgm"
    ]
   ]
  },
@@ -50285,121 +50345,97 @@
     "Isaiah Hartenstein",
     "OKC",
     "DET",
-    0.0851,
+    0.0847,
     "over",
     false,
     8.5,
-    114,
-    "prophetx"
-   ],
-   [
-    "4278073",
-    "Shai Gilgeous-Alexander",
-    "OKC",
-    "DET",
-    -0.0578,
-    "under",
-    false,
-    31.5,
-    -101,
-    "prophetx"
+    101,
+    "novig"
    ],
    [
     "4278562",
     "Paul Reed",
     "DET",
     "OKC",
-    -0.0638,
+    -0.0639,
     "under",
     false,
     8.5,
-    -106,
-    "fanduel"
+    100,
+    "fliff"
    ],
    [
     "4395702",
     "Isaiah Joe",
     "DET",
     "OKC",
-    0.0799,
+    0.0937,
     "over",
     false,
     14.5,
-    -103,
-    "novig"
-   ],
-   [
-    "4683778",
-    "Jared McCain",
-    "OKC",
-    "DET",
-    -0.0569,
-    "under",
-    false,
-    15.5,
-    107,
-    "prophetx"
+    100,
+    "4cx"
    ],
    [
     "4684742",
     "Ausar Thompson",
     "DET",
     "OKC",
-    -0.1446,
+    -0.1473,
     "under",
     true,
-    10.5,
-    -102,
-    "fanduel"
+    11.5,
+    -105,
+    "draftkings"
    ],
    [
     "5159925",
     "Nikola Topic",
     "OKC",
     "DET",
-    -0.0985,
+    -0.0803,
     "under",
     false,
     6.5,
-    -112,
-    "fanduel"
+    100,
+    "betmgm"
    ],
    [
     "5174983",
     "Aday Mara",
     "OKC",
     "DET",
-    0.0715,
+    0.0669,
     "over",
     false,
     11.5,
-    -126,
-    "draftkings"
-   ],
-   [
-    "5241364",
-    "Bennett Stirtz",
-    "OKC",
-    "DET",
-    -0.079,
-    "under",
-    false,
-    10.5,
-    -130,
-    "caesars"
+    -115,
+    "betmgm"
    ]
   ],
   "threes": [
+   [
+    "3133626",
+    "Kenrich Williams",
+    "OKC",
+    "DET",
+    -0.1465,
+    "under",
+    true,
+    1.5,
+    -105,
+    "betmgm"
+   ],
    [
     "3157465",
     "Duncan Robinson",
     "DET",
     "OKC",
-    0.0605,
+    0.0608,
     "over",
     false,
     2.5,
-    -151,
+    -142,
     "novig"
    ],
    [
@@ -50407,11 +50443,11 @@
     "John Collins",
     "DET",
     "OKC",
-    0.3161,
+    0.3216,
     "over",
     true,
     1.5,
-    -134,
+    -121,
     "novig"
    ],
    [
@@ -50419,7 +50455,7 @@
     "Shai Gilgeous-Alexander",
     "OKC",
     "DET",
-    -0.1958,
+    -0.1722,
     "under",
     true,
     1.5,
@@ -50431,11 +50467,11 @@
     "Isaiah Joe",
     "DET",
     "OKC",
-    0.194,
+    0.2165,
     "over",
     true,
     2.5,
-    -158,
+    -161,
     "novig"
    ],
    [
@@ -50443,78 +50479,89 @@
     "Ronald Holland II",
     "DET",
     "OKC",
-    0.3579,
+    0.3656,
     "over",
     true,
     0.5,
-    104,
-    "draftkings"
+    -104,
+    "caesars"
    ],
    [
-    "4683778",
-    "Jared McCain",
+    "4702384",
+    "Nique Clifford",
     "OKC",
     "DET",
-    -0.0752,
+    -0.1571,
     "under",
-    false,
-    2.5,
-    102,
-    "draftkings"
+    true,
+    0.5,
+    -228,
+    "4cx"
    ],
    [
     "5107199",
     "Daniss Jenkins",
     "DET",
     "OKC",
-    0.0605,
+    0.0577,
     "over",
     false,
     2.5,
-    122,
-    "draftkings"
+    125,
+    "prophetx"
    ],
    [
     "5241364",
     "Bennett Stirtz",
     "OKC",
     "DET",
-    -0.1017,
+    -0.0672,
     "under",
     false,
     1.5,
-    152,
+    162,
     "prophetx"
    ]
   ]
  },
  "401910171": {
   "date": "2026-12-22",
-  "points": [
-   [
-    "6589",
-    "Draymond Green",
-    "GS",
-    "DAL",
-    -0.0583,
-    "under",
-    false,
-    5.5,
-    -118,
-    "draftkings"
-   ]
-  ],
+  "points": [],
   "threes": [
    [
-    "6589",
-    "Draymond Green",
-    "GS",
+    "4278049",
+    "Daniel Gafford",
     "DAL",
-    -0.1087,
+    "GS",
+    -0.0687,
     "under",
     false,
     0.5,
-    125,
+    -253,
+    "draftkings"
+   ],
+   [
+    "4873153",
+    "Morez Johnson Jr.",
+    "DAL",
+    "GS",
+    0.0753,
+    "over",
+    false,
+    0.5,
+    159,
+    "draftkings"
+   ],
+   [
+    "6589",
+    "Draymond Green",
+    "GS",
+    "DAL",
+    -0.1079,
+    "under",
+    false,
+    0.5,
+    135,
     "betmgm"
    ]
   ]
