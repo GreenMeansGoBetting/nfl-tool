@@ -23165,77 +23165,77 @@
   "board": [
    {
     "id": "5041939",
-    "lead": 0.4397,
+    "lead": 0.4354,
     "name": "Cooper Flagg",
-    "proj": 45.7,
+    "proj": 45.5,
     "team": "DAL"
    },
    {
     "id": "4278073",
-    "lead": 0.1542,
+    "lead": 0.1551,
     "name": "Shai Gilgeous-Alexander",
     "proj": 37.2,
     "team": "OKC"
    },
    {
     "id": "6583",
-    "lead": 0.1508,
+    "lead": 0.1527,
     "name": "Anthony Davis",
     "proj": 37.1,
     "team": "WSH"
    },
    {
     "id": "5175737",
-    "lead": 0.0557,
+    "lead": 0.0554,
     "name": "Yaxel Lendeborg",
-    "proj": 30.9,
+    "proj": 30.8,
     "team": "GS"
    },
    {
     "id": "4395625",
-    "lead": 0.049,
+    "lead": 0.0496,
     "name": "RJ Barrett",
     "proj": 30.7,
     "team": "TOR"
    },
    {
     "id": "4277905",
-    "lead": 0.037,
+    "lead": 0.0375,
     "name": "Trae Young",
     "proj": 29.1,
     "team": "WSH"
    },
    {
     "id": "4395724",
-    "lead": 0.0289,
+    "lead": 0.0294,
     "name": "Immanuel Quickley",
     "proj": 29.0,
     "team": "TOR"
    },
    {
     "id": "5142718",
-    "lead": 0.0208,
+    "lead": 0.021,
     "name": "AJ Dybantsa",
     "proj": 26.3,
     "team": "WSH"
    },
    {
     "id": "4709138",
-    "lead": 0.0162,
+    "lead": 0.0156,
     "name": "Brandin Podziemski",
-    "proj": 26.4,
+    "proj": 26.2,
     "team": "GS"
    },
    {
     "id": "4684742",
-    "lead": 0.0147,
+    "lead": 0.015,
     "name": "Ausar Thompson",
     "proj": 25.6,
     "team": "DET"
    },
    {
     "id": "5174563",
-    "lead": 0.0075,
+    "lead": 0.0079,
     "name": "Kyshawn George",
     "proj": 24.2,
     "team": "WSH"
@@ -23249,7 +23249,7 @@
    },
    {
     "id": "5174983",
-    "lead": 0.0045,
+    "lead": 0.0047,
     "name": "Aday Mara",
     "proj": 23.0,
     "team": "OKC"
@@ -23270,9 +23270,9 @@
    },
    {
     "id": "4278049",
-    "lead": 0.0025,
+    "lead": 0.0022,
     "name": "Daniel Gafford",
-    "proj": 20.9,
+    "proj": 20.8,
     "team": "DAL"
    },
    {
@@ -23332,18 +23332,18 @@
     "team": "DET"
    },
    {
-    "id": "4873153",
-    "lead": 0.0002,
-    "name": "Morez Johnson Jr.",
-    "proj": 14.4,
-    "team": "DAL"
-   },
-   {
     "id": "4397886",
-    "lead": 0.0001,
+    "lead": 0.0002,
     "name": "Charles Bassey",
     "proj": 17.5,
     "team": "GS"
+   },
+   {
+    "id": "4873153",
+    "lead": 0.0002,
+    "name": "Morez Johnson Jr.",
+    "proj": 14.3,
+    "team": "DAL"
    },
    {
     "id": "4684272",
@@ -23384,21 +23384,21 @@
     "id": "4397040",
     "lead": 0.0,
     "name": "Brandon Williams",
-    "proj": 15.1,
+    "proj": 15.0,
     "team": "GS"
    },
    {
     "id": "5211175",
     "lead": 0.0,
     "name": "Zaccharie Risacher",
-    "proj": 14.9,
+    "proj": 14.8,
     "team": "DAL"
    },
    {
     "id": "4997536",
     "lead": 0.0,
     "name": "Gui Santos",
-    "proj": 14.6,
+    "proj": 14.5,
     "team": "GS"
    },
    {
@@ -23447,7 +23447,7 @@
     "id": "4896372",
     "lead": 0.0,
     "name": "Walter Clayton Jr.",
-    "proj": 11.2,
+    "proj": 11.1,
     "team": "DAL"
    },
    {
@@ -23475,14 +23475,14 @@
     "id": "2990969",
     "lead": 0.0,
     "name": "Georges Niang",
-    "proj": 9.1,
+    "proj": 9.0,
     "team": "GS"
    },
    {
     "id": "4432582",
     "lead": 0.0,
     "name": "Max Christie",
-    "proj": 8.4,
+    "proj": 8.3,
     "team": "DAL"
    },
    {
