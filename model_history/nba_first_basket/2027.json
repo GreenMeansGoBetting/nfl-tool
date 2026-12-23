@@ -37953,16 +37953,9 @@
    ],
    "3134907": [
     "Kyle Kuzma",
-    0.073,
+    0.08,
     1100,
     false,
-    "bet365"
-   ],
-   "4395725": [
-    "Tyler Herro",
-    0.12,
-    850,
-    true,
     "bet365"
    ],
    "4397002": [
@@ -37971,6 +37964,13 @@
     800,
     false,
     "bet365"
+   ],
+   "4397233": [
+    "Pete Nance",
+    0.076,
+    null,
+    false,
+    null
    ],
    "4431671": [
     "Jaden McDaniels",
@@ -37995,21 +37995,21 @@
    ],
    "4591725": [
     "Ryan Rollins",
-    0.084,
+    0.093,
     950,
     false,
     "bet365"
    ],
    "5082206": [
     "Brayden Burries",
-    0.107,
+    0.122,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.103,
+    0.116,
     750,
     false,
     "fanduel"
