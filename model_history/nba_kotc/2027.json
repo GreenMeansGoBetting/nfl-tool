@@ -23513,28 +23513,28 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.1966,
+    "lead": 0.1964,
     "name": "Luka Doncic",
     "proj": 50.0,
     "team": "LAL"
    },
    {
     "id": "5104157",
-    "lead": 0.1657,
+    "lead": 0.1656,
     "name": "Victor Wembanyama",
     "proj": 48.4,
     "team": "SA"
    },
    {
     "id": "3032977",
-    "lead": 0.143,
+    "lead": 0.1429,
     "name": "Giannis Antetokounmpo",
     "proj": 48.0,
     "team": "MIA"
    },
    {
     "id": "5041939",
-    "lead": 0.0957,
+    "lead": 0.0956,
     "name": "Cooper Flagg",
     "proj": 45.2,
     "team": "DAL"
@@ -23569,9 +23569,9 @@
    },
    {
     "id": "3136195",
-    "lead": 0.0294,
+    "lead": 0.0301,
     "name": "Karl-Anthony Towns",
-    "proj": 37.7,
+    "proj": 37.8,
     "team": "NY"
    },
    {
@@ -23583,7 +23583,7 @@
    },
    {
     "id": "4066457",
-    "lead": 0.0194,
+    "lead": 0.0193,
     "name": "Austin Reaves",
     "proj": 36.4,
     "team": "LAL"
@@ -23597,7 +23597,7 @@
    },
    {
     "id": "3136193",
-    "lead": 0.0148,
+    "lead": 0.0146,
     "name": "Devin Booker",
     "proj": 36.6,
     "team": "PHX"
@@ -23618,7 +23618,7 @@
    },
    {
     "id": "3908809",
-    "lead": 0.0096,
+    "lead": 0.0095,
     "name": "Donovan Mitchell",
     "proj": 34.4,
     "team": "CLE"
@@ -23928,7 +23928,7 @@
     "id": "3934719",
     "lead": 0.0003,
     "name": "OG Anunoby",
-    "proj": 23.6,
+    "proj": 23.7,
     "team": "NY"
    }
   ],
