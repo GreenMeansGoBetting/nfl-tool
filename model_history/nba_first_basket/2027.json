@@ -38049,7 +38049,7 @@
    ],
    "4277813": [
     "Herbert Jones",
-    0.079,
+    0.084,
     null,
     false,
     null
@@ -38063,21 +38063,14 @@
    ],
    "4278104": [
     "Michael Porter Jr.",
-    0.089,
-    800,
-    false,
-    "bet365"
-   ],
-   "4395628": [
-    "Zion Williamson",
-    0.104,
+    0.095,
     800,
     false,
     "bet365"
    ],
    "4437244": [
     "Jalen Green",
-    0.105,
+    0.111,
     950,
     true,
     "fanduel"
@@ -38089,9 +38082,16 @@
     false,
     "draftkings"
    ],
+   "5061589": [
+    "Yves Missi",
+    0.081,
+    1200,
+    false,
+    "fanduel"
+   ],
    "5144091": [
     "Jeremiah Fears",
-    0.093,
+    0.099,
     750,
     false,
     "bet365"
@@ -38754,21 +38754,14 @@
    ],
    "4277813": [
     "Herbert Jones",
-    0.077,
+    0.081,
     null,
     false,
     null
    ],
    "4278104": [
     "Michael Porter Jr.",
-    0.086,
-    null,
-    false,
-    null
-   ],
-   "4395628": [
-    "Zion Williamson",
-    0.101,
+    0.092,
     null,
     false,
     null
@@ -38789,7 +38782,14 @@
    ],
    "4437244": [
     "Jalen Green",
-    0.102,
+    0.108,
+    null,
+    false,
+    null
+   ],
+   "5061589": [
+    "Yves Missi",
+    0.078,
     null,
     false,
     null
@@ -38810,7 +38810,7 @@
    ],
    "5144091": [
     "Jeremiah Fears",
-    0.09,
+    0.096,
     null,
     false,
     null
