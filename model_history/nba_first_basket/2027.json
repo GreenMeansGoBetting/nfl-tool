@@ -547,6 +547,13 @@
    ]
   ],
   "players": {
+   "2990969": [
+    "Georges Niang",
+    0.088,
+    null,
+    false,
+    null
+   ],
    "3112335": [
     "Nikola Jokic",
     0.117,
@@ -568,13 +575,6 @@
     false,
     "fanduel"
    ],
-   "4066436": [
-    "De'Anthony Melton",
-    0.084,
-    null,
-    false,
-    null
-   ],
    "4066648": [
     "Rui Hachimura",
     0.105,
@@ -584,7 +584,7 @@
    ],
    "4397886": [
     "Charles Bassey",
-    0.097,
+    0.095,
     null,
     false,
     null
@@ -598,14 +598,14 @@
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.112,
+    0.11,
     800,
     false,
     "fanduel"
    ],
    "4997536": [
     "Gui Santos",
-    0.08,
+    0.079,
     1200,
     false,
     "fanduel"
@@ -37039,19 +37039,19 @@
    ]
   ],
   "players": {
+   "2990969": [
+    "Georges Niang",
+    0.096,
+    null,
+    false,
+    null
+   ],
    "3138160": [
     "Caleb Martin",
     0.07,
     1320,
     false,
     "draftkings"
-   ],
-   "4066436": [
-    "De'Anthony Melton",
-    0.092,
-    750,
-    false,
-    "caesars"
    ],
    "4278049": [
     "Daniel Gafford",
@@ -37069,14 +37069,14 @@
    ],
    "4397886": [
     "Charles Bassey",
-    0.106,
+    0.104,
     750,
     false,
     "hard_rock"
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.122,
+    0.119,
     630,
     false,
     "draftkings"
@@ -38374,6 +38374,13 @@
    ]
   ],
   "players": {
+   "2990969": [
+    "Georges Niang",
+    0.087,
+    null,
+    false,
+    null
+   ],
    "3064290": [
     "Aaron Gordon",
     0.103,
@@ -38402,13 +38409,6 @@
     false,
     null
    ],
-   "4066436": [
-    "De'Anthony Melton",
-    0.083,
-    null,
-    false,
-    null
-   ],
    "4396907": [
     "Darius Garland",
     0.124,
@@ -38418,28 +38418,28 @@
    ],
    "4397886": [
     "Charles Bassey",
-    0.096,
+    0.094,
     null,
     false,
     null
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.11,
+    0.108,
     null,
     false,
     null
    ],
    "4997536": [
     "Gui Santos",
-    0.079,
+    0.078,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.089,
+    0.09,
     null,
     false,
     null
