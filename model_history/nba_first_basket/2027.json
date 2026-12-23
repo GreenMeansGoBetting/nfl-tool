@@ -37417,6 +37417,13 @@
     false,
     "bet365"
    ],
+   "3995": [
+    "Jrue Holiday",
+    0.122,
+    810,
+    true,
+    "draftkings"
+   ],
    "4065648": [
     "Jayson Tatum",
     0.114,
@@ -37431,13 +37438,6 @@
     false,
     "draftkings"
    ],
-   "4279888": [
-    "Ja Morant",
-    0.14,
-    null,
-    false,
-    null
-   ],
    "4397424": [
     "Neemias Queta",
     0.063,
@@ -37447,14 +37447,14 @@
    ],
    "4431736": [
     "Toumani Camara",
-    0.087,
+    0.091,
     850,
     false,
     "bet365"
    ],
    "4683021": [
     "Deni Avdija",
-    0.139,
+    0.147,
     575,
     false,
     "bet365"
@@ -37468,14 +37468,14 @@
    ],
    "5081727": [
     "Sidy Cissoko",
-    0.085,
+    0.088,
     null,
     false,
     null
    ],
    "5105565": [
     "Donovan Clingan",
-    0.101,
+    0.106,
     695,
     false,
     "fliff"
@@ -38478,6 +38478,13 @@
    ]
   ],
   "players": {
+   "3995": [
+    "Jrue Holiday",
+    0.114,
+    null,
+    false,
+    null
+   ],
    "4277905": [
     "Trae Young",
     0.076,
@@ -38485,37 +38492,30 @@
     false,
     null
    ],
-   "4279888": [
-    "Ja Morant",
-    0.131,
-    null,
-    false,
-    null
-   ],
    "4431736": [
     "Toumani Camara",
-    0.082,
+    0.085,
     null,
     false,
     null
    ],
    "4683021": [
     "Deni Avdija",
-    0.13,
+    0.137,
     null,
     false,
     null
    ],
    "5081727": [
     "Sidy Cissoko",
-    0.08,
+    0.082,
     null,
     false,
     null
    ],
    "5105565": [
     "Donovan Clingan",
-    0.094,
+    0.099,
     null,
     false,
     null
