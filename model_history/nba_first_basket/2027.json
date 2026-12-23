@@ -37590,7 +37590,7 @@
   "players": {
    "2595516": [
     "Norman Powell",
-    0.094,
+    0.099,
     750,
     false,
     "bet365"
@@ -37616,9 +37616,16 @@
     false,
     "bet365"
    ],
+   "4278067": [
+    "Nic Claxton",
+    0.086,
+    950,
+    false,
+    "fanduel"
+   ],
    "4432822": [
     "Isaac Okoro",
-    0.067,
+    0.07,
     1400,
     false,
     "bet365"
@@ -37632,24 +37639,17 @@
    ],
    "4711294": [
     "Matas Buzelis",
-    0.071,
+    0.075,
     800,
     false,
     "fanduel"
    ],
    "4871145": [
     "Josh Giddey",
-    0.101,
+    0.107,
     1100,
     true,
     "bet365"
-   ],
-   "5095151": [
-    "Caleb Wilson",
-    0.105,
-    null,
-    false,
-    null
    ],
    "6475": [
     "Klay Thompson",
@@ -38925,7 +38925,7 @@
   "players": {
    "2595516": [
     "Norman Powell",
-    0.111,
+    0.118,
     null,
     false,
     null
@@ -38944,6 +38944,13 @@
     false,
     null
    ],
+   "4278067": [
+    "Nic Claxton",
+    0.102,
+    null,
+    false,
+    null
+   ],
    "4395702": [
     "Isaiah Joe",
     0.094,
@@ -38953,7 +38960,7 @@
    ],
    "4432822": [
     "Isaac Okoro",
-    0.079,
+    0.083,
     null,
     false,
     null
@@ -38967,21 +38974,14 @@
    ],
    "4711294": [
     "Matas Buzelis",
-    0.084,
+    0.089,
     null,
     false,
     null
    ],
    "4871145": [
     "Josh Giddey",
-    0.12,
-    null,
-    false,
-    null
-   ],
-   "5095151": [
-    "Caleb Wilson",
-    0.125,
+    0.127,
     null,
     false,
     null
