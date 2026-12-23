@@ -434,7 +434,7 @@
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.065,
+    0.066,
     1100,
     false,
     "fanduel"
@@ -584,7 +584,7 @@
    ],
    "4397886": [
     "Charles Bassey",
-    0.095,
+    0.096,
     null,
     false,
     null
@@ -605,7 +605,7 @@
    ],
    "4997536": [
     "Gui Santos",
-    0.079,
+    0.08,
     1200,
     false,
     "fanduel"
@@ -618,7 +618,7 @@
     "thescore"
    ]
   },
-  "tip_home": 0.448
+  "tip_home": 0.449
  },
  "401909277": {
   "away": "CHA",
@@ -36932,6 +36932,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "5174563",
+   "team": "WSH",
+   "tip": "WSH"
+  },
   "tip_home": 0.581
  },
  "401910170": {
@@ -37090,7 +37095,7 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.124,
+    0.125,
     550,
     false,
     "fanduel"
@@ -37144,7 +37149,7 @@
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
-    0.117,
+    0.116,
     null,
     false,
     null
@@ -37199,7 +37204,7 @@
     null
    ]
   },
-  "tip_home": 0.593
+  "tip_home": 0.592
  },
  "401910173": {
   "away": "CHA",
@@ -37288,12 +37293,12 @@
     null
    ]
   },
-  "tip_home": 0.539
+  "tip_home": 0.54
  },
  "401910174": {
   "away": "CLE",
   "date": "2026-12-23",
-  "first_home": 0.479,
+  "first_home": 0.483,
   "home": "WSH",
   "jumpers": [
    [
@@ -37315,7 +37320,7 @@
    ],
    "3992": [
     "James Harden",
-    0.089,
+    0.088,
     null,
     false,
     null
@@ -37329,21 +37334,21 @@
    ],
    "4277905": [
     "Trae Young",
-    0.08,
+    0.079,
     null,
     false,
     null
    ],
    "4432158": [
     "Evan Mobley",
-    0.117,
+    0.116,
     null,
     false,
     null
    ],
    "4576087": [
     "Peyton Watson",
-    0.082,
+    0.081,
     null,
     false,
     null
@@ -37364,25 +37369,25 @@
    ],
    "5174563": [
     "Kyshawn George",
-    0.084,
+    0.089,
     null,
     false,
     null
    ],
    "6583": [
     "Anthony Davis",
-    0.122,
+    0.121,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.438
+  "tip_home": 0.449
  },
  "401910175": {
   "away": "POR",
   "date": "2026-12-23",
-  "first_home": 0.423,
+  "first_home": 0.424,
   "home": "BOS",
   "jumpers": [
    [
@@ -37466,7 +37471,7 @@
     "fanduel"
    ]
   },
-  "tip_home": 0.269
+  "tip_home": 0.27
  },
  "401910176": {
   "away": "SA",
@@ -37555,7 +37560,7 @@
     null
    ]
   },
-  "tip_home": 0.171
+  "tip_home": 0.172
  },
  "401910177": {
   "away": "CHI",
@@ -37589,7 +37594,7 @@
    ],
    "4066261": [
     "Bam Adebayo",
-    0.124,
+    0.123,
     525,
     false,
     "hard_rock"
@@ -37644,7 +37649,7 @@
     "fanduel"
    ]
   },
-  "tip_home": 0.632
+  "tip_home": 0.631
  },
  "401910178": {
   "away": "UTAH",
@@ -37733,7 +37738,7 @@
     null
    ]
   },
-  "tip_home": 0.519
+  "tip_home": 0.518
  },
  "401910179": {
   "away": "HOU",
@@ -37827,7 +37832,7 @@
  "401910180": {
   "away": "TOR",
   "date": "2026-12-23",
-  "first_home": 0.519,
+  "first_home": 0.527,
   "home": "MEM",
   "jumpers": [
    [
@@ -37842,76 +37847,76 @@
   "players": {
    "4395625": [
     "RJ Barrett",
-    0.103,
+    0.099,
     null,
     false,
     null
    ],
    "4395724": [
     "Immanuel Quickley",
-    0.075,
+    0.074,
     null,
     false,
     null
    ],
    "4432241": [
     "Jamal Shead",
-    0.092,
+    0.086,
     null,
     false,
     null
    ],
    "4594326": [
     "Kris Murray",
-    0.074,
+    0.075,
     null,
     false,
     null
    ],
    "4600663": [
     "Zach Edey",
-    0.102,
+    0.104,
     null,
     false,
     null
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.086,
+    0.084,
     null,
     false,
     null
    ],
    "4903027": [
     "Cedric Coward",
-    0.112,
+    0.114,
     null,
     false,
     null
    ],
    "5041935": [
     "Cameron Boozer",
-    0.12,
+    0.122,
     null,
     false,
     null
    ],
    "5093267": [
     "Collin Murray-Boyles",
-    0.106,
+    0.111,
     null,
     false,
     null
    ],
    "5112087": [
     "Jaylen Wells",
-    0.091,
+    0.092,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.558
+  "tip_home": 0.582
  },
  "401910181": {
   "away": "MIN",
@@ -38178,7 +38183,7 @@
     null
    ]
   },
-  "tip_home": 0.512
+  "tip_home": 0.511
  },
  "401910184": {
   "away": "DEN",
@@ -38226,7 +38231,7 @@
    ],
    "3945274": [
     "Luka Doncic",
-    0.16,
+    0.161,
     400,
     false,
     "fanduel"

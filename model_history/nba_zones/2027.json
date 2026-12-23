@@ -50532,11 +50532,11 @@
     "De'Anthony Melton",
     "GS",
     "DAL",
-    0.0557,
+    0.0547,
     "over",
     false,
     11.5,
-    118,
+    -246,
     "4cx"
    ]
   ],
@@ -50546,19 +50546,19 @@
     "De'Anthony Melton",
     "GS",
     "DAL",
-    0.0604,
+    0.0589,
     "over",
     false,
     2.5,
-    -292,
-    "4cx"
+    135,
+    "prophetx"
    ],
    [
     "4278049",
     "Daniel Gafford",
     "DAL",
     "GS",
-    -0.0687,
+    -0.0701,
     "under",
     false,
     0.5,
@@ -50570,11 +50570,11 @@
     "Morez Johnson Jr.",
     "DAL",
     "GS",
-    0.0753,
+    0.0697,
     "over",
     false,
     0.5,
-    169,
+    165,
     "novig"
    ]
   ]
