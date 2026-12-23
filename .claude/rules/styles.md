@@ -254,6 +254,11 @@ automatically." It was NHL Best Plays' popup; now `site/ytd.js` draws it for eve
   are identical on every device.
 - Save image uses html-to-image with `includeQueryParams: true`. Without it, ESPN logo URLs that
   differ only by query string collapse to one image. Fonts are inlined by `summaryFontCSS`.
+  **It draws through `settledPng`, never `toPng`** (2026-12-23): the browser can call the picture
+  ready before the embedded fonts load (a saved card's body text came out in a wide fallback font,
+  spilling out of every box), so it redraws until three draws match. While capturing, the card
+  carries `data-capturing` so the phone zoom's ResizeObserver can't shrink it mid-capture (a phone
+  save was a small card in a blank picture). Test: `tests/test_summary_save_site.py`.
 - **Hide the picks column on any Summary card:** a toolbar button `#summary-rail-btn` ("Hide Prop
   Picks" / "Hide My Picks" / "Hide TD Odds") drops the right rail; the card gets `.sc-no-rail`,
   and `fitWideSummaryCard` zooms `.sc-main` to the biggest size that still fits (max

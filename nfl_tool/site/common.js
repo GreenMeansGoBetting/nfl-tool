@@ -1330,7 +1330,7 @@ function fitWideSummaryCard() {
 const PHONE_QUERY = window.matchMedia("(max-width: 760px)");
 function zoomSummaryCardForPhone() {
   const card = document.getElementById("summary-card");
-  if (!card) return;
+  if (!card || card.dataset.capturing) return;
   if (!PHONE_QUERY.matches) { card.style.zoom = ""; return; }
   // Enlarged: it fills the phone's height (or its width, held sideways) and you swipe across it.
   if (card.closest("#card-zoom")) {
@@ -1469,6 +1469,10 @@ async function summaryFontCSS() {
 // pages, so a Game Pack holds the very same two images.
 async function summaryCardPng(card = document.getElementById("summary-card")) {
   const phoneZoom = card.style.zoom;
+  // Phones: lifting the zoom resizes the card's box, and its ResizeObserver
+  // would shrink the card again mid-capture (a phone save came out as a small
+  // card in the corner of a blank picture). zoomSummaryCardForPhone waits.
+  card.dataset.capturing = "1";
   card.style.zoom = "";
   try {
     if (!window.htmlToImage) {
@@ -1485,10 +1489,46 @@ async function summaryCardPng(card = document.getElementById("summary-card")) {
     // includeQueryParams: every team logo is the same ESPN resizer URL with
     // a different ?img=... query -- without this, html-to-image caches
     // images by URL minus the query and stamps the first logo on every team.
-    return await window.htmlToImage.toPng(card, { pixelRatio: 2, backgroundColor: bg, fontEmbedCSS, includeQueryParams: true });
+    const svg = await window.htmlToImage.toSvg(card, { backgroundColor: bg, fontEmbedCSS, includeQueryParams: true });
+    return await settledPng(svg, card.offsetWidth, card.offsetHeight, 2, bg);
   } finally {
     card.style.zoom = phoneZoom;
+    delete card.dataset.capturing;
   }
+}
+
+// Draw the card's SVG onto a canvas only once its fonts have settled.
+// (2026-12-23, a saved Props Summary with every body word in a wide fallback
+// font spilling out of its box, while the titles were fine: the browser can
+// say the image is ready before every embedded font has loaded, and
+// html-to-image's toPng draws at that moment.) Redraw until it stops changing.
+async function settledPng(svgUrl, w, h, ratio, bg) {
+  const img = new Image();
+  img.src = svgUrl;
+  await img.decode();
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.round(w * ratio);
+  canvas.height = Math.round(h * ratio);
+  const ctx = canvas.getContext("2d", { willReadFrequently: true });
+  const draw = () => {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+    return new Uint32Array(ctx.getImageData(0, 0, canvas.width, canvas.height).data.buffer);
+  };
+  const same = (a, b) => a.length === b.length && a.every((v, i) => v === b[i]);
+  // Settled = three draws in a row alike (300 ms with no change): a font
+  // still missing at the first two draws makes those two match each other.
+  let last = draw();
+  let alike = 0;
+  for (let i = 0; i < 14 && alike < 2; i++) {
+    await new Promise((r) => setTimeout(r, 150));
+    const now = draw();
+    alike = same(now, last) ? alike + 1 : 0;
+    last = now;
+  }
+  return canvas.toDataURL("image/png");
 }
 
 async function saveSummaryImage() {
