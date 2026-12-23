@@ -50587,7 +50587,7 @@
     "Corey Kispert",
     "ATL",
     "DET",
-    -0.0944,
+    -0.0948,
     "under",
     false,
     12.5,
@@ -50599,7 +50599,7 @@
     "Luguentz Dort",
     "ATL",
     "DET",
-    -0.086,
+    -0.0859,
     "under",
     false,
     11.5,
@@ -50611,12 +50611,12 @@
     "Kingston Flemings",
     "ATL",
     "DET",
-    -0.0704,
+    -0.0703,
     "under",
     false,
-    12.5,
-    100,
-    "fanduel"
+    13.5,
+    -127,
+    "caesars"
    ]
   ],
   "threes": [
@@ -50625,19 +50625,31 @@
     "Duncan Robinson",
     "DET",
     "ATL",
-    -0.1069,
+    -0.1078,
     "under",
     false,
     2.5,
-    106,
-    "caesars"
+    108,
+    "fanduel"
+   ],
+   [
+    "4066372",
+    "Kevin Huerter",
+    "DET",
+    "ATL",
+    -0.1341,
+    "under",
+    true,
+    1.5,
+    -175,
+    "fliff"
    ],
    [
     "4278039",
     "Nickeil Alexander-Walker",
     "ATL",
     "DET",
-    -0.0534,
+    -0.0544,
     "under",
     false,
     3.5,
@@ -50649,31 +50661,31 @@
     "Corey Kispert",
     "ATL",
     "DET",
-    -0.1114,
+    -0.1123,
     "under",
     false,
     2.5,
     -179,
-    "caesars"
+    "novig"
    ],
    [
     "4397020",
     "Luguentz Dort",
     "ATL",
     "DET",
-    -0.1656,
+    -0.1654,
     "under",
     true,
     1.5,
-    122,
-    "fanduel"
+    121,
+    "caesars"
    ],
    [
     "4431680",
     "Onyeka Okongwu",
     "ATL",
     "DET",
-    -0.3396,
+    -0.3394,
     "under",
     true,
     1.5,
@@ -50685,7 +50697,7 @@
     "Daniss Jenkins",
     "DET",
     "ATL",
-    -0.1069,
+    -0.1078,
     "under",
     false,
     2.5,
@@ -50697,11 +50709,11 @@
     "Kingston Flemings",
     "ATL",
     "DET",
-    -0.088,
+    -0.089,
     "under",
     false,
     0.5,
-    138,
+    136,
     "fanduel"
    ]
   ]
@@ -50714,19 +50726,19 @@
     "Naz Reid",
     "CHA",
     "ORL",
-    0.0641,
+    0.0633,
     "over",
     false,
     15.5,
-    -104,
-    "fanduel"
+    101,
+    "novig"
    ],
    [
     "4433287",
     "Brandon Miller",
     "CHA",
     "ORL",
-    0.0959,
+    0.0949,
     "over",
     false,
     19.5,
@@ -50742,20 +50754,20 @@
     "under",
     false,
     5.5,
-    103,
-    "caesars"
+    102,
+    "fanduel"
    ],
    [
     "6478",
     "Nikola Vucevic",
     "ORL",
     "CHA",
-    0.0627,
+    0.0622,
     "over",
     false,
     10.5,
-    -114,
-    "draftkings"
+    -105,
+    "novig"
    ]
   ],
   "threes": [
@@ -50764,7 +50776,7 @@
     "Desmond Bane",
     "ORL",
     "CHA",
-    0.0853,
+    0.0842,
     "over",
     false,
     3.5,
@@ -50788,7 +50800,7 @@
     "Kevin Porter Jr.",
     "ORL",
     "CHA",
-    0.0622,
+    0.0611,
     "over",
     false,
     0.5,
@@ -50800,11 +50812,11 @@
     "Jalen Suggs",
     "ORL",
     "CHA",
-    0.0912,
+    0.0901,
     "over",
     false,
     2.5,
-    154,
+    152,
     "fanduel"
    ],
    [
@@ -50816,7 +50828,7 @@
     "over",
     false,
     2.5,
-    -126,
+    -129,
     "novig"
    ],
    [
@@ -50824,12 +50836,12 @@
     "Nikola Vucevic",
     "ORL",
     "CHA",
-    0.2637,
+    0.2642,
     "over",
     true,
     1.5,
-    163,
-    "draftkings"
+    165,
+    "novig"
    ]
   ]
  },
@@ -50842,11 +50854,11 @@
     "Alex Sarr",
     "WSH",
     "CLE",
-    0.3926,
+    0.3935,
     "over",
     true,
     1.5,
-    169,
+    184,
     "novig"
    ]
   ]
@@ -50859,7 +50871,7 @@
     "Derrick White",
     "BOS",
     "POR",
-    -0.0756,
+    -0.0761,
     "under",
     false,
     13.5,
@@ -50871,11 +50883,11 @@
     "Deni Avdija",
     "POR",
     "BOS",
-    -0.0998,
+    -0.1005,
     "under",
     false,
     24.5,
-    -114,
+    -112,
     "fanduel"
    ],
    [
@@ -50883,11 +50895,11 @@
     "Jordan Walsh",
     "BOS",
     "POR",
-    -0.1812,
+    -0.1813,
     "under",
     true,
     4.5,
-    -110,
+    -112,
     "fanduel"
    ]
   ],
@@ -50897,19 +50909,19 @@
     "Derrick White",
     "BOS",
     "POR",
-    -0.1209,
+    -0.1218,
     "under",
     true,
     2.5,
-    -182,
-    "caesars"
+    -175,
+    "novig"
    ],
    [
     "4065648",
     "Jayson Tatum",
     "BOS",
     "POR",
-    0.0672,
+    0.0668,
     "over",
     false,
     2.5,
@@ -50921,23 +50933,23 @@
     "Payton Pritchard",
     "BOS",
     "POR",
-    -0.1172,
+    -0.1181,
     "under",
     false,
     2.5,
-    -173,
-    "caesars"
+    -172,
+    "novig"
    ],
    [
     "4683021",
     "Deni Avdija",
     "POR",
     "BOS",
-    -0.0951,
+    -0.0952,
     "under",
     false,
     1.5,
-    138,
+    140,
     "fanduel"
    ]
   ]
@@ -50950,7 +50962,7 @@
     "Julius Randle",
     "BKN",
     "SA",
-    -0.0523,
+    -0.053,
     "under",
     false,
     19.5,
@@ -50962,11 +50974,11 @@
     "Trey Murphy III",
     "BKN",
     "SA",
-    -0.1117,
+    -0.112,
     "under",
     false,
     15.5,
-    -122,
+    -120,
     "fanduel"
    ],
    [
@@ -50974,12 +50986,12 @@
     "Mikel Brown Jr.",
     "BKN",
     "SA",
-    -0.0635,
+    -0.0638,
     "under",
     false,
     16.5,
-    -132,
-    "fanduel"
+    -129,
+    "caesars"
    ]
   ],
   "threes": [
@@ -50988,11 +51000,11 @@
     "Trey Murphy III",
     "BKN",
     "SA",
-    -0.1391,
+    -0.1399,
     "under",
     true,
     2.5,
-    -140,
+    -138,
     "fanduel"
    ],
    [
@@ -51000,11 +51012,11 @@
     "Mikel Brown Jr.",
     "BKN",
     "SA",
-    -0.1369,
+    -0.1379,
     "under",
     true,
     2.5,
-    104,
+    102,
     "fanduel"
    ]
   ]
@@ -51017,11 +51029,11 @@
     "Norman Powell",
     "CHI",
     "MIA",
-    0.0709,
+    0.0708,
     "over",
     false,
     22.5,
-    -105,
+    -107,
     "novig"
    ],
    [
@@ -51029,19 +51041,19 @@
     "Davion Mitchell",
     "MIA",
     "CHI",
-    0.0751,
+    0.0753,
     "over",
     false,
     13.5,
-    101,
-    "novig"
+    100,
+    "draftkings"
    ],
    [
     "4711294",
     "Matas Buzelis",
     "CHI",
     "MIA",
-    -0.0509,
+    -0.0505,
     "under",
     false,
     15.5,
@@ -51053,12 +51065,12 @@
     "Josh Giddey",
     "CHI",
     "MIA",
-    0.0781,
+    0.078,
     "over",
     false,
-    11.5,
-    -130,
-    "fliff"
+    12.5,
+    107,
+    "novig"
    ]
   ],
   "threes": [
@@ -51067,11 +51079,11 @@
     "Norman Powell",
     "CHI",
     "MIA",
-    0.1035,
+    0.1024,
     "over",
     false,
     2.5,
-    -123,
+    -122,
     "prophetx"
    ],
    [
@@ -51087,23 +51099,11 @@
     "draftkings"
    ],
    [
-    "3059319",
-    "Andrew Wiggins",
-    "MIA",
-    "CHI",
-    -0.1782,
-    "under",
-    true,
-    1.5,
-    -25000,
-    "prophetx"
-   ],
-   [
     "4871145",
     "Josh Giddey",
     "CHI",
     "MIA",
-    0.1225,
+    0.1212,
     "over",
     true,
     1.5,
@@ -51120,35 +51120,35 @@
     "Jaren Jackson Jr.",
     "UTAH",
     "NY",
-    -0.1393,
+    -0.1409,
     "under",
     true,
     13.5,
-    -117,
-    "caesars"
+    -122,
+    "fanduel"
    ],
    [
     "4433627",
     "Keyonte George",
     "UTAH",
     "NY",
-    -0.108,
+    -0.1083,
     "under",
     false,
     17.5,
-    -110,
-    "fanduel"
+    -112,
+    "draftkings"
    ],
    [
     "4873138",
     "Ace Bailey",
     "UTAH",
     "NY",
-    -0.0563,
+    -0.0561,
     "under",
     false,
     12.5,
-    -103,
+    -101,
     "novig"
    ],
    [
@@ -51156,12 +51156,12 @@
     "Brice Sensabaugh",
     "UTAH",
     "NY",
-    -0.1039,
+    -0.1045,
     "under",
     false,
     10.5,
-    -103,
-    "caesars"
+    -104,
+    "fanduel"
    ]
   ],
   "threes": [
@@ -51170,23 +51170,23 @@
     "Jaren Jackson Jr.",
     "UTAH",
     "NY",
-    -0.0584,
+    -0.058,
     "under",
     false,
-    0.5,
-    170,
-    "fliff"
+    1.5,
+    -223,
+    "draftkings"
    ],
    [
     "4433627",
     "Keyonte George",
     "UTAH",
     "NY",
-    -0.0571,
+    -0.0582,
     "under",
     false,
     2.5,
-    -168,
+    -166,
     "fanduel"
    ]
   ]
@@ -51199,7 +51199,7 @@
     "Kevin Durant",
     "HOU",
     "PHI",
-    -0.1049,
+    -0.1053,
     "under",
     false,
     22.5,
@@ -51211,11 +51211,11 @@
     "Dean Wade",
     "PHI",
     "HOU",
-    -0.0708,
+    -0.0701,
     "under",
     false,
     5.5,
-    -125,
+    -118,
     "fanduel"
    ]
   ],
@@ -51225,7 +51225,7 @@
     "Kentavious Caldwell-Pope",
     "PHI",
     "HOU",
-    -0.08,
+    -0.0808,
     "under",
     false,
     1.5,
@@ -51237,7 +51237,7 @@
     "Dean Wade",
     "PHI",
     "HOU",
-    -0.128,
+    -0.1271,
     "under",
     true,
     1.5,
@@ -51249,7 +51249,7 @@
     "Jaylen Brown",
     "PHI",
     "HOU",
-    -0.1341,
+    -0.1338,
     "under",
     true,
     1.5,
@@ -51261,11 +51261,11 @@
     "Anfernee Simons",
     "PHI",
     "HOU",
-    -0.0619,
+    -0.0628,
     "under",
     false,
     2.5,
-    -125,
+    -128,
     "fanduel"
    ],
    [
@@ -51273,19 +51273,19 @@
     "Tari Eason",
     "HOU",
     "PHI",
-    -0.2099,
+    -0.2091,
     "under",
     true,
     1.5,
-    -134,
-    "caesars"
+    -132,
+    "fanduel"
    ],
    [
     "5124612",
     "VJ Edgecombe",
     "PHI",
     "HOU",
-    -0.0855,
+    -0.0864,
     "under",
     false,
     1.5,
@@ -51296,8 +51296,94 @@
  },
  "401910180": {
   "date": "2026-12-23",
-  "points": [],
-  "threes": []
+  "points": [
+   [
+    "2991070",
+    "Jerami Grant",
+    "MEM",
+    "TOR",
+    0.0638,
+    "over",
+    false,
+    10.5,
+    -120,
+    "fliff"
+   ],
+   [
+    "4431893",
+    "Jamison Battle",
+    "TOR",
+    "MEM",
+    -0.1052,
+    "under",
+    false,
+    9.5,
+    -120,
+    "fliff"
+   ]
+  ],
+  "threes": [
+   [
+    "2991070",
+    "Jerami Grant",
+    "MEM",
+    "TOR",
+    0.0554,
+    "over",
+    false,
+    1.5,
+    -125,
+    "fliff"
+   ],
+   [
+    "4395625",
+    "RJ Barrett",
+    "TOR",
+    "MEM",
+    -0.2314,
+    "under",
+    true,
+    1.5,
+    -165,
+    "fliff"
+   ],
+   [
+    "4395724",
+    "Immanuel Quickley",
+    "TOR",
+    "MEM",
+    -0.103,
+    "under",
+    false,
+    3.5,
+    -145,
+    "fliff"
+   ],
+   [
+    "4431893",
+    "Jamison Battle",
+    "TOR",
+    "MEM",
+    -0.1493,
+    "under",
+    true,
+    1.5,
+    120,
+    "fliff"
+   ],
+   [
+    "4432241",
+    "Jamal Shead",
+    "TOR",
+    "MEM",
+    -0.0827,
+    "under",
+    false,
+    1.5,
+    -210,
+    "fliff"
+   ]
+  ]
  },
  "401910181": {
   "date": "2026-12-23",
@@ -51321,7 +51407,7 @@
     "Ayo Dosunmu",
     "MIN",
     "MIL",
-    0.1033,
+    0.1022,
     "over",
     false,
     2.5,
@@ -51333,7 +51419,7 @@
     "Jaden McDaniels",
     "MIN",
     "MIL",
-    0.0945,
+    0.0949,
     "over",
     false,
     1.5,
@@ -51345,7 +51431,7 @@
     "LaMelo Ball",
     "MIN",
     "MIL",
-    0.1107,
+    0.1094,
     "over",
     false,
     3.5,
@@ -51357,7 +51443,7 @@
     "Kel'el Ware",
     "MIL",
     "MIN",
-    -0.2812,
+    -0.281,
     "under",
     true,
     1.5,
@@ -51374,27 +51460,76 @@
     "Isaiah Hartenstein",
     "OKC",
     "NO",
-    0.1099,
+    0.109,
     "over",
     false,
     8.5,
-    -122,
-    "fanduel"
+    -130,
+    "fliff"
    ],
    [
     "4395628",
     "Zion Williamson",
     "NO",
     "OKC",
-    -0.1244,
+    -0.1245,
     "under",
     true,
     21.5,
-    -104,
+    100,
     "fanduel"
+   ],
+   [
+    "4869780",
+    "Derik Queen",
+    "NO",
+    "OKC",
+    -0.065,
+    "under",
+    false,
+    10.5,
+    -132,
+    "fanduel"
+   ],
+   [
+    "5061589",
+    "Yves Missi",
+    "NO",
+    "OKC",
+    -0.1481,
+    "under",
+    true,
+    5.5,
+    -125,
+    "fliff"
+   ],
+   [
+    "5144091",
+    "Jeremiah Fears",
+    "NO",
+    "OKC",
+    -0.053,
+    "under",
+    false,
+    14.5,
+    -114,
+    "caesars"
    ]
   ],
-  "threes": []
+  "threes": [
+   [
+    "4278104",
+    "Michael Porter Jr.",
+    "NO",
+    "OKC",
+    0.2637,
+    "over",
+    true,
+    2.5,
+    -155,
+    "fliff"
+   ]
+  ]
  },
  "401910183": {
   "date": "2026-12-23",
@@ -51404,19 +51539,19 @@
     "Miles Bridges",
     "PHX",
     "IND",
-    0.0525,
+    0.0519,
     "over",
     false,
     16.5,
-    -110,
-    "4cx"
+    -107,
+    "novig"
    ],
    [
     "4395712",
     "Andrew Nembhard",
     "IND",
     "PHX",
-    0.0624,
+    0.0621,
     "over",
     false,
     14.5,
@@ -51424,15 +51559,27 @@
     "fanduel"
    ],
    [
+    "4888725",
+    "Ryan Dunn",
+    "PHX",
+    "IND",
+    0.0667,
+    "over",
+    false,
+    4.5,
+    101,
+    "novig"
+   ],
+   [
     "5203685",
     "Khaman Maluach",
     "PHX",
     "IND",
-    -0.1303,
+    -0.1308,
     "under",
     true,
     8.5,
-    -114,
+    -118,
     "fanduel"
    ]
   ],
@@ -51442,19 +51589,19 @@
     "Dejounte Murray",
     "PHX",
     "IND",
-    0.0991,
+    0.098,
     "over",
     false,
     1.5,
-    122,
-    "4cx"
+    165,
+    "novig"
    ],
    [
     "4395712",
     "Andrew Nembhard",
     "IND",
     "PHX",
-    0.057,
+    0.0559,
     "over",
     false,
     1.5,
@@ -51471,19 +51618,19 @@
     "Nikola Jokic",
     "DEN",
     "LAL",
-    -0.1425,
+    -0.1436,
     "under",
     true,
     24.5,
-    -123,
-    "novig"
+    -125,
+    "prophetx"
    ],
    [
     "3936299",
     "Jamal Murray",
     "DEN",
     "LAL",
-    -0.0523,
+    -0.0525,
     "under",
     false,
     24.5,
@@ -51495,11 +51642,11 @@
     "Jake LaRavia",
     "LAL",
     "DEN",
-    0.0563,
+    0.0566,
     "over",
     false,
     7.5,
-    -114,
+    -109,
     "novig"
    ]
   ],
@@ -51509,7 +51656,7 @@
     "Nikola Jokic",
     "DEN",
     "LAL",
-    -0.1815,
+    -0.1814,
     "under",
     true,
     1.5,
@@ -51526,20 +51673,71 @@
     "Precious Achiuwa",
     "SAC",
     "DAL",
-    -0.0833,
+    -0.0623,
     "under",
     false,
     12.5,
-    -132,
+    -128,
     "fanduel"
    ]
   ],
-  "threes": []
+  "threes": [
+   [
+    "3064440",
+    "Zach LaVine",
+    "SAC",
+    "DAL",
+    0.0601,
+    "over",
+    false,
+    2.5,
+    112,
+    "novig"
+   ]
+  ]
  },
  "401910186": {
   "date": "2026-12-23",
-  "points": [],
-  "threes": []
+  "points": [
+   [
+    "6589",
+    "Draymond Green",
+    "GS",
+    "LAC",
+    -0.2025,
+    "under",
+    true,
+    4.5,
+    -122,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "4065778",
+    "Max Strus",
+    "LAC",
+    "GS",
+    0.056,
+    "over",
+    false,
+    2.5,
+    137,
+    "caesars"
+   ],
+   [
+    "6589",
+    "Draymond Green",
+    "GS",
+    "LAC",
+    -0.4501,
+    "under",
+    true,
+    0.5,
+    102,
+    "fanduel"
+   ]
+  ]
  },
  "401937079": {
   "date": "2026-12-08",
