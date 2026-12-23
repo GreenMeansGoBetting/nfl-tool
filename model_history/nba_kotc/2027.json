@@ -23513,7 +23513,7 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.1873,
+    "lead": 0.1871,
     "name": "Luka Doncic",
     "proj": 49.9,
     "team": "LAL"
@@ -23527,23 +23527,23 @@
    },
    {
     "id": "5104157",
-    "lead": 0.1458,
+    "lead": 0.1455,
     "name": "Victor Wembanyama",
     "proj": 48.3,
     "team": "SA"
    },
    {
     "id": "5041939",
-    "lead": 0.1062,
+    "lead": 0.106,
     "name": "Cooper Flagg",
     "proj": 45.4,
     "team": "DAL"
    },
    {
     "id": "4278073",
-    "lead": 0.0531,
+    "lead": 0.0542,
     "name": "Shai Gilgeous-Alexander",
-    "proj": 41.5,
+    "proj": 41.6,
     "team": "OKC"
    },
    {
@@ -23555,7 +23555,7 @@
    },
    {
     "id": "3112335",
-    "lead": 0.0401,
+    "lead": 0.04,
     "name": "Nikola Jokic",
     "proj": 40.4,
     "team": "DEN"
@@ -23569,14 +23569,14 @@
    },
    {
     "id": "3136195",
-    "lead": 0.0294,
+    "lead": 0.0293,
     "name": "Karl-Anthony Towns",
     "proj": 37.8,
     "team": "NY"
    },
    {
     "id": "4871144",
-    "lead": 0.0283,
+    "lead": 0.0282,
     "name": "Alperen Sengun",
     "proj": 38.4,
     "team": "HOU"
@@ -23632,7 +23632,7 @@
    },
    {
     "id": "4066261",
-    "lead": 0.0112,
+    "lead": 0.0111,
     "name": "Bam Adebayo",
     "proj": 34.7,
     "team": "MIA"
@@ -23655,14 +23655,14 @@
     "id": "4395628",
     "lead": 0.0048,
     "name": "Zion Williamson",
-    "proj": 32.5,
+    "proj": 32.6,
     "team": "NO"
    },
    {
     "id": "4278104",
     "lead": 0.003,
     "name": "Michael Porter Jr.",
-    "proj": 30.2,
+    "proj": 30.3,
     "team": "NO"
    },
    {
@@ -23900,7 +23900,7 @@
     "id": "4222252",
     "lead": 0.0003,
     "name": "Isaiah Hartenstein",
-    "proj": 24.8,
+    "proj": 24.9,
     "team": "OKC"
    },
    {
