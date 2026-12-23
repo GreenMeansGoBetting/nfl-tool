@@ -38094,7 +38094,7 @@
  "401910183": {
   "away": "IND",
   "date": "2026-12-23",
-  "first_home": 0.45,
+  "first_home": 0.504,
   "home": "PHX",
   "jumpers": [
    [
@@ -38102,83 +38102,83 @@
     "Ivica Zubac"
    ],
    [
-    "4601023",
-    "Oso Ighodaro"
+    "5203685",
+    "Khaman Maluach"
    ]
   ],
   "players": {
    "3133603": [
     "Kelly Oubre Jr.",
-    0.104,
+    0.094,
     null,
     false,
     null
    ],
    "3136193": [
     "Devin Booker",
-    0.116,
+    0.136,
     null,
     false,
     null
    ],
    "3149673": [
     "Pascal Siakam",
-    0.119,
-    null,
-    false,
-    null
-   ],
-   "3155526": [
-    "Dillon Brooks",
-    0.081,
+    0.108,
     null,
     false,
     null
    ],
    "3907497": [
     "Dejounte Murray",
-    0.07,
+    0.083,
     null,
     false,
     null
    ],
    "4017837": [
     "Ivica Zubac",
-    0.107,
+    0.096,
     null,
     false,
     null
    ],
    "4066383": [
     "Miles Bridges",
-    0.097,
+    0.113,
     null,
     false,
     null
    ],
    "4395712": [
     "Andrew Nembhard",
-    0.112,
+    0.101,
     null,
     false,
     null
    ],
    "4396909": [
     "Aaron Nesmith",
-    0.086,
+    0.078,
     null,
     false,
     null
    ],
    "4601023": [
     "Oso Ighodaro",
-    0.069,
+    0.08,
+    null,
+    false,
+    null
+   ],
+   "5203685": [
+    "Khaman Maluach",
+    0.073,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.348
+  "tip_home": 0.512
  },
  "401910184": {
   "away": "DEN",
