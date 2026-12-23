@@ -23534,7 +23534,7 @@
    },
    {
     "id": "5041939",
-    "lead": 0.1185,
+    "lead": 0.1186,
     "name": "Cooper Flagg",
     "proj": 45.5,
     "team": "DAL"
@@ -23562,7 +23562,7 @@
    },
    {
     "id": "6583",
-    "lead": 0.0333,
+    "lead": 0.0332,
     "name": "Anthony Davis",
     "proj": 39.6,
     "team": "WSH"
@@ -23610,18 +23610,18 @@
     "team": "LAL"
    },
    {
+    "id": "3934672",
+    "lead": 0.0141,
+    "name": "Jalen Brunson",
+    "proj": 35.4,
+    "team": "NY"
+   },
+   {
     "id": "3936299",
     "lead": 0.0138,
     "name": "Jamal Murray",
     "proj": 35.9,
     "team": "DEN"
-   },
-   {
-    "id": "3934672",
-    "lead": 0.0138,
-    "name": "Jalen Brunson",
-    "proj": 35.3,
-    "team": "NY"
    },
    {
     "id": "5142620",
@@ -23660,14 +23660,14 @@
    },
    {
     "id": "3155942",
-    "lead": 0.003,
+    "lead": 0.0029,
     "name": "Domantas Sabonis",
-    "proj": 30.2,
+    "proj": 30.1,
     "team": "SAC"
    },
    {
     "id": "5175737",
-    "lead": 0.0026,
+    "lead": 0.0025,
     "name": "Yaxel Lendeborg",
     "proj": 30.9,
     "team": "GS"
