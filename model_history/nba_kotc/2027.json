@@ -23938,28 +23938,28 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.2691,
+    "lead": 0.2692,
     "name": "Luka Doncic",
     "proj": 50.8,
     "team": "LAL"
    },
    {
     "id": "5104157",
-    "lead": 0.2121,
+    "lead": 0.2122,
     "name": "Victor Wembanyama",
     "proj": 48.2,
     "team": "SA"
    },
    {
     "id": "4065648",
-    "lead": 0.1106,
+    "lead": 0.1107,
     "name": "Jayson Tatum",
     "proj": 43.5,
     "team": "BOS"
    },
    {
     "id": "3032977",
-    "lead": 0.1099,
+    "lead": 0.11,
     "name": "Giannis Antetokounmpo",
     "proj": 44.0,
     "team": "MIA"
@@ -23987,16 +23987,16 @@
    },
    {
     "id": "4066457",
-    "lead": 0.0296,
+    "lead": 0.0297,
     "name": "Austin Reaves",
     "proj": 36.9,
     "team": "LAL"
    },
    {
     "id": "3975",
-    "lead": 0.0287,
+    "lead": 0.0282,
     "name": "Stephen Curry",
-    "proj": 36.2,
+    "proj": 36.1,
     "team": "GS"
    },
    {
@@ -24015,7 +24015,7 @@
    },
    {
     "id": "4431678",
-    "lead": 0.0069,
+    "lead": 0.007,
     "name": "Tyrese Maxey",
     "proj": 31.4,
     "team": "PHI"
@@ -24029,9 +24029,9 @@
    },
    {
     "id": "4432816",
-    "lead": 0.005,
+    "lead": 0.0049,
     "name": "LaMelo Ball",
-    "proj": 30.6,
+    "proj": 30.5,
     "team": "MIN"
    },
    {
@@ -24363,234 +24363,234 @@
   "board": [
    {
     "id": "5041939",
-    "lead": 0.2642,
+    "lead": 0.2612,
     "name": "Cooper Flagg",
     "proj": 41.8,
     "team": "DAL"
    },
    {
     "id": "4683021",
-    "lead": 0.1405,
+    "lead": 0.1392,
     "name": "Deni Avdija",
     "proj": 37.6,
     "team": "POR"
    },
    {
     "id": "3136193",
-    "lead": 0.1126,
+    "lead": 0.1162,
     "name": "Devin Booker",
     "proj": 36.7,
     "team": "PHX"
    },
    {
     "id": "3064514",
-    "lead": 0.0593,
+    "lead": 0.0604,
     "name": "Julius Randle",
     "proj": 33.3,
     "team": "BKN"
    },
    {
     "id": "4903027",
-    "lead": 0.0476,
+    "lead": 0.0468,
     "name": "Cedric Coward",
     "proj": 32.3,
     "team": "MEM"
    },
    {
     "id": "4433627",
-    "lead": 0.0356,
+    "lead": 0.0341,
     "name": "Keyonte George",
     "proj": 30.6,
     "team": "UTAH"
    },
    {
     "id": "5041935",
-    "lead": 0.0318,
+    "lead": 0.0339,
     "name": "Cameron Boozer",
     "proj": 30.3,
     "team": "MEM"
    },
    {
+    "id": "4396971",
+    "lead": 0.023,
+    "name": "Naz Reid",
+    "proj": 29.2,
+    "team": "CHA"
+   },
+   {
     "id": "3149673",
-    "lead": 0.0221,
+    "lead": 0.0215,
     "name": "Pascal Siakam",
     "proj": 29.1,
     "team": "IND"
    },
    {
     "id": "4395625",
-    "lead": 0.0221,
+    "lead": 0.0212,
     "name": "RJ Barrett",
-    "proj": 29.0,
+    "proj": 29.1,
     "team": "TOR"
    },
    {
-    "id": "4396971",
-    "lead": 0.0219,
-    "name": "Naz Reid",
-    "proj": 28.8,
-    "team": "CHA"
-   },
-   {
     "id": "4278104",
-    "lead": 0.0207,
+    "lead": 0.02,
     "name": "Michael Porter Jr.",
     "proj": 29.5,
     "team": "NO"
    },
    {
     "id": "4277905",
-    "lead": 0.0203,
+    "lead": 0.0186,
     "name": "Trae Young",
-    "proj": 28.4,
+    "proj": 28.0,
     "team": "WSH"
    },
    {
-    "id": "4395651",
-    "lead": 0.0149,
-    "name": "Coby White",
-    "proj": 27.6,
-    "team": "CHA"
-   },
-   {
     "id": "4396907",
-    "lead": 0.0136,
+    "lead": 0.0143,
     "name": "Darius Garland",
     "proj": 27.9,
     "team": "LAC"
    },
    {
+    "id": "4433287",
+    "lead": 0.0141,
+    "name": "Brandon Miller",
+    "proj": 27.7,
+    "team": "CHA"
+   },
+   {
     "id": "4395724",
-    "lead": 0.0136,
+    "lead": 0.0123,
     "name": "Immanuel Quickley",
-    "proj": 27.6,
+    "proj": 27.7,
     "team": "TOR"
    },
    {
     "id": "5142718",
-    "lead": 0.0111,
+    "lead": 0.0107,
     "name": "AJ Dybantsa",
     "proj": 26.9,
     "team": "WSH"
    },
    {
-    "id": "4433287",
-    "lead": 0.011,
-    "name": "Brandon Miller",
-    "proj": 27.0,
-    "team": "CHA"
-   },
-   {
     "id": "4684742",
-    "lead": 0.0089,
+    "lead": 0.0099,
     "name": "Ausar Thompson",
-    "proj": 26.9,
+    "proj": 26.6,
     "team": "DET"
    },
    {
-    "id": "4433083",
-    "lead": 0.0089,
-    "name": "Cam Spencer",
-    "proj": 26.2,
-    "team": "MEM"
-   },
-   {
-    "id": "4066320",
-    "lead": 0.0082,
-    "name": "Desmond Bane",
-    "proj": 26.4,
-    "team": "ORL"
-   },
-   {
     "id": "4066383",
-    "lead": 0.007,
+    "lead": 0.0093,
     "name": "Miles Bridges",
     "proj": 25.8,
     "team": "PHX"
    },
    {
-    "id": "4278039",
-    "lead": 0.0069,
-    "name": "Nickeil Alexander-Walker",
+    "id": "4433083",
+    "lead": 0.0091,
+    "name": "Cam Spencer",
     "proj": 26.2,
+    "team": "MEM"
+   },
+   {
+    "id": "4432165",
+    "lead": 0.0086,
+    "name": "Jalen Suggs",
+    "proj": 26.7,
+    "team": "ORL"
+   },
+   {
+    "id": "4066320",
+    "lead": 0.0086,
+    "name": "Desmond Bane",
+    "proj": 26.5,
+    "team": "ORL"
+   },
+   {
+    "id": "4395651",
+    "lead": 0.0081,
+    "name": "Coby White",
+    "proj": 25.6,
+    "team": "CHA"
+   },
+   {
+    "id": "4278039",
+    "lead": 0.0077,
+    "name": "Nickeil Alexander-Walker",
+    "proj": 26.5,
     "team": "ATL"
    },
    {
     "id": "4431680",
-    "lead": 0.0069,
+    "lead": 0.007,
     "name": "Onyeka Okongwu",
-    "proj": 25.5,
+    "proj": 25.7,
     "team": "ATL"
    },
    {
-    "id": "4432165",
-    "lead": 0.0068,
-    "name": "Jalen Suggs",
-    "proj": 26.2,
-    "team": "ORL"
-   },
-   {
     "id": "4397688",
-    "lead": 0.0068,
+    "lead": 0.0067,
     "name": "Trey Murphy III",
     "proj": 25.0,
     "team": "BKN"
    },
    {
-    "id": "2595516",
+    "id": "4871145",
+    "lead": 0.0067,
+    "name": "Josh Giddey",
+    "proj": 24.9,
+    "team": "CHI"
+   },
+   {
+    "id": "5174563",
     "lead": 0.0063,
+    "name": "Kyshawn George",
+    "proj": 25.4,
+    "team": "WSH"
+   },
+   {
+    "id": "2595516",
+    "lead": 0.0061,
     "name": "Norman Powell",
-    "proj": 25.5,
+    "proj": 25.6,
     "team": "CHI"
    },
    {
     "id": "5105565",
-    "lead": 0.0059,
+    "lead": 0.006,
     "name": "Donovan Clingan",
-    "proj": 25.6,
+    "proj": 25.8,
     "team": "POR"
    },
    {
     "id": "4066336",
-    "lead": 0.0059,
+    "lead": 0.0054,
     "name": "Lauri Markkanen",
     "proj": 25.6,
     "team": "UTAH"
    },
    {
-    "id": "5174563",
-    "lead": 0.0053,
-    "name": "Kyshawn George",
-    "proj": 24.7,
-    "team": "WSH"
-   },
-   {
     "id": "4017837",
-    "lead": 0.0051,
+    "lead": 0.005,
     "name": "Ivica Zubac",
     "proj": 24.8,
     "team": "IND"
    },
    {
-    "id": "4871145",
-    "lead": 0.0049,
-    "name": "Josh Giddey",
-    "proj": 24.8,
-    "team": "CHI"
-   },
-   {
     "id": "5107199",
-    "lead": 0.0047,
+    "lead": 0.0049,
     "name": "Daniss Jenkins",
-    "proj": 24.5,
+    "proj": 24.8,
     "team": "DET"
    },
    {
-    "id": "5101761",
-    "lead": 0.0036,
-    "name": "Mikel Brown Jr.",
-    "proj": 24.5,
-    "team": "BKN"
+    "id": "5144091",
+    "lead": 0.0037,
+    "name": "Jeremiah Fears",
+    "proj": 23.3,
+    "team": "NO"
    },
    {
     "id": "3102530",
@@ -24600,95 +24600,95 @@
     "team": "UTAH"
    },
    {
-    "id": "4869342",
-    "lead": 0.0035,
-    "name": "Dyson Daniels",
-    "proj": 23.3,
-    "team": "ATL"
-   },
-   {
-    "id": "5144091",
-    "lead": 0.0032,
-    "name": "Jeremiah Fears",
-    "proj": 23.3,
-    "team": "NO"
+    "id": "5101761",
+    "lead": 0.0034,
+    "name": "Mikel Brown Jr.",
+    "proj": 24.5,
+    "team": "BKN"
    },
    {
     "id": "3995",
-    "lead": 0.0025,
+    "lead": 0.0024,
     "name": "Jrue Holiday",
     "proj": 23.3,
     "team": "POR"
    },
    {
-    "id": "4711294",
-    "lead": 0.0022,
-    "name": "Matas Buzelis",
-    "proj": 22.6,
-    "team": "CHI"
-   },
-   {
-    "id": "3913176",
-    "lead": 0.002,
-    "name": "Brandon Ingram",
-    "proj": 23.5,
-    "team": "LAC"
+    "id": "4869342",
+    "lead": 0.0023,
+    "name": "Dyson Daniels",
+    "proj": 22.4,
+    "team": "ATL"
    },
    {
     "id": "4395712",
-    "lead": 0.0018,
+    "lead": 0.0021,
     "name": "Andrew Nembhard",
     "proj": 23.2,
     "team": "IND"
    },
    {
-    "id": "3908845",
-    "lead": 0.0016,
-    "name": "John Collins",
-    "proj": 22.8,
-    "team": "DET"
-   },
-   {
-    "id": "4873138",
-    "lead": 0.0016,
-    "name": "Ace Bailey",
-    "proj": 22.7,
-    "team": "UTAH"
-   },
-   {
     "id": "4432194",
-    "lead": 0.0016,
+    "lead": 0.0021,
     "name": "Day'Ron Sharpe",
     "proj": 22.7,
     "team": "BKN"
    },
    {
+    "id": "4711294",
+    "lead": 0.002,
+    "name": "Matas Buzelis",
+    "proj": 22.7,
+    "team": "CHI"
+   },
+   {
+    "id": "3913176",
+    "lead": 0.0018,
+    "name": "Brandon Ingram",
+    "proj": 23.5,
+    "team": "LAC"
+   },
+   {
+    "id": "4873138",
+    "lead": 0.0018,
+    "name": "Ace Bailey",
+    "proj": 22.7,
+    "team": "UTAH"
+   },
+   {
     "id": "4396909",
-    "lead": 0.0015,
+    "lead": 0.0017,
     "name": "Aaron Nesmith",
     "proj": 22.9,
     "team": "IND"
    },
    {
-    "id": "4277847",
-    "lead": 0.0011,
-    "name": "Wendell Carter Jr.",
-    "proj": 21.8,
-    "team": "ORL"
-   },
-   {
     "id": "4437244",
-    "lead": 0.001,
+    "lead": 0.0011,
     "name": "Jalen Green",
     "proj": 22.1,
     "team": "NO"
    },
    {
-    "id": "4277961",
+    "id": "3908845",
+    "lead": 0.0009,
+    "name": "John Collins",
+    "proj": 21.4,
+    "team": "DET"
+   },
+   {
+    "id": "4277847",
     "lead": 0.0008,
-    "name": "Jaren Jackson Jr.",
-    "proj": 20.6,
-    "team": "UTAH"
+    "name": "Wendell Carter Jr.",
+    "proj": 21.1,
+    "team": "ORL"
+   },
+   {
+    "id": "4278049",
+    "lead": 0.0008,
+    "name": "Daniel Gafford",
+    "proj": 19.8,
+    "team": "DAL"
    },
    {
     "id": "4431736",
@@ -24698,60 +24698,53 @@
     "team": "POR"
    },
    {
-    "id": "4395702",
-    "lead": 0.0007,
-    "name": "Isaiah Joe",
-    "proj": 20.5,
-    "team": "DET"
-   },
-   {
-    "id": "4278049",
-    "lead": 0.0006,
-    "name": "Daniel Gafford",
-    "proj": 19.8,
-    "team": "DAL"
-   },
-   {
     "id": "3157465",
-    "lead": 0.0005,
+    "lead": 0.0007,
     "name": "Duncan Robinson",
     "proj": 20.7,
     "team": "DET"
    },
    {
-    "id": "4278562",
-    "lead": 0.0005,
-    "name": "Paul Reed",
-    "proj": 20.3,
+    "id": "4395702",
+    "lead": 0.0007,
+    "name": "Isaiah Joe",
+    "proj": 20.0,
     "team": "DET"
    },
    {
-    "id": "4712849",
-    "lead": 0.0004,
-    "name": "Anthony Black",
-    "proj": 21.4,
-    "team": "ORL"
+    "id": "4277961",
+    "lead": 0.0006,
+    "name": "Jaren Jackson Jr.",
+    "proj": 20.6,
+    "team": "UTAH"
+   },
+   {
+    "id": "4278562",
+    "lead": 0.0005,
+    "name": "Paul Reed",
+    "proj": 19.8,
+    "team": "DET"
    },
    {
     "id": "4397136",
-    "lead": 0.0004,
+    "lead": 0.0005,
     "name": "Saddiq Bey",
     "proj": 18.7,
     "team": "NO"
    },
    {
-    "id": "5093267",
-    "lead": 0.0003,
-    "name": "Collin Murray-Boyles",
-    "proj": 20.4,
-    "team": "TOR"
+    "id": "3448",
+    "lead": 0.0004,
+    "name": "Brook Lopez",
+    "proj": 16.8,
+    "team": "LAC"
    },
    {
-    "id": "3135045",
+    "id": "4712849",
     "lead": 0.0003,
-    "name": "Grayson Allen",
-    "proj": 20.2,
-    "team": "CHA"
+    "name": "Anthony Black",
+    "proj": 21.9,
+    "team": "ORL"
    },
    {
     "id": "5105839",
@@ -24761,25 +24754,32 @@
     "team": "UTAH"
    },
    {
+    "id": "5160992",
+    "lead": 0.0003,
+    "name": "Alex Sarr",
+    "proj": 18.5,
+    "team": "WSH"
+   },
+   {
+    "id": "4432810",
+    "lead": 0.0003,
+    "name": "Isaiah Stewart",
+    "proj": 16.3,
+    "team": "MEM"
+   },
+   {
+    "id": "4395626",
+    "lead": 0.0002,
+    "name": "Tre Jones",
+    "proj": 19.5,
+    "team": "CHI"
+   },
+   {
     "id": "5149077",
-    "lead": 0.0003,
+    "lead": 0.0002,
     "name": "Kingston Flemings",
-    "proj": 18.4,
+    "proj": 18.7,
     "team": "ATL"
-   },
-   {
-    "id": "5107173",
-    "lead": 0.0003,
-    "name": "Danny Wolf",
-    "proj": 18.1,
-    "team": "BKN"
-   },
-   {
-    "id": "3448",
-    "lead": 0.0003,
-    "name": "Brook Lopez",
-    "proj": 16.8,
-    "team": "LAC"
    }
   ],
   "season_used": "2026-27"

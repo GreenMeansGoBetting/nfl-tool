@@ -51846,11 +51846,11 @@
     "Nikola Jokic",
     "DEN",
     "LAL",
-    -0.1436,
+    -0.1452,
     "under",
     true,
     23.5,
-    -105,
+    -106,
     "caesars"
    ],
    [
@@ -51858,19 +51858,19 @@
     "Jamal Murray",
     "DEN",
     "LAL",
-    -0.0525,
+    -0.0528,
     "under",
     false,
-    24.5,
-    -150,
-    "circa"
+    23.5,
+    -111,
+    "draftkings"
    ],
    [
     "4592691",
     "Jake LaRavia",
     "LAL",
     "DEN",
-    0.0566,
+    0.0599,
     "over",
     false,
     7.5,
@@ -51884,23 +51884,11 @@
     "Nikola Jokic",
     "DEN",
     "LAL",
-    -0.1814,
+    -0.1862,
     "under",
     true,
     1.5,
     -175,
-    "novig"
-   ],
-   [
-    "4277811",
-    "Collin Sexton",
-    "LAL",
-    "DEN",
-    -0.0519,
-    "under",
-    false,
-    1.5,
-    -318,
     "novig"
    ]
   ]
@@ -51913,11 +51901,11 @@
     "Precious Achiuwa",
     "SAC",
     "DAL",
-    -0.0623,
+    -0.0612,
     "under",
     false,
     11.5,
-    -111,
+    -103,
     "draftkings"
    ]
   ],
@@ -51927,11 +51915,11 @@
     "Zach LaVine",
     "SAC",
     "DAL",
-    0.0601,
+    0.0614,
     "over",
     false,
     2.5,
-    107,
+    112,
     "novig"
    ],
    [
@@ -51939,11 +51927,11 @@
     "Daniel Gafford",
     "DAL",
     "SAC",
-    -0.1431,
+    -0.1504,
     "under",
     true,
     0.5,
-    -235,
+    -236,
     "draftkings"
    ]
   ]
@@ -51952,54 +51940,66 @@
   "date": "2026-12-23",
   "points": [
    [
+    "3975",
+    "Stephen Curry",
+    "GS",
+    "LAC",
+    0.0511,
+    "over",
+    false,
+    25.5,
+    -114,
+    "novig"
+   ],
+   [
     "4397040",
     "Brandon Williams",
     "GS",
     "LAC",
-    0.0729,
+    0.0749,
     "over",
     false,
     10.5,
-    -130,
+    -125,
     "fliff"
+   ],
+   [
+    "4709138",
+    "Brandin Podziemski",
+    "GS",
+    "LAC",
+    0.0528,
+    "over",
+    false,
+    14.5,
+    -120,
+    "pinnacle"
    ],
    [
     "6589",
     "Draymond Green",
     "GS",
     "LAC",
-    -0.2025,
+    -0.2042,
     "under",
     true,
     4.5,
-    -109,
+    -103,
     "novig"
    ]
   ],
   "threes": [
    [
-    "4065778",
-    "Max Strus",
-    "LAC",
-    "GS",
-    0.056,
-    "over",
-    false,
-    2.5,
-    146,
-    "novig"
-   ],
-   [
     "6589",
     "Draymond Green",
     "GS",
     "LAC",
-    -0.4501,
+    -0.4523,
     "under",
     true,
     0.5,
-    100,
-    "betmgm"
+    -101,
+    "novig"
    ]
   ]
  },
