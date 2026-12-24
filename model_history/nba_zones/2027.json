@@ -3,37 +3,61 @@
   "date": "2026-12-25",
   "points": [
    [
+    "3062679",
+    "Josh Hart",
+    "NY",
+    "SA",
+    -0.1166,
+    "under",
+    false,
+    8.5,
+    -108,
+    "fanduel"
+   ],
+   [
     "4845367",
     "Stephon Castle",
     "SA",
     "NY",
-    -0.0817,
+    -0.082,
     "under",
     false,
     15.5,
-    -112,
-    "fanduel"
+    -109,
+    "draftkings"
    ],
    [
     "5037871",
     "Dylan Harper",
     "SA",
     "NY",
-    -0.0727,
+    -0.0729,
     "under",
     false,
     17.5,
-    -104,
-    "caesars"
+    -101,
+    "draftkings"
    ]
   ],
   "threes": [
+   [
+    "3062679",
+    "Josh Hart",
+    "NY",
+    "SA",
+    -0.1551,
+    "under",
+    true,
+    1.5,
+    -154,
+    "caesars"
+   ],
    [
     "3934672",
     "Jalen Brunson",
     "NY",
     "SA",
-    -0.1458,
+    -0.1466,
     "under",
     true,
     2.5,
@@ -45,7 +69,7 @@
     "Victor Wembanyama",
     "SA",
     "NY",
-    0.4543,
+    0.4486,
     "over",
     true,
     1.5,
@@ -62,7 +86,7 @@
     "Giannis Antetokounmpo",
     "MIA",
     "BOS",
-    -0.1352,
+    -0.1349,
     "under",
     true,
     26.5,
@@ -74,31 +98,31 @@
     "Derrick White",
     "BOS",
     "MIA",
-    0.1038,
+    0.1034,
     "over",
     false,
     14.5,
-    -119,
-    "draftkings"
+    -126,
+    "4cx"
    ],
    [
     "4065648",
     "Jayson Tatum",
     "BOS",
     "MIA",
-    -0.0548,
+    -0.055,
     "under",
     false,
     27.5,
     -114,
-    "draftkings"
+    "fanduel"
    ],
    [
     "4066354",
     "Payton Pritchard",
     "BOS",
     "MIA",
-    0.1039,
+    0.1035,
     "over",
     false,
     15.5,
@@ -110,7 +134,7 @@
     "Davion Mitchell",
     "MIA",
     "BOS",
-    -0.0822,
+    -0.0827,
     "under",
     false,
     12.5,
@@ -124,35 +148,35 @@
     "Giannis Antetokounmpo",
     "MIA",
     "BOS",
-    -0.1395,
+    -0.1406,
     "under",
     true,
     0.5,
-    -145,
-    "novig"
+    -141,
+    "draftkings"
    ],
    [
     "3078576",
     "Derrick White",
     "BOS",
     "MIA",
-    0.129,
+    0.1279,
     "over",
     true,
     2.5,
-    105,
-    "novig"
+    100,
+    "fliff"
    ],
    [
     "4066354",
     "Payton Pritchard",
     "BOS",
     "MIA",
-    0.1439,
+    0.1429,
     "over",
     true,
     2.5,
-    -101,
+    101,
     "novig"
    ]
   ]
@@ -160,20 +184,7 @@
  "401909099": {
   "date": "2026-12-25",
   "points": [],
-  "threes": [
-   [
-    "4431678",
-    "Tyrese Maxey",
-    "PHI",
-    "LAL",
-    -0.0572,
-    "under",
-    false,
-    2.5,
-    -154,
-    "fanduel"
-   ]
-  ]
+  "threes": []
  },
  "401909100": {
   "date": "2026-12-25",
@@ -183,7 +194,7 @@
     "Rudy Gobert",
     "MIN",
     "OKC",
-    -0.1689,
+    -0.168,
     "under",
     true,
     10.5,
@@ -197,19 +208,19 @@
     "Jaden McDaniels",
     "MIN",
     "OKC",
-    0.2822,
+    0.2816,
     "over",
     true,
     1.5,
-    -102,
-    "draftkings"
+    103,
+    "novig"
    ],
    [
     "4433247",
     "Jonathan Kuminga",
     "MIN",
     "OKC",
-    0.3197,
+    0.32,
     "over",
     true,
     1.5,
