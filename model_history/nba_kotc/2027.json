@@ -23938,56 +23938,56 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.2694,
+    "lead": 0.2691,
     "name": "Luka Doncic",
     "proj": 50.8,
     "team": "LAL"
    },
    {
     "id": "5104157",
-    "lead": 0.2123,
+    "lead": 0.2121,
     "name": "Victor Wembanyama",
     "proj": 48.2,
     "team": "SA"
    },
    {
+    "id": "4065648",
+    "lead": 0.1106,
+    "name": "Jayson Tatum",
+    "proj": 43.5,
+    "team": "BOS"
+   },
+   {
     "id": "3032977",
-    "lead": 0.1101,
+    "lead": 0.1099,
     "name": "Giannis Antetokounmpo",
     "proj": 44.0,
     "team": "MIA"
    },
    {
-    "id": "4065648",
-    "lead": 0.1094,
-    "name": "Jayson Tatum",
-    "proj": 43.4,
-    "team": "BOS"
-   },
-   {
     "id": "3112335",
-    "lead": 0.0773,
+    "lead": 0.0772,
     "name": "Nikola Jokic",
     "proj": 41.5,
     "team": "DEN"
    },
    {
     "id": "4278073",
-    "lead": 0.0597,
+    "lead": 0.0596,
     "name": "Shai Gilgeous-Alexander",
     "proj": 39.6,
     "team": "OKC"
    },
    {
     "id": "3136195",
-    "lead": 0.0325,
+    "lead": 0.0324,
     "name": "Karl-Anthony Towns",
     "proj": 36.7,
     "team": "NY"
    },
    {
     "id": "4066457",
-    "lead": 0.0297,
+    "lead": 0.0296,
     "name": "Austin Reaves",
     "proj": 36.9,
     "team": "LAL"
@@ -24043,7 +24043,7 @@
    },
    {
     "id": "4845367",
-    "lead": 0.0036,
+    "lead": 0.0034,
     "name": "Stephon Castle",
     "proj": 29.3,
     "team": "SA"
