@@ -51956,11 +51956,11 @@
     "Brandon Williams",
     "GS",
     "LAC",
-    0.0729,
+    0.074,
     "over",
     false,
     10.5,
-    -125,
+    -120,
     "fliff"
    ],
    [
@@ -51968,7 +51968,7 @@
     "Draymond Green",
     "GS",
     "LAC",
-    -0.2048,
+    -0.2027,
     "under",
     true,
     4.5,
@@ -51978,28 +51978,16 @@
   ],
   "threes": [
    [
-    "4065778",
-    "Max Strus",
-    "LAC",
-    "GS",
-    0.0527,
-    "over",
-    false,
-    2.5,
-    146,
-    "novig"
-   ],
-   [
     "6589",
     "Draymond Green",
     "GS",
     "LAC",
-    -0.4533,
+    -0.4503,
     "under",
     true,
     0.5,
-    -101,
-    "novig"
+    105,
+    "betmgm"
    ]
   ]
  },
