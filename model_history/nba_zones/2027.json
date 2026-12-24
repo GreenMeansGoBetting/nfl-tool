@@ -1,4 +1,228 @@
 {
+ "401909097": {
+  "date": "2026-12-25",
+  "points": [
+   [
+    "4845367",
+    "Stephon Castle",
+    "SA",
+    "NY",
+    -0.0817,
+    "under",
+    false,
+    15.5,
+    -112,
+    "fanduel"
+   ],
+   [
+    "5037871",
+    "Dylan Harper",
+    "SA",
+    "NY",
+    -0.0727,
+    "under",
+    false,
+    17.5,
+    -104,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "3934672",
+    "Jalen Brunson",
+    "NY",
+    "SA",
+    -0.1458,
+    "under",
+    true,
+    2.5,
+    -179,
+    "caesars"
+   ],
+   [
+    "5104157",
+    "Victor Wembanyama",
+    "SA",
+    "NY",
+    0.4543,
+    "over",
+    true,
+    1.5,
+    -164,
+    "caesars"
+   ]
+  ]
+ },
+ "401909098": {
+  "date": "2026-12-25",
+  "points": [
+   [
+    "3032977",
+    "Giannis Antetokounmpo",
+    "MIA",
+    "BOS",
+    -0.1352,
+    "under",
+    true,
+    26.5,
+    -114,
+    "fanduel"
+   ],
+   [
+    "3078576",
+    "Derrick White",
+    "BOS",
+    "MIA",
+    0.1038,
+    "over",
+    false,
+    14.5,
+    -119,
+    "draftkings"
+   ],
+   [
+    "4065648",
+    "Jayson Tatum",
+    "BOS",
+    "MIA",
+    -0.0548,
+    "under",
+    false,
+    27.5,
+    -114,
+    "draftkings"
+   ],
+   [
+    "4066354",
+    "Payton Pritchard",
+    "BOS",
+    "MIA",
+    0.1039,
+    "over",
+    false,
+    15.5,
+    -102,
+    "fanduel"
+   ],
+   [
+    "4278053",
+    "Davion Mitchell",
+    "MIA",
+    "BOS",
+    -0.0822,
+    "under",
+    false,
+    12.5,
+    -119,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "3032977",
+    "Giannis Antetokounmpo",
+    "MIA",
+    "BOS",
+    -0.1395,
+    "under",
+    true,
+    0.5,
+    -145,
+    "novig"
+   ],
+   [
+    "3078576",
+    "Derrick White",
+    "BOS",
+    "MIA",
+    0.129,
+    "over",
+    true,
+    2.5,
+    105,
+    "novig"
+   ],
+   [
+    "4066354",
+    "Payton Pritchard",
+    "BOS",
+    "MIA",
+    0.1439,
+    "over",
+    true,
+    2.5,
+    -101,
+    "novig"
+   ]
+  ]
+ },
+ "401909099": {
+  "date": "2026-12-25",
+  "points": [],
+  "threes": [
+   [
+    "4431678",
+    "Tyrese Maxey",
+    "PHI",
+    "LAL",
+    -0.0572,
+    "under",
+    false,
+    2.5,
+    -154,
+    "fanduel"
+   ]
+  ]
+ },
+ "401909100": {
+  "date": "2026-12-25",
+  "points": [
+   [
+    "3032976",
+    "Rudy Gobert",
+    "MIN",
+    "OKC",
+    -0.1689,
+    "under",
+    true,
+    10.5,
+    -129,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "4431671",
+    "Jaden McDaniels",
+    "MIN",
+    "OKC",
+    0.2822,
+    "over",
+    true,
+    1.5,
+    -102,
+    "draftkings"
+   ],
+   [
+    "4433247",
+    "Jonathan Kuminga",
+    "MIN",
+    "OKC",
+    0.3197,
+    "over",
+    true,
+    1.5,
+    -110,
+    "fanatics"
+   ]
+  ]
+ },
+ "401909101": {
+  "date": "2026-12-25",
+  "points": [],
+  "threes": []
+ },
  "401909277": {
   "date": "2026-10-30",
   "points": [
