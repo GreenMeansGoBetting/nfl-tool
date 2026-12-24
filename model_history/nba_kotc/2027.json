@@ -23938,28 +23938,28 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.2585,
+    "lead": 0.2583,
     "name": "Luka Doncic",
     "proj": 49.9,
     "team": "LAL"
    },
    {
     "id": "5104157",
-    "lead": 0.2016,
+    "lead": 0.2012,
     "name": "Victor Wembanyama",
     "proj": 47.5,
     "team": "SA"
    },
    {
     "id": "4065648",
-    "lead": 0.1164,
+    "lead": 0.1174,
     "name": "Jayson Tatum",
-    "proj": 43.5,
+    "proj": 43.6,
     "team": "BOS"
    },
    {
     "id": "3032977",
-    "lead": 0.1145,
+    "lead": 0.1144,
     "name": "Giannis Antetokounmpo",
     "proj": 43.7,
     "team": "MIA"
@@ -23973,7 +23973,7 @@
    },
    {
     "id": "4278073",
-    "lead": 0.0537,
+    "lead": 0.0536,
     "name": "Shai Gilgeous-Alexander",
     "proj": 38.8,
     "team": "OKC"
@@ -23987,21 +23987,21 @@
    },
    {
     "id": "3136195",
-    "lead": 0.0312,
+    "lead": 0.0311,
     "name": "Karl-Anthony Towns",
     "proj": 36.9,
     "team": "NY"
    },
    {
     "id": "3936299",
-    "lead": 0.0267,
+    "lead": 0.0266,
     "name": "Jamal Murray",
     "proj": 35.9,
     "team": "DEN"
    },
    {
     "id": "4066457",
-    "lead": 0.0266,
+    "lead": 0.0265,
     "name": "Austin Reaves",
     "proj": 35.6,
     "team": "LAL"
@@ -24015,7 +24015,7 @@
    },
    {
     "id": "4432816",
-    "lead": 0.0079,
+    "lead": 0.0078,
     "name": "LaMelo Ball",
     "proj": 31.0,
     "team": "MIN"
@@ -24077,18 +24077,18 @@
     "team": "MIN"
    },
    {
+    "id": "4251",
+    "lead": 0.0011,
+    "name": "Paul George",
+    "proj": 26.6,
+    "team": "BOS"
+   },
+   {
     "id": "4433247",
     "lead": 0.0011,
     "name": "Jonathan Kuminga",
     "proj": 24.4,
     "team": "MIN"
-   },
-   {
-    "id": "4251",
-    "lead": 0.001,
-    "name": "Paul George",
-    "proj": 26.5,
-    "team": "BOS"
    },
    {
     "id": "3078576",
@@ -25063,7 +25063,7 @@
     "id": "4433287",
     "lead": 0.0011,
     "name": "Brandon Miller",
-    "proj": 27.7,
+    "proj": 27.8,
     "team": "CHA"
    },
    {

@@ -203,49 +203,49 @@
     0.083,
     750,
     false,
-    "fanduel"
+    "thescore"
    ],
    "3147657": [
     "Mikal Bridges",
     0.078,
     1100,
     false,
-    "bet365"
+    "fanduel"
    ],
    "3934672": [
     "Jalen Brunson",
     0.1,
-    700,
+    650,
     false,
-    "bet365"
+    "fanduel"
    ],
    "3934719": [
     "OG Anunoby",
     0.084,
-    1200,
-    false,
+    1300,
+    true,
     "fanduel"
    ],
    "4395630": [
     "Devin Vassell",
     0.094,
-    850,
+    800,
     false,
-    "hard_rock"
+    "thescore"
    ],
    "4592479": [
     "Julian Champagnie",
     0.115,
-    1000,
+    940,
     true,
-    "bet365"
+    "draftkings"
    ],
    "4845367": [
     "Stephon Castle",
     0.108,
     750,
     false,
-    "fanduel"
+    "thescore"
    ],
    "5037871": [
     "Dylan Harper",
@@ -283,44 +283,44 @@
    "3032977": [
     "Giannis Antetokounmpo",
     0.128,
-    490,
+    460,
     false,
     "fanduel"
    ],
    "3078576": [
     "Derrick White",
     0.077,
-    1200,
+    1100,
     false,
-    "bet365"
+    "fanduel"
    ],
    "4065648": [
     "Jayson Tatum",
     0.121,
-    800,
+    610,
     false,
-    "bet365"
+    "draftkings"
    ],
    "4066261": [
     "Bam Adebayo",
     0.126,
-    575,
+    500,
     false,
-    "bet365"
+    "hard_rock"
    ],
    "4251": [
     "Paul George",
     0.105,
-    700,
+    750,
     false,
-    "bet365"
+    "thescore"
    ],
    "4278053": [
     "Davion Mitchell",
     0.09,
-    1100,
+    1000,
     false,
-    "bet365"
+    "thescore"
    ],
    "4397424": [
     "Neemias Queta",
@@ -339,14 +339,14 @@
    "4683689": [
     "Jordan Walsh",
     0.053,
-    1220,
+    1300,
     false,
-    "draftkings"
+    "fanduel"
    ],
    "6475": [
     "Klay Thompson",
     0.104,
-    900,
+    850,
     false,
     "fanduel"
    ]
@@ -379,7 +379,7 @@
    "3907498": [
     "Matisse Thybulle",
     0.082,
-    1000,
+    1100,
     false,
     "fanduel"
    ],
@@ -400,23 +400,23 @@
    "3945274": [
     "Luka Doncic",
     0.166,
-    370,
+    400,
     false,
-    "fanduel"
+    "bet365"
    ],
    "4066457": [
     "Austin Reaves",
     0.132,
-    500,
+    525,
     false,
-    "fanduel"
+    "draftkings"
    ],
    "4431678": [
     "Tyrese Maxey",
     0.099,
-    750,
+    850,
     false,
-    "fanduel"
+    "bet365"
    ],
    "4433136": [
     "Walker Kessler",
@@ -428,16 +428,16 @@
    "4592691": [
     "Jake LaRavia",
     0.086,
-    1000,
-    false,
-    "fanduel"
+    1260,
+    true,
+    "draftkings"
    ],
    "5124612": [
     "VJ Edgecombe",
     0.071,
     1100,
     false,
-    "fanduel"
+    "bet365"
    ]
   },
   "tip_home": 0.702
@@ -461,30 +461,30 @@
    "3032976": [
     "Rudy Gobert",
     0.099,
-    820,
+    810,
     false,
     "draftkings"
    ],
    "3133626": [
     "Kenrich Williams",
     0.069,
-    1240,
+    1280,
     false,
     "draftkings"
    ],
    "4222252": [
     "Isaiah Hartenstein",
     0.075,
-    950,
+    880,
     false,
-    "bet365"
+    "draftkings"
    ],
    "4278073": [
     "Shai Gilgeous-Alexander",
     0.087,
-    750,
+    596,
     false,
-    "bet365"
+    "draftkings"
    ],
    "4397002": [
     "Ayo Dosunmu",
@@ -512,12 +512,12 @@
     0.107,
     750,
     false,
-    "fanduel"
+    "hard_rock"
    ],
    "4683778": [
     "Jared McCain",
     0.078,
-    1180,
+    940,
     false,
     "draftkings"
    ],
@@ -550,9 +550,9 @@
    "3112335": [
     "Nikola Jokic",
     0.13,
-    400,
+    425,
     false,
-    "hard_rock"
+    "fliff"
    ],
    "3138196": [
     "Cameron Johnson",
@@ -571,51 +571,51 @@
    "3975": [
     "Stephen Curry",
     0.096,
-    650,
+    690,
     false,
-    "fanduel"
+    "draftkings"
    ],
    "4066648": [
     "Rui Hachimura",
     0.117,
-    900,
-    true,
-    "thescore"
+    750,
+    false,
+    "hard_rock"
    ],
    "4431767": [
     "Christian Braun",
     0.098,
-    900,
+    850,
     false,
-    "thescore"
+    "draftkings"
    ],
    "4709138": [
     "Brandin Podziemski",
     0.094,
-    800,
+    870,
     false,
-    "thescore"
+    "draftkings"
    ],
    "4997536": [
     "Gui Santos",
     0.072,
-    1200,
+    1300,
     false,
-    "fanduel"
+    "draftkings"
    ],
    "5175737": [
     "Yaxel Lendeborg",
     0.076,
-    850,
+    910,
     false,
-    "fanduel"
+    "draftkings"
    ],
    "6589": [
     "Draymond Green",
     0.063,
-    1600,
+    1460,
     false,
-    "hard_rock"
+    "fliff"
    ]
   },
   "tip_home": 0.255

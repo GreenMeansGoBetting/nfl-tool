@@ -11,7 +11,7 @@
     "under",
     false,
     8.5,
-    -109,
+    -105,
     "caesars"
    ],
    [
@@ -23,8 +23,8 @@
     "under",
     false,
     15.5,
-    -109,
-    "caesars"
+    -108,
+    "draftkings"
    ],
    [
     "5037871",
@@ -49,8 +49,8 @@
     "under",
     true,
     1.5,
-    -147,
-    "draftkings"
+    -148,
+    "novig"
    ],
    [
     "3934672",
@@ -61,8 +61,8 @@
     "under",
     true,
     2.5,
-    -179,
-    "caesars"
+    -167,
+    "draftkings"
    ],
    [
     "5104157",
@@ -73,8 +73,8 @@
     "over",
     true,
     1.5,
-    -156,
-    "prophetx"
+    -139,
+    "novig"
    ]
   ]
  },
@@ -90,8 +90,8 @@
     "under",
     true,
     26.5,
-    -114,
-    "fanduel"
+    -109,
+    "draftkings"
    ],
    [
     "3078576",
@@ -102,8 +102,8 @@
     "over",
     false,
     14.5,
-    -126,
-    "4cx"
+    -119,
+    "novig"
    ],
    [
     "4065648",
@@ -114,7 +114,7 @@
     "under",
     false,
     27.5,
-    -114,
+    -110,
     "draftkings"
    ],
    [
@@ -126,8 +126,8 @@
     "over",
     false,
     15.5,
-    -106,
-    "fanduel"
+    -104,
+    "draftkings"
    ],
    [
     "4278053",
@@ -138,7 +138,7 @@
     "under",
     false,
     12.5,
-    -119,
+    -113,
     "draftkings"
    ]
   ],
@@ -152,7 +152,7 @@
     "under",
     true,
     0.5,
-    -141,
+    -137,
     "draftkings"
    ],
    [
@@ -164,8 +164,8 @@
     "over",
     true,
     2.5,
-    108,
-    "4cx"
+    116,
+    "draftkings"
    ],
    [
     "4066354",
@@ -176,14 +176,27 @@
     "over",
     true,
     2.5,
-    -110,
-    "fliff"
+    103,
+    "novig"
    ]
   ]
  },
  "401909099": {
   "date": "2026-12-25",
-  "points": [],
+  "points": [
+   [
+    "4433136",
+    "Walker Kessler",
+    "LAL",
+    "PHI",
+    0.0998,
+    "over",
+    false,
+    12.5,
+    -110,
+    "fliff"
+   ]
+  ],
   "threes": []
  },
  "401909100": {
@@ -197,9 +210,9 @@
     -0.1688,
     "under",
     true,
-    10.5,
-    -132,
-    "draftkings"
+    9.5,
+    101,
+    "novig"
    ]
   ],
   "threes": [
@@ -212,8 +225,8 @@
     "over",
     true,
     1.5,
-    -102,
-    "4cx"
+    103,
+    "novig"
    ],
    [
     "4433247",
@@ -224,8 +237,8 @@
     "over",
     true,
     1.5,
-    -110,
-    "fanatics"
+    -107,
+    "novig"
    ]
   ]
  },
@@ -241,8 +254,8 @@
     "over",
     true,
     24.5,
-    -115,
-    "fliff"
+    -104,
+    "4cx"
    ]
   ],
   "threes": [
@@ -255,8 +268,8 @@
     "under",
     false,
     4.5,
-    -140,
-    "fanduel"
+    -136,
+    "caesars"
    ],
    [
     "6589",
@@ -267,8 +280,8 @@
     "over",
     true,
     0.5,
-    -160,
-    "fliff"
+    -154,
+    "draftkings"
    ]
   ]
  },
