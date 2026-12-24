@@ -7,7 +7,7 @@
     "Josh Hart",
     "NY",
     "SA",
-    -0.1167,
+    -0.1168,
     "under",
     false,
     8.5,
@@ -19,7 +19,7 @@
     "Stephon Castle",
     "SA",
     "NY",
-    -0.0822,
+    -0.082,
     "under",
     false,
     15.5,
@@ -31,7 +31,7 @@
     "Dylan Harper",
     "SA",
     "NY",
-    -0.0731,
+    -0.0727,
     "under",
     false,
     17.5,
@@ -45,7 +45,7 @@
     "Josh Hart",
     "NY",
     "SA",
-    -0.1551,
+    -0.1552,
     "under",
     true,
     1.5,
@@ -69,12 +69,12 @@
     "Victor Wembanyama",
     "SA",
     "NY",
-    0.4509,
+    0.4472,
     "over",
     true,
     1.5,
-    -139,
-    "novig"
+    -156,
+    "prophetx"
    ]
   ]
  },
@@ -86,7 +86,7 @@
     "Giannis Antetokounmpo",
     "MIA",
     "BOS",
-    -0.1355,
+    -0.1347,
     "under",
     true,
     26.5,
@@ -98,7 +98,7 @@
     "Derrick White",
     "BOS",
     "MIA",
-    0.103,
+    0.1031,
     "over",
     false,
     14.5,
@@ -110,12 +110,12 @@
     "Jayson Tatum",
     "BOS",
     "MIA",
-    -0.0551,
+    -0.0542,
     "under",
     false,
     27.5,
     -114,
-    "fanduel"
+    "draftkings"
    ],
    [
     "4066354",
@@ -134,7 +134,7 @@
     "Davion Mitchell",
     "MIA",
     "BOS",
-    -0.0829,
+    -0.0827,
     "under",
     false,
     12.5,
@@ -148,7 +148,7 @@
     "Giannis Antetokounmpo",
     "MIA",
     "BOS",
-    -0.1402,
+    -0.1408,
     "under",
     true,
     0.5,
@@ -164,7 +164,7 @@
     "over",
     true,
     2.5,
-    102,
+    108,
     "4cx"
    ],
    [
@@ -176,8 +176,8 @@
     "over",
     true,
     2.5,
-    101,
-    "novig"
+    -110,
+    "fliff"
    ]
   ]
  },
@@ -198,8 +198,8 @@
     "under",
     true,
     10.5,
-    -129,
-    "caesars"
+    -132,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -208,19 +208,19 @@
     "Jaden McDaniels",
     "MIN",
     "OKC",
-    0.2827,
+    0.2822,
     "over",
     true,
     1.5,
-    103,
-    "novig"
+    -102,
+    "4cx"
    ],
    [
     "4433247",
     "Jonathan Kuminga",
     "MIN",
     "OKC",
-    0.3215,
+    0.3209,
     "over",
     true,
     1.5,
@@ -231,19 +231,44 @@
  },
  "401909101": {
   "date": "2026-12-25",
-  "points": [],
-  "threes": [
+  "points": [
    [
     "3112335",
     "Nikola Jokic",
     "DEN",
     "GS",
-    -0.0973,
+    0.1584,
+    "over",
+    true,
+    24.5,
+    -115,
+    "fliff"
+   ]
+  ],
+  "threes": [
+   [
+    "3975",
+    "Stephen Curry",
+    "GS",
+    "DEN",
+    -0.0581,
     "under",
     false,
-    1.5,
-    -168,
+    4.5,
+    -140,
     "fanduel"
+   ],
+   [
+    "6589",
+    "Draymond Green",
+    "GS",
+    "DEN",
+    0.3531,
+    "over",
+    true,
+    0.5,
+    -160,
+    "fliff"
    ]
   ]
  },
