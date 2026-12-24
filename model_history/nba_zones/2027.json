@@ -11,8 +11,32 @@
     "under",
     false,
     8.5,
-    -105,
-    "caesars"
+    -106,
+    "draftkings"
+   ],
+   [
+    "4277869",
+    "Jose Alvarado",
+    "NY",
+    "SA",
+    -0.1205,
+    "under",
+    true,
+    4.5,
+    -123,
+    "novig"
+   ],
+   [
+    "4433225",
+    "Tyler Kolek",
+    "NY",
+    "SA",
+    -0.1061,
+    "under",
+    false,
+    4.5,
+    -114,
+    "novig"
    ],
    [
     "4845367",
@@ -23,8 +47,8 @@
     "under",
     false,
     15.5,
-    -108,
-    "draftkings"
+    -112,
+    "fanduel"
    ],
    [
     "5037871",
@@ -34,8 +58,8 @@
     -0.0727,
     "under",
     false,
-    17.5,
-    -102,
+    18.5,
+    -120,
     "fanduel"
    ]
   ],
@@ -45,11 +69,11 @@
     "Josh Hart",
     "NY",
     "SA",
-    -0.1552,
+    -0.1554,
     "under",
     true,
     1.5,
-    -148,
+    -142,
     "novig"
    ],
    [
@@ -57,11 +81,11 @@
     "Jalen Brunson",
     "NY",
     "SA",
-    -0.147,
+    -0.1471,
     "under",
     true,
     2.5,
-    -167,
+    -164,
     "draftkings"
    ],
    [
@@ -73,7 +97,7 @@
     "over",
     true,
     1.5,
-    -139,
+    -175,
     "novig"
    ]
   ]
@@ -90,44 +114,44 @@
     "under",
     true,
     26.5,
-    -109,
-    "draftkings"
+    -112,
+    "novig"
    ],
    [
     "3078576",
     "Derrick White",
     "BOS",
     "MIA",
-    0.1031,
+    0.1048,
     "over",
     false,
     14.5,
-    -119,
-    "novig"
+    -125,
+    "4cx"
    ],
    [
     "4065648",
     "Jayson Tatum",
     "BOS",
     "MIA",
-    -0.0542,
+    -0.0555,
     "under",
     false,
     27.5,
-    -110,
-    "draftkings"
+    105,
+    "novig"
    ],
    [
     "4066354",
     "Payton Pritchard",
     "BOS",
     "MIA",
-    0.1032,
+    0.1047,
     "over",
     false,
     15.5,
-    -104,
-    "draftkings"
+    105,
+    "novig"
    ],
    [
     "4278053",
@@ -138,7 +162,19 @@
     "under",
     false,
     12.5,
-    -113,
+    -111,
+    "draftkings"
+   ],
+   [
+    "4601025",
+    "Pelle Larsson",
+    "MIA",
+    "BOS",
+    -0.0673,
+    "under",
+    false,
+    10.5,
+    -117,
     "draftkings"
    ]
   ],
@@ -148,55 +184,54 @@
     "Giannis Antetokounmpo",
     "MIA",
     "BOS",
-    -0.1408,
+    -0.1407,
     "under",
     true,
     0.5,
-    -137,
-    "draftkings"
+    -146,
+    "fanduel"
    ],
    [
     "3078576",
     "Derrick White",
     "BOS",
     "MIA",
-    0.1275,
+    0.1304,
     "over",
     true,
     2.5,
-    116,
-    "draftkings"
+    109,
+    "novig"
    ],
    [
     "4066354",
     "Payton Pritchard",
     "BOS",
     "MIA",
-    0.1425,
+    0.1453,
     "over",
     true,
     2.5,
     103,
     "novig"
+   ],
+   [
+    "4397424",
+    "Neemias Queta",
+    "BOS",
+    "MIA",
+    0.156,
+    "over",
+    true,
+    0.5,
+    210,
+    "fliff"
    ]
   ]
  },
  "401909099": {
   "date": "2026-12-25",
-  "points": [
-   [
-    "4433136",
-    "Walker Kessler",
-    "LAL",
-    "PHI",
-    0.0998,
-    "over",
-    false,
-    12.5,
-    -110,
-    "fliff"
-   ]
-  ],
+  "points": [],
   "threes": []
  },
  "401909100": {
@@ -210,9 +245,9 @@
     -0.1688,
     "under",
     true,
-    9.5,
-    101,
-    "novig"
+    10.5,
+    -118,
+    "caesars"
    ]
   ],
   "threes": [
@@ -221,24 +256,24 @@
     "Jaden McDaniels",
     "MIN",
     "OKC",
-    0.2822,
+    0.2824,
     "over",
     true,
     1.5,
-    103,
-    "novig"
+    -108,
+    "draftkings"
    ],
    [
     "4433247",
     "Jonathan Kuminga",
     "MIN",
     "OKC",
-    0.3209,
+    0.3211,
     "over",
     true,
     1.5,
-    -107,
-    "novig"
+    -115,
+    "fanatics"
    ]
   ]
  },
@@ -254,8 +289,8 @@
     "over",
     true,
     24.5,
-    -104,
-    "4cx"
+    103,
+    "novig"
    ]
   ],
   "threes": [
@@ -264,7 +299,7 @@
     "Stephen Curry",
     "GS",
     "DEN",
-    -0.0581,
+    -0.0582,
     "under",
     false,
     4.5,
@@ -280,8 +315,8 @@
     "over",
     true,
     0.5,
-    -154,
-    "draftkings"
+    -134,
+    "novig"
    ]
   ]
  },
