@@ -51846,7 +51846,7 @@
     "Nikola Jokic",
     "DEN",
     "LAL",
-    -0.1452,
+    -0.1455,
     "under",
     true,
     23.5,
@@ -51858,7 +51858,7 @@
     "Jamal Murray",
     "DEN",
     "LAL",
-    -0.0528,
+    -0.0525,
     "under",
     false,
     23.5,
@@ -51870,7 +51870,7 @@
     "Jake LaRavia",
     "LAL",
     "DEN",
-    0.0599,
+    0.0556,
     "over",
     false,
     7.5,
@@ -51884,12 +51884,24 @@
     "Nikola Jokic",
     "DEN",
     "LAL",
-    -0.1862,
+    -0.1867,
     "under",
     true,
     1.5,
     -175,
     "novig"
+   ],
+   [
+    "4277811",
+    "Collin Sexton",
+    "LAL",
+    "DEN",
+    -0.0528,
+    "under",
+    false,
+    0.5,
+    122,
+    "4cx"
    ]
   ]
  },
@@ -51901,7 +51913,7 @@
     "Precious Achiuwa",
     "SAC",
     "DAL",
-    -0.0612,
+    -0.0624,
     "under",
     false,
     11.5,
@@ -51915,7 +51927,7 @@
     "Zach LaVine",
     "SAC",
     "DAL",
-    0.0614,
+    0.0597,
     "over",
     false,
     2.5,
@@ -51927,11 +51939,11 @@
     "Daniel Gafford",
     "DAL",
     "SAC",
-    -0.1504,
+    -0.1505,
     "under",
     true,
     0.5,
-    -236,
+    -287,
     "draftkings"
    ]
   ]
@@ -51940,23 +51952,11 @@
   "date": "2026-12-23",
   "points": [
    [
-    "3975",
-    "Stephen Curry",
-    "GS",
-    "LAC",
-    0.0511,
-    "over",
-    false,
-    25.5,
-    -114,
-    "novig"
-   ],
-   [
     "4397040",
     "Brandon Williams",
     "GS",
     "LAC",
-    0.0749,
+    0.0729,
     "over",
     false,
     10.5,
@@ -51964,37 +51964,37 @@
     "fliff"
    ],
    [
-    "4709138",
-    "Brandin Podziemski",
+    "6589",
+    "Draymond Green",
     "GS",
     "LAC",
-    0.0528,
+    -0.2048,
+    "under",
+    true,
+    4.5,
+    -109,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "4065778",
+    "Max Strus",
+    "LAC",
+    "GS",
+    0.0527,
     "over",
     false,
-    14.5,
-    -120,
-    "pinnacle"
+    2.5,
+    146,
+    "novig"
    ],
    [
     "6589",
     "Draymond Green",
     "GS",
     "LAC",
-    -0.2042,
-    "under",
-    true,
-    4.5,
-    -103,
-    "novig"
-   ]
-  ],
-  "threes": [
-   [
-    "6589",
-    "Draymond Green",
-    "GS",
-    "LAC",
-    -0.4523,
+    -0.4533,
     "under",
     true,
     0.5,

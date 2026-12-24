@@ -267,7 +267,7 @@
  "401909098": {
   "away": "MIA",
   "date": "2026-12-25",
-  "first_home": 0.428,
+  "first_home": 0.432,
   "home": "BOS",
   "jumpers": [
    [
@@ -282,42 +282,42 @@
   "players": {
    "3032977": [
     "Giannis Antetokounmpo",
-    0.132,
+    0.13,
     480,
     false,
     "fanduel"
    ],
    "3078576": [
     "Derrick White",
-    0.076,
+    0.077,
     1100,
     false,
     "thescore"
    ],
    "4065648": [
     "Jayson Tatum",
-    0.115,
+    0.116,
     600,
     false,
     "fanduel"
    ],
    "4066261": [
     "Bam Adebayo",
-    0.13,
+    0.127,
     525,
     false,
     "hard_rock"
    ],
    "4251": [
     "Paul George",
-    0.104,
+    0.105,
     700,
     false,
     "fanduel"
    ],
    "4278053": [
     "Davion Mitchell",
-    0.092,
+    0.091,
     950,
     false,
     "fanduel"
@@ -331,27 +331,27 @@
    ],
    "4601025": [
     "Pelle Larsson",
-    0.088,
+    0.093,
     950,
     false,
     "fanduel"
    ],
    "4683689": [
     "Jordan Walsh",
-    0.052,
+    0.053,
     1200,
     false,
     "fanduel"
    ],
    "6475": [
     "Klay Thompson",
-    0.107,
+    0.105,
     900,
     false,
     "fanduel"
    ]
   },
-  "tip_home": 0.283
+  "tip_home": 0.295
  },
  "401909099": {
   "away": "PHI",
@@ -434,7 +434,7 @@
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.065,
+    0.066,
     1100,
     false,
     "thescore"
@@ -37674,6 +37674,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "4432822",
+   "team": "CHI",
+   "tip": "CHI"
+  },
   "tip_home": 0.631
  },
  "401910178": {
@@ -38235,7 +38240,7 @@
    ],
    "3138196": [
     "Cameron Johnson",
-    0.08,
+    0.081,
     1400,
     true,
     "draftkings"
@@ -38297,7 +38302,7 @@
     "hard_rock"
    ]
   },
-  "tip_home": 0.629
+  "tip_home": 0.628
  },
  "401910185": {
   "away": "DAL",
@@ -38386,7 +38391,7 @@
     "fanduel"
    ]
   },
-  "tip_home": 0.438
+  "tip_home": 0.437
  },
  "401910186": {
   "away": "GS",
@@ -38420,7 +38425,7 @@
    ],
    "3913176": [
     "Brandon Ingram",
-    0.117,
+    0.116,
     550,
     false,
     "bet365"
@@ -38455,7 +38460,7 @@
    ],
    "4997536": [
     "Gui Santos",
-    0.073,
+    0.074,
     1000,
     false,
     "fanduel"
@@ -38653,7 +38658,7 @@
     null
    ]
   },
-  "tip_home": 0.407
+  "tip_home": 0.406
  },
  "401910189": {
   "away": "IND",
@@ -38925,7 +38930,7 @@
  "401910192": {
   "away": "DET",
   "date": "2026-12-26",
-  "first_home": 0.545,
+  "first_home": 0.556,
   "home": "CHI",
   "jumpers": [
    [
@@ -38940,76 +38945,76 @@
   "players": {
    "2595516": [
     "Norman Powell",
-    0.118,
+    0.119,
     null,
     false,
     null
    ],
    "3157465": [
     "Duncan Robinson",
-    0.084,
+    0.082,
     null,
     false,
     null
    ],
    "3908845": [
     "John Collins",
-    0.082,
+    0.08,
     null,
     false,
     null
    ],
    "4278067": [
     "Nic Claxton",
-    0.103,
+    0.102,
     null,
     false,
     null
    ],
    "4395702": [
     "Isaiah Joe",
-    0.092,
+    0.09,
     null,
     false,
     null
    ],
    "4432822": [
     "Isaac Okoro",
-    0.084,
+    0.093,
     null,
     false,
     null
    ],
    "4684742": [
     "Ausar Thompson",
-    0.095,
+    0.092,
     null,
     false,
     null
    ],
    "4711294": [
     "Matas Buzelis",
-    0.09,
+    0.092,
     null,
     false,
     null
    ],
    "4871145": [
     "Josh Giddey",
-    0.128,
+    0.129,
     null,
     false,
     null
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.084,
+    0.082,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.636
+  "tip_home": 0.669
  },
  "401910193": {
   "away": "PHX",
@@ -39098,7 +39103,7 @@
     null
    ]
   },
-  "tip_home": 0.346
+  "tip_home": 0.347
  },
  "401910194": {
   "away": "MEM",
