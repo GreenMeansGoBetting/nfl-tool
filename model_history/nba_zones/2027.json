@@ -7,36 +7,36 @@
     "Josh Hart",
     "NY",
     "SA",
-    -0.1166,
+    -0.1167,
     "under",
     false,
     8.5,
-    -108,
-    "fanduel"
+    -109,
+    "caesars"
    ],
    [
     "4845367",
     "Stephon Castle",
     "SA",
     "NY",
-    -0.082,
+    -0.0822,
     "under",
     false,
     15.5,
     -109,
-    "draftkings"
+    "caesars"
    ],
    [
     "5037871",
     "Dylan Harper",
     "SA",
     "NY",
-    -0.0729,
+    -0.0731,
     "under",
     false,
     17.5,
-    -101,
-    "draftkings"
+    -102,
+    "fanduel"
    ]
   ],
   "threes": [
@@ -49,15 +49,15 @@
     "under",
     true,
     1.5,
-    -154,
-    "caesars"
+    -147,
+    "draftkings"
    ],
    [
     "3934672",
     "Jalen Brunson",
     "NY",
     "SA",
-    -0.1466,
+    -0.147,
     "under",
     true,
     2.5,
@@ -69,12 +69,12 @@
     "Victor Wembanyama",
     "SA",
     "NY",
-    0.4486,
+    0.4509,
     "over",
     true,
     1.5,
-    -164,
-    "caesars"
+    -139,
+    "novig"
    ]
   ]
  },
@@ -86,7 +86,7 @@
     "Giannis Antetokounmpo",
     "MIA",
     "BOS",
-    -0.1349,
+    -0.1355,
     "under",
     true,
     26.5,
@@ -98,7 +98,7 @@
     "Derrick White",
     "BOS",
     "MIA",
-    0.1034,
+    0.103,
     "over",
     false,
     14.5,
@@ -110,7 +110,7 @@
     "Jayson Tatum",
     "BOS",
     "MIA",
-    -0.055,
+    -0.0551,
     "under",
     false,
     27.5,
@@ -122,11 +122,11 @@
     "Payton Pritchard",
     "BOS",
     "MIA",
-    0.1035,
+    0.1032,
     "over",
     false,
     15.5,
-    -102,
+    -106,
     "fanduel"
    ],
    [
@@ -134,7 +134,7 @@
     "Davion Mitchell",
     "MIA",
     "BOS",
-    -0.0827,
+    -0.0829,
     "under",
     false,
     12.5,
@@ -148,7 +148,7 @@
     "Giannis Antetokounmpo",
     "MIA",
     "BOS",
-    -0.1406,
+    -0.1402,
     "under",
     true,
     0.5,
@@ -160,19 +160,19 @@
     "Derrick White",
     "BOS",
     "MIA",
-    0.1279,
+    0.1275,
     "over",
     true,
     2.5,
-    100,
-    "fliff"
+    102,
+    "4cx"
    ],
    [
     "4066354",
     "Payton Pritchard",
     "BOS",
     "MIA",
-    0.1429,
+    0.1425,
     "over",
     true,
     2.5,
@@ -194,7 +194,7 @@
     "Rudy Gobert",
     "MIN",
     "OKC",
-    -0.168,
+    -0.1688,
     "under",
     true,
     10.5,
@@ -208,7 +208,7 @@
     "Jaden McDaniels",
     "MIN",
     "OKC",
-    0.2816,
+    0.2827,
     "over",
     true,
     1.5,
@@ -220,7 +220,7 @@
     "Jonathan Kuminga",
     "MIN",
     "OKC",
-    0.32,
+    0.3215,
     "over",
     true,
     1.5,
@@ -232,7 +232,20 @@
  "401909101": {
   "date": "2026-12-25",
   "points": [],
-  "threes": []
+  "threes": [
+   [
+    "3112335",
+    "Nikola Jokic",
+    "DEN",
+    "GS",
+    -0.0973,
+    "under",
+    false,
+    1.5,
+    -168,
+    "fanduel"
+   ]
+  ]
  },
  "401909277": {
   "date": "2026-10-30",

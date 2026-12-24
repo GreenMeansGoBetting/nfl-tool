@@ -440,7 +440,7 @@
     "thescore"
    ]
   },
-  "tip_home": 0.703
+  "tip_home": 0.702
  },
  "401909100": {
   "away": "OKC",
@@ -529,7 +529,7 @@
     null
    ]
   },
-  "tip_home": 0.729
+  "tip_home": 0.728
  },
  "401909101": {
   "away": "DEN",
@@ -38436,6 +38436,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "5211175",
+   "team": "DAL",
+   "tip": "DAL"
+  },
   "tip_home": 0.437
  },
  "401910186": {
@@ -38792,12 +38797,12 @@
     null
    ]
   },
-  "tip_home": 0.495
+  "tip_home": 0.494
  },
  "401910190": {
   "away": "NO",
   "date": "2026-12-26",
-  "first_home": 0.519,
+  "first_home": 0.52,
   "home": "BKN",
   "jumpers": [
    [
@@ -38881,7 +38886,7 @@
     null
    ]
   },
-  "tip_home": 0.558
+  "tip_home": 0.56
  },
  "401910191": {
   "away": "TOR",
@@ -38929,7 +38934,7 @@
    ],
    "4432165": [
     "Jalen Suggs",
-    0.106,
+    0.105,
     null,
     false,
     null
@@ -39004,7 +39009,7 @@
    ],
    "3908845": [
     "John Collins",
-    0.081,
+    0.08,
     null,
     false,
     null
@@ -39039,7 +39044,7 @@
    ],
    "4711294": [
     "Matas Buzelis",
-    0.091,
+    0.092,
     null,
     false,
     null
@@ -39064,7 +39069,7 @@
  "401910193": {
   "away": "PHX",
   "date": "2026-12-26",
-  "first_home": 0.456,
+  "first_home": 0.459,
   "home": "DAL",
   "jumpers": [
    [
@@ -39079,14 +39084,14 @@
   "players": {
    "3136193": [
     "Devin Booker",
-    0.151,
+    0.15,
     null,
     false,
     null
    ],
    "3138160": [
     "Caleb Martin",
-    0.074,
+    0.075,
     null,
     false,
     null
@@ -39100,14 +39105,14 @@
    ],
    "4066383": [
     "Miles Bridges",
-    0.12,
+    0.119,
     null,
     false,
     null
    ],
    "4278049": [
     "Daniel Gafford",
-    0.085,
+    0.084,
     null,
     false,
     null
@@ -39121,14 +39126,14 @@
    ],
    "4873153": [
     "Morez Johnson Jr.",
-    0.081,
+    0.079,
     null,
     false,
     null
    ],
    "5041939": [
     "Cooper Flagg",
-    0.122,
+    0.121,
     null,
     false,
     null
@@ -39142,13 +39147,13 @@
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.075,
+    0.082,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.367
+  "tip_home": 0.377
  },
  "401910194": {
   "away": "MEM",
@@ -39326,7 +39331,7 @@
     null
    ]
   },
-  "tip_home": 0.691
+  "tip_home": 0.69
  },
  "401910196": {
   "away": "WSH",
@@ -39477,7 +39482,7 @@
    ],
    "4433287": [
     "Brandon Miller",
-    0.091,
+    0.09,
     null,
     false,
     null
@@ -39598,7 +39603,7 @@
  "401910199": {
   "away": "MIL",
   "date": "2026-12-27",
-  "first_home": 0.48,
+  "first_home": 0.479,
   "home": "ORL",
   "jumpers": [
    [
@@ -39682,12 +39687,12 @@
     null
    ]
   },
-  "tip_home": 0.439
+  "tip_home": 0.438
  },
  "401910200": {
   "away": "UTAH",
   "date": "2026-12-27",
-  "first_home": 0.432,
+  "first_home": 0.428,
   "home": "SAC",
   "jumpers": [
    [
@@ -39702,76 +39707,76 @@
   "players": {
    "3064440": [
     "Zach LaVine",
-    0.072,
+    0.071,
     null,
     false,
     null
    ],
    "3102530": [
     "Jusuf Nurkic",
-    0.08,
+    0.081,
     null,
     false,
     null
    ],
    "3155942": [
     "Domantas Sabonis",
-    0.09,
+    0.092,
     null,
     false,
     null
    ],
    "4065732": [
     "De'Andre Hunter",
-    0.078,
+    0.076,
     null,
     false,
     null
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.136,
+    0.137,
     null,
     false,
     null
    ],
    "4277961": [
     "Jaren Jackson Jr.",
-    0.113,
+    0.114,
     null,
     false,
     null
    ],
    "4431679": [
     "Precious Achiuwa",
-    0.076,
+    0.075,
     null,
     false,
     null
    ],
    "4433627": [
     "Keyonte George",
-    0.113,
+    0.114,
     null,
     false,
     null
    ],
    "4873138": [
     "Ace Bailey",
-    0.103,
+    0.104,
     null,
     false,
     null
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.099,
+    0.097,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.294
+  "tip_home": 0.284
  },
  "401910201": {
   "away": "POR",
@@ -39826,7 +39831,7 @@
    ],
    "4683021": [
     "Deni Avdija",
-    0.146,
+    0.145,
     null,
     false,
     null
@@ -39860,7 +39865,7 @@
     null
    ]
   },
-  "tip_home": 0.252
+  "tip_home": 0.253
  },
  "401910202": {
   "away": "ATL",
@@ -39954,7 +39959,7 @@
  "401910203": {
   "away": "IND",
   "date": "2026-12-27",
-  "first_home": 0.499,
+  "first_home": 0.498,
   "home": "DEN",
   "jumpers": [
    [
@@ -40038,7 +40043,7 @@
     null
    ]
   },
-  "tip_home": 0.496
+  "tip_home": 0.495
  },
  "401910204": {
   "away": "MIN",
