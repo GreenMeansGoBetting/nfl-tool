@@ -114,8 +114,8 @@
     "under",
     true,
     26.5,
-    -118,
-    "pinnacle"
+    -114,
+    "novig"
    ],
    [
     "3078576",
@@ -126,7 +126,7 @@
     "over",
     false,
     14.5,
-    -109,
+    -103,
     "novig"
    ],
    [
@@ -138,8 +138,8 @@
     "under",
     false,
     28.5,
-    -112,
-    "draftkings"
+    -116,
+    "novig"
    ],
    [
     "4065804",
@@ -150,8 +150,8 @@
     "under",
     false,
     5.5,
-    -102,
-    "prophetx"
+    104,
+    "draftkings"
    ],
    [
     "4066354",
@@ -162,8 +162,8 @@
     "over",
     false,
     14.5,
-    -119,
-    "pinnacle"
+    -116,
+    "novig"
    ],
    [
     "4278053",
@@ -174,8 +174,8 @@
     "under",
     false,
     12.5,
-    -112,
-    "draftkings"
+    -119,
+    "pinnacle"
    ],
    [
     "4601025",
@@ -186,8 +186,8 @@
     "under",
     false,
     10.5,
-    -118,
-    "draftkings"
+    -129,
+    "prophetx"
    ]
   ],
   "threes": [
@@ -212,7 +212,7 @@
     "over",
     true,
     2.5,
-    119,
+    129,
     "novig"
    ],
    [
@@ -224,8 +224,8 @@
     "over",
     true,
     2.5,
-    107,
-    "novig"
+    112,
+    "draftkings"
    ],
    [
     "4397424",
@@ -236,8 +236,8 @@
     "over",
     true,
     0.5,
-    215,
-    "prophetx"
+    256,
+    "novig"
    ]
   ]
  },
@@ -277,8 +277,8 @@
     "over",
     false,
     12.5,
-    -105,
-    "novig"
+    -111,
+    "pinnacle"
    ],
    [
     "5105637",
@@ -289,11 +289,24 @@
     "over",
     false,
     5.5,
-    -107,
+    103,
     "novig"
    ]
   ],
-  "threes": []
+  "threes": [
+   [
+    "2581018",
+    "Kentavious Caldwell-Pope",
+    "PHI",
+    "LAL",
+    0.0611,
+    "over",
+    false,
+    0.5,
+    -195,
+    "fliff"
+   ]
+  ]
  },
  "401909100": {
   "date": "2026-12-25",
@@ -307,7 +320,7 @@
     "under",
     false,
     8.5,
-    -114,
+    -126,
     "draftkings"
    ],
    [
@@ -319,8 +332,8 @@
     "under",
     true,
     10.5,
-    -114,
-    "novig"
+    -105,
+    "betmgm"
    ],
    [
     "3133626",
@@ -331,8 +344,8 @@
     "under",
     false,
     9.5,
-    -120,
-    "betmgm"
+    -125,
+    "draftkings"
    ],
    [
     "3136196",
@@ -357,7 +370,7 @@
     "over",
     true,
     1.5,
-    -103,
+    -114,
     "novig"
    ],
    [
@@ -369,8 +382,8 @@
     "over",
     true,
     1.5,
-    -106,
-    "pinnacle"
+    -107,
+    "draftkings"
    ],
    [
     "4433247",
@@ -381,7 +394,7 @@
     "over",
     true,
     1.5,
-    -109,
+    -107,
     "novig"
    ]
   ]
@@ -398,7 +411,7 @@
     "over",
     true,
     24.5,
-    105,
+    103,
     "novig"
    ]
   ],
@@ -424,7 +437,7 @@
     "over",
     true,
     0.5,
-    -142,
+    -145,
     "novig"
    ]
   ]
