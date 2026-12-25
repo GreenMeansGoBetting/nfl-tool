@@ -6024,5 +6024,69 @@
   "total_result": "loss",
   "updated": "2026-12-17T22:23Z",
   "week": 15
+ },
+ "2026_16_HOU_PHI": {
+  "away": "HOU",
+  "away_pts": 24.5,
+  "date": "2026-12-24",
+  "final": [
+   17,
+   13
+  ],
+  "frozen": true,
+  "home": "PHI",
+  "home_pts": 13.8,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": 1.038,
+     "explosive": 0.385,
+     "passing": 0.928,
+     "penalties": -2.608,
+     "redzone": 0.359,
+     "rushing": -0.939,
+     "sacks": 0.255,
+     "scheme": -0.429,
+     "third": 0.984,
+     "trenches": -0.1,
+     "turnovers": 3.003
+    },
+    "r": 0.58,
+    "s": 1.962,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": -1.572,
+     "explosive": -0.118,
+     "passing": -0.991,
+     "penalties": -0.1,
+     "redzone": -1.596,
+     "rushing": -0.669,
+     "sacks": -2.844,
+     "scheme": -2.265,
+     "third": -1.401,
+     "trenches": -1.82,
+     "turnovers": 1.523
+    },
+    "r": -6.92,
+    "s": -5.808,
+    "t": 1.0
+   },
+   "league": 23.113
+  },
+  "qb_out": [
+   "PHI"
+  ],
+  "spread": 6.5,
+  "spread_edge": 4.2,
+  "spread_pick": "away",
+  "spread_result": "loss",
+  "total": 35.5,
+  "total_edge": 2.8,
+  "total_pick": "over",
+  "total_result": "loss",
+  "updated": "2026-12-24T23:13Z",
+  "week": 16
  }
 }

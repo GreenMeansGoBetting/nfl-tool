@@ -23938,77 +23938,77 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.2492,
+    "lead": 0.2473,
     "name": "Victor Wembanyama",
-    "proj": 47.5,
+    "proj": 47.4,
     "team": "SA"
    },
    {
     "id": "3032977",
-    "lead": 0.1624,
+    "lead": 0.1629,
     "name": "Giannis Antetokounmpo",
     "proj": 43.7,
     "team": "MIA"
    },
    {
     "id": "4065648",
-    "lead": 0.1442,
+    "lead": 0.1445,
     "name": "Jayson Tatum",
     "proj": 43.6,
     "team": "BOS"
    },
    {
     "id": "3112335",
-    "lead": 0.1076,
+    "lead": 0.1081,
     "name": "Nikola Jokic",
     "proj": 41.3,
     "team": "DEN"
    },
    {
     "id": "4278073",
-    "lead": 0.0674,
+    "lead": 0.0677,
     "name": "Shai Gilgeous-Alexander",
     "proj": 38.7,
     "team": "OKC"
    },
    {
     "id": "3975",
-    "lead": 0.0555,
+    "lead": 0.0556,
     "name": "Stephen Curry",
     "proj": 37.0,
     "team": "GS"
    },
    {
     "id": "3136195",
-    "lead": 0.0503,
+    "lead": 0.0506,
     "name": "Karl-Anthony Towns",
     "proj": 36.9,
     "team": "NY"
    },
    {
     "id": "3936299",
-    "lead": 0.0376,
+    "lead": 0.0379,
     "name": "Jamal Murray",
     "proj": 35.8,
     "team": "DEN"
    },
    {
     "id": "4066457",
-    "lead": 0.0351,
+    "lead": 0.0352,
     "name": "Austin Reaves",
     "proj": 35.5,
     "team": "LAL"
    },
    {
     "id": "3934672",
-    "lead": 0.0199,
+    "lead": 0.0194,
     "name": "Jalen Brunson",
-    "proj": 32.8,
+    "proj": 32.7,
     "team": "NY"
    },
    {
     "id": "4431678",
-    "lead": 0.0123,
+    "lead": 0.0124,
     "name": "Tyrese Maxey",
     "proj": 31.5,
     "team": "PHI"
@@ -24050,23 +24050,23 @@
    },
    {
     "id": "4845367",
-    "lead": 0.0038,
+    "lead": 0.0039,
     "name": "Stephon Castle",
     "proj": 28.2,
     "team": "SA"
    },
    {
     "id": "4066261",
-    "lead": 0.0036,
+    "lead": 0.0038,
     "name": "Bam Adebayo",
     "proj": 28.8,
     "team": "MIA"
    },
    {
     "id": "5037871",
-    "lead": 0.0032,
+    "lead": 0.003,
     "name": "Dylan Harper",
-    "proj": 27.7,
+    "proj": 27.6,
     "team": "SA"
    },
    {
