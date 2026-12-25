@@ -23938,7 +23938,7 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.2473,
+    "lead": 0.2474,
     "name": "Victor Wembanyama",
     "proj": 47.4,
     "team": "SA"
@@ -24008,7 +24008,7 @@
    },
    {
     "id": "4431678",
-    "lead": 0.0124,
+    "lead": 0.0125,
     "name": "Tyrese Maxey",
     "proj": 31.5,
     "team": "PHI"
@@ -24029,9 +24029,9 @@
    },
    {
     "id": "1966",
-    "lead": 0.0079,
+    "lead": 0.0076,
     "name": "LeBron James",
-    "proj": 30.5,
+    "proj": 30.4,
     "team": "PHI"
    },
    {
@@ -24094,7 +24094,7 @@
     "id": "4433136",
     "lead": 0.0009,
     "name": "Walker Kessler",
-    "proj": 24.6,
+    "proj": 24.5,
     "team": "LAL"
    },
    {
