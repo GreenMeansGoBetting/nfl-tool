@@ -378,7 +378,7 @@
    ],
    "3907498": [
     "Matisse Thybulle",
-    0.082,
+    0.097,
     1000,
     false,
     "fanduel"
@@ -397,19 +397,19 @@
     false,
     "draftkings"
    ],
-   "3945274": [
-    "Luka Doncic",
-    0.166,
-    380,
-    false,
-    "fanduel"
-   ],
    "4066457": [
     "Austin Reaves",
-    0.132,
+    0.156,
     499,
     false,
     "draftkings"
+   ],
+   "4397014": [
+    "Quentin Grimes",
+    0.104,
+    null,
+    false,
+    null
    ],
    "4431678": [
     "Tyrese Maxey",
@@ -420,14 +420,14 @@
    ],
    "4433136": [
     "Walker Kessler",
-    0.078,
+    0.087,
     800,
     false,
     "fanduel"
    ],
    "4592691": [
     "Jake LaRavia",
-    0.086,
+    0.1,
     1260,
     true,
     "draftkings"
@@ -40246,35 +40246,35 @@
   "players": {
    "3907498": [
     "Matisse Thybulle",
-    0.08,
-    null,
-    false,
-    null
-   ],
-   "3945274": [
-    "Luka Doncic",
-    0.161,
+    0.095,
     null,
     false,
     null
    ],
    "4066457": [
     "Austin Reaves",
-    0.128,
+    0.152,
+    null,
+    false,
+    null
+   ],
+   "4397014": [
+    "Quentin Grimes",
+    0.101,
     null,
     false,
     null
    ],
    "4433136": [
     "Walker Kessler",
-    0.076,
+    0.085,
     null,
     false,
     null
    ],
    "4592691": [
     "Jake LaRavia",
-    0.083,
+    0.097,
     null,
     false,
     null

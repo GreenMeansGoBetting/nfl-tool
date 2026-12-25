@@ -7,7 +7,7 @@
     "Josh Hart",
     "NY",
     "SA",
-    -0.1168,
+    -0.1164,
     "under",
     false,
     8.5,
@@ -19,11 +19,11 @@
     "Jose Alvarado",
     "NY",
     "SA",
-    -0.1205,
+    -0.1183,
     "under",
-    true,
+    false,
     4.5,
-    -123,
+    -121,
     "novig"
    ],
    [
@@ -31,11 +31,11 @@
     "Tyler Kolek",
     "NY",
     "SA",
-    -0.1061,
+    -0.1056,
     "under",
     false,
     4.5,
-    -114,
+    -103,
     "novig"
    ],
    [
@@ -43,19 +43,19 @@
     "Stephon Castle",
     "SA",
     "NY",
-    -0.082,
+    -0.0811,
     "under",
     false,
     15.5,
-    -112,
-    "fanduel"
+    -105,
+    "draftkings"
    ],
    [
     "5037871",
     "Dylan Harper",
     "SA",
     "NY",
-    -0.0727,
+    -0.073,
     "under",
     false,
     18.5,
@@ -69,7 +69,7 @@
     "Josh Hart",
     "NY",
     "SA",
-    -0.1554,
+    -0.1515,
     "under",
     true,
     1.5,
@@ -81,12 +81,12 @@
     "Jalen Brunson",
     "NY",
     "SA",
-    -0.1471,
+    -0.1427,
     "under",
     true,
     2.5,
-    -164,
-    "draftkings"
+    -165,
+    "novig"
    ],
    [
     "5104157",
@@ -97,7 +97,7 @@
     "over",
     true,
     1.5,
-    -175,
+    -179,
     "novig"
    ]
   ]
@@ -110,47 +110,59 @@
     "Giannis Antetokounmpo",
     "MIA",
     "BOS",
-    -0.1347,
+    -0.1377,
     "under",
     true,
     26.5,
-    -112,
-    "novig"
+    -113,
+    "draftkings"
    ],
    [
     "3078576",
     "Derrick White",
     "BOS",
     "MIA",
-    0.1048,
+    0.1061,
     "over",
     false,
-    14.5,
-    -125,
-    "4cx"
+    15.5,
+    109,
+    "novig"
    ],
    [
     "4065648",
     "Jayson Tatum",
     "BOS",
     "MIA",
-    -0.0555,
+    -0.0521,
     "under",
     false,
-    27.5,
-    105,
-    "novig"
+    28.5,
+    -112,
+    "draftkings"
+   ],
+   [
+    "4065804",
+    "Sam Hauser",
+    "BOS",
+    "MIA",
+    -0.0527,
+    "under",
+    false,
+    5.5,
+    -115,
+    "fanatics"
    ],
    [
     "4066354",
     "Payton Pritchard",
     "BOS",
     "MIA",
-    0.1047,
+    0.1053,
     "over",
     false,
-    15.5,
-    105,
+    14.5,
+    -121,
     "novig"
    ],
    [
@@ -158,7 +170,7 @@
     "Davion Mitchell",
     "MIA",
     "BOS",
-    -0.0827,
+    -0.0866,
     "under",
     false,
     12.5,
@@ -170,11 +182,11 @@
     "Pelle Larsson",
     "MIA",
     "BOS",
-    -0.0673,
+    -0.0655,
     "under",
     false,
     10.5,
-    -117,
+    -118,
     "draftkings"
    ]
   ],
@@ -184,36 +196,36 @@
     "Giannis Antetokounmpo",
     "MIA",
     "BOS",
-    -0.1407,
+    -0.1378,
     "under",
     true,
     0.5,
-    -146,
-    "fanduel"
+    -148,
+    "novig"
    ],
    [
     "3078576",
     "Derrick White",
     "BOS",
     "MIA",
-    0.1304,
+    0.1363,
     "over",
     true,
     2.5,
-    109,
-    "novig"
+    119,
+    "prophetx"
    ],
    [
     "4066354",
     "Payton Pritchard",
     "BOS",
     "MIA",
-    0.1453,
+    0.1512,
     "over",
     true,
     2.5,
-    103,
-    "novig"
+    108,
+    "draftkings"
    ],
    [
     "4397424",
@@ -224,19 +236,80 @@
     "over",
     true,
     0.5,
-    210,
-    "fliff"
+    180,
+    "novig"
    ]
   ]
  },
  "401909099": {
   "date": "2026-12-25",
-  "points": [],
+  "points": [
+   [
+    "3907498",
+    "Matisse Thybulle",
+    "LAL",
+    "PHI",
+    -0.0735,
+    "under",
+    false,
+    6.5,
+    -111,
+    "betmgm"
+   ],
+   [
+    "4278580",
+    "Sandro Mamukelashvili",
+    "LAL",
+    "PHI",
+    -0.175,
+    "under",
+    true,
+    7.5,
+    -130,
+    "fliff"
+   ],
+   [
+    "4433136",
+    "Walker Kessler",
+    "LAL",
+    "PHI",
+    0.0998,
+    "over",
+    false,
+    12.5,
+    -105,
+    "betmgm"
+   ],
+   [
+    "5105637",
+    "Adem Bona",
+    "PHI",
+    "LAL",
+    0.1017,
+    "over",
+    false,
+    5.5,
+    -105,
+    "betmgm"
+   ]
+  ],
   "threes": []
  },
  "401909100": {
   "date": "2026-12-25",
   "points": [
+   [
+    "2991350",
+    "Alex Caruso",
+    "OKC",
+    "MIN",
+    -0.0547,
+    "under",
+    false,
+    8.5,
+    -105,
+    "draftkings"
+   ],
    [
     "3032976",
     "Rudy Gobert",
@@ -246,29 +319,65 @@
     "under",
     true,
     10.5,
-    -118,
-    "caesars"
+    -105,
+    "draftkings"
+   ],
+   [
+    "3133626",
+    "Kenrich Williams",
+    "OKC",
+    "MIN",
+    -0.0506,
+    "under",
+    false,
+    9.5,
+    -120,
+    "betmgm"
+   ],
+   [
+    "3136196",
+    "Trey Lyles",
+    "MIN",
+    "OKC",
+    0.1112,
+    "over",
+    false,
+    9.5,
+    109,
+    "novig"
    ]
   ],
   "threes": [
+   [
+    "3136196",
+    "Trey Lyles",
+    "MIN",
+    "OKC",
+    0.2843,
+    "over",
+    true,
+    1.5,
+    -112,
+    "novig"
+   ],
    [
     "4431671",
     "Jaden McDaniels",
     "MIN",
     "OKC",
-    0.2824,
+    0.2861,
     "over",
     true,
     1.5,
-    -108,
-    "draftkings"
+    -107,
+    "novig"
    ],
    [
     "4433247",
     "Jonathan Kuminga",
     "MIN",
     "OKC",
-    0.3211,
+    0.326,
     "over",
     true,
     1.5,
@@ -299,12 +408,12 @@
     "Stephen Curry",
     "GS",
     "DEN",
-    -0.0582,
+    -0.0534,
     "under",
     false,
     4.5,
-    -136,
-    "caesars"
+    -125,
+    "betmgm"
    ],
    [
     "6589",
@@ -315,7 +424,7 @@
     "over",
     true,
     0.5,
-    -134,
+    -142,
     "novig"
    ]
   ]
