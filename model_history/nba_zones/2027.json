@@ -328,7 +328,7 @@
     "Alex Caruso",
     "OKC",
     "MIN",
-    -0.0541,
+    -0.0544,
     "under",
     false,
     8.5,
@@ -340,23 +340,23 @@
     "Rudy Gobert",
     "MIN",
     "OKC",
-    -0.1686,
+    -0.1678,
     "under",
     true,
     10.5,
-    -109,
-    "draftkings"
+    -103,
+    "novig"
    ],
    [
     "3133626",
     "Kenrich Williams",
     "OKC",
     "MIN",
-    -0.0502,
+    -0.0506,
     "under",
     false,
     9.5,
-    -121,
+    -122,
     "draftkings"
    ],
    [
@@ -364,12 +364,12 @@
     "Trey Lyles",
     "MIN",
     "OKC",
-    0.1117,
+    0.1113,
     "over",
     false,
     10.5,
-    103,
-    "novig"
+    104,
+    "fanduel"
    ]
   ],
   "threes": [
@@ -378,19 +378,19 @@
     "Trey Lyles",
     "MIN",
     "OKC",
-    0.2849,
+    0.2837,
     "over",
     true,
     1.5,
-    -148,
-    "novig"
+    -150,
+    "fanduel"
    ],
    [
     "4222252",
     "Isaiah Hartenstein",
     "OKC",
     "MIN",
-    -0.1852,
+    -0.1881,
     "under",
     true,
     0.5,
@@ -402,53 +402,54 @@
     "Jaden McDaniels",
     "MIN",
     "OKC",
-    0.2865,
+    0.2856,
     "over",
     true,
     1.5,
-    -111,
-    "4cx"
-   ],
-   [
-    "4433247",
-    "Jonathan Kuminga",
-    "MIN",
-    "OKC",
-    0.3267,
-    "over",
-    true,
-    1.5,
-    -110,
-    "4cx"
+    -109,
+    "novig"
    ]
   ]
  },
  "401909101": {
   "date": "2026-12-25",
-  "points": [],
+  "points": [
+   [
+    "3112335",
+    "Nikola Jokic",
+    "DEN",
+    "GS",
+    0.1577,
+    "over",
+    true,
+    24.5,
+    -101,
+    "4cx"
+   ]
+  ],
   "threes": [
    [
     "3975",
     "Stephen Curry",
     "GS",
     "DEN",
-    -0.0523,
+    -0.0524,
     "under",
     false,
     4.5,
-    -125,
-    "betmgm"
+    -123,
+    "novig"
    ],
    [
     "6589",
     "Draymond Green",
     "GS",
     "DEN",
-    0.3549,
+    0.3515,
     "over",
     true,
     0.5,
-    -139,
+    -142,
     "novig"
    ]
   ]

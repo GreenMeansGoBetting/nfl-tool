@@ -6025,6 +6025,124 @@
   "updated": "2026-12-17T22:23Z",
   "week": 15
  },
+ "2026_16_BUF_DEN": {
+  "away": "BUF",
+  "away_pts": 26.1,
+  "date": "2026-12-25",
+  "frozen": true,
+  "home": "DEN",
+  "home_pts": 24.5,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": 1.13,
+     "explosive": 1.141,
+     "passing": 0.074,
+     "penalties": -0.71,
+     "redzone": 0.915,
+     "rushing": 2.601,
+     "sacks": -0.359,
+     "scheme": 0.05,
+     "third": 1.131,
+     "trenches": 0.18,
+     "turnovers": -0.69
+    },
+    "r": 3.91,
+    "s": 4.936,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": 0.237,
+     "explosive": -0.654,
+     "passing": -0.511,
+     "penalties": 1.487,
+     "redzone": 0.729,
+     "rushing": 0.383,
+     "sacks": 1.277,
+     "scheme": -0.805,
+     "third": -1.63,
+     "trenches": 1.42,
+     "turnovers": 1.682
+    },
+    "r": 0.83,
+    "s": 0.67,
+    "t": 1.0
+   },
+   "league": 23.088
+  },
+  "qb_out": [],
+  "spread": 3.5,
+  "spread_edge": 1.9,
+  "spread_pick": "home",
+  "total": 52.5,
+  "total_edge": 1.9,
+  "total_pick": "under",
+  "updated": "2026-12-25T14:06Z",
+  "week": 16
+ },
+ "2026_16_GB_CHI": {
+  "away": "GB",
+  "away_pts": 22.0,
+  "date": "2026-12-25",
+  "final": [
+   19,
+   21
+  ],
+  "frozen": true,
+  "home": "CHI",
+  "home_pts": 25.4,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": -0.217,
+     "explosive": 0.686,
+     "passing": 0.426,
+     "penalties": -0.665,
+     "redzone": -0.099,
+     "rushing": -0.776,
+     "sacks": -0.104,
+     "scheme": -0.893,
+     "third": -2.492,
+     "trenches": -0.07,
+     "turnovers": -0.324
+    },
+    "r": 0.52,
+    "s": -0.621,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": -0.036,
+     "explosive": -0.525,
+     "passing": -0.171,
+     "penalties": 0.791,
+     "redzone": 1.124,
+     "rushing": -0.21,
+     "sacks": -0.376,
+     "scheme": 0.404,
+     "third": 1.931,
+     "trenches": 0.74,
+     "turnovers": -2.628
+    },
+    "r": 1.37,
+    "s": 3.106,
+    "t": 1.0
+   },
+   "league": 23.088
+  },
+  "qb_out": [],
+  "spread": -3.5,
+  "spread_edge": 0.1,
+  "spread_pick": "away",
+  "spread_result": "win",
+  "total": 47.5,
+  "total_edge": 0.1,
+  "total_pick": "under",
+  "total_result": "win",
+  "updated": "2026-12-25T14:06Z",
+  "week": 16
+ },
  "2026_16_HOU_PHI": {
   "away": "HOU",
   "away_pts": 24.5,
