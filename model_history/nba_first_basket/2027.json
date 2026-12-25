@@ -554,21 +554,28 @@
   "players": {
    "3112335": [
     "Nikola Jokic",
-    0.13,
+    0.137,
     415,
     false,
     "draftkings"
    ],
    "3138196": [
     "Cameron Johnson",
-    0.107,
+    0.112,
     1000,
     true,
     "thescore"
    ],
+   "3936099": [
+    "Derrick Jones Jr.",
+    0.096,
+    null,
+    false,
+    null
+   ],
    "3936299": [
     "Jamal Murray",
-    0.106,
+    0.11,
     650,
     false,
     "bet365"
@@ -580,16 +587,9 @@
     false,
     "bet365"
    ],
-   "4066648": [
-    "Rui Hachimura",
-    0.117,
-    650,
-    false,
-    "hard_rock"
-   ],
    "4431767": [
     "Christian Braun",
-    0.098,
+    0.103,
     860,
     false,
     "draftkings"
@@ -39984,7 +39984,7 @@
   "players": {
    "3112335": [
     "Nikola Jokic",
-    0.112,
+    0.118,
     null,
     false,
     null
@@ -39998,7 +39998,7 @@
    ],
    "3138196": [
     "Cameron Johnson",
-    0.091,
+    0.096,
     null,
     false,
     null
@@ -40010,9 +40010,16 @@
     false,
     null
    ],
+   "3936099": [
+    "Derrick Jones Jr.",
+    0.082,
+    null,
+    false,
+    null
+   ],
    "3936299": [
     "Jamal Murray",
-    0.091,
+    0.095,
     null,
     false,
     null
@@ -40020,13 +40027,6 @@
    "4017837": [
     "Ivica Zubac",
     0.096,
-    null,
-    false,
-    null
-   ],
-   "4066648": [
-    "Rui Hachimura",
-    0.1,
     null,
     false,
     null
@@ -40047,7 +40047,7 @@
    ],
    "4431767": [
     "Christian Braun",
-    0.084,
+    0.088,
     null,
     false,
     null
