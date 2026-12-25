@@ -472,6 +472,13 @@
     false,
     "bet365"
    ],
+   "3136196": [
+    "Trey Lyles",
+    0.108,
+    null,
+    false,
+    null
+   ],
    "4222252": [
     "Isaiah Hartenstein",
     0.075,
@@ -506,13 +513,6 @@
     650,
     false,
     "fanduel"
-   ],
-   "4433247": [
-    "Jonathan Kuminga",
-    0.107,
-    800,
-    false,
-    "draftkings"
    ],
    "4683778": [
     "Jared McCain",
@@ -40073,6 +40073,13 @@
     false,
     null
    ],
+   "3136196": [
+    "Trey Lyles",
+    0.112,
+    null,
+    false,
+    null
+   ],
    "3975": [
     "Stephen Curry",
     0.094,
@@ -40097,13 +40104,6 @@
    "4432816": [
     "LaMelo Ball",
     0.138,
-    null,
-    false,
-    null
-   ],
-   "4433247": [
-    "Jonathan Kuminga",
-    0.11,
     null,
     false,
     null

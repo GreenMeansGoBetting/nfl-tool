@@ -114,8 +114,8 @@
     "under",
     true,
     26.5,
-    -115,
-    "fanduel"
+    -117,
+    "pinnacle"
    ],
    [
     "3078576",
@@ -138,7 +138,7 @@
     "under",
     false,
     28.5,
-    -116,
+    -114,
     "novig"
    ],
    [
@@ -174,8 +174,8 @@
     "under",
     false,
     12.5,
-    -116,
-    "novig"
+    -117,
+    "draftkings"
    ],
    [
     "4601025",
@@ -186,7 +186,7 @@
     "under",
     false,
     9.5,
-    -102,
+    102,
     "fanduel"
    ]
   ],
@@ -200,8 +200,8 @@
     "under",
     true,
     0.5,
-    -139,
-    "prophetx"
+    -142,
+    "novig"
    ],
    [
     "3078576",
@@ -356,8 +356,8 @@
     "over",
     false,
     9.5,
-    -115,
-    "caesars"
+    -123,
+    "novig"
    ]
   ],
   "threes": [
@@ -382,8 +382,8 @@
     "over",
     true,
     1.5,
-    -107,
-    "draftkings"
+    -112,
+    "novig"
    ],
    [
     "4433247",
