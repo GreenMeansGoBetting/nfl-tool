@@ -52704,6 +52704,18 @@
   "date": "2026-12-26",
   "points": [
    [
+    "3133602",
+    "Svi Mykhailiuk",
+    "UTAH",
+    "IND",
+    0.0739,
+    "over",
+    false,
+    6.5,
+    -107,
+    "novig"
+   ],
+   [
     "3149673",
     "Pascal Siakam",
     "IND",
@@ -52712,8 +52724,8 @@
     "over",
     false,
     22.5,
-    -103,
-    "prophetx"
+    -101,
+    "novig"
    ],
    [
     "4277961",
@@ -52724,11 +52736,35 @@
     "over",
     false,
     13.5,
-    102,
-    "fanduel"
+    107,
+    "novig"
+   ],
+   [
+    "4397077",
+    "Jaxson Hayes",
+    "UTAH",
+    "IND",
+    -0.1428,
+    "under",
+    true,
+    8.5,
+    -105,
+    "betmgm"
    ]
   ],
   "threes": [
+   [
+    "3133602",
+    "Svi Mykhailiuk",
+    "UTAH",
+    "IND",
+    0.0962,
+    "over",
+    false,
+    1.5,
+    -108,
+    "fanduel"
+   ],
    [
     "3149673",
     "Pascal Siakam",
@@ -52738,7 +52774,7 @@
     "over",
     true,
     1.5,
-    -123,
+    -126,
     "novig"
    ]
   ]
@@ -52767,7 +52803,7 @@
     "over",
     false,
     16.5,
-    -121,
+    -123,
     "novig"
    ],
    [
@@ -52834,8 +52870,8 @@
     "over",
     false,
     11.5,
-    -107,
-    "novig"
+    -104,
+    "fanduel"
    ],
    [
     "4395625",
@@ -52920,7 +52956,7 @@
     "over",
     false,
     0.5,
-    112,
+    109,
     "novig"
    ],
    [
@@ -53047,8 +53083,8 @@
     "under",
     true,
     1.5,
-    -132,
-    "fanduel"
+    -131,
+    "novig"
    ]
   ]
  },
@@ -53076,8 +53112,8 @@
     "over",
     false,
     12.5,
-    -109,
-    "novig"
+    -111,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -53119,8 +53155,8 @@
     "under",
     false,
     13.5,
-    -120,
-    "draftkings"
+    -118,
+    "fanduel"
    ],
    [
     "3448",
@@ -53142,9 +53178,9 @@
     0.0611,
     "over",
     false,
-    16.5,
-    101,
-    "novig"
+    15.5,
+    -130,
+    "fliff"
    ],
    [
     "4702352",
@@ -53155,8 +53191,8 @@
     "under",
     true,
     8.5,
-    -112,
-    "novig"
+    -114,
+    "fanduel"
    ],
    [
     "4903027",
