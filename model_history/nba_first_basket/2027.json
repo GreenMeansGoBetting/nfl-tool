@@ -39025,7 +39025,7 @@
   "players": {
    "2595516": [
     "Norman Powell",
-    0.119,
+    0.112,
     600,
     false,
     "bet365"
@@ -39044,13 +39044,6 @@
     false,
     "fanduel"
    ],
-   "4278067": [
-    "Nic Claxton",
-    0.102,
-    800,
-    false,
-    "hard_rock"
-   ],
    "4395702": [
     "Isaiah Joe",
     0.09,
@@ -39060,7 +39053,7 @@
    ],
    "4432822": [
     "Isaac Okoro",
-    0.093,
+    0.087,
     950,
     false,
     "draftkings"
@@ -39074,16 +39067,23 @@
    ],
    "4711294": [
     "Matas Buzelis",
-    0.092,
+    0.086,
     670,
     false,
     "draftkings"
    ],
    "4871145": [
     "Josh Giddey",
-    0.129,
+    0.121,
     950,
     true,
+    "bet365"
+   ],
+   "5095151": [
+    "Caleb Wilson",
+    0.128,
+    650,
+    false,
     "bet365"
    ],
    "5107199": [
