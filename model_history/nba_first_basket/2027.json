@@ -38743,6 +38743,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "4278039",
+   "team": "ATL",
+   "tip": "ATL"
+  },
   "tip_home": 0.405
  },
  "401910189": {
@@ -39099,12 +39104,12 @@
     "draftkings"
    ]
   },
-  "tip_home": 0.67
+  "tip_home": 0.669
  },
  "401910193": {
   "away": "PHX",
   "date": "2026-12-26",
-  "first_home": 0.459,
+  "first_home": 0.458,
   "home": "DAL",
   "jumpers": [
    [
@@ -39455,12 +39460,12 @@
     null
    ]
   },
-  "tip_home": 0.554
+  "tip_home": 0.553
  },
  "401910197": {
   "away": "CHA",
   "date": "2026-12-27",
-  "first_home": 0.525,
+  "first_home": 0.536,
   "home": "MIA",
   "jumpers": [
    [
@@ -39475,76 +39480,76 @@
   "players": {
    "3032977": [
     "Giannis Antetokounmpo",
-    0.119,
+    0.121,
     null,
     false,
     null
    ],
    "3032979": [
     "Dennis Schroder",
-    0.094,
+    0.09,
     null,
     false,
     null
    ],
    "4066218": [
     "Grant Williams",
-    0.102,
+    0.099,
     null,
     false,
     null
    ],
    "4066261": [
     "Bam Adebayo",
-    0.116,
+    0.119,
     null,
     false,
     null
    ],
    "4278053": [
     "Davion Mitchell",
-    0.083,
+    0.085,
     null,
     false,
     null
    ],
    "4396971": [
     "Naz Reid",
-    0.104,
+    0.099,
     null,
     false,
     null
    ],
    "4433287": [
     "Brandon Miller",
-    0.092,
+    0.094,
     null,
     false,
     null
    ],
    "4601025": [
     "Pelle Larsson",
-    0.09,
+    0.092,
     null,
     false,
     null
    ],
    "4602025": [
     "Sion James",
-    0.064,
+    0.062,
     null,
     false,
     null
    ],
    "6475": [
     "Klay Thompson",
-    0.096,
+    0.098,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.576
+  "tip_home": 0.61
  },
  "401910198": {
   "away": "BKN",
@@ -39816,7 +39821,7 @@
  "401910201": {
   "away": "POR",
   "date": "2026-12-27",
-  "first_home": 0.415,
+  "first_home": 0.416,
   "home": "DET",
   "jumpers": [
    [
@@ -39880,7 +39885,7 @@
    ],
    "4684742": [
     "Ausar Thompson",
-    0.086,
+    0.087,
     null,
     false,
     null
@@ -39900,12 +39905,12 @@
     null
    ]
   },
-  "tip_home": 0.245
+  "tip_home": 0.246
  },
  "401910202": {
   "away": "ATL",
   "date": "2026-12-27",
-  "first_home": 0.602,
+  "first_home": 0.599,
   "home": "SA",
   "jumpers": [
    [
@@ -39920,14 +39925,14 @@
   "players": {
    "4278039": [
     "Nickeil Alexander-Walker",
-    0.086,
+    0.09,
     null,
     false,
     null
    ],
    "4395630": [
     "Devin Vassell",
-    0.096,
+    0.095,
     null,
     false,
     null
@@ -39989,7 +39994,7 @@
     null
    ]
   },
-  "tip_home": 0.806
+  "tip_home": 0.798
  },
  "401910203": {
   "away": "IND",
