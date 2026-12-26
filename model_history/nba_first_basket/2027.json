@@ -38867,23 +38867,23 @@
    "4278104": [
     "Michael Porter Jr.",
     0.09,
-    650,
+    700,
     false,
-    "fanduel"
+    "bet365"
    ],
    "4395628": [
     "Zion Williamson",
     0.101,
-    750,
+    800,
     false,
-    "draftkings"
+    "bet365"
    ],
    "4397688": [
     "Trey Murphy III",
     0.107,
-    670,
+    750,
     false,
-    "draftkings"
+    "bet365"
    ],
    "4432194": [
     "Day'Ron Sharpe",
@@ -38895,23 +38895,23 @@
    "4437244": [
     "Jalen Green",
     0.102,
-    950,
+    850,
     false,
     "fanduel"
    ],
    "5101761": [
     "Mikel Brown Jr.",
     0.112,
-    650,
+    700,
     false,
-    "hard_rock"
+    "fanduel"
    ],
    "5107173": [
     "Danny Wolf",
     0.078,
-    1160,
+    1300,
     false,
-    "draftkings"
+    "bet365"
    ],
    "5144091": [
     "Jeremiah Fears",
@@ -38944,26 +38944,26 @@
     0.087,
     750,
     false,
-    "fanduel"
+    "thescore"
    ],
    "4066320": [
     "Desmond Bane",
     0.123,
     550,
     false,
-    "hard_rock"
+    "bet365"
    ],
    "4277847": [
     "Wendell Carter Jr.",
     0.093,
-    750,
+    780,
     false,
-    "bet365"
+    "draftkings"
    ],
    "4395625": [
     "RJ Barrett",
     0.105,
-    900,
+    850,
     false,
     "bet365"
    ],
@@ -38977,9 +38977,9 @@
    "4432165": [
     "Jalen Suggs",
     0.095,
-    800,
+    850,
     false,
-    "caesars"
+    "fanduel"
    ],
    "4684272": [
     "Ja'Kobe Walter",
@@ -38991,7 +38991,7 @@
    "4702382": [
     "Tristan da Silva",
     0.084,
-    850,
+    900,
     false,
     "bet365"
    ],
@@ -39031,28 +39031,28 @@
    "2595516": [
     "Norman Powell",
     0.112,
-    600,
+    625,
     false,
     "bet365"
    ],
    "3157465": [
     "Duncan Robinson",
     0.082,
-    1040,
+    1000,
     false,
-    "draftkings"
+    "caesars"
    ],
    "3908845": [
     "John Collins",
     0.08,
-    850,
+    900,
     false,
     "fanduel"
    ],
    "4395702": [
     "Isaiah Joe",
     0.09,
-    860,
+    800,
     false,
     "draftkings"
    ],
@@ -39061,19 +39061,19 @@
     0.087,
     950,
     false,
-    "draftkings"
+    "bet365"
    ],
    "4684742": [
     "Ausar Thompson",
     0.092,
-    930,
+    950,
     false,
     "draftkings"
    ],
    "4711294": [
     "Matas Buzelis",
     0.086,
-    670,
+    650,
     false,
     "draftkings"
    ],
@@ -39087,14 +39087,14 @@
    "5095151": [
     "Caleb Wilson",
     0.128,
-    650,
+    700,
     false,
     "bet365"
    ],
    "5107199": [
     "Daniss Jenkins",
     0.082,
-    1080,
+    960,
     false,
     "draftkings"
    ]
@@ -39120,21 +39120,21 @@
    "3136193": [
     "Devin Booker",
     0.15,
-    500,
+    475,
     false,
     "bet365"
    ],
    "3138160": [
     "Caleb Martin",
     0.072,
-    1380,
+    1140,
     false,
     "draftkings"
    ],
    "3907497": [
     "Dejounte Murray",
     0.087,
-    850,
+    900,
     false,
     "bet365"
    ],
@@ -39176,16 +39176,16 @@
    "5203685": [
     "Khaman Maluach",
     0.077,
-    1060,
+    1000,
     false,
-    "draftkings"
+    "caesars"
    ],
    "5211175": [
     "Zaccharie Risacher",
     0.079,
     1000,
     false,
-    "thescore"
+    "fanduel"
    ]
   },
   "tip_home": 0.375
@@ -39211,7 +39211,7 @@
     0.111,
     800,
     false,
-    "bet365"
+    "thescore"
    ],
    "3448": [
     "Brook Lopez",
@@ -39237,21 +39237,21 @@
    "4594326": [
     "Kris Murray",
     0.067,
-    1560,
+    1660,
     true,
     "draftkings"
    ],
    "4600663": [
     "Zach Edey",
     0.094,
-    930,
+    730,
     false,
     "draftkings"
    ],
    "4903027": [
     "Cedric Coward",
     0.103,
-    740,
+    780,
     false,
     "draftkings"
    ],
@@ -39265,16 +39265,16 @@
    "5112087": [
     "Jaylen Wells",
     0.084,
-    1280,
-    true,
-    "draftkings"
+    1000,
+    false,
+    "thescore"
    ],
    "5254165": [
     "Keaton Wagler",
     0.112,
-    1020,
+    1000,
     true,
-    "draftkings"
+    "fanduel"
    ]
   },
   "tip_home": 0.569

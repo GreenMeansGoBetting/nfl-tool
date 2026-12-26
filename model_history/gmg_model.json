@@ -6087,6 +6087,62 @@
   "updated": "2026-12-25T14:06Z",
   "week": 16
  },
+ "2026_16_CIN_IND": {
+  "away": "CIN",
+  "away_pts": 28.0,
+  "date": "2026-12-26",
+  "frozen": true,
+  "home": "IND",
+  "home_pts": 21.6,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": 1.671,
+     "explosive": 1.965,
+     "passing": 1.708,
+     "penalties": -0.958,
+     "redzone": 0.55,
+     "rushing": 0.947,
+     "sacks": -0.077,
+     "scheme": 1.404,
+     "third": 0.581,
+     "trenches": 1.01,
+     "turnovers": 2.048
+    },
+    "r": 4.73,
+    "s": 6.08,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": -0.515,
+     "explosive": 1.002,
+     "passing": -1.284,
+     "penalties": 1.8,
+     "redzone": -1.131,
+     "rushing": 2.364,
+     "sacks": -0.219,
+     "scheme": -0.049,
+     "third": 0.793,
+     "trenches": -0.14,
+     "turnovers": -1.793
+    },
+    "r": -1.16,
+    "s": -1.7,
+    "t": 1.0
+   },
+   "league": 23.012
+  },
+  "qb_out": [],
+  "spread": 8.5,
+  "spread_edge": 2.1,
+  "spread_pick": "home",
+  "total": 53.5,
+  "total_edge": 3.9,
+  "total_pick": "under",
+  "updated": "2026-12-26T13:21Z",
+  "week": 16
+ },
  "2026_16_GB_CHI": {
   "away": "GB",
   "away_pts": 22.0,
