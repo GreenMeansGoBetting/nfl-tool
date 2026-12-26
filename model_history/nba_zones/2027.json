@@ -419,12 +419,12 @@
     "Nikola Jokic",
     "DEN",
     "GS",
-    0.1577,
+    0.158,
     "over",
     true,
     24.5,
-    100,
-    "4cx"
+    105,
+    "novig"
    ]
   ],
   "threes": [
@@ -433,19 +433,19 @@
     "Stephen Curry",
     "GS",
     "DEN",
-    -0.0524,
+    -0.0523,
     "under",
     false,
     4.5,
-    -125,
-    "caesars"
+    -115,
+    "draftkings"
    ],
    [
     "6589",
     "Draymond Green",
     "GS",
     "DEN",
-    0.3515,
+    0.3516,
     "over",
     true,
     0.5,
