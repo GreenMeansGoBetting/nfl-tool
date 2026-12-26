@@ -52446,6 +52446,589 @@
    ]
   ]
  },
+ "401910187": {
+  "date": "2026-12-26",
+  "points": [
+   [
+    "5142718",
+    "AJ Dybantsa",
+    "WSH",
+    "POR",
+    -0.066,
+    "under",
+    false,
+    17.5,
+    -101,
+    "draftkings"
+   ],
+   [
+    "5174563",
+    "Kyshawn George",
+    "WSH",
+    "POR",
+    -0.0861,
+    "under",
+    false,
+    14.5,
+    -112,
+    "draftkings"
+   ],
+   [
+    "6583",
+    "Anthony Davis",
+    "WSH",
+    "POR",
+    -0.0705,
+    "under",
+    false,
+    23.5,
+    -106,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "4277905",
+    "Trae Young",
+    "WSH",
+    "POR",
+    -0.1283,
+    "under",
+    true,
+    1.5,
+    143,
+    "novig"
+   ],
+   [
+    "5160992",
+    "Alex Sarr",
+    "WSH",
+    "POR",
+    0.1332,
+    "over",
+    true,
+    0.5,
+    -187,
+    "novig"
+   ],
+   [
+    "5174563",
+    "Kyshawn George",
+    "WSH",
+    "POR",
+    -0.15,
+    "under",
+    true,
+    1.5,
+    143,
+    "caesars"
+   ]
+  ]
+ },
+ "401910188": {
+  "date": "2026-12-26",
+  "points": [
+   [
+    "4397020",
+    "Luguentz Dort",
+    "ATL",
+    "CHA",
+    0.0584,
+    "over",
+    false,
+    11.5,
+    -112,
+    "novig"
+   ],
+   [
+    "4431680",
+    "Onyeka Okongwu",
+    "ATL",
+    "CHA",
+    0.1793,
+    "over",
+    true,
+    15.5,
+    109,
+    "novig"
+   ],
+   [
+    "4576060",
+    "Ryan Kalkbrenner",
+    "CHA",
+    "ATL",
+    0.0902,
+    "over",
+    false,
+    7.5,
+    -116,
+    "novig"
+   ],
+   [
+    "4869342",
+    "Dyson Daniels",
+    "ATL",
+    "CHA",
+    0.0575,
+    "over",
+    false,
+    9.5,
+    105,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "3032979",
+    "Dennis Schroder",
+    "CHA",
+    "ATL",
+    -0.0785,
+    "under",
+    false,
+    1.5,
+    -318,
+    "novig"
+   ],
+   [
+    "3135045",
+    "Grayson Allen",
+    "CHA",
+    "ATL",
+    -0.0918,
+    "under",
+    false,
+    2.5,
+    -112,
+    "fanduel"
+   ],
+   [
+    "4278039",
+    "Nickeil Alexander-Walker",
+    "ATL",
+    "CHA",
+    0.0751,
+    "over",
+    false,
+    3.5,
+    162,
+    "novig"
+   ],
+   [
+    "4280151",
+    "Corey Kispert",
+    "ATL",
+    "CHA",
+    0.1186,
+    "over",
+    false,
+    2.5,
+    154,
+    "fanduel"
+   ],
+   [
+    "4397020",
+    "Luguentz Dort",
+    "ATL",
+    "CHA",
+    0.0562,
+    "over",
+    false,
+    2.5,
+    176,
+    "novig"
+   ],
+   [
+    "4431680",
+    "Onyeka Okongwu",
+    "ATL",
+    "CHA",
+    0.4478,
+    "over",
+    true,
+    2.5,
+    162,
+    "novig"
+   ],
+   [
+    "5149077",
+    "Kingston Flemings",
+    "ATL",
+    "CHA",
+    0.0671,
+    "over",
+    false,
+    0.5,
+    -142,
+    "novig"
+   ]
+  ]
+ },
+ "401910189": {
+  "date": "2026-12-26",
+  "points": [
+   [
+    "3149673",
+    "Pascal Siakam",
+    "IND",
+    "UTAH",
+    0.0588,
+    "over",
+    false,
+    22.5,
+    -115,
+    "fliff"
+   ],
+   [
+    "4277961",
+    "Jaren Jackson Jr.",
+    "UTAH",
+    "IND",
+    0.0666,
+    "over",
+    false,
+    14.5,
+    -120,
+    "fliff"
+   ]
+  ],
+  "threes": [
+   [
+    "3149673",
+    "Pascal Siakam",
+    "IND",
+    "UTAH",
+    0.1484,
+    "over",
+    true,
+    1.5,
+    -160,
+    "fliff"
+   ]
+  ]
+ },
+ "401910190": {
+  "date": "2026-12-26",
+  "points": [
+   [
+    "3064514",
+    "Julius Randle",
+    "BKN",
+    "NO",
+    -0.1207,
+    "under",
+    true,
+    22.5,
+    -110,
+    "fanatics"
+   ],
+   [
+    "4397688",
+    "Trey Murphy III",
+    "BKN",
+    "NO",
+    0.0778,
+    "over",
+    false,
+    17.5,
+    -115,
+    "fliff"
+   ],
+   [
+    "4432194",
+    "Day'Ron Sharpe",
+    "BKN",
+    "NO",
+    0.1311,
+    "over",
+    true,
+    9.5,
+    -135,
+    "fliff"
+   ],
+   [
+    "5101761",
+    "Mikel Brown Jr.",
+    "BKN",
+    "NO",
+    0.0785,
+    "over",
+    false,
+    18.5,
+    -120,
+    "fliff"
+   ],
+   [
+    "5175643",
+    "Egor Demin",
+    "BKN",
+    "NO",
+    0.0686,
+    "over",
+    false,
+    9.5,
+    -120,
+    "fliff"
+   ]
+  ],
+  "threes": []
+ },
+ "401910191": {
+  "date": "2026-12-26",
+  "points": [
+   [
+    "4277847",
+    "Wendell Carter Jr.",
+    "ORL",
+    "TOR",
+    0.0649,
+    "over",
+    false,
+    11.5,
+    -120,
+    "fliff"
+   ],
+   [
+    "4395625",
+    "RJ Barrett",
+    "TOR",
+    "ORL",
+    0.0556,
+    "over",
+    false,
+    19.5,
+    -120,
+    "fliff"
+   ],
+   [
+    "4702382",
+    "Tristan da Silva",
+    "ORL",
+    "TOR",
+    0.0852,
+    "over",
+    false,
+    13.5,
+    -105,
+    "fliff"
+   ]
+  ],
+  "threes": [
+   [
+    "4395625",
+    "RJ Barrett",
+    "TOR",
+    "ORL",
+    0.123,
+    "over",
+    true,
+    1.5,
+    -125,
+    "fliff"
+   ],
+   [
+    "4702382",
+    "Tristan da Silva",
+    "ORL",
+    "TOR",
+    0.0835,
+    "over",
+    false,
+    2.5,
+    -135,
+    "fliff"
+   ],
+   [
+    "6478",
+    "Nikola Vucevic",
+    "ORL",
+    "TOR",
+    0.0803,
+    "over",
+    false,
+    1.5,
+    140,
+    "fliff"
+   ]
+  ]
+ },
+ "401910192": {
+  "date": "2026-12-26",
+  "points": [
+   [
+    "2595516",
+    "Norman Powell",
+    "CHI",
+    "DET",
+    -0.0589,
+    "under",
+    false,
+    22.5,
+    -120,
+    "fliff"
+   ],
+   [
+    "4871145",
+    "Josh Giddey",
+    "CHI",
+    "DET",
+    -0.0789,
+    "under",
+    false,
+    11.5,
+    -120,
+    "fliff"
+   ]
+  ],
+  "threes": [
+   [
+    "2595516",
+    "Norman Powell",
+    "CHI",
+    "DET",
+    -0.1248,
+    "under",
+    true,
+    2.5,
+    -115,
+    "fanatics"
+   ],
+   [
+    "3908845",
+    "John Collins",
+    "DET",
+    "CHI",
+    -0.123,
+    "under",
+    true,
+    1.5,
+    -120,
+    "fliff"
+   ],
+   [
+    "4871145",
+    "Josh Giddey",
+    "CHI",
+    "DET",
+    -0.1491,
+    "under",
+    true,
+    1.5,
+    -170,
+    "fliff"
+   ]
+  ]
+ },
+ "401910193": {
+  "date": "2026-12-26",
+  "points": [
+   [
+    "3138160",
+    "Caleb Martin",
+    "DAL",
+    "PHX",
+    0.0542,
+    "over",
+    false,
+    8.5,
+    -119,
+    "novig"
+   ],
+   [
+    "4278049",
+    "Daniel Gafford",
+    "DAL",
+    "PHX",
+    0.0532,
+    "over",
+    false,
+    12.5,
+    -119,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "5211175",
+    "Zaccharie Risacher",
+    "DAL",
+    "PHX",
+    0.0881,
+    "over",
+    false,
+    1.5,
+    134,
+    "fanduel"
+   ]
+  ]
+ },
+ "401910194": {
+  "date": "2026-12-26",
+  "points": [
+   [
+    "3064290",
+    "Aaron Gordon",
+    "LAC",
+    "MEM",
+    -0.0856,
+    "under",
+    false,
+    12.5,
+    -115,
+    "fliff"
+   ],
+   [
+    "4433083",
+    "Cam Spencer",
+    "MEM",
+    "LAC",
+    0.0613,
+    "over",
+    false,
+    16.5,
+    -120,
+    "fliff"
+   ],
+   [
+    "4903027",
+    "Cedric Coward",
+    "MEM",
+    "LAC",
+    0.056,
+    "over",
+    false,
+    20.5,
+    -120,
+    "fliff"
+   ]
+  ],
+  "threes": [
+   [
+    "3448",
+    "Brook Lopez",
+    "LAC",
+    "MEM",
+    0.1415,
+    "over",
+    true,
+    1.5,
+    -110,
+    "fanatics"
+   ],
+   [
+    "4433083",
+    "Cam Spencer",
+    "MEM",
+    "LAC",
+    0.0588,
+    "over",
+    false,
+    2.5,
+    -115,
+    "fliff"
+   ]
+  ]
+ },
  "401937079": {
   "date": "2026-12-08",
   "points": [
