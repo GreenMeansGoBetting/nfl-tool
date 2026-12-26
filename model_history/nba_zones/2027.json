@@ -52870,15 +52870,15 @@
     "over",
     false,
     11.5,
-    -104,
-    "draftkings"
+    -103,
+    "novig"
    ],
    [
     "4395625",
     "RJ Barrett",
     "TOR",
     "ORL",
-    0.0545,
+    0.0546,
     "over",
     false,
     19.5,
@@ -52916,7 +52916,7 @@
     "RJ Barrett",
     "TOR",
     "ORL",
-    0.1235,
+    0.1236,
     "over",
     true,
     1.5,
@@ -52928,7 +52928,7 @@
     "Jamison Battle",
     "TOR",
     "ORL",
-    0.0819,
+    0.082,
     "over",
     false,
     1.5,
@@ -52940,11 +52940,11 @@
     "Tristan da Silva",
     "ORL",
     "TOR",
-    0.0855,
+    0.0856,
     "over",
     false,
     2.5,
-    -121,
+    -116,
     "novig"
    ],
    [
@@ -52952,19 +52952,19 @@
     "Collin Murray-Boyles",
     "TOR",
     "ORL",
-    0.1052,
+    0.1053,
     "over",
     false,
     0.5,
-    -104,
-    "prophetx"
+    -105,
+    "novig"
    ],
    [
     "5149115",
     "Allen Graves",
     "TOR",
     "ORL",
-    0.0817,
+    0.0818,
     "over",
     false,
     1.5,
@@ -53043,7 +53043,7 @@
     "John Collins",
     "DET",
     "CHI",
-    -0.122,
+    -0.1219,
     "under",
     true,
     1.5,
@@ -53055,11 +53055,11 @@
     "Isaiah Joe",
     "DET",
     "CHI",
-    -0.1689,
+    -0.1688,
     "under",
     true,
     2.5,
-    109,
+    114,
     "novig"
    ],
    [
@@ -53100,7 +53100,7 @@
     "over",
     false,
     8.5,
-    -112,
+    -109,
     "novig"
    ],
    [
@@ -53112,7 +53112,7 @@
     "over",
     false,
     12.5,
-    -103,
+    -105,
     "novig"
    ]
   ],
@@ -53127,7 +53127,7 @@
     false,
     1.5,
     162,
-    "novig"
+    "fanduel"
    ],
    [
     "4432582",
@@ -53138,8 +53138,8 @@
     "over",
     false,
     1.5,
-    106,
-    "draftkings"
+    109,
+    "novig"
    ],
    [
     "5211175",
@@ -53150,8 +53150,8 @@
     "over",
     false,
     1.5,
-    137,
-    "prophetx"
+    140,
+    "novig"
    ]
   ]
  },
@@ -53163,7 +53163,7 @@
     "Aaron Gordon",
     "LAC",
     "MEM",
-    -0.0855,
+    -0.0854,
     "under",
     false,
     13.5,
@@ -53199,7 +53199,7 @@
     "Kobe Sanders",
     "LAC",
     "MEM",
-    -0.1481,
+    -0.148,
     "under",
     true,
     8.5,
@@ -53216,7 +53216,7 @@
     false,
     19.5,
     -103,
-    "novig"
+    "prophetx"
    ]
   ],
   "threes": [

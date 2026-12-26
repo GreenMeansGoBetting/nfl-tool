@@ -39376,12 +39376,12 @@
  "401910196": {
   "away": "WSH",
   "date": "2026-12-27",
-  "first_home": 0.518,
+  "first_home": 0.52,
   "home": "CLE",
   "jumpers": [
    [
-    "5160992",
-    "Alex Sarr"
+    "6583",
+    "Anthony Davis"
    ],
    [
     "4066328",
@@ -39391,14 +39391,14 @@
   "players": {
    "3908809": [
     "Donovan Mitchell",
-    0.118,
+    0.119,
     null,
     false,
     null
    ],
    "3992": [
     "James Harden",
-    0.087,
+    0.088,
     null,
     false,
     null
@@ -39412,41 +39412,27 @@
    ],
    "4277905": [
     "Trae Young",
-    0.085,
+    0.077,
     null,
     false,
     null
    ],
    "4432158": [
     "Evan Mobley",
-    0.114,
+    0.115,
     null,
     false,
     null
    ],
    "4576087": [
     "Peyton Watson",
-    0.081,
-    null,
-    false,
-    null
-   ],
-   "5104155": [
-    "Bilal Coulibaly",
-    0.099,
+    0.082,
     null,
     false,
     null
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.096,
-    null,
-    false,
-    null
-   ],
-   "5144126": [
-    "Will Riley",
     0.087,
     null,
     false,
@@ -39454,13 +39440,27 @@
    ],
    "5160992": [
     "Alex Sarr",
-    0.095,
+    0.086,
+    null,
+    false,
+    null
+   ],
+   "5174563": [
+    "Kyshawn George",
+    0.091,
+    null,
+    false,
+    null
+   ],
+   "6583": [
+    "Anthony Davis",
+    0.119,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.553
+  "tip_home": 0.561
  },
  "401910197": {
   "away": "CHA",
@@ -39485,16 +39485,9 @@
     false,
     null
    ],
-   "3032979": [
-    "Dennis Schroder",
-    0.09,
-    null,
-    false,
-    null
-   ],
-   "4066218": [
-    "Grant Williams",
-    0.099,
+   "3135045": [
+    "Grayson Allen",
+    0.086,
     null,
     false,
     null
@@ -39513,16 +39506,23 @@
     false,
     null
    ],
+   "4395651": [
+    "Coby White",
+    0.109,
+    null,
+    false,
+    null
+   ],
    "4396971": [
     "Naz Reid",
-    0.099,
+    0.096,
     null,
     false,
     null
    ],
    "4433287": [
     "Brandon Miller",
-    0.094,
+    0.091,
     null,
     false,
     null
