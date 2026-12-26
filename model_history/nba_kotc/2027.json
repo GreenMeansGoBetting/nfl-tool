@@ -24363,28 +24363,28 @@
   "board": [
    {
     "id": "5041939",
-    "lead": 0.2544,
+    "lead": 0.2542,
     "name": "Cooper Flagg",
     "proj": 43.0,
     "team": "DAL"
    },
    {
     "id": "4683021",
-    "lead": 0.1543,
+    "lead": 0.1542,
     "name": "Deni Avdija",
     "proj": 39.5,
     "team": "POR"
    },
    {
     "id": "3136193",
-    "lead": 0.1017,
+    "lead": 0.1015,
     "name": "Devin Booker",
     "proj": 37.0,
     "team": "PHX"
    },
    {
     "id": "6583",
-    "lead": 0.0967,
+    "lead": 0.0966,
     "name": "Anthony Davis",
     "proj": 37.0,
     "team": "WSH"
@@ -24398,9 +24398,9 @@
    },
    {
     "id": "4903027",
-    "lead": 0.042,
+    "lead": 0.0429,
     "name": "Cedric Coward",
-    "proj": 31.8,
+    "proj": 31.9,
     "team": "MEM"
    },
    {
@@ -24440,7 +24440,7 @@
    },
    {
     "id": "4395625",
-    "lead": 0.0145,
+    "lead": 0.0144,
     "name": "RJ Barrett",
     "proj": 28.7,
     "team": "TOR"
@@ -24489,7 +24489,7 @@
    },
    {
     "id": "4279888",
-    "lead": 0.0077,
+    "lead": 0.0076,
     "name": "Ja Morant",
     "proj": 27.2,
     "team": "POR"
@@ -24510,9 +24510,9 @@
    },
    {
     "id": "4432165",
-    "lead": 0.007,
+    "lead": 0.0074,
     "name": "Jalen Suggs",
-    "proj": 26.5,
+    "proj": 26.6,
     "team": "ORL"
    },
    {
@@ -24572,18 +24572,18 @@
     "team": "CHI"
    },
    {
-    "id": "5105565",
-    "lead": 0.0027,
-    "name": "Donovan Clingan",
-    "proj": 25.1,
-    "team": "POR"
-   },
-   {
     "id": "4066383",
     "lead": 0.0027,
     "name": "Miles Bridges",
     "proj": 24.5,
     "team": "PHX"
+   },
+   {
+    "id": "5105565",
+    "lead": 0.0026,
+    "name": "Donovan Clingan",
+    "proj": 25.1,
+    "team": "POR"
    },
    {
     "id": "5107199",
@@ -24642,18 +24642,18 @@
     "team": "POR"
    },
    {
-    "id": "3995",
-    "lead": 0.0012,
-    "name": "Jrue Holiday",
-    "proj": 22.8,
-    "team": "POR"
-   },
-   {
     "id": "4873138",
     "lead": 0.0012,
     "name": "Ace Bailey",
     "proj": 22.8,
     "team": "UTAH"
+   },
+   {
+    "id": "3995",
+    "lead": 0.0011,
+    "name": "Jrue Holiday",
+    "proj": 22.8,
+    "team": "POR"
    },
    {
     "id": "3908845",
