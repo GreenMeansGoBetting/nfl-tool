@@ -38748,7 +38748,7 @@
  "401910189": {
   "away": "IND",
   "date": "2026-12-26",
-  "first_home": 0.498,
+  "first_home": 0.483,
   "home": "UTAH",
   "jumpers": [
    [
@@ -38756,83 +38756,83 @@
     "Ivica Zubac"
    ],
    [
-    "3102530",
-    "Jusuf Nurkic"
+    "4397077",
+    "Jaxson Hayes"
    ]
   ],
   "players": {
-   "3102530": [
-    "Jusuf Nurkic",
-    0.07,
-    null,
-    false,
-    null
-   ],
    "3133603": [
     "Kelly Oubre Jr.",
-    0.095,
+    0.098,
     null,
     false,
     null
    ],
    "3149673": [
     "Pascal Siakam",
-    0.108,
+    0.111,
     600,
     false,
     "fanduel"
    ],
    "4017837": [
     "Ivica Zubac",
-    0.096,
+    0.099,
     700,
     false,
     "thescore"
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.119,
+    0.117,
     820,
     false,
     "draftkings"
    ],
    "4277961": [
     "Jaren Jackson Jr.",
-    0.099,
+    0.096,
     600,
     false,
     "fanduel"
    ],
    "4395712": [
     "Andrew Nembhard",
-    0.106,
+    0.109,
     700,
     false,
     "fanduel"
    ],
    "4396909": [
     "Aaron Nesmith",
-    0.078,
+    0.08,
     1000,
     false,
     "fanduel"
    ],
+   "4397077": [
+    "Jaxson Hayes",
+    0.066,
+    null,
+    false,
+    null
+   ],
    "4433627": [
     "Keyonte George",
-    0.099,
+    0.096,
     700,
     false,
     "draftkings"
    ],
    "4873138": [
     "Ace Bailey",
-    0.091,
+    0.088,
     950,
     false,
     "draftkings"
    ]
   },
-  "tip_home": 0.494
+  "tip_home": 0.449
  },
  "401910190": {
   "away": "NO",
@@ -39727,12 +39727,12 @@
  "401910200": {
   "away": "UTAH",
   "date": "2026-12-27",
-  "first_home": 0.428,
+  "first_home": 0.44,
   "home": "SAC",
   "jumpers": [
    [
-    "3102530",
-    "Jusuf Nurkic"
+    "4397077",
+    "Jaxson Hayes"
    ],
    [
     "3155942",
@@ -39742,76 +39742,76 @@
   "players": {
    "3064440": [
     "Zach LaVine",
-    0.071,
-    null,
-    false,
-    null
-   ],
-   "3102530": [
-    "Jusuf Nurkic",
-    0.081,
+    0.073,
     null,
     false,
     null
    ],
    "3155942": [
     "Domantas Sabonis",
-    0.092,
+    0.095,
     null,
     false,
     null
    ],
    "4065732": [
     "De'Andre Hunter",
-    0.076,
+    0.078,
     null,
     false,
     null
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.137,
+    0.135,
     null,
     false,
     null
    ],
    "4277961": [
     "Jaren Jackson Jr.",
-    0.114,
+    0.111,
+    null,
+    false,
+    null
+   ],
+   "4397077": [
+    "Jaxson Hayes",
+    0.077,
     null,
     false,
     null
    ],
    "4431679": [
     "Precious Achiuwa",
-    0.075,
+    0.077,
     null,
     false,
     null
    ],
    "4433627": [
     "Keyonte George",
-    0.114,
+    0.112,
     null,
     false,
     null
    ],
    "4873138": [
     "Ace Bailey",
-    0.104,
+    0.102,
     null,
     false,
     null
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.097,
+    0.1,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.282
+  "tip_home": 0.32
  },
  "401910201": {
   "away": "POR",
