@@ -38565,7 +38565,7 @@
  "401910187": {
   "away": "POR",
   "date": "2026-12-26",
-  "first_home": 0.468,
+  "first_home": 0.478,
   "home": "WSH",
   "jumpers": [
    [
@@ -38573,83 +38573,83 @@
     "Donovan Clingan"
    ],
    [
-    "6583",
-    "Anthony Davis"
+    "5160992",
+    "Alex Sarr"
    ]
   ],
   "players": {
    "4277905": [
     "Trae Young",
-    0.076,
+    0.087,
     1000,
     false,
     "caesars"
    ],
    "4279888": [
     "Ja Morant",
-    0.128,
+    0.126,
     527,
     false,
     "draftkings"
    ],
    "4431736": [
     "Toumani Camara",
-    0.086,
+    0.084,
     860,
     false,
     "draftkings"
    ],
    "4683021": [
     "Deni Avdija",
-    0.127,
+    0.124,
     550,
     false,
     "fanduel"
    ],
    "5081727": [
     "Sidy Cissoko",
-    0.079,
+    0.077,
+    null,
+    false,
+    null
+   ],
+   "5104155": [
+    "Bilal Coulibaly",
+    0.103,
     null,
     false,
     null
    ],
    "5105565": [
     "Donovan Clingan",
-    0.091,
+    0.089,
     700,
     false,
     "draftkings"
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.086,
+    0.099,
     870,
     false,
     "draftkings"
    ],
+   "5144126": [
+    "Will Riley",
+    0.079,
+    null,
+    false,
+    null
+   ],
    "5160992": [
     "Alex Sarr",
-    0.08,
+    0.091,
     850,
     false,
     "fanduel"
-   ],
-   "5174563": [
-    "Kyshawn George",
-    0.09,
-    950,
-    false,
-    "fanduel"
-   ],
-   "6583": [
-    "Anthony Davis",
-    0.117,
-    577,
-    false,
-    "draftkings"
    ]
   },
-  "tip_home": 0.405
+  "tip_home": 0.433
  },
  "401910188": {
   "away": "CHA",
@@ -39366,12 +39366,12 @@
  "401910196": {
   "away": "WSH",
   "date": "2026-12-27",
-  "first_home": 0.521,
+  "first_home": 0.511,
   "home": "CLE",
   "jumpers": [
    [
-    "6583",
-    "Anthony Davis"
+    "5160992",
+    "Alex Sarr"
    ],
    [
     "4066328",
@@ -39381,76 +39381,76 @@
   "players": {
    "3908809": [
     "Donovan Mitchell",
-    0.119,
+    0.117,
     null,
     false,
     null
    ],
    "3992": [
     "James Harden",
-    0.088,
+    0.086,
     null,
     false,
     null
    ],
    "4066328": [
     "Jarrett Allen",
-    0.096,
+    0.095,
     null,
     false,
     null
    ],
    "4277905": [
     "Trae Young",
-    0.078,
+    0.089,
     null,
     false,
     null
    ],
    "4432158": [
     "Evan Mobley",
-    0.115,
+    0.113,
     null,
     false,
     null
    ],
    "4576087": [
     "Peyton Watson",
-    0.082,
+    0.08,
+    null,
+    false,
+    null
+   ],
+   "5104155": [
+    "Bilal Coulibaly",
+    0.105,
     null,
     false,
     null
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.088,
+    0.101,
+    null,
+    false,
+    null
+   ],
+   "5144126": [
+    "Will Riley",
+    0.081,
     null,
     false,
     null
    ],
    "5160992": [
     "Alex Sarr",
-    0.082,
-    null,
-    false,
-    null
-   ],
-   "5174563": [
-    "Kyshawn George",
-    0.092,
-    null,
-    false,
-    null
-   ],
-   "6583": [
-    "Anthony Davis",
-    0.12,
+    0.093,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.563
+  "tip_home": 0.534
  },
  "401910197": {
   "away": "CHA",
