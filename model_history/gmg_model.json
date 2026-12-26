@@ -6029,6 +6029,10 @@
   "away": "BUF",
   "away_pts": 26.1,
   "date": "2026-12-25",
+  "final": [
+   24,
+   20
+  ],
   "frozen": true,
   "home": "DEN",
   "home_pts": 24.5,
@@ -6075,9 +6079,11 @@
   "spread": 3.5,
   "spread_edge": 1.9,
   "spread_pick": "home",
+  "spread_result": "loss",
   "total": 52.5,
   "total_edge": 1.9,
   "total_pick": "under",
+  "total_result": "win",
   "updated": "2026-12-25T14:06Z",
   "week": 16
  },
@@ -6205,6 +6211,68 @@
   "total_pick": "over",
   "total_result": "loss",
   "updated": "2026-12-24T23:13Z",
+  "week": 16
+ },
+ "2026_16_LA_SEA": {
+  "away": "LA",
+  "away_pts": 19.0,
+  "date": "2026-12-25",
+  "final": [
+   13,
+   20
+  ],
+  "frozen": true,
+  "home": "SEA",
+  "home_pts": 21.4,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": -1.225,
+     "explosive": -2.171,
+     "passing": -1.914,
+     "penalties": 0.687,
+     "redzone": -0.33,
+     "rushing": -0.003,
+     "sacks": -0.095,
+     "scheme": -0.245,
+     "third": -1.024,
+     "trenches": -0.79,
+     "turnovers": -0.007
+    },
+    "r": -1.04,
+    "s": -6.563,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": -1.297,
+     "explosive": -0.613,
+     "passing": -0.545,
+     "penalties": 0.057,
+     "redzone": -0.904,
+     "rushing": -0.85,
+     "sacks": 0.451,
+     "scheme": -0.427,
+     "third": -0.423,
+     "trenches": 0.5,
+     "turnovers": -0.599
+    },
+    "r": -2.26,
+    "s": -3.885,
+    "t": 1.0
+   },
+   "league": 23.088
+  },
+  "qb_out": [],
+  "spread": -3.5,
+  "spread_edge": 1.2,
+  "spread_pick": "away",
+  "spread_result": "loss",
+  "total": 38.5,
+  "total_edge": 1.9,
+  "total_pick": "over",
+  "total_result": "loss",
+  "updated": "2026-12-25T23:11Z",
   "week": 16
  }
 }

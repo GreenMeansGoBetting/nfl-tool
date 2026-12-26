@@ -638,6 +638,11 @@
     "fliff"
    ]
   },
+  "result": {
+   "scorer": "4997536",
+   "team": "GS",
+   "tip": "DEN"
+  },
   "tip_home": 0.254
  },
  "401909277": {
@@ -38560,7 +38565,7 @@
  "401910187": {
   "away": "POR",
   "date": "2026-12-26",
-  "first_home": 0.469,
+  "first_home": 0.468,
   "home": "WSH",
   "jumpers": [
    [
@@ -38576,30 +38581,30 @@
    "4277905": [
     "Trae Young",
     0.076,
-    null,
+    1000,
     false,
-    null
+    "fanduel"
    ],
    "4279888": [
     "Ja Morant",
     0.128,
-    null,
+    600,
     false,
-    null
+    "fanduel"
    ],
    "4431736": [
     "Toumani Camara",
     0.086,
-    null,
+    900,
     false,
-    null
+    "fanduel"
    ],
    "4683021": [
     "Deni Avdija",
     0.127,
-    null,
+    550,
     false,
-    null
+    "fanduel"
    ],
    "5081727": [
     "Sidy Cissoko",
@@ -38611,37 +38616,37 @@
    "5105565": [
     "Donovan Clingan",
     0.091,
-    null,
+    750,
     false,
-    null
+    "fanduel"
    ],
    "5142718": [
     "AJ Dybantsa",
     0.086,
-    null,
+    900,
     false,
-    null
+    "thescore"
    ],
    "5160992": [
     "Alex Sarr",
     0.08,
-    null,
+    900,
     false,
-    null
+    "hard_rock"
    ],
    "5174563": [
     "Kyshawn George",
     0.09,
-    null,
+    920,
     false,
-    null
+    "draftkings"
    ],
    "6583": [
     "Anthony Davis",
     0.117,
-    null,
+    593,
     false,
-    null
+    "draftkings"
    ]
   },
   "tip_home": 0.405
@@ -38665,51 +38670,51 @@
    "3032979": [
     "Dennis Schroder",
     0.108,
-    null,
-    false,
-    null
+    1250,
+    true,
+    "bet365"
    ],
    "3135045": [
     "Grayson Allen",
     0.105,
-    null,
+    750,
     false,
-    null
+    "fanduel"
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
-    0.101,
-    null,
+    0.102,
+    650,
     false,
-    null
+    "bet365"
    ],
    "4396971": [
     "Naz Reid",
     0.119,
-    null,
+    690,
     false,
-    null
+    "draftkings"
    ],
    "4397020": [
     "Luguentz Dort",
     0.086,
-    null,
+    970,
     false,
-    null
+    "draftkings"
    ],
    "4431680": [
     "Onyeka Okongwu",
     0.086,
-    null,
+    800,
     false,
-    null
+    "fanduel"
    ],
    "4433287": [
     "Brandon Miller",
     0.105,
-    null,
+    600,
     false,
-    null
+    "bet365"
    ],
    "4602025": [
     "Sion James",
@@ -38721,16 +38726,16 @@
    "4869342": [
     "Dyson Daniels",
     0.094,
-    null,
-    false,
-    null
+    1100,
+    true,
+    "bet365"
    ],
    "5149077": [
     "Kingston Flemings",
     0.083,
-    null,
+    950,
     false,
-    null
+    "bet365"
    ]
   },
   "tip_home": 0.405
@@ -38768,61 +38773,61 @@
    "3149673": [
     "Pascal Siakam",
     0.108,
-    null,
+    600,
     false,
-    null
+    "bet365"
    ],
    "4017837": [
     "Ivica Zubac",
     0.096,
-    null,
+    550,
     false,
-    null
+    "bet365"
    ],
    "4066336": [
     "Lauri Markkanen",
     0.119,
-    null,
+    700,
     false,
-    null
+    "bet365"
    ],
    "4277961": [
     "Jaren Jackson Jr.",
     0.099,
-    null,
+    575,
     false,
-    null
+    "bet365"
    ],
    "4395712": [
     "Andrew Nembhard",
     0.106,
-    null,
+    850,
     false,
-    null
+    "bet365"
    ],
    "4396909": [
     "Aaron Nesmith",
     0.078,
-    null,
+    900,
     false,
-    null
+    "bet365"
    ],
    "4433627": [
     "Keyonte George",
     0.099,
-    null,
+    850,
     false,
-    null
+    "bet365"
    ],
    "4873138": [
     "Ace Bailey",
     0.091,
-    null,
+    720,
     false,
-    null
+    "fliff"
    ]
   },
-  "tip_home": 0.493
+  "tip_home": 0.494
  },
  "401910190": {
   "away": "NO",
@@ -38843,9 +38848,9 @@
    "3064514": [
     "Julius Randle",
     0.115,
-    null,
+    480,
     false,
-    null
+    "fliff"
    ],
    "4277813": [
     "Herbert Jones",
@@ -38857,44 +38862,44 @@
    "4278104": [
     "Michael Porter Jr.",
     0.09,
-    null,
+    530,
     false,
-    null
+    "fliff"
    ],
    "4395628": [
     "Zion Williamson",
     0.101,
-    null,
+    470,
     false,
-    null
+    "fliff"
    ],
    "4397688": [
     "Trey Murphy III",
     0.107,
-    null,
+    635,
     false,
-    null
+    "fliff"
    ],
    "4432194": [
     "Day'Ron Sharpe",
     0.088,
-    null,
+    745,
     false,
-    null
+    "fliff"
    ],
    "4437244": [
     "Jalen Green",
     0.101,
-    null,
+    640,
     false,
-    null
+    "fliff"
    ],
    "5101761": [
     "Mikel Brown Jr.",
     0.112,
-    null,
+    545,
     false,
-    null
+    "fliff"
    ],
    "5107173": [
     "Danny Wolf",
@@ -38906,9 +38911,9 @@
    "5144091": [
     "Jeremiah Fears",
     0.09,
-    null,
+    690,
     false,
-    null
+    "fliff"
    ]
   },
   "tip_home": 0.562
@@ -38932,44 +38937,44 @@
    "3134908": [
     "Jakob Poeltl",
     0.087,
-    null,
+    520,
     false,
-    null
+    "fliff"
    ],
    "4066320": [
     "Desmond Bane",
     0.123,
-    null,
+    545,
     false,
-    null
+    "fliff"
    ],
    "4277847": [
     "Wendell Carter Jr.",
     0.093,
-    null,
+    775,
     false,
-    null
+    "fliff"
    ],
    "4395625": [
     "RJ Barrett",
     0.105,
-    null,
+    535,
     false,
-    null
+    "fliff"
    ],
    "4395724": [
     "Immanuel Quickley",
     0.079,
-    null,
+    515,
     false,
-    null
+    "fliff"
    ],
    "4432165": [
     "Jalen Suggs",
     0.095,
-    null,
+    525,
     false,
-    null
+    "fliff"
    ],
    "4684272": [
     "Ja'Kobe Walter",
@@ -38981,9 +38986,9 @@
    "4702382": [
     "Tristan da Silva",
     0.084,
-    null,
+    760,
     false,
-    null
+    "fliff"
    ],
    "4712849": [
     "Anthony Black",
@@ -39021,23 +39026,23 @@
    "2595516": [
     "Norman Powell",
     0.112,
-    null,
+    470,
     false,
-    null
+    "fliff"
    ],
    "3157465": [
     "Duncan Robinson",
     0.082,
-    null,
+    635,
     false,
-    null
+    "fliff"
    ],
    "3908845": [
     "John Collins",
     0.08,
-    null,
+    525,
     false,
-    null
+    "fliff"
    ],
    "4395702": [
     "Isaiah Joe",
@@ -39056,23 +39061,23 @@
    "4684742": [
     "Ausar Thompson",
     0.092,
-    null,
+    620,
     false,
-    null
+    "fliff"
    ],
    "4711294": [
     "Matas Buzelis",
     0.086,
-    null,
+    640,
     false,
-    null
+    "fliff"
    ],
    "4871145": [
     "Josh Giddey",
     0.121,
-    null,
-    false,
-    null
+    815,
+    true,
+    "fliff"
    ],
    "5095151": [
     "Caleb Wilson",
@@ -39084,9 +39089,9 @@
    "5107199": [
     "Daniss Jenkins",
     0.082,
-    null,
+    675,
     false,
-    null
+    "fliff"
    ]
   },
   "tip_home": 0.67
@@ -39110,37 +39115,37 @@
    "3136193": [
     "Devin Booker",
     0.15,
-    null,
+    500,
     false,
-    null
+    "bet365"
    ],
    "3138160": [
     "Caleb Martin",
     0.072,
-    null,
+    1380,
     false,
-    null
+    "draftkings"
    ],
    "3907497": [
     "Dejounte Murray",
     0.087,
-    null,
+    850,
     false,
-    null
+    "bet365"
    ],
    "4066383": [
     "Miles Bridges",
     0.119,
-    null,
+    780,
     false,
-    null
+    "draftkings"
    ],
    "4278049": [
     "Daniel Gafford",
     0.081,
-    null,
+    750,
     false,
-    null
+    "bet365"
    ],
    "4278594": [
     "Naji Marshall",
@@ -39159,23 +39164,23 @@
    "5041939": [
     "Cooper Flagg",
     0.116,
-    null,
+    575,
     false,
-    null
+    "bet365"
    ],
    "5203685": [
     "Khaman Maluach",
     0.077,
-    null,
+    1080,
     false,
-    null
+    "draftkings"
    ],
    "5211175": [
     "Zaccharie Risacher",
     0.08,
-    null,
+    1100,
     false,
-    null
+    "fanduel"
    ]
   },
   "tip_home": 0.376
@@ -39199,9 +39204,9 @@
    "3064290": [
     "Aaron Gordon",
     0.111,
-    null,
+    725,
     false,
-    null
+    "fliff"
    ],
    "3448": [
     "Brook Lopez",
@@ -39241,9 +39246,9 @@
    "4903027": [
     "Cedric Coward",
     0.103,
-    null,
+    435,
     false,
-    null
+    "fliff"
    ],
    "5041935": [
     "Cameron Boozer",
@@ -39267,7 +39272,7 @@
     null
    ]
   },
-  "tip_home": 0.569
+  "tip_home": 0.57
  },
  "401910195": {
   "away": "OKC",
@@ -39801,7 +39806,7 @@
     null
    ]
   },
-  "tip_home": 0.283
+  "tip_home": 0.282
  },
  "401910201": {
   "away": "POR",
@@ -39856,7 +39861,7 @@
    ],
    "4683021": [
     "Deni Avdija",
-    0.138,
+    0.139,
     null,
     false,
     null
@@ -39890,7 +39895,7 @@
     null
    ]
   },
-  "tip_home": 0.254
+  "tip_home": 0.253
  },
  "401910202": {
   "away": "ATL",
@@ -39984,7 +39989,7 @@
  "401910203": {
   "away": "IND",
   "date": "2026-12-27",
-  "first_home": 0.498,
+  "first_home": 0.5,
   "home": "DEN",
   "jumpers": [
    [
@@ -39999,56 +40004,56 @@
   "players": {
    "3112335": [
     "Nikola Jokic",
-    0.118,
+    0.117,
     null,
     false,
     null
    ],
    "3133603": [
     "Kelly Oubre Jr.",
-    0.095,
+    0.094,
     null,
     false,
     null
    ],
    "3138196": [
     "Cameron Johnson",
-    0.096,
+    0.095,
     null,
     false,
     null
    ],
    "3149673": [
     "Pascal Siakam",
-    0.108,
+    0.107,
     null,
     false,
     null
    ],
    "3936099": [
     "Derrick Jones Jr.",
-    0.082,
+    0.087,
     null,
     false,
     null
    ],
    "3936299": [
     "Jamal Murray",
-    0.095,
+    0.094,
     null,
     false,
     null
    ],
    "4017837": [
     "Ivica Zubac",
-    0.096,
+    0.095,
     null,
     false,
     null
    ],
    "4395712": [
     "Andrew Nembhard",
-    0.106,
+    0.105,
     null,
     false,
     null
@@ -40062,13 +40067,13 @@
    ],
    "4431767": [
     "Christian Braun",
-    0.088,
+    0.087,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.494
+  "tip_home": 0.501
  },
  "401910204": {
   "away": "MIN",
@@ -40095,7 +40100,7 @@
    ],
    "3975": [
     "Stephen Curry",
-    0.102,
+    0.1,
     null,
     false,
     null
@@ -40137,27 +40142,27 @@
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.099,
+    0.098,
     null,
     false,
     null
    ],
    "4997536": [
     "Gui Santos",
-    0.076,
+    0.081,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.081,
+    0.08,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.394
+  "tip_home": 0.395
  },
  "401910205": {
   "away": "PHI",
@@ -40335,7 +40340,7 @@
     null
    ]
   },
-  "tip_home": 0.638
+  "tip_home": 0.639
  },
  "401910207": {
   "away": "NO",
@@ -40418,7 +40423,7 @@
    ],
    "5144091": [
     "Jeremiah Fears",
-    0.083,
+    0.082,
     null,
     false,
     null
@@ -40547,7 +40552,7 @@
    ],
    "3975": [
     "Stephen Curry",
-    0.108,
+    0.106,
     null,
     false,
     null
@@ -40575,39 +40580,39 @@
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.105,
+    0.103,
     null,
     false,
     null
    ],
    "4997536": [
     "Gui Santos",
-    0.081,
+    0.086,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.085,
+    0.084,
     null,
     false,
     null
    ],
    "5203685": [
     "Khaman Maluach",
-    0.072,
+    0.073,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.529
+  "tip_home": 0.53
  },
  "401910210": {
   "away": "MIN",
   "date": "2026-12-28",
-  "first_home": 0.481,
+  "first_home": 0.483,
   "home": "DEN",
   "jumpers": [
    [
@@ -40622,28 +40627,28 @@
   "players": {
    "3032976": [
     "Rudy Gobert",
-    0.088,
+    0.087,
     null,
     false,
     null
    ],
    "3112335": [
     "Nikola Jokic",
-    0.114,
+    0.113,
     null,
     false,
     null
    ],
    "3138196": [
     "Cameron Johnson",
-    0.093,
+    0.092,
     null,
     false,
     null
    ],
    "3936099": [
     "Derrick Jones Jr.",
-    0.079,
+    0.084,
     null,
     false,
     null
@@ -40657,7 +40662,7 @@
    ],
    "4397002": [
     "Ayo Dosunmu",
-    0.093,
+    0.092,
     null,
     false,
     null
@@ -40671,7 +40676,7 @@
    ],
    "4431767": [
     "Christian Braun",
-    0.085,
+    0.084,
     null,
     false,
     null
@@ -40691,7 +40696,7 @@
     null
    ]
   },
-  "tip_home": 0.443
+  "tip_home": 0.45
  },
  "401937079": {
   "away": "BOS",
