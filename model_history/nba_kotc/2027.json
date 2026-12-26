@@ -24363,7 +24363,7 @@
   "board": [
    {
     "id": "5041939",
-    "lead": 0.2588,
+    "lead": 0.2587,
     "name": "Cooper Flagg",
     "proj": 42.9,
     "team": "DAL"
@@ -24405,7 +24405,7 @@
    },
    {
     "id": "4903027",
-    "lead": 0.0311,
+    "lead": 0.031,
     "name": "Cedric Coward",
     "proj": 31.8,
     "team": "MEM"
@@ -24426,9 +24426,9 @@
    },
    {
     "id": "4396971",
-    "lead": 0.0169,
+    "lead": 0.0172,
     "name": "Naz Reid",
-    "proj": 28.9,
+    "proj": 29.0,
     "team": "CHA"
    },
    {
@@ -24545,9 +24545,9 @@
    },
    {
     "id": "4431680",
-    "lead": 0.0043,
+    "lead": 0.0044,
     "name": "Onyeka Okongwu",
-    "proj": 25.4,
+    "proj": 25.5,
     "team": "ATL"
    },
    {
@@ -24580,7 +24580,7 @@
    },
    {
     "id": "2595516",
-    "lead": 0.0025,
+    "lead": 0.0024,
     "name": "Norman Powell",
     "proj": 24.7,
     "team": "CHI"
