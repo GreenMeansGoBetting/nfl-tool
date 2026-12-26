@@ -39651,13 +39651,6 @@
    ]
   ],
   "players": {
-   "3134907": [
-    "Kyle Kuzma",
-    0.089,
-    null,
-    false,
-    null
-   ],
    "4066320": [
     "Desmond Bane",
     0.12,
@@ -39672,9 +39665,16 @@
     false,
     null
    ],
+   "4395725": [
+    "Tyler Herro",
+    0.122,
+    null,
+    false,
+    null
+   ],
    "4397233": [
     "Pete Nance",
-    0.077,
+    0.076,
     null,
     false,
     null
@@ -39688,7 +39688,7 @@
    ],
    "4591725": [
     "Ryan Rollins",
-    0.095,
+    0.088,
     null,
     false,
     null
@@ -39709,14 +39709,14 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.123,
+    0.109,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.116,
+    0.105,
     null,
     false,
     null
