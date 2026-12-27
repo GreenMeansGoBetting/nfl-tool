@@ -40229,14 +40229,14 @@
    ],
    "3064290": [
     "Aaron Gordon",
-    0.098,
+    0.107,
     800,
     false,
     "fanduel"
    ],
    "3448": [
     "Brook Lopez",
-    0.081,
+    0.087,
     null,
     false,
     null
@@ -40248,13 +40248,6 @@
     false,
     null
    ],
-   "3913176": [
-    "Brandon Ingram",
-    0.106,
-    610,
-    false,
-    "draftkings"
-   ],
    "3917376": [
     "Jaylen Brown",
     0.12,
@@ -40264,14 +40257,7 @@
    ],
    "4065778": [
     "Max Strus",
-    0.085,
-    null,
-    false,
-    null
-   ],
-   "4396907": [
-    "Darius Garland",
-    0.118,
+    0.087,
     null,
     false,
     null
@@ -40283,10 +40269,24 @@
     false,
     "draftkings"
    ],
+   "4702352": [
+    "Kobe Sanders",
+    0.107,
+    null,
+    false,
+    null
+   ],
    "5124612": [
     "VJ Edgecombe",
     0.078,
     800,
+    false,
+    "fanduel"
+   ],
+   "5254165": [
+    "Keaton Wagler",
+    0.1,
+    1000,
     false,
     "fanduel"
    ]
@@ -40934,7 +40934,7 @@
   "players": {
    "3064290": [
     "Aaron Gordon",
-    0.095,
+    0.104,
     null,
     false,
     null
@@ -40948,14 +40948,7 @@
    ],
    "3448": [
     "Brook Lopez",
-    0.08,
-    null,
-    false,
-    null
-   ],
-   "3913176": [
-    "Brandon Ingram",
-    0.104,
+    0.085,
     null,
     false,
     null
@@ -40969,7 +40962,7 @@
    ],
    "4065778": [
     "Max Strus",
-    0.083,
+    0.086,
     null,
     false,
     null
@@ -40981,9 +40974,9 @@
     false,
     null
    ],
-   "4396907": [
-    "Darius Garland",
-    0.115,
+   "4702352": [
+    "Kobe Sanders",
+    0.105,
     null,
     false,
     null
@@ -40998,6 +40991,13 @@
    "5106060": [
     "Jarace Walker",
     0.1,
+    null,
+    false,
+    null
+   ],
+   "5254165": [
+    "Keaton Wagler",
+    0.098,
     null,
     false,
     null
