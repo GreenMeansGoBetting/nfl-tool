@@ -39851,7 +39851,7 @@
  "401910201": {
   "away": "POR",
   "date": "2026-12-27",
-  "first_home": 0.421,
+  "first_home": 0.434,
   "home": "DET",
   "jumpers": [
    [
@@ -39859,88 +39859,88 @@
     "Donovan Clingan"
    ],
    [
-    "3908845",
-    "John Collins"
+    "4278562",
+    "Paul Reed"
    ]
   ],
   "players": {
    "3157465": [
     "Duncan Robinson",
-    0.077,
+    0.078,
     920,
-    false,
-    "draftkings"
-   ],
-   "3908845": [
-    "John Collins",
-    0.076,
-    564,
     false,
     "draftkings"
    ],
    "3995": [
     "Jrue Holiday",
-    0.113,
+    0.111,
+    null,
+    false,
+    null
+   ],
+   "4066372": [
+    "Kevin Huerter",
+    0.084,
     null,
     false,
     null
    ],
    "4279888": [
     "Ja Morant",
-    0.13,
+    0.127,
     650,
     false,
     "draftkings"
    ],
    "4395702": [
     "Isaiah Joe",
-    0.086,
+    0.087,
     750,
     false,
     "bet365"
    ],
    "4431736": [
     "Toumani Camara",
-    0.088,
+    0.086,
     960,
     false,
     "draftkings"
    ],
    "4683021": [
     "Deni Avdija",
-    0.127,
+    0.124,
     600,
     false,
     "bet365"
    ],
    "4684742": [
     "Ausar Thompson",
-    0.088,
+    0.089,
     820,
     false,
     "draftkings"
    ],
    "5105565": [
     "Donovan Clingan",
-    0.097,
+    0.095,
     780,
     false,
     "draftkings"
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.077,
+    0.078,
     980,
     false,
     "draftkings"
    ]
   },
-  "tip_home": 0.263
+  "tip_home": 0.3
  },
  "401910202": {
   "away": "ATL",
   "date": "2026-12-27",
-  "first_home": 0.599,
+  "first_home": 0.534,
   "home": "SA",
   "jumpers": [
    [
@@ -39948,83 +39948,83 @@
     "Onyeka Okongwu"
    ],
    [
-    "5104157",
-    "Victor Wembanyama"
+    "3064560",
+    "Luke Kornet"
    ]
   ],
   "players": {
    "4278039": [
     "Nickeil Alexander-Walker",
-    0.09,
+    0.105,
     700,
     false,
     "fanduel"
    ],
    "4395630": [
     "Devin Vassell",
-    0.095,
+    0.094,
     690,
     false,
     "draftkings"
    ],
    "4397020": [
     "Luguentz Dort",
-    0.073,
+    0.084,
     1300,
-    false,
+    true,
     "fanduel"
    ],
    "4431680": [
     "Onyeka Okongwu",
-    0.073,
+    0.084,
     700,
     false,
     "fanduel"
    ],
    "4592479": [
     "Julian Champagnie",
-    0.123,
+    0.121,
     770,
     false,
     "draftkings"
    ],
    "4845367": [
     "Stephon Castle",
-    0.109,
+    0.108,
     690,
     false,
     "draftkings"
    ],
    "4869342": [
     "Dyson Daniels",
-    0.08,
+    0.093,
     1000,
     false,
     "fanduel"
    ],
    "5037871": [
     "Dylan Harper",
-    0.092,
+    0.089,
     700,
     false,
     "draftkings"
    ],
-   "5104157": [
-    "Victor Wembanyama",
-    0.157,
+   "5061568": [
+    "Carter Bryant",
+    0.101,
     null,
     false,
     null
    ],
    "5149077": [
     "Kingston Flemings",
-    0.07,
+    0.081,
     1000,
     false,
     "fanduel"
    ]
   },
-  "tip_home": 0.798
+  "tip_home": 0.602
  },
  "401910203": {
   "away": "IND",
@@ -41097,12 +41097,12 @@
  "401910215": {
   "away": "SA",
   "date": "2026-12-29",
-  "first_home": 0.405,
+  "first_home": 0.473,
   "home": "MEM",
   "jumpers": [
    [
-    "5104157",
-    "Victor Wembanyama"
+    "3064560",
+    "Luke Kornet"
    ],
    [
     "4600663",
@@ -41112,76 +41112,76 @@
   "players": {
    "4395630": [
     "Devin Vassell",
-    0.094,
+    0.093,
     null,
     false,
     null
    ],
    "4592479": [
     "Julian Champagnie",
-    0.122,
+    0.12,
     null,
     false,
     null
    ],
    "4594326": [
     "Kris Murray",
-    0.056,
+    0.065,
     null,
     false,
     null
    ],
    "4600663": [
     "Zach Edey",
-    0.079,
+    0.092,
     null,
     false,
     null
    ],
    "4845367": [
     "Stephon Castle",
-    0.108,
+    0.107,
     null,
     false,
     null
    ],
    "4903027": [
     "Cedric Coward",
-    0.09,
+    0.105,
     null,
     false,
     null
    ],
    "5037871": [
     "Dylan Harper",
-    0.091,
+    0.088,
     null,
     false,
     null
    ],
    "5041935": [
     "Cameron Boozer",
-    0.094,
+    0.11,
     null,
     false,
     null
    ],
-   "5104157": [
-    "Victor Wembanyama",
-    0.155,
+   "5061568": [
+    "Carter Bryant",
+    0.099,
     null,
     false,
     null
    ],
    "5112087": [
     "Jaylen Wells",
-    0.07,
+    0.082,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.215
+  "tip_home": 0.418
  },
  "401910216": {
   "away": "MIL",
