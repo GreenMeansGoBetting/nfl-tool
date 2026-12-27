@@ -39600,72 +39600,72 @@
    "3062679": [
     "Josh Hart",
     0.069,
-    1000,
+    null,
     false,
-    "bet365"
+    null
    ],
    "3064514": [
     "Julius Randle",
     0.101,
-    750,
+    null,
     false,
-    "bet365"
+    null
    ],
    "3136195": [
     "Karl-Anthony Towns",
     0.112,
-    500,
+    null,
     false,
-    "fanduel"
+    null
    ],
    "3147657": [
     "Mikal Bridges",
     0.1,
-    750,
+    null,
     false,
-    "fanduel"
+    null
    ],
    "3934672": [
     "Jalen Brunson",
     0.129,
-    500,
+    null,
     false,
-    "bet365"
+    null
    ],
    "3934719": [
     "OG Anunoby",
     0.107,
-    910,
+    null,
     false,
-    "draftkings"
+    null
    ],
    "4397688": [
     "Trey Murphy III",
     0.099,
-    930,
+    null,
     false,
-    "draftkings"
+    null
    ],
    "4432194": [
     "Day'Ron Sharpe",
     0.077,
-    960,
+    null,
     false,
-    "draftkings"
+    null
    ],
    "5101761": [
     "Mikel Brown Jr.",
     0.098,
-    1000,
+    null,
     false,
-    "thescore"
+    null
    ],
    "5107173": [
     "Danny Wolf",
     0.068,
-    1650,
-    true,
-    "bet365"
+    null,
+    false,
+    null
    ]
   },
   "tip_home": 0.619
@@ -39689,51 +39689,51 @@
    "4066320": [
     "Desmond Bane",
     0.123,
-    550,
+    null,
     false,
-    "bet365"
+    null
    ],
    "4277847": [
     "Wendell Carter Jr.",
     0.088,
-    770,
+    null,
     false,
-    "draftkings"
+    null
    ],
    "4395725": [
     "Tyler Herro",
     0.123,
-    750,
+    null,
     false,
-    "bet365"
+    null
    ],
    "4397233": [
     "Pete Nance",
     0.077,
-    1200,
+    null,
     false,
-    "bet365"
+    null
    ],
    "4432165": [
     "Jalen Suggs",
     0.09,
-    850,
+    null,
     false,
-    "fanduel"
+    null
    ],
    "4591725": [
     "Ryan Rollins",
     0.088,
-    800,
+    null,
     false,
-    "bet365"
+    null
    ],
    "4702382": [
     "Tristan da Silva",
     0.08,
-    840,
+    null,
     false,
-    "draftkings"
+    null
    ],
    "4712849": [
     "Anthony Black",
@@ -39752,9 +39752,9 @@
    "5105623": [
     "Kel'el Ware",
     0.105,
-    680,
+    null,
     false,
-    "draftkings"
+    null
    ]
   },
   "tip_home": 0.429
