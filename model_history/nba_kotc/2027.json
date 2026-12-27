@@ -25116,6 +25116,13 @@
     "team": "SAC"
    },
    {
+    "id": "4684740",
+    "lead": 0.0007,
+    "name": "Amen Thompson",
+    "proj": 25.9,
+    "team": "HOU"
+   },
+   {
     "id": "4684742",
     "lead": 0.0007,
     "name": "Ausar Thompson",
@@ -25128,13 +25135,6 @@
     "name": "Jarrett Allen",
     "proj": 25.4,
     "team": "CLE"
-   },
-   {
-    "id": "4684740",
-    "lead": 0.0006,
-    "name": "Amen Thompson",
-    "proj": 25.8,
-    "team": "HOU"
    },
    {
     "id": "5105623",
