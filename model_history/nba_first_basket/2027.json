@@ -40051,7 +40051,7 @@
    ],
    "3133603": [
     "Kelly Oubre Jr.",
-    0.1,
+    0.102,
     1100,
     true,
     "fanduel"
@@ -40063,13 +40063,6 @@
     false,
     "fanduel"
    ],
-   "3149673": [
-    "Pascal Siakam",
-    0.107,
-    750,
-    false,
-    "thescore"
-   ],
    "3936299": [
     "Jamal Murray",
     0.091,
@@ -40079,7 +40072,7 @@
    ],
    "4017837": [
     "Ivica Zubac",
-    0.095,
+    0.096,
     770,
     false,
     "draftkings"
@@ -40093,15 +40086,8 @@
    ],
    "4395712": [
     "Andrew Nembhard",
-    0.105,
+    0.106,
     800,
-    false,
-    "fanduel"
-   ],
-   "4396909": [
-    "Aaron Nesmith",
-    0.077,
-    1300,
     false,
     "fanduel"
    ],
@@ -40111,6 +40097,20 @@
     1100,
     false,
     "fanduel"
+   ],
+   "5105854": [
+    "Braden Smith",
+    0.079,
+    null,
+    false,
+    null
+   ],
+   "5106060": [
+    "Jarace Walker",
+    0.1,
+    null,
+    false,
+    null
    ]
   },
   "tip_home": 0.49
@@ -40941,14 +40941,7 @@
    ],
    "3133603": [
     "Kelly Oubre Jr.",
-    0.1,
-    null,
-    false,
-    null
-   ],
-   "3149673": [
-    "Pascal Siakam",
-    0.107,
+    0.102,
     null,
     false,
     null
@@ -40969,7 +40962,7 @@
    ],
    "4017837": [
     "Ivica Zubac",
-    0.095,
+    0.096,
     null,
     false,
     null
@@ -40983,7 +40976,7 @@
    ],
    "4395712": [
     "Andrew Nembhard",
-    0.105,
+    0.106,
     null,
     false,
     null
@@ -40995,9 +40988,16 @@
     false,
     null
    ],
-   "4396909": [
-    "Aaron Nesmith",
-    0.077,
+   "5105854": [
+    "Braden Smith",
+    0.079,
+    null,
+    false,
+    null
+   ],
+   "5106060": [
+    "Jarace Walker",
+    0.1,
     null,
     false,
     null
