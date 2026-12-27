@@ -53294,6 +53294,338 @@
    ]
   ]
  },
+ "401910195": {
+  "date": "2026-12-27",
+  "points": [
+   [
+    "4684740",
+    "Amen Thompson",
+    "HOU",
+    "OKC",
+    -0.0573,
+    "under",
+    false,
+    14.5,
+    100,
+    "draftkings"
+   ],
+   [
+    "4871144",
+    "Alperen Sengun",
+    "HOU",
+    "OKC",
+    -0.1045,
+    "under",
+    false,
+    21.5,
+    -120,
+    "fanduel"
+   ],
+   [
+    "5241364",
+    "Bennett Stirtz",
+    "OKC",
+    "HOU",
+    -0.0606,
+    "under",
+    false,
+    11.5,
+    101,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "3133626",
+    "Kenrich Williams",
+    "OKC",
+    "HOU",
+    -0.0599,
+    "under",
+    false,
+    1.5,
+    100,
+    "fanduel"
+   ],
+   [
+    "3202",
+    "Kevin Durant",
+    "HOU",
+    "OKC",
+    0.2413,
+    "over",
+    true,
+    1.5,
+    -112,
+    "novig"
+   ],
+   [
+    "4432639",
+    "Jabari Smith Jr.",
+    "HOU",
+    "OKC",
+    0.2463,
+    "over",
+    true,
+    1.5,
+    -137,
+    "novig"
+   ],
+   [
+    "4433192",
+    "Tari Eason",
+    "HOU",
+    "OKC",
+    0.3778,
+    "over",
+    true,
+    1.5,
+    126,
+    "novig"
+   ],
+   [
+    "4683778",
+    "Jared McCain",
+    "OKC",
+    "HOU",
+    -0.0942,
+    "under",
+    false,
+    3.5,
+    -143,
+    "caesars"
+   ],
+   [
+    "4871144",
+    "Alperen Sengun",
+    "HOU",
+    "OKC",
+    -0.0996,
+    "under",
+    false,
+    0.5,
+    -109,
+    "novig"
+   ],
+   [
+    "5241364",
+    "Bennett Stirtz",
+    "OKC",
+    "HOU",
+    -0.0904,
+    "under",
+    false,
+    2.5,
+    -137,
+    "caesars"
+   ]
+  ]
+ },
+ "401910196": {
+  "date": "2026-12-27",
+  "points": [],
+  "threes": []
+ },
+ "401910197": {
+  "date": "2026-12-27",
+  "points": [],
+  "threes": []
+ },
+ "401910198": {
+  "date": "2026-12-27",
+  "points": [],
+  "threes": [
+   [
+    "3136195",
+    "Karl-Anthony Towns",
+    "NY",
+    "BKN",
+    -0.1505,
+    "under",
+    true,
+    1.5,
+    -106,
+    "fanduel"
+   ],
+   [
+    "3934672",
+    "Jalen Brunson",
+    "NY",
+    "BKN",
+    0.1236,
+    "over",
+    true,
+    2.5,
+    129,
+    "novig"
+   ]
+  ]
+ },
+ "401910199": {
+  "date": "2026-12-27",
+  "points": [],
+  "threes": []
+ },
+ "401910200": {
+  "date": "2026-12-27",
+  "points": [],
+  "threes": []
+ },
+ "401910201": {
+  "date": "2026-12-27",
+  "points": [],
+  "threes": []
+ },
+ "401910202": {
+  "date": "2026-12-27",
+  "points": [
+   [
+    "3064560",
+    "Luke Kornet",
+    "SA",
+    "ATL",
+    0.1015,
+    "over",
+    false,
+    6.5,
+    -123,
+    "novig"
+   ],
+   [
+    "4278039",
+    "Nickeil Alexander-Walker",
+    "ATL",
+    "SA",
+    -0.0911,
+    "under",
+    false,
+    21.5,
+    -104,
+    "fanduel"
+   ],
+   [
+    "4869342",
+    "Dyson Daniels",
+    "ATL",
+    "SA",
+    -0.1059,
+    "under",
+    false,
+    10.5,
+    -128,
+    "fanduel"
+   ],
+   [
+    "5149077",
+    "Kingston Flemings",
+    "ATL",
+    "SA",
+    -0.0733,
+    "under",
+    false,
+    11.5,
+    102,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "4278039",
+    "Nickeil Alexander-Walker",
+    "ATL",
+    "SA",
+    -0.1423,
+    "under",
+    true,
+    3.5,
+    -152,
+    "fanduel"
+   ],
+   [
+    "4845367",
+    "Stephon Castle",
+    "SA",
+    "ATL",
+    -0.068,
+    "under",
+    false,
+    2.5,
+    -194,
+    "fanduel"
+   ],
+   [
+    "5037871",
+    "Dylan Harper",
+    "SA",
+    "ATL",
+    -0.0913,
+    "under",
+    false,
+    1.5,
+    -112,
+    "fanduel"
+   ]
+  ]
+ },
+ "401910203": {
+  "date": "2026-12-27",
+  "points": [],
+  "threes": []
+ },
+ "401910204": {
+  "date": "2026-12-27",
+  "points": [
+   [
+    "6589",
+    "Draymond Green",
+    "GS",
+    "MIN",
+    -0.126,
+    "under",
+    true,
+    5.5,
+    -128,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "5175737",
+    "Yaxel Lendeborg",
+    "GS",
+    "MIN",
+    -0.1609,
+    "under",
+    true,
+    1.5,
+    -168,
+    "fanduel"
+   ]
+  ]
+ },
+ "401910205": {
+  "date": "2026-12-27",
+  "points": [],
+  "threes": []
+ },
+ "401910206": {
+  "date": "2026-12-27",
+  "points": [],
+  "threes": [
+   [
+    "4066457",
+    "Austin Reaves",
+    "LAL",
+    "MEM",
+    -0.079,
+    "under",
+    false,
+    2.5,
+    100,
+    "fanduel"
+   ]
+  ]
+ },
  "401937079": {
   "date": "2026-12-08",
   "points": [
