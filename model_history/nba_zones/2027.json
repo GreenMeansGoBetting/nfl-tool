@@ -53163,11 +53163,11 @@
     "Aaron Gordon",
     "LAC",
     "MEM",
-    -0.0853,
+    -0.0851,
     "under",
     false,
     13.5,
-    -116,
+    -115,
     "draftkings"
    ],
    [
@@ -53175,48 +53175,48 @@
     "Brook Lopez",
     "LAC",
     "MEM",
-    0.0872,
+    0.0879,
     "over",
     false,
     9.5,
-    -119,
-    "prophetx"
+    112,
+    "novig"
    ],
    [
     "4433083",
     "Cam Spencer",
     "MEM",
     "LAC",
-    0.0611,
+    0.0616,
     "over",
     false,
-    15.5,
-    -120,
-    "betmgm"
+    16.5,
+    -103,
+    "novig"
    ],
    [
     "4702352",
     "Kobe Sanders",
     "LAC",
     "MEM",
-    -0.148,
+    -0.1473,
     "under",
     true,
     8.5,
-    -128,
-    "fanduel"
+    -120,
+    "draftkings"
    ],
    [
     "4903027",
     "Cedric Coward",
     "MEM",
     "LAC",
-    0.0563,
+    0.0572,
     "over",
     false,
     19.5,
-    -101,
-    "novig"
+    -103,
+    "prophetx"
    ]
   ],
   "threes": [
@@ -53225,23 +53225,23 @@
     "Aaron Gordon",
     "LAC",
     "MEM",
-    -0.1534,
+    -0.1519,
     "under",
     true,
     1.5,
-    -175,
-    "betmgm"
+    -172,
+    "prophetx"
    ],
    [
     "3448",
     "Brook Lopez",
     "LAC",
     "MEM",
-    0.1423,
+    0.1448,
     "over",
     true,
     1.5,
-    109,
+    124,
     "draftkings"
    ],
    [
@@ -53249,11 +53249,11 @@
     "Cam Spencer",
     "MEM",
     "LAC",
-    0.0598,
+    0.0601,
     "over",
     false,
     2.5,
-    114,
+    111,
     "4cx"
    ],
    [
@@ -53261,7 +53261,7 @@
     "Kobe Sanders",
     "LAC",
     "MEM",
-    -0.1899,
+    -0.1882,
     "under",
     true,
     1.5,
@@ -53269,16 +53269,28 @@
     "fanduel"
    ],
    [
+    "5075626",
+    "Baba Miller",
+    "LAC",
+    "MEM",
+    -0.1355,
+    "under",
+    true,
+    0.5,
+    107,
+    "draftkings"
+   ],
+   [
     "5254165",
     "Keaton Wagler",
     "LAC",
     "MEM",
-    -0.0841,
+    -0.0836,
     "under",
     false,
     1.5,
-    102,
-    "draftkings"
+    105,
+    "prophetx"
    ]
   ]
  },
