@@ -39517,7 +39517,7 @@
    ],
    "3135045": [
     "Grayson Allen",
-    0.082,
+    0.091,
     1100,
     false,
     "hard_rock"
@@ -39536,30 +39536,23 @@
     false,
     "fanduel"
    ],
-   "4395651": [
-    "Coby White",
-    0.103,
-    null,
-    false,
-    null
-   ],
    "4396971": [
     "Naz Reid",
-    0.091,
+    0.103,
     710,
     false,
     "draftkings"
    ],
    "4433249": [
     "Moussa Diabate",
-    0.069,
+    0.078,
     null,
     false,
     null
    ],
    "4433287": [
     "Brandon Miller",
-    0.087,
+    0.097,
     750,
     false,
     "fanduel"
@@ -39570,6 +39563,13 @@
     900,
     false,
     "fanduel"
+   ],
+   "4602025": [
+    "Sion James",
+    0.064,
+    null,
+    false,
+    null
    ],
    "6475": [
     "Klay Thompson",
@@ -39762,12 +39762,12 @@
  "401910200": {
   "away": "UTAH",
   "date": "2026-12-27",
-  "first_home": 0.44,
+  "first_home": 0.427,
   "home": "SAC",
   "jumpers": [
    [
-    "4397077",
-    "Jaxson Hayes"
+    "3102530",
+    "Jusuf Nurkic"
    ],
    [
     "3155942",
@@ -39777,76 +39777,76 @@
   "players": {
    "3064440": [
     "Zach LaVine",
-    0.073,
+    0.071,
     1300,
     false,
     "fanduel"
    ],
+   "3102530": [
+    "Jusuf Nurkic",
+    0.081,
+    null,
+    false,
+    null
+   ],
    "3155942": [
     "Domantas Sabonis",
-    0.094,
+    0.092,
     750,
     false,
     "fanduel"
    ],
    "4065732": [
     "De'Andre Hunter",
-    0.078,
+    0.076,
     900,
     false,
     "fanduel"
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.133,
+    0.135,
     650,
     false,
     "fanduel"
    ],
    "4277961": [
     "Jaren Jackson Jr.",
-    0.11,
+    0.112,
     501,
     false,
     "draftkings"
    ],
-   "4397077": [
-    "Jaxson Hayes",
-    0.077,
-    null,
-    false,
-    null
-   ],
    "4431679": [
     "Precious Achiuwa",
-    0.077,
+    0.075,
     1100,
     false,
     "fanduel"
    ],
    "4433627": [
     "Keyonte George",
-    0.116,
+    0.117,
     670,
     false,
     "draftkings"
    ],
    "4873138": [
     "Ace Bailey",
-    0.102,
+    0.104,
     850,
     false,
     "fanduel"
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.1,
+    0.097,
     800,
     false,
     "fanduel"
    ]
   },
-  "tip_home": 0.319
+  "tip_home": 0.282
  },
  "401910201": {
   "away": "POR",
@@ -40845,7 +40845,7 @@
   "players": {
    "3135045": [
     "Grayson Allen",
-    0.087,
+    0.097,
     null,
     false,
     null
@@ -40864,16 +40864,9 @@
     false,
     null
    ],
-   "4395651": [
-    "Coby White",
-    0.11,
-    null,
-    false,
-    null
-   ],
    "4396971": [
     "Naz Reid",
-    0.097,
+    0.11,
     null,
     false,
     null
@@ -40887,14 +40880,21 @@
    ],
    "4433249": [
     "Moussa Diabate",
-    0.074,
+    0.083,
     null,
     false,
     null
    ],
    "4433287": [
     "Brandon Miller",
-    0.092,
+    0.103,
+    null,
+    false,
+    null
+   ],
+   "4602025": [
+    "Sion James",
+    0.068,
     null,
     false,
     null
