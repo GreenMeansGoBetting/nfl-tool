@@ -25637,29 +25637,29 @@
  "2026-12-29": {
   "board": [
    {
-    "id": "3945274",
-    "lead": 0.2614,
-    "name": "Luka Doncic",
-    "proj": 48.7,
-    "team": "LAL"
-   },
-   {
     "id": "5041939",
-    "lead": 0.2612,
+    "lead": 0.2618,
     "name": "Cooper Flagg",
     "proj": 48.7,
     "team": "DAL"
    },
    {
+    "id": "3945274",
+    "lead": 0.2596,
+    "name": "Luka Doncic",
+    "proj": 48.6,
+    "team": "LAL"
+   },
+   {
     "id": "3032977",
-    "lead": 0.1314,
+    "lead": 0.1316,
     "name": "Giannis Antetokounmpo",
     "proj": 43.3,
     "team": "MIA"
    },
    {
     "id": "4871144",
-    "lead": 0.0816,
+    "lead": 0.082,
     "name": "Alperen Sengun",
     "proj": 39.9,
     "team": "HOU"
@@ -25673,7 +25673,7 @@
    },
    {
     "id": "3059318",
-    "lead": 0.0383,
+    "lead": 0.0384,
     "name": "Joel Embiid",
     "proj": 36.1,
     "team": "PHI"
@@ -25687,21 +25687,21 @@
    },
    {
     "id": "4066457",
-    "lead": 0.0337,
+    "lead": 0.0338,
     "name": "Austin Reaves",
     "proj": 35.6,
     "team": "LAL"
    },
    {
     "id": "4431678",
-    "lead": 0.0173,
+    "lead": 0.0174,
     "name": "Tyrese Maxey",
     "proj": 32.6,
     "team": "PHI"
    },
    {
     "id": "3064514",
-    "lead": 0.016,
+    "lead": 0.0161,
     "name": "Julius Randle",
     "proj": 32.9,
     "team": "BKN"
@@ -26053,7 +26053,7 @@
     "id": "4397014",
     "lead": 0.0,
     "name": "Quentin Grimes",
-    "proj": 19.5,
+    "proj": 19.4,
     "team": "LAL"
    }
   ],
