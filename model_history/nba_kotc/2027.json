@@ -24788,30 +24788,30 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.207,
+    "lead": 0.2072,
     "name": "Victor Wembanyama",
     "proj": 48.6,
     "team": "SA"
    },
    {
     "id": "3945274",
-    "lead": 0.2057,
+    "lead": 0.2059,
     "name": "Luka Doncic",
     "proj": 48.4,
     "team": "LAL"
    },
    {
     "id": "3112335",
-    "lead": 0.1043,
+    "lead": 0.1046,
     "name": "Nikola Jokic",
     "proj": 43.2,
     "team": "DEN"
    },
    {
     "id": "3032977",
-    "lead": 0.0791,
+    "lead": 0.0783,
     "name": "Giannis Antetokounmpo",
-    "proj": 41.9,
+    "proj": 41.8,
     "team": "MIA"
    },
    {
@@ -24823,7 +24823,7 @@
    },
    {
     "id": "4871144",
-    "lead": 0.0352,
+    "lead": 0.0353,
     "name": "Alperen Sengun",
     "proj": 38.3,
     "team": "HOU"
@@ -24886,7 +24886,7 @@
    },
    {
     "id": "3908809",
-    "lead": 0.0171,
+    "lead": 0.0172,
     "name": "Donovan Mitchell",
     "proj": 34.4,
     "team": "CLE"
@@ -24921,7 +24921,7 @@
    },
    {
     "id": "4432816",
-    "lead": 0.0067,
+    "lead": 0.0068,
     "name": "LaMelo Ball",
     "proj": 31.8,
     "team": "MIN"
@@ -24984,9 +24984,9 @@
    },
    {
     "id": "4433287",
-    "lead": 0.0023,
+    "lead": 0.0022,
     "name": "Brandon Miller",
-    "proj": 28.4,
+    "proj": 28.3,
     "team": "CHA"
    },
    {
