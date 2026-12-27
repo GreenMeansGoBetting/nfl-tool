@@ -38837,6 +38837,11 @@
     "draftkings"
    ]
   },
+  "result": {
+   "scorer": "3133603",
+   "team": "IND",
+   "tip": "IND"
+  },
   "tip_home": 0.449
  },
  "401910190": {
@@ -39109,7 +39114,7 @@
  "401910193": {
   "away": "PHX",
   "date": "2026-12-26",
-  "first_home": 0.458,
+  "first_home": 0.459,
   "home": "DAL",
   "jumpers": [
    [
@@ -39282,7 +39287,7 @@
     "fanduel"
    ]
   },
-  "tip_home": 0.569
+  "tip_home": 0.57
  },
  "401910195": {
   "away": "OKC",
@@ -39768,14 +39773,14 @@
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.135,
+    0.133,
     null,
     false,
     null
    ],
    "4277961": [
     "Jaren Jackson Jr.",
-    0.111,
+    0.11,
     null,
     false,
     null
@@ -39796,7 +39801,7 @@
    ],
    "4433627": [
     "Keyonte George",
-    0.112,
+    0.116,
     null,
     false,
     null
@@ -39994,12 +39999,12 @@
     null
    ]
   },
-  "tip_home": 0.798
+  "tip_home": 0.797
  },
  "401910203": {
   "away": "IND",
   "date": "2026-12-27",
-  "first_home": 0.5,
+  "first_home": 0.498,
   "home": "DEN",
   "jumpers": [
    [
@@ -40014,28 +40019,28 @@
   "players": {
    "3112335": [
     "Nikola Jokic",
-    0.112,
+    0.111,
     null,
     false,
     null
    ],
    "3133603": [
     "Kelly Oubre Jr.",
-    0.094,
+    0.1,
     null,
     false,
     null
    ],
    "3138196": [
     "Cameron Johnson",
-    0.092,
+    0.091,
     null,
     false,
     null
    ],
    "3149673": [
     "Pascal Siakam",
-    0.107,
+    0.106,
     null,
     false,
     null
@@ -40049,7 +40054,7 @@
    ],
    "4017837": [
     "Ivica Zubac",
-    0.095,
+    0.094,
     null,
     false,
     null
@@ -40070,7 +40075,7 @@
    ],
    "4396909": [
     "Aaron Nesmith",
-    0.078,
+    0.077,
     null,
     false,
     null
@@ -40083,7 +40088,7 @@
     null
    ]
   },
-  "tip_home": 0.501
+  "tip_home": 0.493
  },
  "401910204": {
   "away": "MIN",
@@ -40355,7 +40360,7 @@
  "401910207": {
   "away": "NO",
   "date": "2026-12-28",
-  "first_home": 0.56,
+  "first_home": 0.561,
   "home": "TOR",
   "jumpers": [
    [
@@ -40433,18 +40438,18 @@
    ],
    "5144091": [
     "Jeremiah Fears",
-    0.083,
+    0.082,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.682
+  "tip_home": 0.683
  },
  "401910208": {
   "away": "CLE",
   "date": "2026-12-28",
-  "first_home": 0.443,
+  "first_home": 0.442,
   "home": "BOS",
   "jumpers": [
    [

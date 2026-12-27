@@ -52997,7 +52997,7 @@
     "under",
     false,
     20.5,
-    100,
+    -102,
     "fanduel"
    ],
    [
@@ -53005,7 +53005,7 @@
     "Nic Claxton",
     "CHI",
     "DET",
-    0.1494,
+    0.1487,
     "over",
     true,
     8.5,
@@ -53031,7 +53031,7 @@
     "Norman Powell",
     "CHI",
     "DET",
-    -0.1243,
+    -0.1241,
     "under",
     true,
     2.5,
@@ -53043,11 +53043,11 @@
     "John Collins",
     "DET",
     "CHI",
-    -0.1219,
+    -0.1223,
     "under",
     true,
     1.5,
-    -116,
+    -114,
     "novig"
    ],
    [
@@ -53055,11 +53055,11 @@
     "Isaiah Joe",
     "DET",
     "CHI",
-    -0.1688,
+    -0.1689,
     "under",
     true,
     2.5,
-    116,
+    114,
     "novig"
    ],
    [
@@ -53079,12 +53079,12 @@
     "Caleb Wilson",
     "CHI",
     "DET",
-    -0.1274,
+    -0.1275,
     "under",
     true,
     1.5,
-    -152,
-    "prophetx"
+    -154,
+    "caesars"
    ]
   ]
  },
@@ -53096,19 +53096,19 @@
     "Caleb Martin",
     "DAL",
     "PHX",
-    0.0548,
+    0.0547,
     "over",
     false,
     8.5,
-    -107,
-    "novig"
+    -102,
+    "draftkings"
    ],
    [
     "4278049",
     "Daniel Gafford",
     "DAL",
     "PHX",
-    0.0521,
+    0.0516,
     "over",
     false,
     12.5,
@@ -53122,23 +53122,23 @@
     "Dejounte Murray",
     "PHX",
     "DAL",
-    0.0807,
+    0.0808,
     "over",
     false,
     1.5,
-    165,
-    "novig"
+    164,
+    "fanduel"
    ],
    [
     "4432582",
     "Max Christie",
     "DAL",
     "PHX",
-    0.05,
+    0.0502,
     "over",
     false,
     1.5,
-    107,
+    108,
     "draftkings"
    ],
    [
@@ -53146,12 +53146,12 @@
     "Zaccharie Risacher",
     "DAL",
     "PHX",
-    0.089,
+    0.0894,
     "over",
     false,
     1.5,
-    140,
-    "novig"
+    138,
+    "prophetx"
    ]
   ]
  },
@@ -53163,23 +53163,23 @@
     "Aaron Gordon",
     "LAC",
     "MEM",
-    -0.0854,
+    -0.0853,
     "under",
     false,
     13.5,
-    -115,
-    "draftkings"
+    -117,
+    "4cx"
    ],
    [
     "3448",
     "Brook Lopez",
     "LAC",
     "MEM",
-    0.0877,
+    0.0872,
     "over",
     false,
     9.5,
-    -116,
+    -114,
     "novig"
    ],
    [
@@ -53187,11 +53187,11 @@
     "Cam Spencer",
     "MEM",
     "LAC",
-    0.0614,
+    0.0611,
     "over",
     false,
     16.5,
-    102,
+    106,
     "fanduel"
    ],
    [
@@ -53199,12 +53199,12 @@
     "Kobe Sanders",
     "LAC",
     "MEM",
-    -0.148,
+    -0.1481,
     "under",
     true,
     8.5,
-    -126,
-    "novig"
+    -125,
+    "fanduel"
    ],
    [
     "4903027",
@@ -53225,7 +53225,7 @@
     "Aaron Gordon",
     "LAC",
     "MEM",
-    -0.1532,
+    -0.1534,
     "under",
     true,
     1.5,
@@ -53237,7 +53237,7 @@
     "Brook Lopez",
     "LAC",
     "MEM",
-    0.1414,
+    0.1423,
     "over",
     true,
     1.5,
@@ -53249,7 +53249,7 @@
     "Cam Spencer",
     "MEM",
     "LAC",
-    0.0597,
+    0.0598,
     "over",
     false,
     2.5,
@@ -53265,15 +53265,15 @@
     "under",
     true,
     1.5,
-    -134,
-    "novig"
+    -132,
+    "fanduel"
    ],
    [
     "5254165",
     "Keaton Wagler",
     "LAC",
     "MEM",
-    -0.0841,
+    -0.084,
     "under",
     false,
     1.5,
