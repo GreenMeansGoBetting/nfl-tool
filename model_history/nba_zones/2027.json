@@ -53302,7 +53302,7 @@
     "Amen Thompson",
     "HOU",
     "OKC",
-    -0.0573,
+    -0.0572,
     "under",
     false,
     14.5,
@@ -53314,11 +53314,11 @@
     "Alperen Sengun",
     "HOU",
     "OKC",
-    -0.1045,
+    -0.1043,
     "under",
     false,
     21.5,
-    -120,
+    -122,
     "fanduel"
    ],
    [
@@ -53326,12 +53326,12 @@
     "Bennett Stirtz",
     "OKC",
     "HOU",
-    -0.0606,
+    -0.0607,
     "under",
     false,
-    11.5,
-    101,
-    "novig"
+    12.5,
+    -104,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -53340,7 +53340,7 @@
     "Kenrich Williams",
     "OKC",
     "HOU",
-    -0.0599,
+    -0.0582,
     "under",
     false,
     1.5,
@@ -53352,11 +53352,11 @@
     "Kevin Durant",
     "HOU",
     "OKC",
-    0.2413,
+    0.2432,
     "over",
     true,
     1.5,
-    -112,
+    -114,
     "novig"
    ],
    [
@@ -53364,7 +53364,7 @@
     "Jabari Smith Jr.",
     "HOU",
     "OKC",
-    0.2463,
+    0.2484,
     "over",
     true,
     1.5,
@@ -53376,7 +53376,7 @@
     "Tari Eason",
     "HOU",
     "OKC",
-    0.3778,
+    0.3806,
     "over",
     true,
     1.5,
@@ -53388,24 +53388,24 @@
     "Jared McCain",
     "OKC",
     "HOU",
-    -0.0942,
+    -0.0941,
     "under",
     false,
     3.5,
-    -143,
-    "caesars"
+    -153,
+    "draftkings"
    ],
    [
     "4871144",
     "Alperen Sengun",
     "HOU",
     "OKC",
-    -0.0996,
+    -0.0992,
     "under",
     false,
     0.5,
-    -115,
-    "fliff"
+    -103,
+    "novig"
    ],
    [
     "5241364",
@@ -53428,8 +53428,58 @@
  },
  "401910197": {
   "date": "2026-12-27",
-  "points": [],
-  "threes": []
+  "points": [
+   [
+    "3032977",
+    "Giannis Antetokounmpo",
+    "MIA",
+    "CHA",
+    0.1197,
+    "over",
+    false,
+    25.5,
+    -130,
+    "fliff"
+   ]
+  ],
+  "threes": [
+   [
+    "4066261",
+    "Bam Adebayo",
+    "MIA",
+    "CHA",
+    0.3555,
+    "over",
+    true,
+    1.5,
+    165,
+    "fliff"
+   ],
+   [
+    "4278053",
+    "Davion Mitchell",
+    "MIA",
+    "CHA",
+    0.084,
+    "over",
+    false,
+    1.5,
+    -120,
+    "fliff"
+   ],
+   [
+    "6475",
+    "Klay Thompson",
+    "MIA",
+    "CHA",
+    0.0556,
+    "over",
+    false,
+    3.5,
+    119,
+    "novig"
+   ]
+  ]
  },
  "401910198": {
   "date": "2026-12-27",
@@ -53440,11 +53490,11 @@
     "Karl-Anthony Towns",
     "NY",
     "BKN",
-    -0.1505,
+    -0.1495,
     "under",
     true,
     1.5,
-    -106,
+    -104,
     "fanduel"
    ],
    [
@@ -53452,7 +53502,7 @@
     "Jalen Brunson",
     "NY",
     "BKN",
-    0.1236,
+    0.124,
     "over",
     true,
     2.5,
@@ -53484,11 +53534,11 @@
     "Luke Kornet",
     "SA",
     "ATL",
-    0.1015,
+    0.1017,
     "over",
     false,
     6.5,
-    -123,
+    -121,
     "novig"
    ],
    [
@@ -53508,7 +53558,7 @@
     "Dyson Daniels",
     "ATL",
     "SA",
-    -0.1059,
+    -0.1062,
     "under",
     false,
     10.5,
@@ -53520,12 +53570,12 @@
     "Kingston Flemings",
     "ATL",
     "SA",
-    -0.0733,
+    -0.0732,
     "under",
     false,
-    12.5,
-    -140,
-    "fliff"
+    11.5,
+    102,
+    "fanduel"
    ]
   ],
   "threes": [
@@ -53546,7 +53596,7 @@
     "Stephon Castle",
     "SA",
     "ATL",
-    -0.068,
+    -0.0681,
     "under",
     false,
     2.5,
@@ -53558,7 +53608,7 @@
     "Dylan Harper",
     "SA",
     "ATL",
-    -0.0913,
+    -0.091,
     "under",
     false,
     1.5,
@@ -53580,11 +53630,11 @@
     "Draymond Green",
     "GS",
     "MIN",
-    -0.126,
+    -0.1255,
     "under",
     true,
     5.5,
-    -130,
+    -132,
     "fanduel"
    ]
   ],
@@ -53594,12 +53644,12 @@
     "Yaxel Lendeborg",
     "GS",
     "MIN",
-    -0.1609,
+    -0.1595,
     "under",
     true,
     1.5,
-    -166,
-    "fanduel"
+    -159,
+    "caesars"
    ]
   ]
  },
@@ -53610,8 +53660,57 @@
  },
  "401910206": {
   "date": "2026-12-27",
-  "points": [],
+  "points": [
+   [
+    "3907498",
+    "Matisse Thybulle",
+    "LAL",
+    "MEM",
+    -0.0851,
+    "under",
+    false,
+    6.5,
+    -120,
+    "fanduel"
+   ],
+   [
+    "4433136",
+    "Walker Kessler",
+    "LAL",
+    "MEM",
+    -0.0854,
+    "under",
+    false,
+    12.5,
+    -136,
+    "fanduel"
+   ],
+   [
+    "4433137",
+    "Ziaire Williams",
+    "LAL",
+    "MEM",
+    -0.0743,
+    "under",
+    false,
+    7.5,
+    -132,
+    "fanduel"
+   ]
+  ],
   "threes": [
+   [
+    "3907498",
+    "Matisse Thybulle",
+    "LAL",
+    "MEM",
+    -0.1341,
+    "under",
+    true,
+    1.5,
+    -158,
+    "fanduel"
+   ],
    [
     "4066457",
     "Austin Reaves",
@@ -53621,7 +53720,43 @@
     "under",
     false,
     2.5,
-    100,
+    -102,
+    "fanduel"
+   ],
+   [
+    "4277811",
+    "Collin Sexton",
+    "LAL",
+    "MEM",
+    -0.0566,
+    "under",
+    false,
+    1.5,
+    -160,
+    "fanduel"
+   ],
+   [
+    "4433137",
+    "Ziaire Williams",
+    "LAL",
+    "MEM",
+    -0.1306,
+    "under",
+    true,
+    1.5,
+    -160,
+    "fanduel"
+   ],
+   [
+    "4592691",
+    "Jake LaRavia",
+    "LAL",
+    "MEM",
+    -0.1644,
+    "under",
+    true,
+    0.5,
+    182,
     "fanduel"
    ]
   ]
