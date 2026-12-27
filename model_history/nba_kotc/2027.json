@@ -24788,21 +24788,21 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.2072,
+    "lead": 0.2071,
     "name": "Victor Wembanyama",
     "proj": 48.6,
     "team": "SA"
    },
    {
     "id": "3945274",
-    "lead": 0.2059,
+    "lead": 0.2057,
     "name": "Luka Doncic",
     "proj": 48.4,
     "team": "LAL"
    },
    {
     "id": "3112335",
-    "lead": 0.1046,
+    "lead": 0.1044,
     "name": "Nikola Jokic",
     "proj": 43.2,
     "team": "DEN"
@@ -24823,9 +24823,9 @@
    },
    {
     "id": "4871144",
-    "lead": 0.0353,
+    "lead": 0.0361,
     "name": "Alperen Sengun",
-    "proj": 38.3,
+    "proj": 38.4,
     "team": "HOU"
    },
    {
@@ -24858,21 +24858,21 @@
    },
    {
     "id": "3975",
-    "lead": 0.0235,
+    "lead": 0.0234,
     "name": "Stephen Curry",
     "proj": 35.4,
     "team": "GS"
    },
    {
     "id": "3059318",
-    "lead": 0.0217,
+    "lead": 0.0216,
     "name": "Joel Embiid",
     "proj": 35.3,
     "team": "PHI"
    },
    {
     "id": "4066457",
-    "lead": 0.0187,
+    "lead": 0.0185,
     "name": "Austin Reaves",
     "proj": 35.4,
     "team": "LAL"
@@ -24935,9 +24935,9 @@
    },
    {
     "id": "3202",
-    "lead": 0.0036,
+    "lead": 0.0037,
     "name": "Kevin Durant",
-    "proj": 30.6,
+    "proj": 30.7,
     "team": "HOU"
    },
    {
