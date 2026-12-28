@@ -54271,8 +54271,8 @@
     "over",
     true,
     10.5,
-    -128,
-    "fanduel"
+    -122,
+    "draftkings"
    ],
    [
     "4395628",
@@ -54283,8 +54283,8 @@
     "over",
     false,
     21.5,
-    -115,
-    "fliff"
+    -109,
+    "novig"
    ],
    [
     "4432241",
@@ -54295,8 +54295,8 @@
     "over",
     false,
     7.5,
-    -104,
-    "fanduel"
+    103,
+    "novig"
    ],
    [
     "4684272",
@@ -54307,11 +54307,23 @@
     "over",
     false,
     11.5,
-    -112,
-    "fanduel"
+    -105,
+    "novig"
    ]
   ],
   "threes": [
+   [
+    "4432241",
+    "Jamal Shead",
+    "TOR",
+    "NO",
+    0.0688,
+    "over",
+    false,
+    0.5,
+    -179,
+    "novig"
+   ],
    [
     "4684272",
     "Ja'Kobe Walter",
@@ -54320,9 +54332,9 @@
     0.0591,
     "over",
     false,
-    2.5,
-    142,
-    "caesars"
+    1.5,
+    -175,
+    "novig"
    ]
   ]
  },
@@ -54337,9 +54349,21 @@
     -0.1305,
     "under",
     true,
-    11.5,
-    -115,
-    "fliff"
+    10.5,
+    -102,
+    "fanduel"
+   ],
+   [
+    "4351852",
+    "Mitchell Robinson",
+    "BOS",
+    "CLE",
+    -0.1857,
+    "under",
+    true,
+    5.5,
+    -118,
+    "fanduel"
    ],
    [
     "4397424",
@@ -54349,9 +54373,9 @@
     -0.0941,
     "under",
     false,
-    10.5,
-    -120,
-    "fliff"
+    11.5,
+    -122,
+    "fanduel"
    ],
    [
     "4432158",
@@ -54362,21 +54386,193 @@
     "under",
     false,
     15.5,
-    -125,
-    "fliff"
+    -106,
+    "fanduel"
    ]
   ],
   "threes": []
  },
  "401910209": {
   "date": "2026-12-28",
-  "points": [],
-  "threes": []
+  "points": [
+   [
+    "4397886",
+    "Charles Bassey",
+    "GS",
+    "PHX",
+    0.0637,
+    "over",
+    false,
+    10.5,
+    -128,
+    "fanduel"
+   ],
+   [
+    "4601023",
+    "Oso Ighodaro",
+    "PHX",
+    "GS",
+    0.0964,
+    "over",
+    false,
+    5.5,
+    107,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "4397040",
+    "Brandon Williams",
+    "GS",
+    "PHX",
+    0.0877,
+    "over",
+    false,
+    0.5,
+    -131,
+    "novig"
+   ],
+   [
+    "4709138",
+    "Brandin Podziemski",
+    "GS",
+    "PHX",
+    0.0648,
+    "over",
+    false,
+    2.5,
+    -105,
+    "prophetx"
+   ]
+  ]
  },
  "401910210": {
   "date": "2026-12-28",
-  "points": [],
-  "threes": []
+  "points": [
+   [
+    "3112335",
+    "Nikola Jokic",
+    "DEN",
+    "MIN",
+    -0.1545,
+    "under",
+    true,
+    23.5,
+    -104,
+    "fanduel"
+   ],
+   [
+    "3138196",
+    "Cameron Johnson",
+    "DEN",
+    "MIN",
+    -0.0715,
+    "under",
+    false,
+    11.5,
+    -124,
+    "caesars"
+   ],
+   [
+    "4066648",
+    "Rui Hachimura",
+    "DEN",
+    "MIN",
+    -0.0782,
+    "under",
+    false,
+    13.5,
+    -136,
+    "fanduel"
+   ],
+   [
+    "4431671",
+    "Jaden McDaniels",
+    "MIN",
+    "DEN",
+    0.0608,
+    "over",
+    false,
+    18.5,
+    112,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "3112335",
+    "Nikola Jokic",
+    "DEN",
+    "MIN",
+    -0.2226,
+    "under",
+    true,
+    1.5,
+    102,
+    "fanduel"
+   ],
+   [
+    "3138196",
+    "Cameron Johnson",
+    "DEN",
+    "MIN",
+    -0.1238,
+    "under",
+    true,
+    1.5,
+    123,
+    "caesars"
+   ],
+   [
+    "4066648",
+    "Rui Hachimura",
+    "DEN",
+    "MIN",
+    -0.1076,
+    "under",
+    false,
+    1.5,
+    119,
+    "novig"
+   ],
+   [
+    "4397002",
+    "Ayo Dosunmu",
+    "MIN",
+    "DEN",
+    -0.0574,
+    "under",
+    false,
+    2.5,
+    -214,
+    "novig"
+   ],
+   [
+    "4431671",
+    "Jaden McDaniels",
+    "MIN",
+    "DEN",
+    0.0692,
+    "over",
+    false,
+    1.5,
+    -103,
+    "novig"
+   ],
+   [
+    "4432816",
+    "LaMelo Ball",
+    "MIN",
+    "DEN",
+    -0.0533,
+    "under",
+    false,
+    3.5,
+    -103,
+    "caesars"
+   ]
+  ]
  },
  "401937079": {
   "date": "2026-12-08",

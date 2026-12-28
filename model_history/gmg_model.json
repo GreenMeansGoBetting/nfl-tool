@@ -6465,6 +6465,68 @@
   "updated": "2026-12-24T23:13Z",
   "week": 16
  },
+ "2026_16_JAX_DAL": {
+  "away": "JAX",
+  "away_pts": 30.3,
+  "date": "2026-12-27",
+  "final": [
+   30,
+   24
+  ],
+  "frozen": true,
+  "home": "DAL",
+  "home_pts": 23.3,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": 3.103,
+     "explosive": 0.967,
+     "passing": 2.48,
+     "penalties": 0.944,
+     "redzone": 2.013,
+     "rushing": 1.599,
+     "sacks": 1.822,
+     "scheme": 1.976,
+     "third": 2.73,
+     "trenches": 1.89,
+     "turnovers": 1.609
+    },
+    "r": 5.26,
+    "s": 9.34,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": -0.445,
+     "explosive": -0.613,
+     "passing": -0.021,
+     "penalties": -1.981,
+     "redzone": -0.234,
+     "rushing": -0.991,
+     "sacks": 2.146,
+     "scheme": -0.07,
+     "third": 0.078,
+     "trenches": 0.63,
+     "turnovers": -0.607
+    },
+    "r": 0.95,
+    "s": 0.192,
+    "t": 1.0
+   },
+   "league": 22.984
+  },
+  "qb_out": [],
+  "spread": 3.5,
+  "spread_edge": 3.5,
+  "spread_pick": "away",
+  "spread_result": "win",
+  "total": 56.5,
+  "total_edge": 2.9,
+  "total_pick": "under",
+  "total_result": "win",
+  "updated": "2026-12-27T22:29Z",
+  "week": 16
+ },
  "2026_16_LAC_MIA": {
   "away": "LAC",
   "away_pts": 20.5,
@@ -6657,6 +6719,10 @@
   "away": "SF",
   "away_pts": 26.4,
   "date": "2026-12-27",
+  "final": [
+   9,
+   20
+  ],
   "frozen": true,
   "home": "KC",
   "home_pts": 24.2,
@@ -6703,9 +6769,11 @@
   "spread": 2.5,
   "spread_edge": 0.2,
   "spread_pick": "home",
+  "spread_result": "win",
   "total": 47.5,
   "total_edge": 3.1,
   "total_pick": "over",
+  "total_result": "loss",
   "updated": "2026-12-27T13:36Z",
   "week": 16
  },
@@ -6777,6 +6845,10 @@
   "away": "TEN",
   "away_pts": 24.6,
   "date": "2026-12-27",
+  "final": [
+   10,
+   16
+  ],
   "frozen": true,
   "home": "LV",
   "home_pts": 25.8,
@@ -6823,9 +6895,11 @@
   "spread": -3.5,
   "spread_edge": 2.4,
   "spread_pick": "away",
+  "spread_result": "loss",
   "total": 51.5,
   "total_edge": 1.1,
   "total_pick": "under",
+  "total_result": "win",
   "updated": "2026-12-27T13:36Z",
   "week": 16
  },
