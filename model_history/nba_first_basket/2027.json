@@ -41001,7 +41001,14 @@
    ],
    "3133603": [
     "Kelly Oubre Jr.",
-    0.1,
+    0.099,
+    null,
+    false,
+    null
+   ],
+   "3149673": [
+    "Pascal Siakam",
+    0.106,
     null,
     false,
     null
@@ -41022,7 +41029,7 @@
    ],
    "4017837": [
     "Ivica Zubac",
-    0.097,
+    0.098,
     null,
     false,
     null
@@ -41030,13 +41037,6 @@
    "4065778": [
     "Max Strus",
     0.091,
-    null,
-    false,
-    null
-   ],
-   "4278355": [
-    "Obi Toppin",
-    0.084,
     null,
     false,
     null
@@ -41055,9 +41055,9 @@
     false,
     null
    ],
-   "5106060": [
-    "Jarace Walker",
-    0.1,
+   "4396909": [
+    "Aaron Nesmith",
+    0.077,
     null,
     false,
     null
@@ -41177,13 +41177,6 @@
     false,
     null
    ],
-   "4433083": [
-    "Cam Spencer",
-    0.078,
-    null,
-    false,
-    null
-   ],
    "4592479": [
     "Julian Champagnie",
     0.12,
@@ -41191,9 +41184,16 @@
     false,
     null
    ],
+   "4594326": [
+    "Kris Murray",
+    0.056,
+    null,
+    false,
+    null
+   ],
    "4600663": [
     "Zach Edey",
-    0.073,
+    0.078,
     null,
     false,
     null
@@ -41207,7 +41207,7 @@
    ],
    "4903027": [
     "Cedric Coward",
-    0.084,
+    0.09,
     null,
     false,
     null
@@ -41221,7 +41221,7 @@
    ],
    "5041935": [
     "Cameron Boozer",
-    0.087,
+    0.093,
     null,
     false,
     null
@@ -41235,7 +41235,7 @@
    ],
    "5112087": [
     "Jaylen Wells",
-    0.065,
+    0.07,
     null,
     false,
     null
