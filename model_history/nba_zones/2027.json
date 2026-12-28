@@ -54267,85 +54267,121 @@
     "Jakob Poeltl",
     "TOR",
     "NO",
-    0.1269,
+    0.0732,
     "over",
-    true,
-    10.5,
-    -115,
-    "betmgm"
+    false,
+    11.5,
+    101,
+    "novig"
+   ],
+   [
+    "4278104",
+    "Michael Porter Jr.",
+    "NO",
+    "TOR",
+    0.0546,
+    "over",
+    false,
+    18.5,
+    100,
+    "caesars"
    ],
    [
     "4395628",
     "Zion Williamson",
     "NO",
     "TOR",
-    0.0844,
+    0.0726,
     "over",
     false,
     22.5,
-    109,
-    "novig"
+    101,
+    "prophetx"
    ],
    [
     "4432241",
     "Jamal Shead",
     "TOR",
     "NO",
-    0.0586,
+    0.0605,
     "over",
     false,
     7.5,
-    106,
-    "fanduel"
+    105,
+    "novig"
    ],
    [
     "4684272",
     "Ja'Kobe Walter",
     "TOR",
     "NO",
-    0.061,
+    0.0653,
     "over",
     false,
     11.5,
-    100,
-    "betmgm"
+    -103,
+    "novig"
    ]
   ],
   "threes": [
    [
+    "4395724",
+    "Immanuel Quickley",
+    "TOR",
+    "NO",
+    0.0717,
+    "over",
+    false,
+    2.5,
+    -126,
+    "novig"
+   ],
+   [
+    "4397136",
+    "Saddiq Bey",
+    "NO",
+    "TOR",
+    -0.0767,
+    "under",
+    false,
+    1.5,
+    -121,
+    "novig"
+   ],
+   [
     "4432241",
     "Jamal Shead",
     "TOR",
     "NO",
-    0.0757,
+    0.0826,
     "over",
     false,
     0.5,
-    -151,
-    "novig"
+    -150,
+    "betmgm"
    ],
    [
     "4684272",
     "Ja'Kobe Walter",
     "TOR",
     "NO",
-    0.0682,
+    0.0702,
     "over",
     false,
     2.5,
     154,
-    "pinnacle"
+    "fanduel"
    ],
    [
     "4869780",
     "Derik Queen",
     "NO",
     "TOR",
-    0.2688,
+    0.2759,
     "over",
     true,
     0.5,
-    211,
+    262,
     "novig"
    ]
   ]
@@ -54358,7 +54394,7 @@
     "Donovan Mitchell",
     "CLE",
     "BOS",
-    -0.08,
+    -0.0879,
     "under",
     false,
     22.5,
@@ -54366,15 +54402,27 @@
     "circa"
    ],
    [
+    "4065648",
+    "Jayson Tatum",
+    "BOS",
+    "CLE",
+    0.0539,
+    "over",
+    false,
+    27.5,
+    -101,
+    "novig"
+   ],
+   [
     "4066328",
     "Jarrett Allen",
     "CLE",
     "BOS",
-    -0.1556,
+    -0.1538,
     "under",
     true,
     10.5,
-    114,
+    116,
     "novig"
    ],
    [
@@ -54382,11 +54430,11 @@
     "Paul George",
     "BOS",
     "CLE",
-    0.0514,
+    0.0597,
     "over",
     false,
     18.5,
-    -103,
+    -101,
     "novig"
    ],
    [
@@ -54394,36 +54442,36 @@
     "Mitchell Robinson",
     "BOS",
     "CLE",
-    -0.185,
+    -0.1894,
     "under",
     true,
-    4.5,
-    101,
-    "novig"
+    5.5,
+    -117,
+    "draftkings"
    ],
    [
     "4397424",
     "Neemias Queta",
     "BOS",
     "CLE",
-    -0.0896,
+    -0.1033,
     "under",
     false,
     11.5,
-    -120,
-    "betmgm"
+    -118,
+    "draftkings"
    ],
    [
     "4432158",
     "Evan Mobley",
     "CLE",
     "BOS",
-    -0.0679,
+    -0.0641,
     "under",
     false,
     15.5,
-    -105,
-    "betmgm"
+    -112,
+    "novig"
    ]
   ],
   "threes": [
@@ -54432,12 +54480,12 @@
     "Neemias Queta",
     "BOS",
     "CLE",
-    0.3584,
+    0.3824,
     "over",
     true,
     0.5,
-    244,
-    "novig"
+    239,
+    "prophetx"
    ]
   ]
  },
@@ -54445,15 +54493,15 @@
   "date": "2026-12-28",
   "points": [
    [
-    "4397886",
-    "Charles Bassey",
+    "4397040",
+    "Brandon Williams",
     "GS",
     "PHX",
-    0.0645,
+    0.0807,
     "over",
     false,
     11.5,
-    -105,
+    -103,
     "novig"
    ],
    [
@@ -54461,12 +54509,24 @@
     "Oso Ighodaro",
     "PHX",
     "GS",
-    0.1027,
+    0.1158,
     "over",
     false,
     5.5,
-    -110,
-    "draftkings"
+    -114,
+    "novig"
+   ],
+   [
+    "4709138",
+    "Brandin Podziemski",
+    "GS",
+    "PHX",
+    0.0669,
+    "over",
+    false,
+    17.5,
+    -103,
+    "novig"
    ]
   ],
   "threes": [
@@ -54475,11 +54535,11 @@
     "Brandon Williams",
     "GS",
     "PHX",
-    0.0864,
+    0.0744,
     "over",
     false,
     0.5,
-    -134,
+    -131,
     "novig"
    ],
    [
@@ -54487,11 +54547,23 @@
     "Brandin Podziemski",
     "GS",
     "PHX",
-    0.0632,
+    0.0567,
     "over",
     false,
     2.5,
-    -103,
+    -101,
+    "novig"
+   ],
+   [
+    "5175737",
+    "Yaxel Lendeborg",
+    "GS",
+    "PHX",
+    -0.0742,
+    "under",
+    false,
+    1.5,
+    -109,
     "novig"
    ]
   ]
@@ -54504,31 +54576,31 @@
     "Kris Dunn",
     "DEN",
     "MIN",
-    -0.0547,
+    -0.0579,
     "under",
     false,
     5.5,
-    -106,
-    "draftkings"
+    -103,
+    "novig"
    ],
    [
     "3112335",
     "Nikola Jokic",
     "DEN",
     "MIN",
-    -0.1539,
+    -0.1577,
     "under",
     true,
     25.5,
-    -110,
-    "fanduel"
+    -113,
+    "caesars"
    ],
    [
     "3138196",
     "Cameron Johnson",
     "DEN",
     "MIN",
-    -0.0711,
+    -0.0599,
     "under",
     false,
     11.5,
@@ -54540,11 +54612,11 @@
     "Rui Hachimura",
     "DEN",
     "MIN",
-    -0.0777,
+    -0.0676,
     "under",
     false,
     13.5,
-    -105,
+    -104,
     "4cx"
    ],
    [
@@ -54552,12 +54624,36 @@
     "Jaden McDaniels",
     "MIN",
     "DEN",
-    0.0542,
+    0.0504,
     "over",
     false,
     18.5,
-    -111,
-    "pinnacle"
+    -109,
+    "novig"
+   ],
+   [
+    "4431767",
+    "Christian Braun",
+    "DEN",
+    "MIN",
+    -0.0618,
+    "under",
+    false,
+    10.5,
+    103,
+    "novig"
+   ],
+   [
+    "4432181",
+    "Julian Strawther",
+    "DEN",
+    "MIN",
+    -0.0525,
+    "under",
+    false,
+    11.5,
+    -105,
+    "novig"
    ]
   ],
   "threes": [
@@ -54566,60 +54662,36 @@
     "Nikola Jokic",
     "DEN",
     "MIN",
-    -0.2378,
+    -0.2351,
     "under",
     true,
     1.5,
-    -130,
-    "caesars"
-   ],
-   [
-    "3138196",
-    "Cameron Johnson",
-    "DEN",
-    "MIN",
-    -0.1253,
-    "under",
-    true,
-    1.5,
-    136,
-    "caesars"
+    -126,
+    "draftkings"
    ],
    [
     "3936099",
     "Derrick Jones Jr.",
     "DEN",
     "MIN",
-    -0.1277,
-    "under",
-    true,
-    1.5,
-    -180,
-    "fliff"
-   ],
-   [
-    "4066648",
-    "Rui Hachimura",
-    "DEN",
-    "MIN",
-    -0.1101,
+    -0.101,
     "under",
     false,
     1.5,
-    -328,
-    "prophetx"
+    -190,
+    "fliff"
    ],
    [
     "4432816",
     "LaMelo Ball",
     "MIN",
     "DEN",
-    -0.0544,
+    -0.0524,
     "under",
     false,
     3.5,
-    -124,
-    "draftkings"
+    -110,
+    "betmgm"
    ]
   ]
  },
