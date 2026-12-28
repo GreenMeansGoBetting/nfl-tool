@@ -54085,51 +54085,64 @@
     "Brook Lopez",
     "LAC",
     "PHI",
-    -0.1943,
+    -0.1936,
     "under",
     true,
     11.5,
-    -101,
-    "draftkings"
+    -112,
+    "caesars"
    ],
    [
     "3917376",
     "Jaylen Brown",
     "PHI",
     "LAC",
-    0.0636,
+    0.0631,
     "over",
     false,
     22.5,
-    -102,
-    "fanduel"
+    101,
+    "novig"
    ],
    [
     "4431678",
     "Tyrese Maxey",
     "PHI",
     "LAC",
-    0.054,
+    0.0535,
     "over",
     false,
     25.5,
-    -104,
-    "fanduel"
+    101,
+    "novig"
    ],
    [
     "5105637",
     "Adem Bona",
     "PHI",
     "LAC",
-    0.1029,
+    0.1046,
     "over",
     false,
     9.5,
-    405,
+    380,
     "4cx"
    ]
   ],
-  "threes": []
+  "threes": [
+   [
+    "3059318",
+    "Joel Embiid",
+    "PHI",
+    "LAC",
+    -0.5093,
+    "under",
+    true,
+    0.5,
+    -115,
+    "fliff"
+   ]
+  ]
  },
  "401910206": {
   "date": "2026-12-27",
@@ -54139,36 +54152,36 @@
     "Matisse Thybulle",
     "LAL",
     "MEM",
-    -0.0848,
+    -0.0845,
     "under",
     false,
     6.5,
-    -107,
-    "novig"
+    -105,
+    "betmgm"
    ],
    [
     "4433136",
     "Walker Kessler",
     "LAL",
     "MEM",
-    -0.0855,
+    -0.0843,
     "under",
     false,
     11.5,
-    102,
-    "pinnacle"
+    103,
+    "novig"
    ],
    [
     "4433137",
     "Ziaire Williams",
     "LAL",
     "MEM",
-    -0.074,
+    -0.0738,
     "under",
     false,
     7.5,
-    -105,
-    "novig"
+    -118,
+    "betmgm"
    ]
   ],
   "threes": [
@@ -54177,23 +54190,23 @@
     "Matisse Thybulle",
     "LAL",
     "MEM",
-    -0.1336,
+    -0.1331,
     "under",
     true,
     1.5,
-    -139,
-    "draftkings"
+    -142,
+    "novig"
    ],
    [
     "4066457",
     "Austin Reaves",
     "LAL",
     "MEM",
-    -0.0795,
+    -0.0804,
     "under",
     false,
     2.5,
-    -121,
+    -129,
     "novig"
    ],
    [
@@ -54201,11 +54214,11 @@
     "Collin Sexton",
     "LAL",
     "MEM",
-    -0.0569,
+    -0.0576,
     "under",
     false,
     1.5,
-    -148,
+    -134,
     "novig"
    ],
    [
@@ -54213,24 +54226,24 @@
     "Ziaire Williams",
     "LAL",
     "MEM",
-    -0.13,
+    -0.1295,
     "under",
     true,
     1.5,
-    -151,
-    "novig"
+    -155,
+    "betmgm"
    ],
    [
     "4592691",
     "Jake LaRavia",
     "LAL",
     "MEM",
-    -0.1638,
+    -0.1635,
     "under",
     true,
     0.5,
-    127,
-    "4cx"
+    155,
+    "novig"
    ]
   ]
  },
