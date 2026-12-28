@@ -40666,28 +40666,35 @@
    ],
    "4397886": [
     "Charles Bassey",
-    0.1,
+    0.098,
     null,
     false,
     null
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.112,
+    0.11,
+    null,
+    false,
+    null
+   ],
+   "4897262": [
+    "Will Richard",
+    0.087,
     null,
     false,
     null
    ],
    "4997536": [
     "Gui Santos",
-    0.093,
+    0.091,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.093,
+    0.091,
     null,
     false,
     null
@@ -40695,13 +40702,6 @@
    "5203685": [
     "Khaman Maluach",
     0.069,
-    null,
-    false,
-    null
-   ],
-   "6589": [
-    "Draymond Green",
-    0.08,
     null,
     false,
     null
@@ -42076,7 +42076,7 @@
    ],
    "4397886": [
     "Charles Bassey",
-    0.096,
+    0.094,
     null,
     false,
     null
@@ -42097,7 +42097,7 @@
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.108,
+    0.106,
     null,
     false,
     null
@@ -42109,23 +42109,23 @@
     false,
     null
    ],
+   "4897262": [
+    "Will Richard",
+    0.083,
+    null,
+    false,
+    null
+   ],
    "4997536": [
     "Gui Santos",
-    0.089,
+    0.088,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.089,
-    null,
-    false,
-    null
-   ],
-   "6589": [
-    "Draymond Green",
-    0.077,
+    0.088,
     null,
     false,
     null
