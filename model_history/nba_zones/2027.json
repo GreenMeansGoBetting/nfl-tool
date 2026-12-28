@@ -54085,11 +54085,11 @@
     "Brook Lopez",
     "LAC",
     "PHI",
-    -0.1936,
+    -0.1943,
     "under",
     true,
     11.5,
-    -112,
+    -107,
     "caesars"
    ],
    [
@@ -54097,12 +54097,12 @@
     "Jaylen Brown",
     "PHI",
     "LAC",
-    0.0631,
+    0.063,
     "over",
     false,
     22.5,
-    101,
-    "novig"
+    100,
+    "circa"
    ],
    [
     "4431678",
@@ -54113,15 +54113,15 @@
     "over",
     false,
     25.5,
-    101,
-    "novig"
+    100,
+    "circa"
    ],
    [
     "5105637",
     "Adem Bona",
     "PHI",
     "LAC",
-    0.1046,
+    0.1025,
     "over",
     false,
     9.5,
@@ -54135,12 +54135,24 @@
     "Joel Embiid",
     "PHI",
     "LAC",
-    -0.5093,
+    -0.5108,
     "under",
     true,
     0.5,
-    -115,
-    "fliff"
+    101,
+    "prophetx"
+   ],
+   [
+    "4431678",
+    "Tyrese Maxey",
+    "PHI",
+    "LAC",
+    0.0598,
+    "over",
+    false,
+    2.5,
+    121,
+    "novig"
    ]
   ]
  },
@@ -54152,7 +54164,7 @@
     "Matisse Thybulle",
     "LAL",
     "MEM",
-    -0.0845,
+    -0.0852,
     "under",
     false,
     6.5,
@@ -54164,19 +54176,19 @@
     "Walker Kessler",
     "LAL",
     "MEM",
-    -0.0843,
+    -0.086,
     "under",
     false,
     11.5,
-    103,
-    "novig"
+    106,
+    "fanduel"
    ],
    [
     "4433137",
     "Ziaire Williams",
     "LAL",
     "MEM",
-    -0.0738,
+    -0.0742,
     "under",
     false,
     7.5,
@@ -54190,19 +54202,19 @@
     "Matisse Thybulle",
     "LAL",
     "MEM",
-    -0.1331,
+    -0.1346,
     "under",
     true,
     1.5,
-    -142,
-    "novig"
+    -150,
+    "caesars"
    ],
    [
     "4066457",
     "Austin Reaves",
     "LAL",
     "MEM",
-    -0.0804,
+    -0.0793,
     "under",
     false,
     2.5,
@@ -54214,11 +54226,11 @@
     "Collin Sexton",
     "LAL",
     "MEM",
-    -0.0576,
+    -0.0565,
     "under",
     false,
     1.5,
-    -134,
+    -131,
     "novig"
    ],
    [
@@ -54226,7 +54238,7 @@
     "Ziaire Williams",
     "LAL",
     "MEM",
-    -0.1295,
+    -0.131,
     "under",
     true,
     1.5,
@@ -54238,12 +54250,12 @@
     "Jake LaRavia",
     "LAL",
     "MEM",
-    -0.1635,
+    -0.1649,
     "under",
     true,
     0.5,
-    155,
-    "novig"
+    160,
+    "fliff"
    ]
   ]
  },
