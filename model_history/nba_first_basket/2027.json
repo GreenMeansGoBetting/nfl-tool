@@ -40139,72 +40139,72 @@
    "3032976": [
     "Rudy Gobert",
     0.101,
-    800,
+    null,
     false,
-    "fanduel"
+    null
    ],
    "3975": [
     "Stephen Curry",
     0.091,
-    850,
+    null,
     false,
-    "bet365"
+    null
    ],
    "4397002": [
     "Ayo Dosunmu",
     0.106,
-    800,
+    null,
     false,
-    "bet365"
+    null
    ],
    "4431671": [
     "Jaden McDaniels",
     0.112,
-    700,
+    null,
     false,
-    "fanduel"
+    null
    ],
    "4432816": [
     "LaMelo Ball",
     0.143,
-    544,
+    null,
     false,
-    "draftkings"
+    null
    ],
    "4433247": [
     "Jonathan Kuminga",
     0.11,
-    740,
+    null,
     false,
-    "draftkings"
+    null
    ],
    "4709138": [
     "Brandin Podziemski",
     0.09,
-    1100,
+    null,
     false,
-    "bet365"
+    null
    ],
    "4997536": [
     "Gui Santos",
     0.074,
-    1100,
+    null,
     false,
-    "fanduel"
+    null
    ],
    "5175737": [
     "Yaxel Lendeborg",
     0.073,
-    1100,
+    null,
     false,
-    "bet365"
+    null
    ],
    "6589": [
     "Draymond Green",
     0.06,
-    1550,
+    null,
     false,
-    "bet365"
+    null
    ]
   },
   "tip_home": 0.212
@@ -40335,6 +40335,13 @@
     false,
     "bet365"
    ],
+   "4433083": [
+    "Cam Spencer",
+    0.083,
+    800,
+    false,
+    "bet365"
+   ],
    "4433136": [
     "Walker Kessler",
     0.083,
@@ -40349,37 +40356,30 @@
     false,
     "fliff"
    ],
-   "4594326": [
-    "Kris Murray",
-    0.062,
-    1250,
-    false,
-    "bet365"
-   ],
    "4600663": [
     "Zach Edey",
-    0.087,
+    0.083,
     600,
     false,
     "hard_rock"
    ],
    "4903027": [
     "Cedric Coward",
-    0.1,
+    0.094,
     670,
     false,
     "draftkings"
    ],
    "5041935": [
     "Cameron Boozer",
-    0.105,
+    0.099,
     null,
     false,
     null
    ],
    "5112087": [
     "Jaylen Wells",
-    0.078,
+    0.074,
     1100,
     false,
     "bet365"
@@ -41122,6 +41122,13 @@
     false,
     null
    ],
+   "4433083": [
+    "Cam Spencer",
+    0.087,
+    null,
+    false,
+    null
+   ],
    "4592479": [
     "Julian Champagnie",
     0.12,
@@ -41129,16 +41136,9 @@
     false,
     null
    ],
-   "4594326": [
-    "Kris Murray",
-    0.065,
-    null,
-    false,
-    null
-   ],
    "4600663": [
     "Zach Edey",
-    0.092,
+    0.087,
     null,
     false,
     null
@@ -41152,7 +41152,7 @@
    ],
    "4903027": [
     "Cedric Coward",
-    0.105,
+    0.099,
     null,
     false,
     null
@@ -41166,7 +41166,7 @@
    ],
    "5041935": [
     "Cameron Boozer",
-    0.11,
+    0.104,
     null,
     false,
     null
@@ -41180,7 +41180,7 @@
    ],
    "5112087": [
     "Jaylen Wells",
-    0.082,
+    0.077,
     null,
     false,
     null
