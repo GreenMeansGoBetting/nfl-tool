@@ -25638,42 +25638,42 @@
   "board": [
    {
     "id": "5041939",
-    "lead": 0.2278,
+    "lead": 0.2305,
     "name": "Cooper Flagg",
-    "proj": 49.1,
+    "proj": 49.2,
     "team": "DAL"
    },
    {
     "id": "3945274",
-    "lead": 0.2136,
+    "lead": 0.2138,
     "name": "Luka Doncic",
     "proj": 48.6,
     "team": "LAL"
    },
    {
     "id": "5104157",
-    "lead": 0.143,
+    "lead": 0.1426,
     "name": "Victor Wembanyama",
     "proj": 45.6,
     "team": "SA"
    },
    {
     "id": "3032977",
-    "lead": 0.1006,
+    "lead": 0.1003,
     "name": "Giannis Antetokounmpo",
     "proj": 43.2,
     "team": "MIA"
    },
    {
     "id": "4278073",
-    "lead": 0.0697,
+    "lead": 0.0694,
     "name": "Shai Gilgeous-Alexander",
     "proj": 41.2,
     "team": "OKC"
    },
    {
     "id": "4871144",
-    "lead": 0.0627,
+    "lead": 0.0626,
     "name": "Alperen Sengun",
     "proj": 40.1,
     "team": "HOU"
@@ -25715,7 +25715,7 @@
    },
    {
     "id": "3064514",
-    "lead": 0.0114,
+    "lead": 0.0112,
     "name": "Julius Randle",
     "proj": 32.8,
     "team": "BKN"
@@ -25729,24 +25729,17 @@
    },
    {
     "id": "3155942",
-    "lead": 0.0059,
+    "lead": 0.0058,
     "name": "Domantas Sabonis",
     "proj": 30.7,
     "team": "SAC"
    },
    {
     "id": "4066261",
-    "lead": 0.0044,
+    "lead": 0.0046,
     "name": "Bam Adebayo",
     "proj": 30.2,
     "team": "MIA"
-   },
-   {
-    "id": "4433287",
-    "lead": 0.004,
-    "name": "Brandon Miller",
-    "proj": 29.3,
-    "team": "CHA"
    },
    {
     "id": "3149673",
@@ -25756,18 +25749,18 @@
     "team": "IND"
    },
    {
+    "id": "4903027",
+    "lead": 0.0036,
+    "name": "Cedric Coward",
+    "proj": 29.3,
+    "team": "MEM"
+   },
+   {
     "id": "4431680",
     "lead": 0.0035,
     "name": "Onyeka Okongwu",
     "proj": 29.6,
     "team": "ATL"
-   },
-   {
-    "id": "4903027",
-    "lead": 0.0034,
-    "name": "Cedric Coward",
-    "proj": 29.3,
-    "team": "MEM"
    },
    {
     "id": "4845367",
@@ -25777,10 +25770,10 @@
     "team": "SA"
    },
    {
-    "id": "4396971",
-    "lead": 0.0029,
-    "name": "Naz Reid",
-    "proj": 29.4,
+    "id": "4433287",
+    "lead": 0.0033,
+    "name": "Brandon Miller",
+    "proj": 28.8,
     "team": "CHA"
    },
    {
@@ -25796,6 +25789,13 @@
     "name": "Ja Morant",
     "proj": 28.4,
     "team": "POR"
+   },
+   {
+    "id": "4396971",
+    "lead": 0.002,
+    "name": "Naz Reid",
+    "proj": 28.8,
+    "team": "CHA"
    },
    {
     "id": "5037871",
@@ -25827,10 +25827,17 @@
    },
    {
     "id": "4396907",
-    "lead": 0.0009,
+    "lead": 0.001,
     "name": "Darius Garland",
     "proj": 26.5,
     "team": "LAC"
+   },
+   {
+    "id": "4278039",
+    "lead": 0.0009,
+    "name": "Nickeil Alexander-Walker",
+    "proj": 26.7,
+    "team": "ATL"
    },
    {
     "id": "4433083",
@@ -25854,13 +25861,6 @@
     "team": "SAC"
    },
    {
-    "id": "4278039",
-    "lead": 0.0008,
-    "name": "Nickeil Alexander-Walker",
-    "proj": 26.7,
-    "team": "ATL"
-   },
-   {
     "id": "5041935",
     "lead": 0.0007,
     "name": "Cameron Boozer",
@@ -25880,13 +25880,6 @@
     "name": "Isaiah Hartenstein",
     "proj": 24.9,
     "team": "OKC"
-   },
-   {
-    "id": "4066320",
-    "lead": 0.0005,
-    "name": "Desmond Bane",
-    "proj": 26.7,
-    "team": "ORL"
    },
    {
     "id": "4017837",
@@ -25910,10 +25903,10 @@
     "team": "CHI"
    },
    {
-    "id": "4432165",
+    "id": "4066320",
     "lead": 0.0004,
-    "name": "Jalen Suggs",
-    "proj": 25.9,
+    "name": "Desmond Bane",
+    "proj": 26.2,
     "team": "ORL"
    },
    {
@@ -25950,6 +25943,13 @@
     "name": "Day'Ron Sharpe",
     "proj": 22.0,
     "team": "BKN"
+   },
+   {
+    "id": "4432165",
+    "lead": 0.0002,
+    "name": "Jalen Suggs",
+    "proj": 25.4,
+    "team": "ORL"
    },
    {
     "id": "5105565",
@@ -26015,13 +26015,6 @@
     "team": "POR"
    },
    {
-    "id": "4277847",
-    "lead": 0.0001,
-    "name": "Wendell Carter Jr.",
-    "proj": 18.8,
-    "team": "ORL"
-   },
-   {
     "id": "4684740",
     "lead": 0.0,
     "name": "Amen Thompson",
@@ -26043,18 +26036,25 @@
     "team": "BKN"
    },
    {
-    "id": "4712849",
-    "lead": 0.0,
-    "name": "Anthony Black",
-    "proj": 22.7,
-    "team": "ORL"
-   },
-   {
     "id": "4433136",
     "lead": 0.0,
     "name": "Walker Kessler",
     "proj": 22.7,
     "team": "LAL"
+   },
+   {
+    "id": "4712849",
+    "lead": 0.0,
+    "name": "Anthony Black",
+    "proj": 22.2,
+    "team": "ORL"
+   },
+   {
+    "id": "4395712",
+    "lead": 0.0,
+    "name": "Andrew Nembhard",
+    "proj": 22.0,
+    "team": "IND"
    }
   ],
   "season_used": "2026-27"
