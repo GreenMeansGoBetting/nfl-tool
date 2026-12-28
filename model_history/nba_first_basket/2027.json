@@ -40316,35 +40316,35 @@
   "players": {
    "3907498": [
     "Matisse Thybulle",
-    0.08,
+    0.092,
     1300,
     true,
     "fanduel"
    ],
-   "3945274": [
-    "Luka Doncic",
-    0.162,
-    null,
-    false,
-    null
-   ],
    "4066457": [
     "Austin Reaves",
-    0.128,
+    0.148,
     491,
     false,
     "draftkings"
    ],
+   "4397014": [
+    "Quentin Grimes",
+    0.11,
+    750,
+    false,
+    "bet365"
+   ],
    "4433136": [
     "Walker Kessler",
-    0.075,
+    0.083,
     800,
     false,
     "thescore"
    ],
    "4592691": [
     "Jake LaRavia",
-    0.083,
+    0.095,
     970,
     false,
     "fliff"
@@ -41487,21 +41487,21 @@
    ],
    "3907498": [
     "Matisse Thybulle",
-    0.075,
-    null,
-    false,
-    null
-   ],
-   "3945274": [
-    "Luka Doncic",
-    0.153,
+    0.087,
     null,
     false,
     null
    ],
    "4066457": [
     "Austin Reaves",
-    0.121,
+    0.14,
+    null,
+    false,
+    null
+   ],
+   "4397014": [
+    "Quentin Grimes",
+    0.104,
     null,
     false,
     null
@@ -41515,14 +41515,14 @@
    ],
    "4433136": [
     "Walker Kessler",
-    0.071,
+    0.079,
     null,
     false,
     null
    ],
    "4592691": [
     "Jake LaRavia",
-    0.078,
+    0.089,
     null,
     false,
     null
