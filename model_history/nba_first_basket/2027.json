@@ -40727,7 +40727,7 @@
   "players": {
    "3032976": [
     "Rudy Gobert",
-    0.088,
+    0.087,
     850,
     false,
     "hard_rock"
@@ -40736,6 +40736,13 @@
     "Nikola Jokic",
     0.11,
     470,
+    false,
+    "fanduel"
+   ],
+   "3136196": [
+    "Trey Lyles",
+    0.098,
+    900,
     false,
     "fanduel"
    ],
@@ -40783,17 +40790,10 @@
    ],
    "4432816": [
     "LaMelo Ball",
-    0.129,
+    0.128,
     600,
     false,
     "fanduel"
-   ],
-   "4433247": [
-    "Jonathan Kuminga",
-    0.096,
-    null,
-    false,
-    null
    ]
   },
   "tip_home": 0.433
