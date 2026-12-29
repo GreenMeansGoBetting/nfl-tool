@@ -54718,16 +54718,16 @@
     0.0812,
     "over",
     false,
-    10.5,
-    -103,
-    "novig"
+    9.5,
+    -125,
+    "betmgm"
    ],
    [
     "4395626",
     "Tre Jones",
     "CHI",
     "ATL",
-    0.0886,
+    0.0882,
     "over",
     false,
     11.5,
@@ -54739,12 +54739,12 @@
     "Kingston Flemings",
     "ATL",
     "CHI",
-    0.0739,
+    0.0732,
     "over",
     false,
     11.5,
     100,
-    "draftkings"
+    "caesars"
    ]
   ],
   "threes": [
@@ -54753,7 +54753,7 @@
     "Norman Powell",
     "CHI",
     "ATL",
-    -0.0813,
+    -0.0781,
     "under",
     false,
     2.5,
@@ -54761,27 +54761,39 @@
     "novig"
    ],
    [
+    "2990984",
+    "Buddy Hield",
+    "CHI",
+    "ATL",
+    -0.0616,
+    "under",
+    false,
+    1.5,
+    103,
+    "4cx"
+   ],
+   [
     "4397020",
     "Luguentz Dort",
     "ATL",
     "CHI",
-    -0.1594,
+    -0.1563,
     "under",
     true,
     1.5,
-    128,
-    "fanduel"
+    129,
+    "novig"
    ],
    [
     "4869342",
     "Dyson Daniels",
     "ATL",
     "CHI",
-    -0.1568,
+    -0.157,
     "under",
     true,
     0.5,
-    -129,
+    -131,
     "novig"
    ],
    [
@@ -54789,7 +54801,7 @@
     "Josh Giddey",
     "CHI",
     "ATL",
-    -0.0719,
+    -0.0692,
     "under",
     false,
     1.5,
@@ -54818,12 +54830,12 @@
     "Brandon Miller",
     "CHA",
     "ORL",
-    0.0813,
+    0.082,
     "over",
     false,
     21.5,
-    103,
-    "4cx"
+    -103,
+    "pinnacle"
    ],
    [
     "4576060",
@@ -54834,8 +54846,8 @@
     "under",
     false,
     4.5,
-    -106,
-    "fanduel"
+    -120,
+    "caesars"
    ]
   ],
   "threes": [
@@ -54844,7 +54856,7 @@
     "Grant Williams",
     "CHA",
     "ORL",
-    0.0532,
+    0.0504,
     "over",
     false,
     1.5,
@@ -54856,11 +54868,11 @@
     "Naz Reid",
     "CHA",
     "ORL",
-    0.0699,
+    0.0688,
     "over",
     false,
     2.5,
-    119,
+    121,
     "novig"
    ],
    [
@@ -54868,7 +54880,7 @@
     "Jalen Suggs",
     "ORL",
     "CHA",
-    0.0625,
+    0.0638,
     "over",
     false,
     2.5,
@@ -54880,7 +54892,7 @@
     "Brandon Miller",
     "CHA",
     "ORL",
-    0.0745,
+    0.0733,
     "over",
     false,
     2.5,
@@ -54892,11 +54904,11 @@
     "Anthony Black",
     "ORL",
     "CHA",
-    0.0943,
+    0.0927,
     "over",
     false,
     1.5,
-    122,
+    128,
     "draftkings"
    ],
    [
@@ -54908,7 +54920,7 @@
     "over",
     true,
     1.5,
-    176,
+    173,
     "novig"
    ]
   ]
@@ -54921,7 +54933,7 @@
     "Pascal Siakam",
     "IND",
     "LAC",
-    0.0646,
+    0.06,
     "over",
     false,
     22.5,
@@ -54937,15 +54949,15 @@
     "over",
     true,
     13.5,
-    -111,
-    "draftkings"
+    -112,
+    "novig"
    ],
    [
     "4395712",
     "Andrew Nembhard",
     "IND",
     "LAC",
-    0.0633,
+    0.0673,
     "over",
     false,
     13.5,
@@ -54955,15 +54967,27 @@
   ],
   "threes": [
    [
+    "4065778",
+    "Max Strus",
+    "LAC",
+    "IND",
+    -0.0637,
+    "under",
+    false,
+    1.5,
+    114,
+    "4cx"
+   ],
+   [
     "4395712",
     "Andrew Nembhard",
     "IND",
     "LAC",
-    0.0597,
+    0.0609,
     "over",
     false,
     1.5,
-    -116,
+    -114,
     "novig"
    ]
   ]
@@ -54979,16 +55003,16 @@
     -0.1806,
     "under",
     true,
-    7.5,
-    -125,
-    "betmgm"
+    6.5,
+    100,
+    "fanduel"
    ],
    [
     "3138160",
     "Caleb Martin",
     "DAL",
     "MIA",
-    0.0677,
+    0.0688,
     "over",
     false,
     9.5,
@@ -55003,8 +55027,8 @@
     -0.0729,
     "under",
     false,
-    19.5,
-    -125,
+    18.5,
+    100,
     "fanduel"
    ],
    [
@@ -55012,36 +55036,36 @@
     "Morez Johnson Jr.",
     "DAL",
     "MIA",
-    -0.0977,
+    -0.0967,
     "under",
     false,
     10.5,
-    112,
-    "novig"
+    -105,
+    "caesars"
    ],
    [
     "5041939",
     "Cooper Flagg",
     "DAL",
     "MIA",
-    -0.0568,
+    -0.0558,
     "under",
     false,
     30.5,
-    -125,
-    "fanduel"
+    -121,
+    "novig"
    ],
    [
     "5211175",
     "Zaccharie Risacher",
     "DAL",
     "MIA",
-    -0.0633,
+    -0.0634,
     "under",
     false,
     11.5,
-    -102,
-    "fanduel"
+    -101,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -55062,7 +55086,7 @@
     "Caleb Martin",
     "DAL",
     "MIA",
-    0.0619,
+    0.0652,
     "over",
     false,
     1.5,
@@ -55086,11 +55110,11 @@
     "Davion Mitchell",
     "MIA",
     "DAL",
-    0.0632,
+    0.0617,
     "over",
     false,
     1.5,
-    102,
+    100,
     "4cx"
    ],
    [
@@ -55098,19 +55122,19 @@
     "Ryan Conwell",
     "MIA",
     "DAL",
-    0.0711,
+    0.0738,
     "over",
     false,
     1.5,
-    -120,
-    "prophetx"
+    -119,
+    "draftkings"
    ],
    [
     "6475",
     "Klay Thompson",
     "MIA",
     "DAL",
-    0.0656,
+    0.0672,
     "over",
     false,
     3.5,
@@ -55127,11 +55151,11 @@
     "Jerami Grant",
     "MEM",
     "SA",
-    -0.0762,
+    -0.077,
     "under",
     false,
     8.5,
-    100,
+    -105,
     "caesars"
    ],
    [
@@ -55139,31 +55163,31 @@
     "Devin Vassell",
     "SA",
     "MEM",
-    -0.1576,
+    -0.1575,
     "under",
     true,
-    12.5,
-    -120,
-    "draftkings"
+    11.5,
+    100,
+    "pinnacle"
    ],
    [
     "4592479",
     "Julian Champagnie",
     "SA",
     "MEM",
-    -0.0828,
+    -0.0812,
     "under",
     false,
     10.5,
-    -102,
-    "caesars"
+    101,
+    "draftkings"
    ],
    [
     "4903027",
     "Cedric Coward",
     "MEM",
     "SA",
-    -0.0832,
+    -0.0835,
     "under",
     false,
     17.5,
@@ -55175,19 +55199,19 @@
     "Cameron Boozer",
     "MEM",
     "SA",
-    -0.0611,
+    -0.0605,
     "under",
     false,
     14.5,
-    -113,
-    "caesars"
+    -107,
+    "draftkings"
    ],
    [
     "5112087",
     "Jaylen Wells",
     "MEM",
     "SA",
-    -0.0617,
+    -0.0627,
     "under",
     false,
     7.5,
@@ -55199,12 +55223,12 @@
     "Tobias Harris",
     "SA",
     "MEM",
-    -0.0777,
+    -0.0781,
     "under",
     false,
-    9.5,
-    135,
-    "4cx"
+    10.5,
+    -101,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -55213,60 +55237,60 @@
     "Devin Vassell",
     "SA",
     "MEM",
-    -0.1533,
+    -0.1536,
     "under",
     true,
     1.5,
     134,
-    "fanduel"
+    "novig"
    ],
    [
     "4433083",
     "Cam Spencer",
     "MEM",
     "SA",
-    -0.1257,
+    -0.126,
     "under",
     true,
     2.5,
-    -155,
-    "novig"
+    -150,
+    "betmgm"
    ],
    [
     "4592479",
     "Julian Champagnie",
     "SA",
     "MEM",
-    -0.1361,
+    -0.1352,
     "under",
     true,
     2.5,
-    -107,
-    "caesars"
+    -112,
+    "fanduel"
    ],
    [
     "4903027",
     "Cedric Coward",
     "MEM",
     "SA",
-    -0.152,
+    -0.1515,
     "under",
     true,
     2.5,
-    -132,
-    "draftkings"
+    -125,
+    "betmgm"
    ],
    [
     "6440",
     "Tobias Harris",
     "SA",
     "MEM",
-    -0.1185,
+    -0.1164,
     "under",
     false,
-    1.5,
-    -408,
-    "4cx"
+    0.5,
+    144,
+    "prophetx"
    ]
   ]
  },
@@ -55278,7 +55302,7 @@
     "AJ Green",
     "MIL",
     "OKC",
-    0.1837,
+    0.1775,
     "over",
     true,
     10.5,
@@ -55294,17 +55318,41 @@
     "under",
     false,
     15.5,
-    -110,
-    "betmgm"
+    -108,
+    "draftkings"
    ]
   ],
   "threes": [
+   [
+    "2991350",
+    "Alex Caruso",
+    "OKC",
+    "MIL",
+    0.0887,
+    "over",
+    false,
+    1.5,
+    116,
+    "fanduel"
+   ],
+   [
+    "3133626",
+    "Kenrich Williams",
+    "OKC",
+    "MIL",
+    0.0866,
+    "over",
+    false,
+    1.5,
+    107,
+    "novig"
+   ],
    [
     "4278073",
     "Shai Gilgeous-Alexander",
     "OKC",
     "MIL",
-    0.1583,
+    0.1553,
     "over",
     true,
     1.5,
@@ -55316,11 +55364,11 @@
     "Tyler Herro",
     "MIL",
     "OKC",
-    0.0686,
+    0.0753,
     "over",
     false,
     2.5,
-    -109,
+    -114,
     "novig"
    ],
    [
@@ -55328,19 +55376,19 @@
     "AJ Green",
     "MIL",
     "OKC",
-    0.2172,
+    0.2087,
     "over",
     true,
     2.5,
-    -155,
-    "pinnacle"
+    -151,
+    "novig"
    ],
    [
     "4591725",
     "Ryan Rollins",
     "MIL",
     "OKC",
-    0.091,
+    0.1006,
     "over",
     false,
     2.5,
@@ -55352,11 +55400,11 @@
     "Jared McCain",
     "OKC",
     "MIL",
-    0.1231,
+    0.1182,
     "over",
-    true,
+    false,
     2.5,
-    -134,
+    -145,
     "novig"
    ],
    [
@@ -55364,23 +55412,23 @@
     "Ousmane Dieng",
     "MIL",
     "OKC",
-    0.1353,
+    0.1314,
     "over",
     true,
-    0.5,
-    -190,
-    "caesars"
+    1.5,
+    188,
+    "novig"
    ],
    [
     "5082206",
     "Brayden Burries",
     "MIL",
     "OKC",
-    0.0903,
+    0.0995,
     "over",
     false,
     1.5,
-    112,
+    109,
     "novig"
    ],
    [
@@ -55392,31 +55440,43 @@
     "under",
     true,
     1.5,
-    -130,
-    "fanduel"
+    -132,
+    "pinnacle"
+   ],
+   [
+    "5164559",
+    "Nate Ament",
+    "MIL",
+    "OKC",
+    0.2137,
+    "over",
+    true,
+    0.5,
+    -161,
+    "novig"
    ],
    [
     "5214640",
     "Kasparas Jakucionis",
     "MIL",
     "OKC",
-    0.091,
+    0.1015,
     "over",
     false,
     1.5,
-    142,
-    "draftkings"
+    155,
+    "fliff"
    ],
    [
     "5241364",
     "Bennett Stirtz",
     "OKC",
     "MIL",
-    0.1305,
+    0.1267,
     "over",
     true,
     1.5,
-    -137,
+    -135,
     "draftkings"
    ]
   ]
@@ -55429,7 +55489,7 @@
     "Julius Randle",
     "BKN",
     "POR",
-    -0.0648,
+    -0.0639,
     "under",
     false,
     21.5,
@@ -55441,7 +55501,7 @@
     "Trey Murphy III",
     "BKN",
     "POR",
-    -0.1088,
+    -0.1089,
     "under",
     false,
     15.5,
@@ -55453,7 +55513,7 @@
     "Mikel Brown Jr.",
     "BKN",
     "POR",
-    -0.0568,
+    -0.0574,
     "under",
     false,
     17.5,
@@ -55465,7 +55525,7 @@
     "Danny Wolf",
     "BKN",
     "POR",
-    -0.0784,
+    -0.0798,
     "under",
     false,
     7.5,
@@ -55477,7 +55537,7 @@
     "Egor Demin",
     "BKN",
     "POR",
-    -0.1005,
+    -0.1006,
     "under",
     false,
     9.5,
@@ -55491,7 +55551,7 @@
     "Julius Randle",
     "BKN",
     "POR",
-    -0.0728,
+    -0.0735,
     "under",
     false,
     1.5,
@@ -55503,12 +55563,12 @@
     "Jrue Holiday",
     "POR",
     "BKN",
-    0.0835,
+    0.0852,
     "over",
     false,
     2.5,
-    133,
-    "draftkings"
+    155,
+    "novig"
    ],
    [
     "4279888",
@@ -55527,12 +55587,12 @@
     "Trey Murphy III",
     "BKN",
     "POR",
-    -0.1204,
+    -0.1203,
     "under",
     true,
     2.5,
-    -131,
-    "novig"
+    -137,
+    "draftkings"
    ],
    [
     "4432194",
@@ -55543,7 +55603,7 @@
     "over",
     true,
     0.5,
-    202,
+    193,
     "novig"
    ],
    [
@@ -55551,7 +55611,7 @@
     "Mikel Brown Jr.",
     "BKN",
     "POR",
-    -0.1136,
+    -0.1137,
     "under",
     false,
     2.5,
@@ -55567,7 +55627,7 @@
     "under",
     true,
     0.5,
-    112,
+    113,
     "draftkings"
    ],
    [
@@ -55575,7 +55635,7 @@
     "Egor Demin",
     "BKN",
     "POR",
-    -0.1419,
+    -0.1416,
     "under",
     true,
     1.5,
@@ -55587,7 +55647,7 @@
     "Damian Lillard",
     "POR",
     "BKN",
-    0.1123,
+    0.1121,
     "over",
     false,
     2.5,
@@ -55604,11 +55664,11 @@
     "Jaylen Brown",
     "PHI",
     "SAC",
-    0.1206,
+    0.1216,
     "over",
     true,
     20.5,
-    -109,
+    -111,
     "draftkings"
    ]
   ],
@@ -55636,19 +55696,31 @@
     "Marcus Smart",
     "HOU",
     "LAL",
-    0.0697,
+    0.0732,
     "over",
     false,
     1.5,
-    146,
+    152,
     "novig"
+   ],
+   [
+    "4066457",
+    "Austin Reaves",
+    "LAL",
+    "HOU",
+    -0.0679,
+    "under",
+    false,
+    2.5,
+    -136,
+    "pinnacle"
    ],
    [
     "4684740",
     "Amen Thompson",
     "HOU",
     "LAL",
-    0.1002,
+    0.108,
     "over",
     false,
     0.5,
@@ -55664,7 +55736,7 @@
     "under",
     true,
     0.5,
-    -101,
+    104,
     "4cx"
    ]
   ]
