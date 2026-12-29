@@ -25645,7 +25645,7 @@
    },
    {
     "id": "3945274",
-    "lead": 0.2153,
+    "lead": 0.2152,
     "name": "Luka Doncic",
     "proj": 48.7,
     "team": "LAL"
@@ -25778,9 +25778,9 @@
    },
    {
     "id": "4903027",
-    "lead": 0.0026,
+    "lead": 0.0027,
     "name": "Cedric Coward",
-    "proj": 29.1,
+    "proj": 29.2,
     "team": "MEM"
    },
    {
@@ -25792,14 +25792,14 @@
    },
    {
     "id": "4017837",
-    "lead": 0.0022,
+    "lead": 0.0021,
     "name": "Ivica Zubac",
     "proj": 26.4,
     "team": "IND"
    },
    {
     "id": "4279888",
-    "lead": 0.0021,
+    "lead": 0.002,
     "name": "Ja Morant",
     "proj": 28.3,
     "team": "POR"
@@ -25903,6 +25903,13 @@
     "team": "CHI"
    },
    {
+    "id": "5041935",
+    "lead": 0.0006,
+    "name": "Cameron Boozer",
+    "proj": 25.5,
+    "team": "MEM"
+   },
+   {
     "id": "2595516",
     "lead": 0.0006,
     "name": "Norman Powell",
@@ -25914,13 +25921,6 @@
     "lead": 0.0005,
     "name": "Cam Spencer",
     "proj": 25.7,
-    "team": "MEM"
-   },
-   {
-    "id": "5041935",
-    "lead": 0.0005,
-    "name": "Cameron Boozer",
-    "proj": 25.4,
     "team": "MEM"
    },
    {
