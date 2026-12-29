@@ -41459,14 +41459,14 @@
   "players": {
    "1966": [
     "LeBron James",
-    0.105,
+    0.117,
     650,
     false,
     "fanduel"
    ],
    "3059318": [
     "Joel Embiid",
-    0.108,
+    0.119,
     600,
     false,
     "fanduel"
@@ -41485,12 +41485,12 @@
     false,
     "draftkings"
    ],
-   "3917376": [
-    "Jaylen Brown",
-    0.128,
-    600,
+   "3912848": [
+    "Dean Wade",
+    0.083,
+    null,
     false,
-    "fanduel"
+    null
    ],
    "4065732": [
     "De'Andre Hunter",
@@ -41501,7 +41501,7 @@
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.117,
+    0.131,
     650,
     false,
     "draftkings"
@@ -41515,7 +41515,7 @@
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.083,
+    0.091,
     1000,
     false,
     "fanduel"
@@ -41904,14 +41904,14 @@
   "players": {
    "1966": [
     "LeBron James",
-    0.096,
+    0.106,
     null,
     false,
     null
    ],
    "3059318": [
     "Joel Embiid",
-    0.098,
+    0.108,
     null,
     false,
     null
@@ -41930,9 +41930,9 @@
     false,
     null
    ],
-   "3917376": [
-    "Jaylen Brown",
-    0.116,
+   "3912848": [
+    "Dean Wade",
+    0.076,
     null,
     false,
     null
@@ -41953,14 +41953,14 @@
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.107,
+    0.119,
     null,
     false,
     null
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.076,
+    0.083,
     null,
     false,
     null
