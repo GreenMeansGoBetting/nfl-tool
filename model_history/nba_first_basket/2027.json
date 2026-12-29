@@ -41302,22 +41302,15 @@
    ],
    "4395725": [
     "Tyler Herro",
-    0.137,
+    0.133,
     750,
     true,
     "bet365"
    ],
    "4397233": [
     "Pete Nance",
-    0.081,
+    0.083,
     1100,
-    false,
-    "bet365"
-   ],
-   "4591725": [
-    "Ryan Rollins",
-    0.097,
-    700,
     false,
     "bet365"
    ],
@@ -41330,17 +41323,24 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.123,
+    0.12,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.117,
+    0.116,
     700,
     false,
     "draftkings"
+   ],
+   "5164559": [
+    "Nate Ament",
+    0.103,
+    null,
+    false,
+    null
    ],
    "5174983": [
     "Aday Mara",
@@ -42274,14 +42274,14 @@
    ],
    "4395725": [
     "Tyler Herro",
-    0.129,
+    0.125,
     null,
     false,
     null
    ],
    "4397233": [
     "Pete Nance",
-    0.076,
+    0.078,
     null,
     false,
     null
@@ -42289,13 +42289,6 @@
    "4431680": [
     "Onyeka Okongwu",
     0.08,
-    null,
-    false,
-    null
-   ],
-   "4591725": [
-    "Ryan Rollins",
-    0.092,
     null,
     false,
     null
@@ -42309,14 +42302,14 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.116,
+    0.113,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.11,
+    0.109,
     null,
     false,
     null
@@ -42324,6 +42317,13 @@
    "5149077": [
     "Kingston Flemings",
     0.083,
+    null,
+    false,
+    null
+   ],
+   "5164559": [
+    "Nate Ament",
+    0.097,
     null,
     false,
     null
