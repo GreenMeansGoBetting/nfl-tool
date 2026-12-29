@@ -25638,21 +25638,21 @@
   "board": [
    {
     "id": "5041939",
-    "lead": 0.2195,
+    "lead": 0.2194,
     "name": "Cooper Flagg",
     "proj": 49.2,
     "team": "DAL"
    },
    {
     "id": "3945274",
-    "lead": 0.2177,
+    "lead": 0.2176,
     "name": "Luka Doncic",
     "proj": 48.6,
     "team": "LAL"
    },
    {
     "id": "5104157",
-    "lead": 0.1311,
+    "lead": 0.1312,
     "name": "Victor Wembanyama",
     "proj": 45.3,
     "team": "SA"
@@ -25666,7 +25666,7 @@
    },
    {
     "id": "4278073",
-    "lead": 0.0732,
+    "lead": 0.0733,
     "name": "Shai Gilgeous-Alexander",
     "proj": 41.2,
     "team": "OKC"
@@ -25680,16 +25680,16 @@
    },
    {
     "id": "4066457",
-    "lead": 0.0321,
+    "lead": 0.0329,
     "name": "Austin Reaves",
-    "proj": 37.1,
+    "proj": 37.2,
     "team": "LAL"
    },
    {
     "id": "5142620",
-    "lead": 0.0269,
+    "lead": 0.0264,
     "name": "Darius Acuff Jr.",
-    "proj": 36.3,
+    "proj": 36.2,
     "team": "SAC"
    },
    {
@@ -25708,9 +25708,9 @@
    },
    {
     "id": "4431678",
-    "lead": 0.0152,
+    "lead": 0.0149,
     "name": "Tyrese Maxey",
-    "proj": 34.1,
+    "proj": 34.0,
     "team": "PHI"
    },
    {
@@ -25729,7 +25729,7 @@
    },
    {
     "id": "4066261",
-    "lead": 0.005,
+    "lead": 0.0051,
     "name": "Bam Adebayo",
     "proj": 30.2,
     "team": "MIA"
@@ -25743,7 +25743,7 @@
    },
    {
     "id": "4431680",
-    "lead": 0.0042,
+    "lead": 0.0041,
     "name": "Onyeka Okongwu",
     "proj": 29.7,
     "team": "ATL"
@@ -25792,7 +25792,7 @@
    },
    {
     "id": "4845367",
-    "lead": 0.0024,
+    "lead": 0.0023,
     "name": "Stephon Castle",
     "proj": 28.6,
     "team": "SA"
@@ -25836,7 +25836,7 @@
     "id": "4684740",
     "lead": 0.0009,
     "name": "Amen Thompson",
-    "proj": 27.0,
+    "proj": 27.1,
     "team": "HOU"
    },
    {
@@ -25869,7 +25869,7 @@
    },
    {
     "id": "4066320",
-    "lead": 0.0006,
+    "lead": 0.0005,
     "name": "Desmond Bane",
     "proj": 26.1,
     "team": "ORL"
