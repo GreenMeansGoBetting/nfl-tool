@@ -41014,7 +41014,7 @@
   "players": {
    "3064290": [
     "Aaron Gordon",
-    0.093,
+    0.1,
     800,
     false,
     "fanduel"
@@ -41035,14 +41035,14 @@
    ],
    "3448": [
     "Brook Lopez",
-    0.078,
+    0.08,
     800,
     false,
     "bet365"
    ],
    "3913176": [
     "Brandon Ingram",
-    0.102,
+    0.107,
     650,
     false,
     "fanduel"
@@ -41056,7 +41056,7 @@
    ],
    "4065778": [
     "Max Strus",
-    0.091,
+    0.093,
     null,
     false,
     null
@@ -41068,19 +41068,19 @@
     true,
     "bet365"
    ],
-   "4396907": [
-    "Darius Garland",
-    0.113,
-    800,
-    false,
-    "thescore"
-   ],
    "4396909": [
     "Aaron Nesmith",
     0.077,
     1100,
     false,
     "fanduel"
+   ],
+   "5254165": [
+    "Keaton Wagler",
+    0.095,
+    830,
+    false,
+    "draftkings"
    ]
   },
   "tip_home": 0.514
@@ -42349,14 +42349,14 @@
   "players": {
    "3064290": [
     "Aaron Gordon",
-    0.093,
+    0.101,
     null,
     false,
     null
    ],
    "3448": [
     "Brook Lopez",
-    0.078,
+    0.081,
     null,
     false,
     null
@@ -42370,7 +42370,7 @@
    ],
    "3913176": [
     "Brandon Ingram",
-    0.102,
+    0.107,
     null,
     false,
     null
@@ -42384,7 +42384,7 @@
    ],
    "4065778": [
     "Max Strus",
-    0.091,
+    0.094,
     null,
     false,
     null
@@ -42392,13 +42392,6 @@
    "4066328": [
     "Jarrett Allen",
     0.09,
-    null,
-    false,
-    null
-   ],
-   "4396907": [
-    "Darius Garland",
-    0.113,
     null,
     false,
     null
@@ -42413,6 +42406,13 @@
    "4576087": [
     "Peyton Watson",
     0.079,
+    null,
+    false,
+    null
+   ],
+   "5254165": [
+    "Keaton Wagler",
+    0.095,
     null,
     false,
     null
