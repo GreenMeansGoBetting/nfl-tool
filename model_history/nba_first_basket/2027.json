@@ -41711,12 +41711,12 @@
  "401910221": {
   "away": "WSH",
   "date": "2026-12-30",
-  "first_home": 0.504,
+  "first_home": 0.507,
   "home": "TOR",
   "jumpers": [
    [
-    "6583",
-    "Anthony Davis"
+    "5160992",
+    "Alex Sarr"
    ],
    [
     "3134908",
@@ -41733,69 +41733,69 @@
    ],
    "4277905": [
     "Trae Young",
-    0.08,
+    0.084,
     null,
     false,
     null
    ],
    "4395625": [
     "RJ Barrett",
-    0.103,
+    0.104,
     null,
     false,
     null
    ],
    "4395724": [
     "Immanuel Quickley",
-    0.078,
+    0.079,
     null,
     false,
     null
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.087,
+    0.088,
     null,
     false,
     null
    ],
    "5093267": [
     "Collin Murray-Boyles",
-    0.126,
+    0.127,
+    null,
+    false,
+    null
+   ],
+   "5104155": [
+    "Bilal Coulibaly",
+    0.099,
     null,
     false,
     null
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.09,
+    0.095,
     null,
     false,
     null
    ],
    "5160992": [
     "Alex Sarr",
-    0.089,
+    0.094,
     null,
     false,
     null
    ],
    "5174563": [
     "Kyshawn George",
-    0.095,
-    null,
-    false,
-    null
-   ],
-   "6583": [
-    "Anthony Davis",
-    0.123,
+    0.101,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.511
+  "tip_home": 0.521
  },
  "401910222": {
   "away": "BOS",
