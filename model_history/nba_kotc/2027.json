@@ -25962,7 +25962,7 @@
     "id": "4433136",
     "lead": 0.0002,
     "name": "Walker Kessler",
-    "proj": 22.7,
+    "proj": 22.6,
     "team": "LAL"
    },
    {
@@ -26070,7 +26070,7 @@
    },
    {
     "id": "4871144",
-    "lead": 0.1569,
+    "lead": 0.1571,
     "name": "Alperen Sengun",
     "proj": 41.3,
     "team": "HOU"
@@ -26084,21 +26084,21 @@
    },
    {
     "id": "3136193",
-    "lead": 0.086,
+    "lead": 0.0861,
     "name": "Devin Booker",
     "proj": 37.7,
     "team": "PHX"
    },
    {
     "id": "3136195",
-    "lead": 0.0836,
+    "lead": 0.0839,
     "name": "Karl-Anthony Towns",
     "proj": 37.5,
     "team": "NY"
    },
    {
     "id": "3934672",
-    "lead": 0.067,
+    "lead": 0.0671,
     "name": "Jalen Brunson",
     "proj": 36.6,
     "team": "NY"
@@ -26112,7 +26112,7 @@
    },
    {
     "id": "4431678",
-    "lead": 0.0322,
+    "lead": 0.0323,
     "name": "Tyrese Maxey",
     "proj": 33.2,
     "team": "PHI"
@@ -26126,7 +26126,7 @@
    },
    {
     "id": "4395625",
-    "lead": 0.0177,
+    "lead": 0.0178,
     "name": "RJ Barrett",
     "proj": 30.3,
     "team": "TOR"
@@ -26139,18 +26139,18 @@
     "team": "PHI"
    },
    {
-    "id": "4395628",
-    "lead": 0.0145,
-    "name": "Zion Williamson",
-    "proj": 30.7,
-    "team": "NO"
-   },
-   {
     "id": "4395724",
-    "lead": 0.0139,
+    "lead": 0.014,
     "name": "Immanuel Quickley",
     "proj": 29.8,
     "team": "TOR"
+   },
+   {
+    "id": "4395628",
+    "lead": 0.0138,
+    "name": "Zion Williamson",
+    "proj": 30.5,
+    "team": "NO"
    },
    {
     "id": "4433627",
@@ -26168,7 +26168,7 @@
    },
    {
     "id": "4251",
-    "lead": 0.0092,
+    "lead": 0.0093,
     "name": "Paul George",
     "proj": 28.2,
     "team": "BOS"
@@ -26182,16 +26182,16 @@
    },
    {
     "id": "4278104",
-    "lead": 0.0053,
+    "lead": 0.0051,
     "name": "Michael Porter Jr.",
-    "proj": 27.2,
+    "proj": 27.1,
     "team": "NO"
    },
    {
     "id": "4684742",
     "lead": 0.0048,
     "name": "Ausar Thompson",
-    "proj": 27.2,
+    "proj": 27.1,
     "team": "DET"
    },
    {
@@ -26238,7 +26238,7 @@
    },
    {
     "id": "5095151",
-    "lead": 0.0022,
+    "lead": 0.0023,
     "name": "Caleb Wilson",
     "proj": 25.9,
     "team": "CHI"
@@ -26252,9 +26252,9 @@
    },
    {
     "id": "5107199",
-    "lead": 0.002,
+    "lead": 0.0019,
     "name": "Daniss Jenkins",
-    "proj": 24.7,
+    "proj": 24.6,
     "team": "DET"
    },
    {
@@ -26314,13 +26314,6 @@
     "team": "UTAH"
    },
    {
-    "id": "4395702",
-    "lead": 0.0006,
-    "name": "Isaiah Joe",
-    "proj": 21.1,
-    "team": "DET"
-   },
-   {
     "id": "3147657",
     "lead": 0.0005,
     "name": "Mikal Bridges",
@@ -26356,10 +26349,17 @@
     "team": "NY"
    },
    {
+    "id": "4395702",
+    "lead": 0.0004,
+    "name": "Isaiah Joe",
+    "proj": 21.0,
+    "team": "DET"
+   },
+   {
     "id": "5144091",
     "lead": 0.0002,
     "name": "Jeremiah Fears",
-    "proj": 21.9,
+    "proj": 21.8,
     "team": "NO"
    },
    {
@@ -26373,7 +26373,7 @@
     "id": "3157465",
     "lead": 0.0002,
     "name": "Duncan Robinson",
-    "proj": 20.1,
+    "proj": 20.0,
     "team": "DET"
    },
    {
@@ -26408,13 +26408,6 @@
     "id": "4397136",
     "lead": 0.0,
     "name": "Saddiq Bey",
-    "proj": 19.9,
-    "team": "NO"
-   },
-   {
-    "id": "4437244",
-    "lead": 0.0,
-    "name": "Jalen Green",
     "proj": 19.8,
     "team": "NO"
    },
@@ -26426,18 +26419,18 @@
     "team": "UTAH"
    },
    {
+    "id": "4437244",
+    "lead": 0.0,
+    "name": "Jalen Green",
+    "proj": 19.7,
+    "team": "NO"
+   },
+   {
     "id": "3102530",
     "lead": 0.0,
     "name": "Jusuf Nurkic",
     "proj": 19.7,
     "team": "UTAH"
-   },
-   {
-    "id": "4278562",
-    "lead": 0.0,
-    "name": "Paul Reed",
-    "proj": 18.9,
-    "team": "DET"
    },
    {
     "id": "5160992",
@@ -26447,11 +26440,11 @@
     "team": "WSH"
    },
    {
-    "id": "4869780",
+    "id": "4278562",
     "lead": 0.0,
-    "name": "Derik Queen",
-    "proj": 18.6,
-    "team": "NO"
+    "name": "Paul Reed",
+    "proj": 18.8,
+    "team": "DET"
    },
    {
     "id": "2991230",
@@ -26461,10 +26454,17 @@
     "team": "HOU"
    },
    {
+    "id": "4869780",
+    "lead": 0.0,
+    "name": "Derik Queen",
+    "proj": 18.5,
+    "team": "NO"
+   },
+   {
     "id": "4066372",
     "lead": 0.0,
     "name": "Kevin Huerter",
-    "proj": 18.4,
+    "proj": 18.3,
     "team": "DET"
    },
    {
