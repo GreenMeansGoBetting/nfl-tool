@@ -6715,6 +6715,68 @@
   "updated": "2026-12-27T13:36Z",
   "week": 16
  },
+ "2026_16_NYG_DET": {
+  "away": "NYG",
+  "away_pts": 21.1,
+  "date": "2026-12-28",
+  "final": [
+   10,
+   17
+  ],
+  "frozen": true,
+  "home": "DET",
+  "home_pts": 29.4,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": 0.663,
+     "explosive": -0.349,
+     "passing": -0.065,
+     "penalties": 0.709,
+     "redzone": 0.329,
+     "rushing": -0.332,
+     "sacks": -3.461,
+     "scheme": 0.158,
+     "third": 0.694,
+     "trenches": -1.92,
+     "turnovers": 0.452
+    },
+    "r": -0.11,
+    "s": -0.059,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": 1.693,
+     "explosive": 2.31,
+     "passing": 1.587,
+     "penalties": 1.632,
+     "redzone": 0.989,
+     "rushing": 1.327,
+     "sacks": 1.777,
+     "scheme": 1.498,
+     "third": 0.508,
+     "trenches": 0.59,
+     "turnovers": 2.056
+    },
+    "r": 4.86,
+    "s": 5.057,
+    "t": 1.0
+   },
+   "league": 22.888
+  },
+  "qb_out": [],
+  "spread": -6.5,
+  "spread_edge": 1.8,
+  "spread_pick": "home",
+  "spread_result": "win",
+  "total": 50.5,
+  "total_edge": 0.0,
+  "total_pick": "over",
+  "total_result": "loss",
+  "updated": "2026-12-28T22:45Z",
+  "week": 16
+ },
  "2026_16_SF_KC": {
   "away": "SF",
   "away_pts": 26.4,
