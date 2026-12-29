@@ -54707,6 +54707,833 @@
    ]
   ]
  },
+ "401910211": {
+  "date": "2026-12-29",
+  "points": [
+   [
+    "4278067",
+    "Nic Claxton",
+    "CHI",
+    "ATL",
+    0.0698,
+    "over",
+    false,
+    9.5,
+    -129,
+    "caesars"
+   ],
+   [
+    "4395626",
+    "Tre Jones",
+    "CHI",
+    "ATL",
+    0.0876,
+    "over",
+    false,
+    11.5,
+    -105,
+    "draftkings"
+   ],
+   [
+    "5149077",
+    "Kingston Flemings",
+    "ATL",
+    "CHI",
+    0.0732,
+    "over",
+    false,
+    11.5,
+    -122,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "2595516",
+    "Norman Powell",
+    "CHI",
+    "ATL",
+    -0.0807,
+    "under",
+    false,
+    2.5,
+    -157,
+    "caesars"
+   ],
+   [
+    "4397020",
+    "Luguentz Dort",
+    "ATL",
+    "CHI",
+    -0.1861,
+    "under",
+    true,
+    1.5,
+    126,
+    "fanduel"
+   ],
+   [
+    "4869342",
+    "Dyson Daniels",
+    "ATL",
+    "CHI",
+    -0.1829,
+    "under",
+    true,
+    0.5,
+    -172,
+    "novig"
+   ],
+   [
+    "4871145",
+    "Josh Giddey",
+    "CHI",
+    "ATL",
+    -0.0715,
+    "under",
+    false,
+    1.5,
+    -138,
+    "draftkings"
+   ]
+  ]
+ },
+ "401910212": {
+  "date": "2026-12-29",
+  "points": [
+   [
+    "4066218",
+    "Grant Williams",
+    "CHA",
+    "ORL",
+    0.056,
+    "over",
+    false,
+    6.5,
+    -130,
+    "fliff"
+   ],
+   [
+    "4396971",
+    "Naz Reid",
+    "CHA",
+    "ORL",
+    0.0675,
+    "over",
+    false,
+    19.5,
+    107,
+    "novig"
+   ],
+   [
+    "4433249",
+    "Moussa Diabate",
+    "CHA",
+    "ORL",
+    -0.0934,
+    "under",
+    false,
+    8.5,
+    -120,
+    "fanduel"
+   ],
+   [
+    "4433287",
+    "Brandon Miller",
+    "CHA",
+    "ORL",
+    0.1014,
+    "over",
+    false,
+    20.5,
+    -125,
+    "caesars"
+   ],
+   [
+    "4576060",
+    "Ryan Kalkbrenner",
+    "CHA",
+    "ORL",
+    -0.0828,
+    "under",
+    false,
+    4.5,
+    100,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "4066218",
+    "Grant Williams",
+    "CHA",
+    "ORL",
+    0.0589,
+    "over",
+    false,
+    1.5,
+    -101,
+    "novig"
+   ],
+   [
+    "4396971",
+    "Naz Reid",
+    "CHA",
+    "ORL",
+    0.0723,
+    "over",
+    false,
+    2.5,
+    128,
+    "draftkings"
+   ],
+   [
+    "4432165",
+    "Jalen Suggs",
+    "ORL",
+    "CHA",
+    0.0629,
+    "over",
+    false,
+    1.5,
+    -190,
+    "fliff"
+   ],
+   [
+    "4433287",
+    "Brandon Miller",
+    "CHA",
+    "ORL",
+    0.0714,
+    "over",
+    false,
+    2.5,
+    -145,
+    "draftkings"
+   ],
+   [
+    "4712849",
+    "Anthony Black",
+    "ORL",
+    "CHA",
+    0.0508,
+    "over",
+    false,
+    1.5,
+    124,
+    "novig"
+   ],
+   [
+    "6478",
+    "Nikola Vucevic",
+    "ORL",
+    "CHA",
+    0.3863,
+    "over",
+    true,
+    1.5,
+    154,
+    "fanduel"
+   ]
+  ]
+ },
+ "401910213": {
+  "date": "2026-12-29",
+  "points": [
+   [
+    "3149673",
+    "Pascal Siakam",
+    "IND",
+    "LAC",
+    0.0644,
+    "over",
+    false,
+    22.5,
+    101,
+    "novig"
+   ],
+   [
+    "4395712",
+    "Andrew Nembhard",
+    "IND",
+    "LAC",
+    0.0621,
+    "over",
+    false,
+    13.5,
+    -129,
+    "prophetx"
+   ]
+  ],
+  "threes": [
+   [
+    "4395712",
+    "Andrew Nembhard",
+    "IND",
+    "LAC",
+    0.0596,
+    "over",
+    false,
+    1.5,
+    -123,
+    "novig"
+   ]
+  ]
+ },
+ "401910214": {
+  "date": "2026-12-29",
+  "points": [
+   [
+    "3064482",
+    "Bobby Portis",
+    "MIA",
+    "DAL",
+    -0.1552,
+    "under",
+    true,
+    7.5,
+    -127,
+    "caesars"
+   ],
+   [
+    "3138160",
+    "Caleb Martin",
+    "DAL",
+    "MIA",
+    0.0674,
+    "over",
+    false,
+    9.5,
+    -112,
+    "4cx"
+   ],
+   [
+    "4066261",
+    "Bam Adebayo",
+    "MIA",
+    "DAL",
+    -0.056,
+    "under",
+    false,
+    19.5,
+    -127,
+    "caesars"
+   ],
+   [
+    "4873153",
+    "Morez Johnson Jr.",
+    "DAL",
+    "MIA",
+    -0.1013,
+    "under",
+    false,
+    11.5,
+    100,
+    "fanduel"
+   ],
+   [
+    "5211175",
+    "Zaccharie Risacher",
+    "DAL",
+    "MIA",
+    -0.0686,
+    "under",
+    false,
+    11.5,
+    100,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "3064482",
+    "Bobby Portis",
+    "MIA",
+    "DAL",
+    -0.2461,
+    "under",
+    true,
+    1.5,
+    -157,
+    "caesars"
+   ],
+   [
+    "3138160",
+    "Caleb Martin",
+    "DAL",
+    "MIA",
+    0.0624,
+    "over",
+    false,
+    1.5,
+    103,
+    "novig"
+   ],
+   [
+    "4278053",
+    "Davion Mitchell",
+    "MIA",
+    "DAL",
+    0.0656,
+    "over",
+    false,
+    1.5,
+    124,
+    "novig"
+   ],
+   [
+    "5107157",
+    "Ryan Conwell",
+    "MIA",
+    "DAL",
+    0.0728,
+    "over",
+    false,
+    1.5,
+    -125,
+    "fliff"
+   ],
+   [
+    "6475",
+    "Klay Thompson",
+    "MIA",
+    "DAL",
+    0.0676,
+    "over",
+    false,
+    3.5,
+    129,
+    "novig"
+   ]
+  ]
+ },
+ "401910215": {
+  "date": "2026-12-29",
+  "points": [
+   [
+    "2991070",
+    "Jerami Grant",
+    "MEM",
+    "SA",
+    -0.0753,
+    "under",
+    false,
+    9.5,
+    -106,
+    "caesars"
+   ],
+   [
+    "4395630",
+    "Devin Vassell",
+    "SA",
+    "MEM",
+    -0.1561,
+    "under",
+    true,
+    11.5,
+    100,
+    "fanduel"
+   ],
+   [
+    "4592479",
+    "Julian Champagnie",
+    "SA",
+    "MEM",
+    -0.0879,
+    "under",
+    false,
+    11.5,
+    -125,
+    "caesars"
+   ],
+   [
+    "4903027",
+    "Cedric Coward",
+    "MEM",
+    "SA",
+    -0.0845,
+    "under",
+    false,
+    17.5,
+    -124,
+    "caesars"
+   ],
+   [
+    "5041935",
+    "Cameron Boozer",
+    "MEM",
+    "SA",
+    -0.062,
+    "under",
+    false,
+    12.5,
+    -107,
+    "caesars"
+   ],
+   [
+    "5112087",
+    "Jaylen Wells",
+    "MEM",
+    "SA",
+    -0.059,
+    "under",
+    false,
+    7.5,
+    -108,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "4395630",
+    "Devin Vassell",
+    "SA",
+    "MEM",
+    -0.1603,
+    "under",
+    true,
+    1.5,
+    142,
+    "fanduel"
+   ],
+   [
+    "4433083",
+    "Cam Spencer",
+    "MEM",
+    "SA",
+    -0.1295,
+    "under",
+    true,
+    2.5,
+    -197,
+    "caesars"
+   ],
+   [
+    "4592479",
+    "Julian Champagnie",
+    "SA",
+    "MEM",
+    -0.1437,
+    "under",
+    true,
+    2.5,
+    100,
+    "fanduel"
+   ],
+   [
+    "4903027",
+    "Cedric Coward",
+    "MEM",
+    "SA",
+    -0.1553,
+    "under",
+    true,
+    2.5,
+    -154,
+    "caesars"
+   ],
+   [
+    "5104157",
+    "Victor Wembanyama",
+    "SA",
+    "MEM",
+    0.1262,
+    "over",
+    true,
+    1.5,
+    -151,
+    "novig"
+   ]
+  ]
+ },
+ "401910216": {
+  "date": "2026-12-29",
+  "points": [
+   [
+    "4397475",
+    "AJ Green",
+    "MIL",
+    "OKC",
+    0.1959,
+    "over",
+    true,
+    9.5,
+    107,
+    "novig"
+   ],
+   [
+    "5105623",
+    "Kel'el Ware",
+    "MIL",
+    "OKC",
+    -0.1182,
+    "under",
+    false,
+    13.5,
+    -114,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "4278073",
+    "Shai Gilgeous-Alexander",
+    "OKC",
+    "MIL",
+    0.1592,
+    "over",
+    true,
+    1.5,
+    -168,
+    "novig"
+   ],
+   [
+    "4395725",
+    "Tyler Herro",
+    "MIL",
+    "OKC",
+    0.0642,
+    "over",
+    false,
+    2.5,
+    -126,
+    "novig"
+   ],
+   [
+    "4397475",
+    "AJ Green",
+    "MIL",
+    "OKC",
+    0.2341,
+    "over",
+    true,
+    2.5,
+    -135,
+    "fliff"
+   ],
+   [
+    "4591725",
+    "Ryan Rollins",
+    "MIL",
+    "OKC",
+    0.0873,
+    "over",
+    false,
+    2.5,
+    131,
+    "novig"
+   ],
+   [
+    "4683778",
+    "Jared McCain",
+    "OKC",
+    "MIL",
+    0.1238,
+    "over",
+    true,
+    2.5,
+    -145,
+    "novig"
+   ],
+   [
+    "4997526",
+    "Ousmane Dieng",
+    "MIL",
+    "OKC",
+    0.1459,
+    "over",
+    true,
+    1.5,
+    154,
+    "fanduel"
+   ],
+   [
+    "5082206",
+    "Brayden Burries",
+    "MIL",
+    "OKC",
+    0.086,
+    "over",
+    false,
+    1.5,
+    112,
+    "novig"
+   ],
+   [
+    "5105623",
+    "Kel'el Ware",
+    "MIL",
+    "OKC",
+    -0.1582,
+    "under",
+    true,
+    1.5,
+    -132,
+    "fanduel"
+   ],
+   [
+    "5241364",
+    "Bennett Stirtz",
+    "OKC",
+    "MIL",
+    0.1311,
+    "over",
+    true,
+    1.5,
+    -139,
+    "novig"
+   ]
+  ]
+ },
+ "401910217": {
+  "date": "2026-12-29",
+  "points": [
+   [
+    "3064514",
+    "Julius Randle",
+    "BKN",
+    "POR",
+    -0.0601,
+    "under",
+    false,
+    21.5,
+    -114,
+    "fanduel"
+   ],
+   [
+    "4397688",
+    "Trey Murphy III",
+    "BKN",
+    "POR",
+    -0.1118,
+    "under",
+    false,
+    15.5,
+    -120,
+    "fanduel"
+   ],
+   [
+    "5101761",
+    "Mikel Brown Jr.",
+    "BKN",
+    "POR",
+    -0.0599,
+    "under",
+    false,
+    16.5,
+    -108,
+    "caesars"
+   ],
+   [
+    "5107173",
+    "Danny Wolf",
+    "BKN",
+    "POR",
+    -0.0678,
+    "under",
+    false,
+    7.5,
+    -102,
+    "fanduel"
+   ],
+   [
+    "5175643",
+    "Egor Demin",
+    "BKN",
+    "POR",
+    -0.1035,
+    "under",
+    false,
+    9.5,
+    -114,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "4279888",
+    "Ja Morant",
+    "POR",
+    "BKN",
+    0.0865,
+    "over",
+    false,
+    1.5,
+    109,
+    "novig"
+   ],
+   [
+    "4397688",
+    "Trey Murphy III",
+    "BKN",
+    "POR",
+    -0.1231,
+    "under",
+    true,
+    2.5,
+    -143,
+    "caesars"
+   ],
+   [
+    "5101761",
+    "Mikel Brown Jr.",
+    "BKN",
+    "POR",
+    -0.116,
+    "under",
+    false,
+    2.5,
+    -114,
+    "fanduel"
+   ],
+   [
+    "5105565",
+    "Donovan Clingan",
+    "POR",
+    "BKN",
+    -0.1402,
+    "under",
+    true,
+    0.5,
+    118,
+    "fanduel"
+   ],
+   [
+    "5175643",
+    "Egor Demin",
+    "BKN",
+    "POR",
+    -0.1444,
+    "under",
+    true,
+    1.5,
+    120,
+    "caesars"
+   ],
+   [
+    "6606",
+    "Damian Lillard",
+    "POR",
+    "BKN",
+    0.1116,
+    "over",
+    false,
+    2.5,
+    -120,
+    "fanatics"
+   ]
+  ]
+ },
+ "401910218": {
+  "date": "2026-12-29",
+  "points": [],
+  "threes": []
+ },
+ "401910219": {
+  "date": "2026-12-29",
+  "points": [],
+  "threes": []
+ },
  "401937079": {
   "date": "2026-12-08",
   "points": [
