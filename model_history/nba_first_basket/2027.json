@@ -41778,9 +41778,9 @@
    ],
    "4277905": [
     "Trae Young",
-    0.084,
+    0.087,
     1200,
-    false,
+    true,
     "bet365"
    ],
    "4395625": [
@@ -41804,6 +41804,13 @@
     false,
     "bet365"
    ],
+   "4845374": [
+    "Bub Carrington",
+    0.093,
+    null,
+    false,
+    null
+   ],
    "5093267": [
     "Collin Murray-Boyles",
     0.127,
@@ -41813,31 +41820,24 @@
    ],
    "5104155": [
     "Bilal Coulibaly",
-    0.099,
+    0.1,
     1400,
     true,
     "bet365"
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.095,
+    0.097,
     750,
     false,
     "fanduel"
    ],
    "5160992": [
     "Alex Sarr",
-    0.094,
+    0.095,
     750,
     false,
     "bet365"
-   ],
-   "5174563": [
-    "Kyshawn George",
-    0.101,
-    900,
-    false,
-    "thescore"
    ]
   },
   "tip_home": 0.523
@@ -43017,7 +43017,7 @@
   "players": {
    "4277905": [
     "Trae Young",
-    0.071,
+    0.073,
     null,
     false,
     null
@@ -43043,6 +43043,13 @@
     false,
     null
    ],
+   "4845374": [
+    "Bub Carrington",
+    0.079,
+    null,
+    false,
+    null
+   ],
    "5037871": [
     "Dylan Harper",
     0.095,
@@ -43052,7 +43059,7 @@
    ],
    "5104155": [
     "Bilal Coulibaly",
-    0.083,
+    0.084,
     null,
     false,
     null
@@ -43066,21 +43073,14 @@
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.08,
+    0.082,
     null,
     false,
     null
    ],
    "5160992": [
     "Alex Sarr",
-    0.079,
-    null,
-    false,
-    null
-   ],
-   "5174563": [
-    "Kyshawn George",
-    0.085,
+    0.08,
     null,
     false,
     null
