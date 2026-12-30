@@ -26091,7 +26091,7 @@
    },
    {
     "id": "3136195",
-    "lead": 0.082,
+    "lead": 0.0819,
     "name": "Karl-Anthony Towns",
     "proj": 37.5,
     "team": "NY"
@@ -26119,7 +26119,7 @@
    },
    {
     "id": "4395625",
-    "lead": 0.0205,
+    "lead": 0.0204,
     "name": "RJ Barrett",
     "proj": 30.3,
     "team": "TOR"
@@ -26160,18 +26160,18 @@
     "team": "TOR"
    },
    {
+    "id": "4251",
+    "lead": 0.0088,
+    "name": "Paul George",
+    "proj": 28.3,
+    "team": "BOS"
+   },
+   {
     "id": "5175737",
     "lead": 0.0085,
     "name": "Yaxel Lendeborg",
     "proj": 28.0,
     "team": "GS"
-   },
-   {
-    "id": "4251",
-    "lead": 0.0084,
-    "name": "Paul George",
-    "proj": 28.2,
-    "team": "BOS"
    },
    {
     "id": "4278104",
@@ -26196,7 +26196,7 @@
    },
    {
     "id": "5174563",
-    "lead": 0.0043,
+    "lead": 0.0042,
     "name": "Kyshawn George",
     "proj": 25.6,
     "team": "WSH"
@@ -26251,18 +26251,18 @@
     "team": "CHI"
    },
    {
-    "id": "5107199",
-    "lead": 0.0016,
-    "name": "Daniss Jenkins",
-    "proj": 24.6,
-    "team": "DET"
-   },
-   {
     "id": "2595516",
     "lead": 0.0016,
     "name": "Norman Powell",
     "proj": 23.6,
     "team": "CHI"
+   },
+   {
+    "id": "5107199",
+    "lead": 0.0015,
+    "name": "Daniss Jenkins",
+    "proj": 24.6,
+    "team": "DET"
    },
    {
     "id": "5093267",
