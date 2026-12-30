@@ -55838,8 +55838,8 @@
     "over",
     false,
     16.5,
-    107,
-    "novig"
+    102,
+    "pinnacle"
    ],
    [
     "4433621",
@@ -55862,8 +55862,8 @@
     "over",
     false,
     9.5,
-    101,
-    "novig"
+    104,
+    "4cx"
    ],
    [
     "5144091",
@@ -55875,7 +55875,7 @@
     false,
     15.5,
     -114,
-    "fanduel"
+    "novig"
    ]
   ],
   "threes": [
@@ -55888,8 +55888,8 @@
     "under",
     true,
     2.5,
-    -135,
-    "prophetx"
+    -142,
+    "pinnacle"
    ],
    [
     "4395702",
@@ -55900,8 +55900,8 @@
     "over",
     false,
     3.5,
-    134,
-    "novig"
+    130,
+    "4cx"
    ],
    [
     "4437244",
@@ -55924,8 +55924,8 @@
     "over",
     false,
     2.5,
-    135,
-    "4cx"
+    134,
+    "novig"
    ],
    [
     "5144091",
@@ -55957,6 +55957,18 @@
     "novig"
    ],
    [
+    "4845374",
+    "Bub Carrington",
+    "WSH",
+    "TOR",
+    -0.0526,
+    "under",
+    false,
+    7.5,
+    102,
+    "draftkings"
+   ],
+   [
     "5104155",
     "Bilal Coulibaly",
     "WSH",
@@ -55965,7 +55977,7 @@
     "over",
     false,
     8.5,
-    -112,
+    -107,
     "novig"
    ],
    [
@@ -55977,23 +55989,23 @@
     "over",
     false,
     19.5,
-    -115,
-    "betmgm"
-   ],
-   [
-    "6609",
-    "Khris Middleton",
-    "WSH",
-    "TOR",
-    0.1039,
-    "over",
-    false,
-    5.5,
-    -134,
-    "4cx"
+    -111,
+    "prophetx"
    ]
   ],
   "threes": [
+   [
+    "4845374",
+    "Bub Carrington",
+    "WSH",
+    "TOR",
+    -0.0724,
+    "under",
+    false,
+    1.5,
+    -104,
+    "draftkings"
+   ],
    [
     "5104155",
     "Bilal Coulibaly",
@@ -56003,7 +56015,7 @@
     "over",
     false,
     0.5,
-    -196,
+    -195,
     "4cx"
    ],
    [
@@ -56032,7 +56044,7 @@
     "under",
     false,
     19.5,
-    -114,
+    -118,
     "fanduel"
    ],
    [
@@ -56044,7 +56056,7 @@
     "under",
     true,
     11.5,
-    -121,
+    -119,
     "draftkings"
    ],
    [
@@ -56068,8 +56080,8 @@
     "under",
     true,
     10.5,
-    -112,
-    "novig"
+    -104,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -56214,8 +56226,8 @@
     "under",
     false,
     11.5,
-    -103,
-    "novig"
+    -104,
+    "caesars"
    ],
    [
     "4433627",
@@ -56269,7 +56281,7 @@
     "under",
     false,
     4.5,
-    -107,
+    -101,
     "4cx"
    ]
   ],
@@ -56283,7 +56295,7 @@
     "under",
     true,
     0.5,
-    140,
+    137,
     "novig"
    ],
    [
