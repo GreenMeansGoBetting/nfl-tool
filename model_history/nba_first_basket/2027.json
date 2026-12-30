@@ -42132,19 +42132,12 @@
     false,
     null
    ],
-   "2991230": [
-    "Fred VanVleet",
-    0.086,
-    null,
-    false,
-    null
-   ],
-   "3202": [
-    "Kevin Durant",
-    0.12,
-    650,
-    false,
-    "fanduel"
+   "2990992": [
+    "Marcus Smart",
+    0.099,
+    1100,
+    true,
+    "bet365"
    ],
    "4397886": [
     "Charles Bassey",
@@ -42155,14 +42148,21 @@
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.085,
+    0.09,
     950,
     false,
     "bet365"
    ],
+   "4433192": [
+    "Tari Eason",
+    0.088,
+    null,
+    false,
+    null
+   ],
    "4684740": [
     "Amen Thompson",
-    0.106,
+    0.113,
     950,
     true,
     "draftkings"
@@ -42176,7 +42176,7 @@
    ],
    "4871144": [
     "Alperen Sengun",
-    0.102,
+    0.108,
     650,
     false,
     "bet365"
@@ -43371,9 +43371,9 @@
    ]
   ],
   "players": {
-   "2991230": [
-    "Fred VanVleet",
-    0.09,
+   "2990992": [
+    "Marcus Smart",
+    0.104,
     null,
     false,
     null
@@ -43381,13 +43381,6 @@
    "3138160": [
     "Caleb Martin",
     0.069,
-    null,
-    false,
-    null
-   ],
-   "3202": [
-    "Kevin Durant",
-    0.127,
     null,
     false,
     null
@@ -43408,21 +43401,28 @@
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.09,
+    0.095,
+    null,
+    false,
+    null
+   ],
+   "4433192": [
+    "Tari Eason",
+    0.093,
     null,
     false,
     null
    ],
    "4684740": [
     "Amen Thompson",
-    0.111,
+    0.119,
     null,
     false,
     null
    ],
    "4871144": [
     "Alperen Sengun",
-    0.107,
+    0.114,
     null,
     false,
     null
