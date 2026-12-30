@@ -41978,7 +41978,7 @@
  "401910224": {
   "away": "NY",
   "date": "2026-12-30",
-  "first_home": 0.505,
+  "first_home": 0.489,
   "home": "UTAH",
   "jumpers": [
    [
@@ -41986,83 +41986,83 @@
     "Karl-Anthony Towns"
    ],
    [
-    "3102530",
-    "Jusuf Nurkic"
+    "4397077",
+    "Jaxson Hayes"
    ]
   ],
   "players": {
    "3062679": [
     "Josh Hart",
-    0.062,
-    null,
-    false,
-    null
-   ],
-   "3102530": [
-    "Jusuf Nurkic",
-    0.072,
+    0.064,
     null,
     false,
     null
    ],
    "3136195": [
     "Karl-Anthony Towns",
-    0.102,
+    0.105,
     null,
     false,
     null
    ],
    "3147657": [
     "Mikal Bridges",
-    0.097,
+    0.1,
     null,
     false,
     null
    ],
    "3934672": [
     "Jalen Brunson",
-    0.117,
+    0.121,
     null,
     false,
     null
    ],
    "3934719": [
     "OG Anunoby",
-    0.097,
+    0.1,
     null,
     false,
     null
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.123,
+    0.12,
     null,
     false,
     null
    ],
    "4277961": [
     "Jaren Jackson Jr.",
-    0.096,
+    0.094,
+    null,
+    false,
+    null
+   ],
+   "4397077": [
+    "Jaxson Hayes",
+    0.067,
     null,
     false,
     null
    ],
    "4433627": [
     "Keyonte George",
-    0.103,
+    0.1,
     null,
     false,
     null
    ],
    "4873138": [
     "Ace Bailey",
-    0.091,
+    0.088,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.514
+  "tip_home": 0.467
  },
  "401910225": {
   "away": "HOU",
