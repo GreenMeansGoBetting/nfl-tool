@@ -55810,19 +55810,19 @@
     "Duncan Robinson",
     "DET",
     "NO",
-    -0.0531,
+    -0.0612,
     "under",
     false,
     14.5,
-    -102,
-    "fanduel"
+    -105,
+    "novig"
    ],
    [
     "4278562",
     "Paul Reed",
     "DET",
     "NO",
-    0.0712,
+    0.0887,
     "over",
     false,
     11.5,
@@ -55838,15 +55838,15 @@
     "over",
     false,
     16.5,
-    104,
-    "prophetx"
+    107,
+    "novig"
    ],
    [
     "4433621",
     "Jalen Duren",
     "DET",
     "NO",
-    0.0698,
+    0.0921,
     "over",
     false,
     11.5,
@@ -55858,12 +55858,12 @@
     "Derik Queen",
     "NO",
     "DET",
-    0.0727,
+    0.0691,
     "over",
     false,
     9.5,
-    104,
-    "4cx"
+    105,
+    "novig"
    ],
    [
     "5144091",
@@ -55875,7 +55875,7 @@
     false,
     15.5,
     -114,
-    "novig"
+    "fanduel"
    ]
   ],
   "threes": [
@@ -55884,12 +55884,12 @@
     "Michael Porter Jr.",
     "NO",
     "DET",
-    -0.149,
+    -0.1505,
     "under",
     true,
     2.5,
-    -142,
-    "pinnacle"
+    -133,
+    "prophetx"
    ],
    [
     "4395702",
@@ -55900,8 +55900,8 @@
     "over",
     false,
     3.5,
-    133,
-    "prophetx"
+    131,
+    "novig"
    ],
    [
     "4437244",
@@ -55924,7 +55924,7 @@
     "over",
     false,
     2.5,
-    134,
+    137,
     "novig"
    ],
    [
@@ -55936,8 +55936,8 @@
     "under",
     true,
     1.5,
-    -200,
-    "novig"
+    -185,
+    "betmgm"
    ]
   ]
  },
@@ -55949,11 +55949,11 @@
     "Jakob Poeltl",
     "TOR",
     "WSH",
-    0.0673,
+    0.0603,
     "over",
     false,
     12.5,
-    -105,
+    105,
     "novig"
    ],
    [
@@ -55964,20 +55964,20 @@
     -0.0526,
     "under",
     false,
-    7.5,
-    102,
-    "draftkings"
+    8.5,
+    -118,
+    "fanduel"
    ],
    [
     "5104155",
     "Bilal Coulibaly",
     "WSH",
     "TOR",
-    0.0866,
+    0.0923,
     "over",
     false,
     8.5,
-    -107,
+    -103,
     "novig"
    ],
    [
@@ -55985,11 +55985,11 @@
     "AJ Dybantsa",
     "WSH",
     "TOR",
-    0.0642,
+    0.0656,
     "over",
     false,
     19.5,
-    -112,
+    -109,
     "novig"
    ],
    [
@@ -55997,11 +55997,11 @@
     "Khris Middleton",
     "WSH",
     "TOR",
-    0.1039,
+    0.1094,
     "over",
     false,
     5.5,
-    -146,
+    106,
     "4cx"
    ]
   ],
@@ -56016,14 +56016,14 @@
     false,
     1.5,
     103,
-    "novig"
+    "prophetx"
    ],
    [
     "5104155",
     "Bilal Coulibaly",
     "WSH",
     "TOR",
-    0.1026,
+    0.1163,
     "over",
     false,
     0.5,
@@ -56035,11 +56035,11 @@
     "Alex Sarr",
     "WSH",
     "TOR",
-    0.1611,
+    0.1099,
     "over",
-    true,
+    false,
     1.5,
-    105,
+    107,
     "novig"
    ],
    [
@@ -56047,11 +56047,11 @@
     "Khris Middleton",
     "WSH",
     "TOR",
-    0.093,
+    0.1047,
     "over",
     false,
     0.5,
-    -151,
+    -135,
     "4cx"
    ]
   ]
@@ -56069,7 +56069,7 @@
     false,
     19.5,
     -125,
-    "fanduel"
+    "betmgm"
    ],
    [
     "4395626",
@@ -56080,7 +56080,7 @@
     "under",
     true,
     10.5,
-    -102,
+    100,
     "fanduel"
    ],
    [
@@ -56092,7 +56092,7 @@
     "over",
     false,
     5.5,
-    -119,
+    -116,
     "novig"
    ],
    [
@@ -56114,19 +56114,19 @@
     "Jayson Tatum",
     "BOS",
     "CHI",
-    -0.1626,
+    -0.1651,
     "under",
     true,
-    2.5,
-    133,
-    "caesars"
+    3.5,
+    -171,
+    "draftkings"
    ],
    [
     "4251",
     "Paul George",
     "BOS",
     "CHI",
-    -0.1748,
+    -0.1762,
     "under",
     true,
     2.5,
@@ -56138,7 +56138,7 @@
     "Isaac Okoro",
     "CHI",
     "BOS",
-    0.1456,
+    0.1436,
     "over",
     true,
     1.5,
@@ -56150,12 +56150,12 @@
     "Matas Buzelis",
     "CHI",
     "BOS",
-    0.1109,
+    0.1079,
     "over",
     false,
     1.5,
-    -155,
-    "novig"
+    -156,
+    "4cx"
    ]
   ]
  },
@@ -56170,9 +56170,9 @@
     0.0811,
     "over",
     false,
-    26.5,
-    -103,
-    "novig"
+    27.5,
+    -118,
+    "fanduel"
    ],
    [
     "5124612",
@@ -56183,8 +56183,8 @@
     "over",
     false,
     14.5,
-    -114,
-    "4cx"
+    -106,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -56193,23 +56193,23 @@
     "LeBron James",
     "PHI",
     "PHX",
-    -0.0954,
+    -0.0971,
     "under",
     false,
     1.5,
-    -107,
-    "novig"
+    -154,
+    "prophetx"
    ],
    [
     "3917376",
     "Jaylen Brown",
     "PHI",
     "PHX",
-    -0.1014,
+    -0.1024,
     "under",
     false,
     1.5,
-    -168,
+    -158,
     "novig"
    ],
    [
@@ -56221,7 +56221,7 @@
     "over",
     false,
     2.5,
-    109,
+    101,
     "novig"
    ],
    [
@@ -56229,11 +56229,11 @@
     "Ryan Dunn",
     "PHX",
     "PHI",
-    -0.1909,
+    -0.1904,
     "under",
     true,
     0.5,
-    111,
+    108,
     "draftkings"
    ]
   ]
@@ -56276,7 +56276,7 @@
     "under",
     false,
     2.5,
-    -116,
+    -114,
     "novig"
    ],
    [
@@ -56284,7 +56284,7 @@
     "Ace Bailey",
     "UTAH",
     "NY",
-    0.0629,
+    0.062,
     "over",
     false,
     1.5,
@@ -56295,33 +56295,8 @@
  },
  "401910225": {
   "date": "2026-12-30",
-  "points": [
-   [
-    "3213",
-    "Al Horford",
-    "GS",
-    "HOU",
-    -0.0767,
-    "under",
-    false,
-    4.5,
-    -107,
-    "4cx"
-   ]
-  ],
+  "points": [],
   "threes": [
-   [
-    "3213",
-    "Al Horford",
-    "GS",
-    "HOU",
-    -0.1398,
-    "under",
-    true,
-    0.5,
-    140,
-    "novig"
-   ],
    [
     "4397040",
     "Brandon Williams",
@@ -56331,8 +56306,8 @@
     "under",
     false,
     1.5,
-    -199,
-    "draftkings"
+    -214,
+    "novig"
    ],
    [
     "4709138",
@@ -56343,7 +56318,7 @@
     "under",
     false,
     2.5,
-    -112,
+    -105,
     "novig"
    ]
   ]
