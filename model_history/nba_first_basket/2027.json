@@ -41771,7 +41771,7 @@
   "players": {
    "3134908": [
     "Jakob Poeltl",
-    0.09,
+    0.087,
     700,
     false,
     "fanduel"
@@ -41785,21 +41785,21 @@
    ],
    "4395625": [
     "RJ Barrett",
-    0.104,
+    0.102,
     690,
     false,
     "draftkings"
    ],
-   "4395724": [
-    "Immanuel Quickley",
-    0.079,
-    750,
+   "4432241": [
+    "Jamal Shead",
+    0.093,
+    null,
     false,
-    "bet365"
+    null
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.088,
+    0.086,
     1100,
     false,
     "bet365"
@@ -41813,7 +41813,7 @@
    ],
    "5093267": [
     "Collin Murray-Boyles",
-    0.127,
+    0.12,
     650,
     false,
     "fanduel"
@@ -43202,7 +43202,7 @@
    ],
    "3134908": [
     "Jakob Poeltl",
-    0.087,
+    0.084,
     null,
     false,
     null
@@ -43230,28 +43230,28 @@
    ],
    "4395625": [
     "RJ Barrett",
-    0.1,
+    0.098,
     null,
     false,
     null
    ],
-   "4395724": [
-    "Immanuel Quickley",
-    0.076,
+   "4432241": [
+    "Jamal Shead",
+    0.089,
     null,
     false,
     null
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.084,
+    0.082,
     null,
     false,
     null
    ],
    "5093267": [
     "Collin Murray-Boyles",
-    0.122,
+    0.115,
     null,
     false,
     null
