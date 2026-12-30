@@ -26063,42 +26063,42 @@
   "board": [
    {
     "id": "4065648",
-    "lead": 0.2975,
+    "lead": 0.2983,
     "name": "Jayson Tatum",
     "proj": 45.3,
     "team": "BOS"
    },
    {
     "id": "4871144",
-    "lead": 0.1893,
+    "lead": 0.1867,
     "name": "Alperen Sengun",
-    "proj": 41.3,
+    "proj": 41.2,
     "team": "HOU"
    },
    {
     "id": "3136193",
-    "lead": 0.0985,
+    "lead": 0.0991,
     "name": "Devin Booker",
     "proj": 37.4,
     "team": "PHX"
    },
    {
     "id": "3136195",
-    "lead": 0.0962,
+    "lead": 0.0964,
     "name": "Karl-Anthony Towns",
     "proj": 37.5,
     "team": "NY"
    },
    {
     "id": "3934672",
-    "lead": 0.0907,
+    "lead": 0.0912,
     "name": "Jalen Brunson",
     "proj": 36.7,
     "team": "NY"
    },
    {
     "id": "4431678",
-    "lead": 0.0375,
+    "lead": 0.0376,
     "name": "Tyrese Maxey",
     "proj": 32.2,
     "team": "PHI"
@@ -26112,7 +26112,7 @@
    },
    {
     "id": "4395628",
-    "lead": 0.0204,
+    "lead": 0.0206,
     "name": "Zion Williamson",
     "proj": 30.5,
     "team": "NO"
@@ -26154,9 +26154,9 @@
    },
    {
     "id": "5175737",
-    "lead": 0.0086,
+    "lead": 0.0084,
     "name": "Yaxel Lendeborg",
-    "proj": 27.9,
+    "proj": 27.8,
     "team": "GS"
    },
    {
@@ -26182,7 +26182,7 @@
    },
    {
     "id": "4684740",
-    "lead": 0.0062,
+    "lead": 0.0064,
     "name": "Amen Thompson",
     "proj": 26.5,
     "team": "HOU"
@@ -26196,9 +26196,9 @@
    },
    {
     "id": "4709138",
-    "lead": 0.0047,
+    "lead": 0.0046,
     "name": "Brandin Podziemski",
-    "proj": 25.8,
+    "proj": 25.7,
     "team": "GS"
    },
    {
@@ -26210,7 +26210,7 @@
    },
    {
     "id": "4871145",
-    "lead": 0.0027,
+    "lead": 0.0028,
     "name": "Josh Giddey",
     "proj": 25.1,
     "team": "CHI"
@@ -26272,18 +26272,18 @@
     "team": "TOR"
    },
    {
-    "id": "4432639",
-    "lead": 0.0013,
-    "name": "Jabari Smith Jr.",
-    "proj": 22.6,
-    "team": "HOU"
-   },
-   {
     "id": "5124612",
     "lead": 0.0013,
     "name": "VJ Edgecombe",
     "proj": 22.5,
     "team": "PHI"
+   },
+   {
+    "id": "4432639",
+    "lead": 0.0013,
+    "name": "Jabari Smith Jr.",
+    "proj": 22.5,
+    "team": "HOU"
    },
    {
     "id": "3147657",
@@ -26294,7 +26294,7 @@
    },
    {
     "id": "4397424",
-    "lead": 0.0011,
+    "lead": 0.0012,
     "name": "Neemias Queta",
     "proj": 22.4,
     "team": "BOS"
@@ -26377,6 +26377,13 @@
     "team": "NO"
    },
    {
+    "id": "3914044",
+    "lead": 0.0002,
+    "name": "Landry Shamet",
+    "proj": 17.4,
+    "team": "NY"
+   },
+   {
     "id": "4277961",
     "lead": 0.0001,
     "name": "Jaren Jackson Jr.",
@@ -26389,13 +26396,6 @@
     "name": "Dejounte Murray",
     "proj": 19.0,
     "team": "PHX"
-   },
-   {
-    "id": "3914044",
-    "lead": 0.0001,
-    "name": "Landry Shamet",
-    "proj": 17.4,
-    "team": "NY"
    },
    {
     "id": "4437244",
@@ -26436,7 +26436,7 @@
     "id": "4397040",
     "lead": 0.0,
     "name": "Brandon Williams",
-    "proj": 16.5,
+    "proj": 16.4,
     "team": "GS"
    },
    {
