@@ -42067,7 +42067,7 @@
  "401910225": {
   "away": "HOU",
   "date": "2026-12-30",
-  "first_home": 0.412,
+  "first_home": 0.484,
   "home": "GS",
   "jumpers": [
    [
@@ -42075,83 +42075,83 @@
     "Alperen Sengun"
    ],
    [
-    "6589",
-    "Draymond Green"
+    "4397886",
+    "Charles Bassey"
    ]
   ],
   "players": {
    "2991230": [
     "Fred VanVleet",
-    0.092,
+    0.081,
     null,
     false,
     null
    ],
    "3202": [
     "Kevin Durant",
-    0.137,
+    0.121,
     null,
     false,
     null
    ],
-   "3975": [
-    "Stephen Curry",
-    0.092,
+   "4397886": [
+    "Charles Bassey",
+    0.095,
     null,
     false,
     null
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.097,
+    0.086,
     null,
     false,
     null
    ],
    "4684740": [
     "Amen Thompson",
-    0.121,
+    0.106,
     null,
     false,
     null
    ],
    "4709138": [
     "Brandin Podziemski",
-    0.093,
+    0.112,
     null,
     false,
     null
    ],
    "4871144": [
     "Alperen Sengun",
-    0.116,
+    0.102,
     null,
     false,
     null
    ],
    "4997536": [
     "Gui Santos",
-    0.074,
+    0.089,
     null,
     false,
     null
    ],
    "5175737": [
     "Yaxel Lendeborg",
-    0.073,
+    0.09,
     null,
     false,
     null
    ],
    "6589": [
     "Draymond Green",
-    0.065,
+    0.078,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.236
+  "tip_home": 0.451
  },
  "401910226": {
   "away": "SA",
