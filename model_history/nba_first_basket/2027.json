@@ -41696,21 +41696,14 @@
    ],
    "4277813": [
     "Herbert Jones",
-    0.079,
+    0.082,
     950,
     false,
     "fanduel"
    ],
-   "4278104": [
-    "Michael Porter Jr.",
-    0.093,
-    800,
-    false,
-    "bet365"
-   ],
    "4395628": [
     "Zion Williamson",
-    0.1,
+    0.105,
     600,
     false,
     "fanduel"
@@ -41724,7 +41717,7 @@
    ],
    "4437244": [
     "Jalen Green",
-    0.104,
+    0.108,
     900,
     false,
     "bet365"
@@ -41736,6 +41729,13 @@
     false,
     "draftkings"
    ],
+   "5061589": [
+    "Yves Missi",
+    0.077,
+    null,
+    false,
+    null
+   ],
    "5107199": [
     "Daniss Jenkins",
     0.092,
@@ -41745,7 +41745,7 @@
    ],
    "5144091": [
     "Jeremiah Fears",
-    0.09,
+    0.094,
     800,
     false,
     "bet365"
@@ -42310,13 +42310,6 @@
     false,
     null
    ],
-   "3134907": [
-    "Kyle Kuzma",
-    0.085,
-    null,
-    false,
-    null
-   ],
    "4278039": [
     "Nickeil Alexander-Walker",
     0.096,
@@ -42326,7 +42319,14 @@
    ],
    "4395725": [
     "Tyler Herro",
-    0.126,
+    0.124,
+    null,
+    false,
+    null
+   ],
+   "4397233": [
+    "Pete Nance",
+    0.079,
     null,
     false,
     null
@@ -42334,13 +42334,6 @@
    "4431680": [
     "Onyeka Okongwu",
     0.077,
-    null,
-    false,
-    null
-   ],
-   "4591725": [
-    "Ryan Rollins",
-    0.089,
     null,
     false,
     null
@@ -42354,14 +42347,14 @@
    ],
    "5082206": [
     "Brayden Burries",
-    0.121,
+    0.12,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.107,
+    0.109,
     null,
     false,
     null
@@ -42369,6 +42362,13 @@
    "5149077": [
     "Kingston Flemings",
     0.086,
+    null,
+    false,
+    null
+   ],
+   "5164559": [
+    "Nate Ament",
+    0.098,
     null,
     false,
     null
@@ -42771,21 +42771,14 @@
    ],
    "4277813": [
     "Herbert Jones",
-    0.068,
-    null,
-    false,
-    null
-   ],
-   "4278104": [
-    "Michael Porter Jr.",
-    0.08,
+    0.07,
     null,
     false,
     null
    ],
    "4395628": [
     "Zion Williamson",
-    0.086,
+    0.09,
     null,
     false,
     null
@@ -42799,7 +42792,7 @@
    ],
    "4437244": [
     "Jalen Green",
-    0.09,
+    0.093,
     null,
     false,
     null
@@ -42811,9 +42804,16 @@
     false,
     null
    ],
+   "5061589": [
+    "Yves Missi",
+    0.067,
+    null,
+    false,
+    null
+   ],
    "5144091": [
     "Jeremiah Fears",
-    0.077,
+    0.081,
     null,
     false,
     null
@@ -43289,13 +43289,6 @@
     false,
     null
    ],
-   "3134907": [
-    "Kyle Kuzma",
-    0.084,
-    null,
-    false,
-    null
-   ],
    "3912848": [
     "Dean Wade",
     0.067,
@@ -43312,7 +43305,14 @@
    ],
    "4395725": [
     "Tyler Herro",
-    0.124,
+    0.123,
+    null,
+    false,
+    null
+   ],
+   "4397233": [
+    "Pete Nance",
+    0.078,
     null,
     false,
     null
@@ -43324,23 +43324,16 @@
     false,
     null
    ],
-   "4591725": [
-    "Ryan Rollins",
-    0.088,
-    null,
-    false,
-    null
-   ],
    "5082206": [
     "Brayden Burries",
-    0.12,
+    0.118,
     null,
     false,
     null
    ],
    "5105623": [
     "Kel'el Ware",
-    0.106,
+    0.107,
     null,
     false,
     null
@@ -43348,6 +43341,13 @@
    "5124612": [
     "VJ Edgecombe",
     0.074,
+    null,
+    false,
+    null
+   ],
+   "5164559": [
+    "Nate Ament",
+    0.097,
     null,
     false,
     null
