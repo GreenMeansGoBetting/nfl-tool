@@ -41197,6 +41197,13 @@
     false,
     "bet365"
    ],
+   "4433083": [
+    "Cam Spencer",
+    0.078,
+    1000,
+    false,
+    "fanduel"
+   ],
    "4592479": [
     "Julian Champagnie",
     0.12,
@@ -41204,16 +41211,9 @@
     true,
     "bet365"
    ],
-   "4594326": [
-    "Kris Murray",
-    0.056,
-    null,
-    false,
-    null
-   ],
    "4600663": [
     "Zach Edey",
-    0.078,
+    0.073,
     950,
     false,
     "fanduel"
@@ -41227,7 +41227,7 @@
    ],
    "4903027": [
     "Cedric Coward",
-    0.09,
+    0.084,
     850,
     false,
     "draftkings"
@@ -41241,7 +41241,7 @@
    ],
    "5041935": [
     "Cameron Boozer",
-    0.093,
+    0.087,
     900,
     false,
     "fanduel"
@@ -41255,7 +41255,7 @@
    ],
    "5112087": [
     "Jaylen Wells",
-    0.07,
+    0.065,
     1300,
     false,
     "fanduel"
