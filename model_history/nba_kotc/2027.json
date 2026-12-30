@@ -26063,49 +26063,49 @@
   "board": [
    {
     "id": "4065648",
-    "lead": 0.2745,
+    "lead": 0.274,
     "name": "Jayson Tatum",
     "proj": 45.4,
     "team": "BOS"
    },
    {
     "id": "4871144",
-    "lead": 0.1592,
+    "lead": 0.1587,
     "name": "Alperen Sengun",
     "proj": 41.3,
     "team": "HOU"
    },
    {
     "id": "3059318",
-    "lead": 0.0931,
+    "lead": 0.0929,
     "name": "Joel Embiid",
     "proj": 37.9,
     "team": "PHI"
    },
    {
     "id": "3136193",
-    "lead": 0.0878,
+    "lead": 0.0875,
     "name": "Devin Booker",
     "proj": 37.7,
     "team": "PHX"
    },
    {
     "id": "3136195",
-    "lead": 0.0823,
+    "lead": 0.0834,
     "name": "Karl-Anthony Towns",
-    "proj": 37.5,
+    "proj": 37.6,
     "team": "NY"
    },
    {
     "id": "3934672",
-    "lead": 0.0755,
+    "lead": 0.0769,
     "name": "Jalen Brunson",
-    "proj": 36.6,
+    "proj": 36.7,
     "team": "NY"
    },
    {
     "id": "4431678",
-    "lead": 0.0348,
+    "lead": 0.0346,
     "name": "Tyrese Maxey",
     "proj": 33.2,
     "team": "PHI"
@@ -26126,35 +26126,35 @@
    },
    {
     "id": "4395628",
-    "lead": 0.0174,
+    "lead": 0.0171,
     "name": "Zion Williamson",
     "proj": 30.5,
     "team": "NO"
    },
    {
     "id": "1966",
-    "lead": 0.0167,
+    "lead": 0.0165,
     "name": "LeBron James",
     "proj": 30.6,
     "team": "PHI"
    },
    {
-    "id": "4277905",
+    "id": "4433627",
     "lead": 0.0151,
+    "name": "Keyonte George",
+    "proj": 29.8,
+    "team": "UTAH"
+   },
+   {
+    "id": "4277905",
+    "lead": 0.015,
     "name": "Trae Young",
     "proj": 29.7,
     "team": "WSH"
    },
    {
-    "id": "4433627",
-    "lead": 0.0149,
-    "name": "Keyonte George",
-    "proj": 29.7,
-    "team": "UTAH"
-   },
-   {
     "id": "4395724",
-    "lead": 0.0134,
+    "lead": 0.0131,
     "name": "Immanuel Quickley",
     "proj": 29.8,
     "team": "TOR"
@@ -26182,7 +26182,7 @@
    },
    {
     "id": "4684742",
-    "lead": 0.0065,
+    "lead": 0.0064,
     "name": "Ausar Thompson",
     "proj": 27.1,
     "team": "DET"
@@ -26191,7 +26191,7 @@
     "id": "4066336",
     "lead": 0.0051,
     "name": "Lauri Markkanen",
-    "proj": 26.8,
+    "proj": 26.9,
     "team": "UTAH"
    },
    {
@@ -26223,18 +26223,18 @@
     "team": "WSH"
    },
    {
-    "id": "4066383",
-    "lead": 0.0026,
-    "name": "Miles Bridges",
-    "proj": 25.3,
-    "team": "PHX"
-   },
-   {
     "id": "4709138",
     "lead": 0.0025,
     "name": "Brandin Podziemski",
     "proj": 25.7,
     "team": "GS"
+   },
+   {
+    "id": "4066383",
+    "lead": 0.0025,
+    "name": "Miles Bridges",
+    "proj": 25.3,
+    "team": "PHX"
    },
    {
     "id": "3078576",
@@ -26272,18 +26272,18 @@
     "team": "TOR"
    },
    {
-    "id": "4397424",
-    "lead": 0.001,
-    "name": "Neemias Queta",
-    "proj": 22.5,
-    "team": "BOS"
-   },
-   {
     "id": "3147657",
     "lead": 0.0009,
     "name": "Mikal Bridges",
     "proj": 22.6,
     "team": "NY"
+   },
+   {
+    "id": "4397424",
+    "lead": 0.0009,
+    "name": "Neemias Queta",
+    "proj": 22.5,
+    "team": "BOS"
    },
    {
     "id": "3934719",
@@ -26338,7 +26338,7 @@
     "id": "4873138",
     "lead": 0.0003,
     "name": "Ace Bailey",
-    "proj": 21.2,
+    "proj": 21.3,
     "team": "UTAH"
    },
    {
