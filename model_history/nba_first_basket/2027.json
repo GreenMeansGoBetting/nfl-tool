@@ -41469,6 +41469,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "6606",
+   "team": "POR",
+   "tip": "POR"
+  },
   "tip_home": 0.675
  },
  "401910218": {
@@ -41557,6 +41562,11 @@
     true,
     "draftkings"
    ]
+  },
+  "result": {
+   "scorer": "4870562",
+   "team": "PHI",
+   "tip": "PHI"
   },
   "tip_home": 0.31
  },
@@ -41695,7 +41705,7 @@
    ],
    "4395628": [
     "Zion Williamson",
-    0.101,
+    0.1,
     null,
     false,
     null
@@ -41736,7 +41746,7 @@
     null
    ]
   },
-  "tip_home": 0.542
+  "tip_home": 0.543
  },
  "401910221": {
   "away": "WSH",
@@ -41914,12 +41924,12 @@
     null
    ]
   },
-  "tip_home": 0.613
+  "tip_home": 0.612
  },
  "401910223": {
   "away": "PHI",
   "date": "2026-12-30",
-  "first_home": 0.488,
+  "first_home": 0.485,
   "home": "PHX",
   "jumpers": [
    [
@@ -41948,7 +41958,7 @@
    ],
    "3136193": [
     "Devin Booker",
-    0.126,
+    0.125,
     null,
     false,
     null
@@ -41962,7 +41972,7 @@
    ],
    "3912848": [
     "Dean Wade",
-    0.076,
+    0.077,
     null,
     false,
     null
@@ -41976,34 +41986,34 @@
    ],
    "4278585": [
     "Collin Gillespie",
-    0.089,
+    0.088,
     null,
     false,
     null
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.119,
+    0.12,
     null,
     false,
     null
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.083,
+    0.084,
     null,
     false,
     null
    ],
    "5203685": [
     "Khaman Maluach",
-    0.065,
+    0.064,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.463
+  "tip_home": 0.454
  },
  "401910224": {
   "away": "NY",
@@ -42092,7 +42102,7 @@
     null
    ]
   },
-  "tip_home": 0.469
+  "tip_home": 0.47
  },
  "401910225": {
   "away": "HOU",
@@ -42359,7 +42369,7 @@
     null
    ]
   },
-  "tip_home": 0.347
+  "tip_home": 0.346
  },
  "401910228": {
   "away": "LAC",
@@ -42631,7 +42641,7 @@
  "401910231": {
   "away": "BKN",
   "date": "2026-12-31",
-  "first_home": 0.462,
+  "first_home": 0.461,
   "home": "SAC",
   "jumpers": [
    [
@@ -42653,56 +42663,56 @@
    ],
    "3064514": [
     "Julius Randle",
-    0.122,
+    0.121,
     null,
     false,
     null
    ],
    "3155942": [
     "Domantas Sabonis",
-    0.098,
+    0.101,
     null,
     false,
     null
    ],
    "4065732": [
     "De'Andre Hunter",
-    0.085,
+    0.084,
     null,
     false,
     null
    ],
    "4397688": [
     "Trey Murphy III",
-    0.114,
+    0.113,
     null,
     false,
     null
    ],
    "4431679": [
     "Precious Achiuwa",
-    0.079,
+    0.078,
     null,
     false,
     null
    ],
    "4432194": [
     "Day'Ron Sharpe",
-    0.089,
+    0.088,
     null,
     false,
     null
    ],
    "5101761": [
     "Mikel Brown Jr.",
-    0.113,
+    0.118,
     null,
     false,
     null
    ],
    "5107173": [
     "Danny Wolf",
-    0.079,
+    0.078,
     null,
     false,
     null
@@ -42715,7 +42725,7 @@
     null
    ]
   },
-  "tip_home": 0.385
+  "tip_home": 0.384
  },
  "401910232": {
   "away": "LAL",
@@ -42804,7 +42814,7 @@
     null
    ]
   },
-  "tip_home": 0.244
+  "tip_home": 0.243
  },
  "401910233": {
   "away": "MIA",
@@ -43160,7 +43170,7 @@
     null
    ]
   },
-  "tip_home": 0.403
+  "tip_home": 0.404
  },
  "401910237": {
   "away": "LAC",
@@ -43254,7 +43264,7 @@
  "401910238": {
   "away": "PHI",
   "date": "2027-01-01",
-  "first_home": 0.527,
+  "first_home": 0.524,
   "home": "MIL",
   "jumpers": [
    [
@@ -43283,14 +43293,14 @@
    ],
    "3134907": [
     "Kyle Kuzma",
-    0.082,
+    0.081,
     null,
     false,
     null
    ],
    "3912848": [
     "Dean Wade",
-    0.07,
+    0.071,
     null,
     false,
     null
@@ -43325,7 +43335,7 @@
    ],
    "5105623": [
     "Kel'el Ware",
-    0.103,
+    0.102,
     null,
     false,
     null
@@ -43338,7 +43348,7 @@
     null
    ]
   },
-  "tip_home": 0.582
+  "tip_home": 0.574
  },
  "401910239": {
   "away": "DAL",
