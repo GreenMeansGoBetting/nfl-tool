@@ -55825,8 +55825,8 @@
     0.0712,
     "over",
     false,
-    13.5,
-    116,
+    12.5,
+    -116,
     "novig"
    ],
    [
@@ -55849,9 +55849,9 @@
     0.0698,
     "over",
     false,
-    10.5,
-    -119,
-    "novig"
+    11.5,
+    100,
+    "caesars"
    ],
    [
     "4869780",
@@ -55862,7 +55862,7 @@
     "over",
     false,
     8.5,
-    -109,
+    -112,
     "novig"
    ],
    [
@@ -55888,8 +55888,8 @@
     "under",
     true,
     2.5,
-    -118,
-    "pinnacle"
+    -117,
+    "draftkings"
    ],
    [
     "4395702",
@@ -55912,8 +55912,8 @@
     "under",
     false,
     1.5,
-    -145,
-    "novig"
+    -150,
+    "caesars"
    ],
    [
     "5107199",
@@ -55924,7 +55924,7 @@
     "over",
     false,
     2.5,
-    146,
+    140,
     "novig"
    ],
    [
@@ -55936,8 +55936,8 @@
     "under",
     true,
     1.5,
-    -235,
-    "novig"
+    -231,
+    "draftkings"
    ]
   ]
  },
@@ -55953,8 +55953,8 @@
     "over",
     false,
     12.5,
-    103,
-    "novig"
+    -104,
+    "fanduel"
    ],
    [
     "5104155",
@@ -55965,7 +55965,7 @@
     "over",
     false,
     7.5,
-    -105,
+    -107,
     "novig"
    ],
    [
@@ -55979,6 +55979,18 @@
     19.5,
     103,
     "novig"
+   ],
+   [
+    "5144126",
+    "Will Riley",
+    "WSH",
+    "TOR",
+    0.1092,
+    "over",
+    false,
+    8.5,
+    -135,
+    "fliff"
    ]
   ],
   "threes": [
@@ -56024,6 +56036,18 @@
   "date": "2026-12-30",
   "points": [
    [
+    "2595516",
+    "Norman Powell",
+    "CHI",
+    "BOS",
+    -0.0966,
+    "under",
+    false,
+    19.5,
+    -109,
+    "caesars"
+   ],
+   [
     "4683689",
     "Jordan Walsh",
     "BOS",
@@ -56032,7 +56056,7 @@
     "over",
     false,
     5.5,
-    -105,
+    -103,
     "novig"
    ],
    [
@@ -56044,8 +56068,8 @@
     "under",
     true,
     10.5,
-    -110,
-    "caesars"
+    -105,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -56058,7 +56082,7 @@
     "under",
     true,
     2.5,
-    131,
+    135,
     "caesars"
    ],
    [
@@ -56070,8 +56094,20 @@
     "under",
     true,
     3.5,
-    -173,
-    "caesars"
+    -179,
+    "novig"
+   ],
+   [
+    "4432822",
+    "Isaac Okoro",
+    "CHI",
+    "BOS",
+    0.1456,
+    "over",
+    true,
+    1.5,
+    184,
+    "novig"
    ],
    [
     "4711294",
@@ -56089,8 +56125,69 @@
  },
  "401910223": {
   "date": "2026-12-30",
-  "points": [],
+  "points": [
+   [
+    "4431678",
+    "Tyrese Maxey",
+    "PHI",
+    "PHX",
+    0.0811,
+    "over",
+    false,
+    25.5,
+    -110,
+    "fanduel"
+   ],
+   [
+    "5124612",
+    "VJ Edgecombe",
+    "PHI",
+    "PHX",
+    0.0604,
+    "over",
+    false,
+    14.5,
+    101,
+    "4cx"
+   ]
+  ],
   "threes": [
+   [
+    "1966",
+    "LeBron James",
+    "PHI",
+    "PHX",
+    -0.0954,
+    "under",
+    false,
+    1.5,
+    -118,
+    "caesars"
+   ],
+   [
+    "3917376",
+    "Jaylen Brown",
+    "PHI",
+    "PHX",
+    -0.1014,
+    "under",
+    false,
+    1.5,
+    -200,
+    "caesars"
+   ],
+   [
+    "4431678",
+    "Tyrese Maxey",
+    "PHI",
+    "PHX",
+    0.0777,
+    "over",
+    false,
+    2.5,
+    105,
+    "novig"
+   ],
    [
     "4888725",
     "Ryan Dunn",
@@ -56117,8 +56214,8 @@
     "under",
     false,
     11.5,
-    -121,
-    "novig"
+    -110,
+    "caesars"
    ],
    [
     "4433627",
@@ -56128,9 +56225,9 @@
     -0.1221,
     "under",
     true,
-    18.5,
-    -122,
-    "caesars"
+    17.5,
+    107,
+    "novig"
    ]
   ],
   "threes": [
@@ -56143,8 +56240,8 @@
     "under",
     false,
     2.5,
-    -176,
-    "caesars"
+    -166,
+    "draftkings"
    ],
    [
     "4873138",
@@ -56173,8 +56270,8 @@
     "under",
     false,
     0.5,
-    174,
-    "fanduel"
+    176,
+    "novig"
    ],
    [
     "4709138",
@@ -56185,8 +56282,8 @@
     "under",
     false,
     2.5,
-    -132,
-    "fanduel"
+    -127,
+    "caesars"
    ]
   ]
  },

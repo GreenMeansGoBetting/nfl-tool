@@ -26063,35 +26063,35 @@
   "board": [
    {
     "id": "4065648",
-    "lead": 0.2767,
+    "lead": 0.2763,
     "name": "Jayson Tatum",
     "proj": 45.3,
     "team": "BOS"
    },
    {
     "id": "4871144",
-    "lead": 0.1726,
+    "lead": 0.1744,
     "name": "Alperen Sengun",
-    "proj": 41.2,
+    "proj": 41.3,
     "team": "HOU"
    },
    {
     "id": "3136195",
-    "lead": 0.0856,
+    "lead": 0.0852,
     "name": "Karl-Anthony Towns",
     "proj": 37.5,
     "team": "NY"
    },
    {
     "id": "3136193",
-    "lead": 0.0836,
+    "lead": 0.0835,
     "name": "Devin Booker",
     "proj": 37.4,
     "team": "PHX"
    },
    {
     "id": "3059318",
-    "lead": 0.0825,
+    "lead": 0.0822,
     "name": "Joel Embiid",
     "proj": 37.1,
     "team": "PHI"
@@ -26105,7 +26105,7 @@
    },
    {
     "id": "4431678",
-    "lead": 0.0279,
+    "lead": 0.0278,
     "name": "Tyrese Maxey",
     "proj": 32.2,
     "team": "PHI"
@@ -26147,7 +26147,7 @@
    },
    {
     "id": "4433627",
-    "lead": 0.0148,
+    "lead": 0.0147,
     "name": "Keyonte George",
     "proj": 29.8,
     "team": "UTAH"
@@ -26161,24 +26161,24 @@
    },
    {
     "id": "4278104",
-    "lead": 0.0082,
+    "lead": 0.0081,
     "name": "Michael Porter Jr.",
     "proj": 27.1,
     "team": "NO"
    },
    {
+    "id": "5175737",
+    "lead": 0.008,
+    "name": "Yaxel Lendeborg",
+    "proj": 27.9,
+    "team": "GS"
+   },
+   {
     "id": "4251",
-    "lead": 0.0078,
+    "lead": 0.0077,
     "name": "Paul George",
     "proj": 28.2,
     "team": "BOS"
-   },
-   {
-    "id": "5175737",
-    "lead": 0.0078,
-    "name": "Yaxel Lendeborg",
-    "proj": 27.8,
-    "team": "GS"
    },
    {
     "id": "4684740",
@@ -26224,9 +26224,9 @@
    },
    {
     "id": "4709138",
-    "lead": 0.0028,
+    "lead": 0.0027,
     "name": "Brandin Podziemski",
-    "proj": 25.7,
+    "proj": 25.8,
     "team": "GS"
    },
    {
@@ -26279,17 +26279,10 @@
     "team": "CHI"
    },
    {
-    "id": "5093267",
-    "lead": 0.0008,
-    "name": "Collin Murray-Boyles",
-    "proj": 22.7,
-    "team": "TOR"
-   },
-   {
     "id": "4432639",
     "lead": 0.0008,
     "name": "Jabari Smith Jr.",
-    "proj": 22.5,
+    "proj": 22.6,
     "team": "HOU"
    },
    {
@@ -26312,6 +26305,13 @@
     "name": "OG Anunoby",
     "proj": 23.0,
     "team": "NY"
+   },
+   {
+    "id": "5093267",
+    "lead": 0.0007,
+    "name": "Collin Murray-Boyles",
+    "proj": 22.7,
+    "team": "TOR"
    },
    {
     "id": "3134908",
@@ -26387,7 +26387,7 @@
     "id": "2991230",
     "lead": 0.0002,
     "name": "Fred VanVleet",
-    "proj": 18.0,
+    "proj": 18.1,
     "team": "HOU"
    },
    {
