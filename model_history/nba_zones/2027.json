@@ -56173,106 +56173,8 @@
  },
  "401910223": {
   "date": "2026-12-30",
-  "points": [
-   [
-    "4351851",
-    "Anfernee Simons",
-    "PHI",
-    "PHX",
-    0.0698,
-    "over",
-    false,
-    8.5,
-    -125,
-    "fanduel"
-   ],
-   [
-    "4431678",
-    "Tyrese Maxey",
-    "PHI",
-    "PHX",
-    0.0811,
-    "over",
-    false,
-    26.5,
-    -116,
-    "novig"
-   ],
-   [
-    "5124612",
-    "VJ Edgecombe",
-    "PHI",
-    "PHX",
-    0.0604,
-    "over",
-    false,
-    15.5,
-    -101,
-    "novig"
-   ]
-  ],
-  "threes": [
-   [
-    "1966",
-    "LeBron James",
-    "PHI",
-    "PHX",
-    -0.0971,
-    "under",
-    false,
-    1.5,
-    -150,
-    "circa"
-   ],
-   [
-    "3917376",
-    "Jaylen Brown",
-    "PHI",
-    "PHX",
-    -0.1024,
-    "under",
-    false,
-    1.5,
-    -136,
-    "draftkings"
-   ],
-   [
-    "4351851",
-    "Anfernee Simons",
-    "PHI",
-    "PHX",
-    0.0567,
-    "over",
-    false,
-    1.5,
-    -148,
-    "novig"
-   ],
-   [
-    "4431678",
-    "Tyrese Maxey",
-    "PHI",
-    "PHX",
-    0.0777,
-    "over",
-    false,
-    2.5,
-    -109,
-    "novig"
-   ],
-   [
-    "4888725",
-    "Ryan Dunn",
-    "PHX",
-    "PHI",
-    -0.1904,
-    "under",
-    true,
-    0.5,
-    112,
-    "draftkings"
-   ]
-  ]
+  "points": [],
+  "threes": []
  },
  "401910224": {
   "date": "2026-12-30",
@@ -56286,8 +56188,8 @@
     "under",
     false,
     11.5,
-    -105,
-    "novig"
+    -115,
+    "pinnacle"
    ],
    [
     "4433627",
@@ -56324,8 +56226,8 @@
     "over",
     false,
     1.5,
-    -145,
-    "draftkings"
+    -142,
+    "novig"
    ]
   ]
  },

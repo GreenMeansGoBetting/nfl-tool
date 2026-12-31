@@ -41950,23 +41950,23 @@
    "2581018": [
     "Kentavious Caldwell-Pope",
     0.089,
-    1080,
+    null,
     false,
-    "draftkings"
+    null
    ],
    "3136193": [
     "Devin Booker",
     0.131,
-    525,
+    null,
     false,
-    "bet365"
+    null
    ],
    "3907497": [
     "Dejounte Murray",
     0.092,
-    900,
+    null,
     false,
-    "fanduel"
+    null
    ],
    "3912848": [
     "Dean Wade",
@@ -41978,16 +41978,16 @@
    "3917376": [
     "Jaylen Brown",
     0.121,
-    650,
+    null,
     false,
-    "fanduel"
+    null
    ],
    "4066383": [
     "Miles Bridges",
     0.104,
-    750,
+    null,
     false,
-    "fanduel"
+    null
    ],
    "4278585": [
     "Collin Gillespie",
@@ -41999,23 +41999,23 @@
    "4431678": [
     "Tyrese Maxey",
     0.111,
-    800,
+    null,
     false,
-    "bet365"
+    null
    ],
    "5124612": [
     "VJ Edgecombe",
     0.08,
-    1000,
+    null,
     false,
-    "fanduel"
+    null
    ],
    "5203685": [
     "Khaman Maluach",
     0.067,
-    1120,
+    null,
     false,
-    "draftkings"
+    null
    ]
   },
   "tip_home": 0.518

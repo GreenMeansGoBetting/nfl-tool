@@ -26488,14 +26488,14 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.3127,
+    "lead": 0.3131,
     "name": "Luka Doncic",
     "proj": 52.1,
     "team": "LAL"
    },
    {
     "id": "5104157",
-    "lead": 0.1447,
+    "lead": 0.1452,
     "name": "Victor Wembanyama",
     "proj": 45.8,
     "team": "SA"
@@ -26516,14 +26516,14 @@
    },
    {
     "id": "3136195",
-    "lead": 0.0815,
+    "lead": 0.0816,
     "name": "Karl-Anthony Towns",
     "proj": 42.4,
     "team": "NY"
    },
    {
     "id": "4066457",
-    "lead": 0.0454,
+    "lead": 0.0455,
     "name": "Austin Reaves",
     "proj": 38.7,
     "team": "LAL"
@@ -26551,9 +26551,9 @@
    },
    {
     "id": "3064514",
-    "lead": 0.0205,
+    "lead": 0.0198,
     "name": "Julius Randle",
-    "proj": 35.1,
+    "proj": 35.0,
     "team": "BKN"
    },
    {
@@ -26572,7 +26572,7 @@
    },
    {
     "id": "5142620",
-    "lead": 0.0168,
+    "lead": 0.0169,
     "name": "Darius Acuff Jr.",
     "proj": 34.7,
     "team": "SAC"
@@ -26586,7 +26586,7 @@
    },
    {
     "id": "4432816",
-    "lead": 0.0089,
+    "lead": 0.009,
     "name": "LaMelo Ball",
     "proj": 31.5,
     "team": "MIN"
@@ -26600,9 +26600,9 @@
    },
    {
     "id": "3149673",
-    "lead": 0.0041,
+    "lead": 0.0038,
     "name": "Pascal Siakam",
-    "proj": 29.3,
+    "proj": 29.2,
     "team": "IND"
    },
    {
@@ -26613,18 +26613,18 @@
     "team": "ATL"
    },
    {
-    "id": "3155942",
-    "lead": 0.0035,
-    "name": "Domantas Sabonis",
-    "proj": 29.5,
-    "team": "SAC"
-   },
-   {
     "id": "4431671",
     "lead": 0.0034,
     "name": "Jaden McDaniels",
     "proj": 28.3,
     "team": "MIN"
+   },
+   {
+    "id": "3155942",
+    "lead": 0.0033,
+    "name": "Domantas Sabonis",
+    "proj": 29.4,
+    "team": "SAC"
    },
    {
     "id": "4395628",
@@ -26656,9 +26656,9 @@
    },
    {
     "id": "4396971",
-    "lead": 0.0014,
+    "lead": 0.0013,
     "name": "Naz Reid",
-    "proj": 28.2,
+    "proj": 28.1,
     "team": "CHA"
    },
    {
@@ -26679,7 +26679,7 @@
     "id": "4433287",
     "lead": 0.0012,
     "name": "Brandon Miller",
-    "proj": 27.4,
+    "proj": 27.3,
     "team": "CHA"
    },
    {
@@ -26728,7 +26728,7 @@
     "id": "4066320",
     "lead": 0.0007,
     "name": "Desmond Bane",
-    "proj": 26.3,
+    "proj": 26.2,
     "team": "ORL"
    },
    {
@@ -26767,18 +26767,18 @@
     "team": "NO"
    },
    {
-    "id": "4397688",
-    "lead": 0.0003,
-    "name": "Trey Murphy III",
-    "proj": 23.7,
-    "team": "BKN"
-   },
-   {
     "id": "3064440",
     "lead": 0.0003,
     "name": "Zach LaVine",
     "proj": 23.7,
     "team": "SAC"
+   },
+   {
+    "id": "4397688",
+    "lead": 0.0003,
+    "name": "Trey Murphy III",
+    "proj": 23.6,
+    "team": "BKN"
    },
    {
     "id": "4278053",
@@ -26819,7 +26819,7 @@
     "id": "4277847",
     "lead": 0.0002,
     "name": "Wendell Carter Jr.",
-    "proj": 22.1,
+    "proj": 22.0,
     "team": "ORL"
    },
    {
