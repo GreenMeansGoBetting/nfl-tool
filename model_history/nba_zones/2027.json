@@ -56802,48 +56802,48 @@
     "Luka Doncic",
     "LAL",
     "NO",
-    0.0601,
+    0.0594,
     "over",
     false,
     33.5,
-    -108,
-    "4cx"
+    -103,
+    "novig"
    ],
    [
     "4066457",
     "Austin Reaves",
     "LAL",
     "NO",
-    0.0545,
+    0.0535,
     "over",
     false,
     23.5,
-    -112,
-    "novig"
+    -111,
+    "fanduel"
    ],
    [
     "4277811",
     "Collin Sexton",
     "LAL",
     "NO",
-    0.0565,
+    0.0552,
     "over",
     false,
     9.5,
-    -130,
-    "4cx"
+    105,
+    "novig"
    ],
    [
     "4397014",
     "Quentin Grimes",
     "LAL",
     "NO",
-    0.0855,
+    0.0841,
     "over",
     false,
     10.5,
-    -121,
-    "novig"
+    -122,
+    "fanduel"
    ],
    [
     "4433136",
@@ -56853,9 +56853,9 @@
     0.1694,
     "over",
     true,
-    10.5,
-    -116,
-    "novig"
+    11.5,
+    109,
+    "pinnacle"
    ]
   ],
   "threes": [
@@ -56864,24 +56864,24 @@
     "Luka Doncic",
     "LAL",
     "NO",
-    0.1031,
+    0.1037,
     "over",
     false,
     4.5,
-    100,
-    "betmgm"
+    -113,
+    "draftkings"
    ],
    [
     "4066457",
     "Austin Reaves",
     "LAL",
     "NO",
-    0.1039,
+    0.1042,
     "over",
     false,
     2.5,
     140,
-    "betmgm"
+    "draftkings"
    ],
    [
     "4277811",
@@ -56892,7 +56892,7 @@
     "over",
     false,
     0.5,
-    -183,
+    -219,
     "4cx"
    ],
    [
@@ -56900,24 +56900,36 @@
     "Sandro Mamukelashvili",
     "LAL",
     "NO",
-    -0.1613,
+    -0.1629,
     "under",
     true,
-    0.5,
-    151,
-    "4cx"
+    1.5,
+    -158,
+    "novig"
    ],
    [
     "4397014",
     "Quentin Grimes",
     "LAL",
     "NO",
-    0.0876,
+    0.0874,
     "over",
     false,
     1.5,
-    101,
+    100,
     "draftkings"
+   ],
+   [
+    "4397136",
+    "Saddiq Bey",
+    "NO",
+    "LAL",
+    0.0919,
+    "over",
+    false,
+    2.5,
+    138,
+    "fanduel"
    ]
   ]
  },
@@ -56929,11 +56941,11 @@
     "Giannis Antetokounmpo",
     "MIA",
     "OKC",
-    -0.125,
+    -0.1251,
     "under",
     true,
     25.5,
-    -103,
+    103,
     "novig"
    ],
    [
@@ -56941,11 +56953,11 @@
     "Bobby Portis",
     "MIA",
     "OKC",
-    -0.1727,
+    -0.1742,
     "under",
     true,
     9.5,
-    -235,
+    -229,
     "4cx"
    ],
    [
@@ -56953,19 +56965,19 @@
     "Bam Adebayo",
     "MIA",
     "OKC",
-    -0.1112,
+    -0.112,
     "under",
     false,
     18.5,
-    -105,
-    "pinnacle"
+    -110,
+    "circa"
    ],
    [
     "4278073",
     "Shai Gilgeous-Alexander",
     "OKC",
     "MIA",
-    0.0955,
+    0.0934,
     "over",
     false,
     31.5,
@@ -56977,7 +56989,7 @@
     "Jared McCain",
     "OKC",
     "MIA",
-    0.1073,
+    0.1061,
     "over",
     false,
     17.5,
@@ -56989,31 +57001,31 @@
     "Aday Mara",
     "OKC",
     "MIA",
-    -0.1155,
+    -0.1157,
     "under",
     false,
     12.5,
-    -112,
-    "pinnacle"
+    -116,
+    "novig"
    ],
    [
     "5241364",
     "Bennett Stirtz",
     "OKC",
     "MIA",
-    0.11,
+    0.109,
     "over",
     false,
     8.5,
-    -110,
-    "betmgm"
+    -105,
+    "novig"
    ],
    [
     "6475",
     "Klay Thompson",
     "MIA",
     "OKC",
-    0.0576,
+    0.0565,
     "over",
     false,
     13.5,
@@ -57027,19 +57039,19 @@
     "Giannis Antetokounmpo",
     "MIA",
     "OKC",
-    0.0897,
+    0.0899,
     "over",
     false,
     0.5,
-    -112,
-    "prophetx"
+    -107,
+    "novig"
    ],
    [
     "3059319",
     "Andrew Wiggins",
     "MIA",
     "OKC",
-    0.2131,
+    0.2127,
     "over",
     true,
     0.5,
@@ -57051,24 +57063,24 @@
     "Bam Adebayo",
     "MIA",
     "OKC",
-    -0.2425,
+    -0.2449,
     "under",
     true,
     1.5,
-    -158,
-    "novig"
+    -162,
+    "draftkings"
    ],
    [
     "4222252",
     "Isaiah Hartenstein",
     "OKC",
     "MIA",
-    0.2155,
+    0.2114,
     "over",
     true,
     0.5,
-    202,
-    "novig"
+    210,
+    "prophetx"
    ],
    [
     "4278053",
@@ -57087,11 +57099,11 @@
     "Shai Gilgeous-Alexander",
     "OKC",
     "MIA",
-    0.1597,
+    0.1602,
     "over",
     true,
     1.5,
-    -148,
+    -145,
     "novig"
    ],
    [
@@ -57099,35 +57111,35 @@
     "Pelle Larsson",
     "MIA",
     "OKC",
-    0.2034,
+    0.2031,
     "over",
     true,
-    0.5,
-    -212,
-    "4cx"
+    1.5,
+    197,
+    "novig"
    ],
    [
     "4683778",
     "Jared McCain",
     "OKC",
     "MIA",
-    0.123,
+    0.1227,
     "over",
     true,
     2.5,
-    -137,
-    "draftkings"
+    -138,
+    "fanduel"
    ],
    [
     "5107157",
     "Ryan Conwell",
     "MIA",
     "OKC",
-    0.1076,
+    0.1071,
     "over",
     false,
     1.5,
-    119,
+    126,
     "novig"
    ],
    [
@@ -57135,11 +57147,11 @@
     "Bennett Stirtz",
     "OKC",
     "MIA",
-    0.1176,
+    0.1174,
     "over",
     false,
     1.5,
-    -140,
+    -135,
     "betmgm"
    ],
    [
@@ -57147,7 +57159,7 @@
     "Klay Thompson",
     "MIA",
     "OKC",
-    0.0882,
+    0.088,
     "over",
     false,
     3.5,
@@ -57164,23 +57176,23 @@
     "Devin Booker",
     "PHX",
     "NY",
-    -0.1461,
+    -0.1474,
     "under",
     true,
     28.5,
-    -131,
-    "pinnacle"
+    -114,
+    "draftkings"
    ],
    [
     "3907497",
     "Dejounte Murray",
     "PHX",
     "NY",
-    -0.0865,
+    -0.0881,
     "under",
     false,
     11.5,
-    -107,
+    -101,
     "novig"
    ],
    [
@@ -57188,11 +57200,11 @@
     "Jalen Brunson",
     "NY",
     "PHX",
-    0.1061,
+    0.1043,
     "over",
     false,
     25.5,
-    -105,
+    -114,
     "novig"
    ],
    [
@@ -57200,11 +57212,11 @@
     "Jose Alvarado",
     "NY",
     "PHX",
-    0.0533,
+    0.0525,
     "over",
     false,
     9.5,
-    -132,
+    -104,
     "4cx"
    ],
    [
@@ -57212,12 +57224,12 @@
     "Collin Gillespie",
     "PHX",
     "NY",
-    -0.0736,
+    -0.0742,
     "under",
     false,
     10.5,
-    -110,
-    "fanduel"
+    -112,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -57226,24 +57238,24 @@
     "Devin Booker",
     "PHX",
     "NY",
-    -0.0736,
+    -0.0733,
     "under",
     false,
     2.5,
-    -121,
-    "prophetx"
+    -112,
+    "novig"
    ],
    [
     "3934672",
     "Jalen Brunson",
     "NY",
     "PHX",
-    0.0554,
+    0.0552,
     "over",
     false,
-    2.5,
-    134,
-    "caesars"
+    1.5,
+    -191,
+    "novig"
    ]
   ]
  },
