@@ -42691,6 +42691,11 @@
     "fanduel"
    ]
   },
+  "result": {
+   "scorer": "3138196",
+   "team": "DEN",
+   "tip": "MIN"
+  },
   "tip_home": 0.536
  },
  "401910231": {
@@ -42955,7 +42960,7 @@
     "thescore"
    ]
   },
-  "tip_home": 0.273
+  "tip_home": 0.274
  },
  "401910234": {
   "away": "NY",
@@ -43427,7 +43432,7 @@
    ],
    "3138160": [
     "Caleb Martin",
-    0.069,
+    0.07,
     null,
     false,
     null
@@ -43578,7 +43583,7 @@
     null
    ]
   },
-  "tip_home": 0.592
+  "tip_home": 0.593
  },
  "401910241": {
   "away": "CLE",
@@ -43672,7 +43677,7 @@
  "401910242": {
   "away": "NY",
   "date": "2027-01-02",
-  "first_home": 0.507,
+  "first_home": 0.503,
   "home": "DEN",
   "jumpers": [
    [
@@ -43687,7 +43692,7 @@
   "players": {
    "2991139": [
     "Kris Dunn",
-    0.072,
+    0.07,
     null,
     false,
     null
@@ -43701,28 +43706,28 @@
    ],
    "3112335": [
     "Nikola Jokic",
-    0.131,
+    0.128,
     null,
     false,
     null
    ],
    "3136195": [
     "Karl-Anthony Towns",
-    0.102,
+    0.103,
     null,
     false,
     null
    ],
    "3138196": [
     "Cameron Johnson",
-    0.097,
+    0.101,
     null,
     false,
     null
    ],
    "3147657": [
     "Mikal Bridges",
-    0.097,
+    0.098,
     null,
     false,
     null
@@ -43736,14 +43741,14 @@
    ],
    "3936299": [
     "Jamal Murray",
-    0.097,
+    0.096,
     null,
     false,
     null
    ],
    "4431767": [
     "Christian Braun",
-    0.089,
+    0.088,
     null,
     false,
     null
@@ -43756,12 +43761,12 @@
     null
    ]
   },
-  "tip_home": 0.52
+  "tip_home": 0.509
  },
  "401910243": {
   "away": "MIN",
   "date": "2027-01-02",
-  "first_home": 0.485,
+  "first_home": 0.481,
   "home": "IND",
   "jumpers": [
    [
@@ -43783,7 +43788,7 @@
    ],
    "3133603": [
     "Kelly Oubre Jr.",
-    0.093,
+    0.092,
     null,
     false,
     null
@@ -43804,48 +43809,48 @@
    ],
    "4017837": [
     "Ivica Zubac",
-    0.098,
+    0.097,
     null,
     false,
     null
    ],
    "4395712": [
     "Andrew Nembhard",
-    0.097,
+    0.096,
     null,
     false,
     null
    ],
    "4396909": [
     "Aaron Nesmith",
-    0.078,
+    0.077,
     null,
     false,
     null
    ],
    "4397002": [
     "Ayo Dosunmu",
-    0.09,
+    0.089,
     null,
     false,
     null
    ],
    "4431671": [
     "Jaden McDaniels",
-    0.099,
+    0.098,
     null,
     false,
     null
    ],
    "4432816": [
     "LaMelo Ball",
-    0.124,
+    0.128,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.455
+  "tip_home": 0.444
  },
  "401910244": {
   "away": "MIA",
@@ -44253,7 +44258,7 @@
    ],
    "4432194": [
     "Day'Ron Sharpe",
-    0.076,
+    0.077,
     null,
     false,
     null
@@ -44287,7 +44292,7 @@
     null
    ]
   },
-  "tip_home": 0.599
+  "tip_home": 0.598
  },
  "401910249": {
   "away": "SAC",
