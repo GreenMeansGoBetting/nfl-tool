@@ -26488,56 +26488,56 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.3125,
+    "lead": 0.3127,
     "name": "Luka Doncic",
     "proj": 52.1,
     "team": "LAL"
    },
    {
     "id": "5104157",
-    "lead": 0.1461,
+    "lead": 0.1447,
     "name": "Victor Wembanyama",
-    "proj": 45.9,
+    "proj": 45.8,
     "team": "SA"
    },
    {
     "id": "3032977",
-    "lead": 0.1007,
+    "lead": 0.1009,
     "name": "Giannis Antetokounmpo",
     "proj": 43.3,
     "team": "MIA"
    },
    {
     "id": "4278073",
-    "lead": 0.0837,
+    "lead": 0.084,
     "name": "Shai Gilgeous-Alexander",
     "proj": 42.2,
     "team": "OKC"
    },
    {
     "id": "3136195",
-    "lead": 0.0814,
+    "lead": 0.0815,
     "name": "Karl-Anthony Towns",
     "proj": 42.4,
     "team": "NY"
    },
    {
     "id": "4066457",
-    "lead": 0.0453,
+    "lead": 0.0454,
     "name": "Austin Reaves",
     "proj": 38.7,
     "team": "LAL"
    },
    {
     "id": "3112335",
-    "lead": 0.0367,
+    "lead": 0.0369,
     "name": "Nikola Jokic",
     "proj": 38.0,
     "team": "DEN"
    },
    {
     "id": "3936299",
-    "lead": 0.0297,
+    "lead": 0.0299,
     "name": "Jamal Murray",
     "proj": 36.9,
     "team": "DEN"
@@ -26551,7 +26551,7 @@
    },
    {
     "id": "3064514",
-    "lead": 0.0204,
+    "lead": 0.0205,
     "name": "Julius Randle",
     "proj": 35.1,
     "team": "BKN"
@@ -26565,7 +26565,7 @@
    },
    {
     "id": "3136193",
-    "lead": 0.0183,
+    "lead": 0.0184,
     "name": "Devin Booker",
     "proj": 35.1,
     "team": "PHX"
@@ -26621,7 +26621,7 @@
    },
    {
     "id": "4431671",
-    "lead": 0.0033,
+    "lead": 0.0034,
     "name": "Jaden McDaniels",
     "proj": 28.3,
     "team": "MIN"
@@ -26649,9 +26649,9 @@
    },
    {
     "id": "4845367",
-    "lead": 0.0016,
+    "lead": 0.0015,
     "name": "Stephon Castle",
-    "proj": 28.2,
+    "proj": 28.1,
     "team": "SA"
    },
    {
@@ -26826,7 +26826,7 @@
     "id": "4683778",
     "lead": 0.0001,
     "name": "Jared McCain",
-    "proj": 25.5,
+    "proj": 25.4,
     "team": "OKC"
    },
    {
@@ -26854,7 +26854,7 @@
     "id": "4222252",
     "lead": 0.0,
     "name": "Isaiah Hartenstein",
-    "proj": 23.0,
+    "proj": 22.9,
     "team": "OKC"
    },
    {
