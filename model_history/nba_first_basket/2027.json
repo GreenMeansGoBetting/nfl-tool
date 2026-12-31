@@ -42315,6 +42315,11 @@
     "hard_rock"
    ]
   },
+  "result": {
+   "scorer": "4433249",
+   "team": "CHA",
+   "tip": "SA"
+  },
   "tip_home": 0.207
  },
  "401910227": {
@@ -42676,7 +42681,7 @@
  "401910231": {
   "away": "BKN",
   "date": "2026-12-31",
-  "first_home": 0.461,
+  "first_home": 0.462,
   "home": "SAC",
   "jumpers": [
    [
@@ -43032,7 +43037,7 @@
  "401910235": {
   "away": "SA",
   "date": "2027-01-01",
-  "first_home": 0.417,
+  "first_home": 0.415,
   "home": "WSH",
   "jumpers": [
    [
@@ -43047,21 +43052,21 @@
   "players": {
    "4277905": [
     "Trae Young",
-    0.068,
+    0.067,
     null,
     false,
     null
    ],
    "4395630": [
     "Devin Vassell",
-    0.091,
+    0.09,
     null,
     false,
     null
    ],
    "4592479": [
     "Julian Champagnie",
-    0.115,
+    0.114,
     null,
     false,
     null
@@ -43089,14 +43094,14 @@
    ],
    "5104157": [
     "Victor Wembanyama",
-    0.156,
+    0.16,
     null,
     false,
     null
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.076,
+    0.075,
     null,
     false,
     null
@@ -43110,13 +43115,13 @@
    ],
    "6583": [
     "Anthony Davis",
-    0.103,
+    0.102,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.25
+  "tip_home": 0.245
  },
  "401910236": {
   "away": "ORL",
@@ -43561,12 +43566,12 @@
     null
    ]
   },
-  "tip_home": 0.593
+  "tip_home": 0.594
  },
  "401910241": {
   "away": "CLE",
   "date": "2027-01-02",
-  "first_home": 0.468,
+  "first_home": 0.466,
   "home": "CHA",
   "jumpers": [
    [
@@ -43581,14 +43586,14 @@
   "players": {
    "3032979": [
     "Dennis Schroder",
-    0.087,
+    0.085,
     null,
     false,
     null
    ],
    "3135045": [
     "Grayson Allen",
-    0.087,
+    0.086,
     null,
     false,
     null
@@ -43602,7 +43607,7 @@
    ],
    "3992": [
     "James Harden",
-    0.088,
+    0.089,
     null,
     false,
     null
@@ -43616,41 +43621,41 @@
    ],
    "4396971": [
     "Naz Reid",
-    0.098,
+    0.097,
     null,
     false,
     null
    ],
    "4432158": [
     "Evan Mobley",
-    0.125,
+    0.126,
     null,
     false,
     null
    ],
    "4433249": [
     "Moussa Diabate",
-    0.075,
+    0.079,
     null,
     false,
     null
    ],
    "4433287": [
     "Brandon Miller",
-    0.102,
+    0.101,
     null,
     false,
     null
    ],
    "4576087": [
     "Peyton Watson",
-    0.083,
+    0.084,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.403
+  "tip_home": 0.397
  },
  "401910242": {
   "away": "NY",
@@ -43917,7 +43922,7 @@
     null
    ]
   },
-  "tip_home": 0.286
+  "tip_home": 0.287
  },
  "401910245": {
   "away": "DAL",
@@ -44006,7 +44011,7 @@
     null
    ]
   },
-  "tip_home": 0.516
+  "tip_home": 0.515
  },
  "401910246": {
   "away": "LAL",
@@ -44040,14 +44045,14 @@
    ],
    "3945274": [
     "Luka Doncic",
-    0.159,
+    0.16,
     null,
     false,
     null
    ],
    "4066457": [
     "Austin Reaves",
-    0.129,
+    0.13,
     null,
     false,
     null
@@ -44122,7 +44127,7 @@
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.134,
+    0.135,
     null,
     false,
     null
@@ -44171,7 +44176,7 @@
    ],
    "4873138": [
     "Ace Bailey",
-    0.103,
+    0.104,
     null,
     false,
     null
@@ -44273,7 +44278,7 @@
     null
    ]
   },
-  "tip_home": 0.601
+  "tip_home": 0.602
  },
  "401910249": {
   "away": "SAC",
