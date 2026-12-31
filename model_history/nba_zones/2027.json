@@ -56261,6 +56261,713 @@
    ]
   ]
  },
+ "401910226": {
+  "date": "2026-12-31",
+  "points": [
+   [
+    "3032979",
+    "Dennis Schroder",
+    "CHA",
+    "SA",
+    -0.0721,
+    "under",
+    false,
+    11.5,
+    102,
+    "fanduel"
+   ],
+   [
+    "3135045",
+    "Grayson Allen",
+    "CHA",
+    "SA",
+    -0.1181,
+    "under",
+    false,
+    13.5,
+    -103,
+    "caesars"
+   ],
+   [
+    "4396971",
+    "Naz Reid",
+    "CHA",
+    "SA",
+    -0.0574,
+    "under",
+    false,
+    17.5,
+    -114,
+    "fanduel"
+   ],
+   [
+    "5060701",
+    "Christian Anderson",
+    "CHA",
+    "SA",
+    -0.103,
+    "under",
+    false,
+    7.5,
+    -102,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "3032979",
+    "Dennis Schroder",
+    "CHA",
+    "SA",
+    -0.1547,
+    "under",
+    true,
+    1.5,
+    -210,
+    "fanduel"
+   ],
+   [
+    "3135045",
+    "Grayson Allen",
+    "CHA",
+    "SA",
+    -0.1603,
+    "under",
+    true,
+    2.5,
+    -122,
+    "caesars"
+   ],
+   [
+    "5060701",
+    "Christian Anderson",
+    "CHA",
+    "SA",
+    -0.1764,
+    "under",
+    true,
+    1.5,
+    -118,
+    "caesars"
+   ],
+   [
+    "5104157",
+    "Victor Wembanyama",
+    "SA",
+    "CHA",
+    0.4013,
+    "over",
+    true,
+    1.5,
+    -170,
+    "fliff"
+   ]
+  ]
+ },
+ "401910227": {
+  "date": "2026-12-31",
+  "points": [
+   [
+    "4431680",
+    "Onyeka Okongwu",
+    "ATL",
+    "MIL",
+    -0.0813,
+    "under",
+    false,
+    15.5,
+    -115,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "4278039",
+    "Nickeil Alexander-Walker",
+    "ATL",
+    "MIL",
+    0.1213,
+    "over",
+    true,
+    3.5,
+    121,
+    "novig"
+   ],
+   [
+    "4395725",
+    "Tyler Herro",
+    "MIL",
+    "ATL",
+    -0.0725,
+    "under",
+    false,
+    2.5,
+    110,
+    "fanduel"
+   ],
+   [
+    "4431680",
+    "Onyeka Okongwu",
+    "ATL",
+    "MIL",
+    -0.2169,
+    "under",
+    true,
+    2.5,
+    -179,
+    "caesars"
+   ],
+   [
+    "5082206",
+    "Brayden Burries",
+    "MIL",
+    "ATL",
+    -0.051,
+    "under",
+    false,
+    1.5,
+    -102,
+    "fanduel"
+   ],
+   [
+    "5105623",
+    "Kel'el Ware",
+    "MIL",
+    "ATL",
+    -0.1322,
+    "under",
+    true,
+    1.5,
+    -159,
+    "caesars"
+   ],
+   [
+    "5149077",
+    "Kingston Flemings",
+    "ATL",
+    "MIL",
+    0.1364,
+    "over",
+    true,
+    0.5,
+    -195,
+    "fliff"
+   ]
+  ]
+ },
+ "401910228": {
+  "date": "2026-12-31",
+  "points": [
+   [
+    "3908809",
+    "Donovan Mitchell",
+    "CLE",
+    "LAC",
+    0.0605,
+    "over",
+    false,
+    25.5,
+    -130,
+    "fanduel"
+   ],
+   [
+    "3992",
+    "James Harden",
+    "CLE",
+    "LAC",
+    0.0571,
+    "over",
+    false,
+    19.5,
+    -116,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "3908809",
+    "Donovan Mitchell",
+    "CLE",
+    "LAC",
+    0.0653,
+    "over",
+    false,
+    2.5,
+    -121,
+    "novig"
+   ],
+   [
+    "3992",
+    "James Harden",
+    "CLE",
+    "LAC",
+    0.051,
+    "over",
+    false,
+    2.5,
+    -109,
+    "novig"
+   ]
+  ]
+ },
+ "401910229": {
+  "date": "2026-12-31",
+  "points": [
+   [
+    "3149673",
+    "Pascal Siakam",
+    "IND",
+    "ORL",
+    0.0536,
+    "over",
+    false,
+    20.5,
+    -128,
+    "fanduel"
+   ]
+  ],
+  "threes": []
+ },
+ "401910230": {
+  "date": "2026-12-31",
+  "points": [
+   [
+    "2991139",
+    "Kris Dunn",
+    "DEN",
+    "MIN",
+    -0.0577,
+    "under",
+    false,
+    7.5,
+    -132,
+    "caesars"
+   ],
+   [
+    "3112335",
+    "Nikola Jokic",
+    "DEN",
+    "MIN",
+    -0.1366,
+    "under",
+    true,
+    26.5,
+    -122,
+    "fanduel"
+   ],
+   [
+    "3138196",
+    "Cameron Johnson",
+    "DEN",
+    "MIN",
+    -0.0693,
+    "under",
+    false,
+    12.5,
+    -110,
+    "caesars"
+   ],
+   [
+    "4431671",
+    "Jaden McDaniels",
+    "MIN",
+    "DEN",
+    0.073,
+    "over",
+    false,
+    18.5,
+    -117,
+    "prophetx"
+   ],
+   [
+    "4431767",
+    "Christian Braun",
+    "DEN",
+    "MIN",
+    -0.0578,
+    "under",
+    false,
+    11.5,
+    -117,
+    "caesars"
+   ],
+   [
+    "4432181",
+    "Julian Strawther",
+    "DEN",
+    "MIN",
+    -0.0523,
+    "under",
+    false,
+    12.5,
+    -104,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "2991139",
+    "Kris Dunn",
+    "DEN",
+    "MIN",
+    -0.172,
+    "under",
+    true,
+    0.5,
+    154,
+    "fanduel"
+   ],
+   [
+    "3112335",
+    "Nikola Jokic",
+    "DEN",
+    "MIN",
+    -0.1405,
+    "under",
+    true,
+    1.5,
+    -112,
+    "fanduel"
+   ],
+   [
+    "3138196",
+    "Cameron Johnson",
+    "DEN",
+    "MIN",
+    -0.1158,
+    "under",
+    false,
+    2.5,
+    -344,
+    "4cx"
+   ],
+   [
+    "4431767",
+    "Christian Braun",
+    "DEN",
+    "MIN",
+    -0.2052,
+    "under",
+    true,
+    1.5,
+    -174,
+    "fanduel"
+   ],
+   [
+    "4432816",
+    "LaMelo Ball",
+    "MIN",
+    "DEN",
+    -0.0543,
+    "under",
+    false,
+    3.5,
+    -118,
+    "caesars"
+   ]
+  ]
+ },
+ "401910231": {
+  "date": "2026-12-31",
+  "points": [
+   [
+    "3064514",
+    "Julius Randle",
+    "BKN",
+    "SAC",
+    0.1421,
+    "over",
+    true,
+    23.5,
+    -115,
+    "fanatics"
+   ]
+  ],
+  "threes": []
+ },
+ "401910232": {
+  "date": "2026-12-31",
+  "points": [
+   [
+    "3945274",
+    "Luka Doncic",
+    "LAL",
+    "NO",
+    0.0598,
+    "over",
+    false,
+    33.5,
+    -106,
+    "fanduel"
+   ],
+   [
+    "4066457",
+    "Austin Reaves",
+    "LAL",
+    "NO",
+    0.0541,
+    "over",
+    false,
+    23.5,
+    -114,
+    "fanduel"
+   ],
+   [
+    "4397014",
+    "Quentin Grimes",
+    "LAL",
+    "NO",
+    0.0854,
+    "over",
+    false,
+    11.5,
+    -130,
+    "fliff"
+   ],
+   [
+    "4433136",
+    "Walker Kessler",
+    "LAL",
+    "NO",
+    0.1687,
+    "over",
+    true,
+    11.5,
+    -126,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "3945274",
+    "Luka Doncic",
+    "LAL",
+    "NO",
+    0.103,
+    "over",
+    false,
+    4.5,
+    -119,
+    "novig"
+   ],
+   [
+    "4066457",
+    "Austin Reaves",
+    "LAL",
+    "NO",
+    0.1039,
+    "over",
+    false,
+    2.5,
+    126,
+    "novig"
+   ],
+   [
+    "4397014",
+    "Quentin Grimes",
+    "LAL",
+    "NO",
+    0.0876,
+    "over",
+    false,
+    1.5,
+    -117,
+    "caesars"
+   ]
+  ]
+ },
+ "401910233": {
+  "date": "2026-12-31",
+  "points": [
+   [
+    "3032977",
+    "Giannis Antetokounmpo",
+    "MIA",
+    "OKC",
+    -0.1256,
+    "under",
+    true,
+    25.5,
+    100,
+    "fanduel"
+   ],
+   [
+    "4066261",
+    "Bam Adebayo",
+    "MIA",
+    "OKC",
+    -0.1123,
+    "under",
+    false,
+    18.5,
+    -106,
+    "caesars"
+   ],
+   [
+    "4278073",
+    "Shai Gilgeous-Alexander",
+    "OKC",
+    "MIA",
+    0.095,
+    "over",
+    false,
+    31.5,
+    -125,
+    "fliff"
+   ],
+   [
+    "4683778",
+    "Jared McCain",
+    "OKC",
+    "MIA",
+    0.1072,
+    "over",
+    false,
+    17.5,
+    -110,
+    "fanduel"
+   ],
+   [
+    "5174983",
+    "Aday Mara",
+    "OKC",
+    "MIA",
+    -0.1159,
+    "under",
+    false,
+    13.5,
+    -120,
+    "fanduel"
+   ],
+   [
+    "5241364",
+    "Bennett Stirtz",
+    "OKC",
+    "MIA",
+    0.1099,
+    "over",
+    false,
+    8.5,
+    -122,
+    "fanduel"
+   ],
+   [
+    "6475",
+    "Klay Thompson",
+    "MIA",
+    "OKC",
+    0.0577,
+    "over",
+    false,
+    13.5,
+    -113,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "3032977",
+    "Giannis Antetokounmpo",
+    "MIA",
+    "OKC",
+    0.089,
+    "over",
+    false,
+    0.5,
+    -103,
+    "novig"
+   ],
+   [
+    "4066261",
+    "Bam Adebayo",
+    "MIA",
+    "OKC",
+    -0.2447,
+    "under",
+    true,
+    1.5,
+    -200,
+    "fanduel"
+   ],
+   [
+    "4278053",
+    "Davion Mitchell",
+    "MIA",
+    "OKC",
+    0.0812,
+    "over",
+    false,
+    1.5,
+    -115,
+    "fanatics"
+   ],
+   [
+    "4278073",
+    "Shai Gilgeous-Alexander",
+    "OKC",
+    "MIA",
+    0.1595,
+    "over",
+    true,
+    1.5,
+    -142,
+    "novig"
+   ],
+   [
+    "4601025",
+    "Pelle Larsson",
+    "MIA",
+    "OKC",
+    0.2034,
+    "over",
+    true,
+    0.5,
+    -230,
+    "caesars"
+   ],
+   [
+    "4683778",
+    "Jared McCain",
+    "OKC",
+    "MIA",
+    0.1232,
+    "over",
+    true,
+    2.5,
+    -129,
+    "novig"
+   ],
+   [
+    "5241364",
+    "Bennett Stirtz",
+    "OKC",
+    "MIA",
+    0.1177,
+    "over",
+    false,
+    1.5,
+    -143,
+    "prophetx"
+   ],
+   [
+    "6475",
+    "Klay Thompson",
+    "MIA",
+    "OKC",
+    0.0884,
+    "over",
+    false,
+    3.5,
+    100,
+    "fliff"
+   ]
+  ]
+ },
+ "401910234": {
+  "date": "2026-12-31",
+  "points": [],
+  "threes": []
+ },
  "401937079": {
   "date": "2026-12-08",
   "points": [
