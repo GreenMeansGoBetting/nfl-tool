@@ -42691,7 +42691,7 @@
   "players": {
    "3064440": [
     "Zach LaVine",
-    0.076,
+    0.077,
     1250,
     false,
     "bet365"
@@ -42705,17 +42705,10 @@
    ],
    "3155942": [
     "Domantas Sabonis",
-    0.105,
+    0.106,
     700,
     false,
     "hard_rock"
-   ],
-   "4065732": [
-    "De'Andre Hunter",
-    0.086,
-    1100,
-    false,
-    "bet365"
    ],
    "4397688": [
     "Trey Murphy III",
@@ -42723,6 +42716,13 @@
     700,
     false,
     "hard_rock"
+   ],
+   "4431679": [
+    "Precious Achiuwa",
+    0.08,
+    null,
+    false,
+    null
    ],
    "4432194": [
     "Day'Ron Sharpe",
@@ -42733,7 +42733,7 @@
    ],
    "4594327": [
     "Keegan Murray",
-    0.071,
+    0.072,
     1100,
     false,
     "fanduel"
@@ -42754,7 +42754,7 @@
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.105,
+    0.107,
     850,
     false,
     "bet365"
@@ -44293,7 +44293,7 @@
   "players": {
    "3064440": [
     "Zach LaVine",
-    0.073,
+    0.074,
     null,
     false,
     null
@@ -44307,7 +44307,7 @@
    ],
    "3155942": [
     "Domantas Sabonis",
-    0.1,
+    0.102,
     null,
     false,
     null
@@ -44315,13 +44315,6 @@
    "3907497": [
     "Dejounte Murray",
     0.1,
-    null,
-    false,
-    null
-   ],
-   "4065732": [
-    "De'Andre Hunter",
-    0.082,
     null,
     false,
     null
@@ -44340,16 +44333,23 @@
     false,
     null
    ],
+   "4431679": [
+    "Precious Achiuwa",
+    0.077,
+    null,
+    false,
+    null
+   ],
    "4594327": [
     "Keegan Murray",
-    0.068,
+    0.069,
     null,
     false,
     null
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.1,
+    0.102,
     null,
     false,
     null
