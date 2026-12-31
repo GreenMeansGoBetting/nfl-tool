@@ -2415,6 +2415,8 @@ main { max-width: 1840px; }
    list with Play / Close / Pass ---- */
 .bo-pill { display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px; border-radius: 6px; border: 1px solid var(--border-strong); background: var(--panel-2); color: var(--text); font: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; }
 .bo-pill small { font-size: 0.72em; font-weight: 600; color: var(--muted); }
+.line-save { display: inline-flex; align-items: center; margin-left: 4px; vertical-align: middle; cursor: pointer; }
+.line-save input { width: 15px; height: 15px; margin: 0; cursor: pointer; accent-color: var(--accent); }
 .bo-pill:hover { border-color: var(--accent); }
 /* A price that saves the play (NBA First Basket's window). */
 .bo-save { padding: 2px 9px; border-radius: 6px; border: 1px solid var(--border-strong); background: var(--panel-2); color: var(--text); font: inherit; font-weight: 700; cursor: pointer; white-space: nowrap; }

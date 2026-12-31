@@ -385,14 +385,19 @@ function categories(ctx, keys, game) {
 // ---- The game's top: tabs, the line, injuries ----
 function lineTiles(game) {
   const odds = (v) => (v === null || v === undefined ? null : typeof showOdds === "function" ? showOdds(v) : (v > 0 ? `+${v}` : String(v)));
-  const hs = game.home_team_spread;
-  const fav = hs === null || hs === undefined ? null : hs <= 0 ? game.home : game.away;
-  const favLine = fav === game.home ? hs : -hs;
+  const has = (v) => v !== null && v !== undefined;
+  // Both sides of each line with its price and a My Plays box (book-odds.js linePlayBox).
+  const side = (market, s, text, line, price) => {
+    const t = market === "total" ? null : DATA.teams[game[s]] || {};
+    const extra = t ? { logo: t.logo, color: `#${t.color || "555555"}` } : { logos: [game.away, game.home].map((x) => (DATA.teams[x] || {}).logo) };
+    return `<span class="mk-side">${text}${market !== "moneyline" && has(price) ? `<em>${odds(price)}</em>` : ""}${linePlayBox("nba", game, market, s, line, price, null, extra)}</span>`;
+  };
+  const spread = (s) => { const v = game[`${s}_team_spread`]; return side("spread", s, `${game[s]} ${v > 0 ? "+" : ""}${v}`, v, game[`${s}_spread_odds`]); };
+  const ml = (s) => side("moneyline", s, `${game[s]} ${odds(game[`${s}_moneyline`])}`, null, game[`${s}_moneyline`]);
   const tiles = [];
-  if (fav) tiles.push(rsT(`<small>Spread</small>${fav} ${favLine > 0 ? "+" : ""}${favLine}`));
-  if (game.total_line) tiles.push(rsT(`<small>Total</small>${game.total_line}`));
-  const am = odds(game.away_moneyline), hm = odds(game.home_moneyline);
-  if (am && hm) tiles.push(rsT(`<small>ML</small>${game.away} ${am} / ${game.home} ${hm}`));
+  if (has(game.away_team_spread) && has(game.home_team_spread)) tiles.push(rsT(`<small>Spread</small>${spread("away")}${spread("home")}`));
+  if (game.total_line) tiles.push(rsT(`<small>Total</small>${side("total", "over", `O ${game.total_line}`, game.total_line, game.over_odds)}${side("total", "under", `U ${game.total_line}`, game.total_line, game.under_odds)}`));
+  if (has(game.away_moneyline) && has(game.home_moneyline)) tiles.push(rsT(`<small>ML</small>${ml("away")}${ml("home")}`));
   return tiles.join("");
 }
 function injuryPills(t) {

@@ -10,6 +10,9 @@
 .mk-tabs.rs-tabs button { height: 48px; border-radius: 10px; font-size: 1.2rem; letter-spacing: 0.02em; }
 .mk-line { display: flex; flex-wrap: wrap; gap: 5px; margin-left: auto; }
 .mk-line .rs-t { height: 32px; padding: 0 10px; gap: 6px; font-size: 0.95rem; background: var(--rs-label); }
+.mk-line .mk-side { font-size: 0.95rem; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.mk-side + .mk-side { padding-left: 8px; border-left: 1px solid var(--rs-sep); }
+.mk-line .mk-side em { font-style: normal; font-size: 0.78rem; opacity: 0.8; }
 .mk-line .rs-t small { font: 800 0.62rem var(--font-display); text-transform: uppercase; opacity: 0.75; }
 
 /* Injuries: every name, both teams. */

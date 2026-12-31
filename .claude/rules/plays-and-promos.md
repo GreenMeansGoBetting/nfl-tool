@@ -52,6 +52,14 @@ its prop pages get the box from day one).
 - **NBA:** the page is ready for it: once the NBA prop pages bring `loadNbaPlays` / `saveNbaPlays`
   (sync.js, both sync key lists), its plays show here with a `date`, chip, filters and wheel.
   Grading, logos and wheel colors for NBA still need adding then (`gradeNhlPlay`'s twin, `WHEEL_LOOK`).
+- **Team bets** (a member, 2026-12-31: "pick team spreads and money line to get on my plays"): a box beside each
+  side of the spread, total and moneyline (`linePlayBox`, book-odds.js, which every one of these pages loads): the NFL
+  Odds table and Pick Tracker, NBA Matchup Keys and Dunk Digest (`lineTiles`), the NHL's The Line ("Puck Line"). Saved at
+  the price beside it: NFL the best book's, NBA / NHL Novig's (their `book_odds` has no game `lines`). Ids:
+  the NFL's stay `<game_id>_<market>_<side>`, the others `nba:spread:<game>:away`; `team` is null on a total. **A started
+  game takes no new play** (`gameStarted`, checked again on the click), and no price = no box. Graded from the
+  final score, overtime and shootout included (`gradeLinePlay`): the schedule, else NHL the home team's box scores
+  (`nhlFinal`), NBA its last 10 games, then `predictions.record` (`nbaFinal`). Tests: `tests/test_line_plays_site.py`.
 - **Unit size in dollars** (a member, 2026-11-24; built 2026-12-08): Settings `unit` (sync.js, synced with the
   other settings). Blank = results in units, as before. Set, every result on My Plays and Photo Export reads in
   dollars (`fmtUnits` -> `fmtDollars`, plays-grading.js; the tiered stakes still decide the units), the record

@@ -137,10 +137,12 @@ function renderLines(g) {
   const total = g.total_line;
   const any = has(g.home_moneyline) || has(g.away_moneyline) || has(total) || has(g.home_team_spread);
   const tile = (label, body, wide) => `<div class="g2-line-tile${wide ? " g2-line-wide" : ""}"><div class="gs-tile-label">${label}</div><div class="g2-line-big">${body}</div></div>`;
+  // a My Plays box beside each side (../book-odds.js linePlayBox)
+  const save = (market, side, line, price) => linePlayBox("nhl", g, market, side, line, price);
   const pair = (a, b) => `<span class="g2-line-side">${a}</span><span class="g2-line-side">${b}</span>`;
-  const ml = (abbr, price, prob) => `${logo(abbr, 20)} ${odds(price) || "--"}${prob ? ` <small>${Math.round(prob * 100)}%</small>` : ""}`;
-  const puck = (abbr, spread, price) => `${logo(abbr, 20)} ${has(spread) ? signed(spread) : "--"}${has(price) ? ` <small>${odds(price)}</small>` : ""}`;
-  const totalBody = has(total) ? `${fmt(total).replace(/\.0$/, "")}${has(g.over_odds) || has(g.under_odds) ? ` <small>O ${odds(g.over_odds) || "--"} &middot; U ${odds(g.under_odds) || "--"}</small>` : ""}` : "--";
+  const ml = (abbr, price, prob) => `${logo(abbr, 20)} ${odds(price) || "--"}${prob ? ` <small>${Math.round(prob * 100)}%</small>` : ""}${save("moneyline", abbr === g.away ? "away" : "home", null, price)}`;
+  const puck = (abbr, spread, price) => `${logo(abbr, 20)} ${has(spread) ? signed(spread) : "--"}${has(price) ? ` <small>${odds(price)}</small>` : ""}${save("spread", abbr === g.away ? "away" : "home", spread, price)}`;
+  const totalBody = has(total) ? `${fmt(total).replace(/\.0$/, "")}${has(g.over_odds) || has(g.under_odds) ? `<span class="g2-line-side"><small>O ${odds(g.over_odds) || "--"}</small>${save("total", "over", total, g.over_odds)}</span><span class="g2-line-side"><small>U ${odds(g.under_odds) || "--"}</small>${save("total", "under", total, g.under_odds)}</span>` : ""}` : "--";
   el("lines-content").innerHTML = any
     ? `<div class="g2-line nhl-line">
         ${tile("Moneyline &middot; win chance", pair(ml(g.away, g.away_moneyline, g.away_ml_implied_prob), ml(g.home, g.home_moneyline, g.home_ml_implied_prob)), true)}

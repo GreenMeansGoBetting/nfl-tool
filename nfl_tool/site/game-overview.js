@@ -725,20 +725,25 @@ function renderOddsBar(baseGame) {
   const pill = (kind, team, side, line, title) =>
     typeof bookPricePill === "function" ? bookPricePill({ kind, team, side, line, title, sub: matchup }) : "";
   const sideOf = (team) => (team === game.away ? "away" : "home");
+  // My Plays box: saves the price shown beside it, the best book's or the game line's own
+  const save = (market, kind, team, side, line, odds) => {
+    const best = bookBest(bookQuotes({ kind, team }), market === "total" ? side[0] : side, kind === "ml" ? null : line);
+    return linePlayBox("nfl", baseGame, market, side, line, best ? best[3] : odds, best && best[0]);
+  };
   const spreadCell = (team, line, odds) => {
     if (!hasSpread) return "--";
     const best = pill("spread", team, sideOf(team), line, `${matchup} &middot; Spread`);
-    return `${fmtSigned(line)} ${best || `<span class="odds-price">(${showOdds(odds)})</span>`}`;
+    return `${fmtSigned(line)} ${best || `<span class="odds-price">(${showOdds(odds)})</span>`}${save("spread", "spread", team, sideOf(team), line, odds)}`;
   };
   const totalCell = (label, odds) => {
     if (!hasTotal) return "--";
     const best = pill("total", game.home, label === "O" ? "o" : "u", game.total_line, `${matchup} &middot; Total`);
-    return `${label} ${fmt(game.total_line, 1)} ${best || `<span class="odds-price">(${showOdds(odds)})</span>`}`;
+    return `${label} ${fmt(game.total_line, 1)} ${best || `<span class="odds-price">(${showOdds(odds)})</span>`}${save("total", "total", game.home, label === "O" ? "over" : "under", game.total_line, odds)}`;
   };
   const mlCell = (odds, prob, team) => {
     if (!hasMl) return "--";
     const best = pill("ml", team, sideOf(team), null, `${matchup} &middot; Moneyline`);
-    return best ? `${best} <span class="odds-price">${fmtPct(prob)}</span>` : `${showOdds(odds)} <span class="odds-price">${fmtPct(prob)}</span>`;
+    return `${best || showOdds(odds)} <span class="odds-price">${fmtPct(prob)}</span>${save("moneyline", "ml", team, sideOf(team), null, odds)}`;
   };
   // Ballpark projected score off the two numbers already shown (total split
   // by each team's own share of the spread) -- not a new data source, just
@@ -1454,22 +1459,12 @@ function renderPickMarketRow(game, market) {
   }
   const draft = draftPicks[market.key] || {};
   // Checkbox is independent of the actual side-select/color pick flow --
-  // a "worth a look" note for the Possible Plays list, not a graded pick.
+  // it saves the side to My Plays (book-odds.js linePlayBox), not as a pick.
   const sideBtns = sides
     .map((s) => {
-      const entry = {
-        id: `${game.game_id}_${market.key}_${s.side}`,
-        week: game.week,
-        matchup: `${game.away} @ ${game.home}`,
-        category: MARKET_LABELS[market.key],
-        description: s.label,
-        odds: fmtOdds(s.odds),
-        book: null,
-      };
-      const checked = isPossiblePlay(entry.id) ? " checked" : "";
       return `<span class="pick-side-wrap">
         <button type="button" class="pick-side-btn${draft.side === s.side ? " selected" : ""}" data-market="${market.key}" data-action="side" data-side="${s.side}">${s.label}</button>
-        <label class="pp-check-inline" title="Add to Possible Plays"><input type="checkbox" class="pp-toggle" data-entry="${encodeDataAttr(entry)}"${checked}></label>
+        ${linePlayBox("nfl", game, market.key, s.side, s.line, s.odds)}
       </span>`;
     })
     .join("");

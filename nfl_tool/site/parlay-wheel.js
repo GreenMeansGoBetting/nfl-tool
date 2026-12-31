@@ -77,7 +77,7 @@ const WHEEL_SIZE = 600;
 // group until they're distinct again, capped at the shorter first name's
 // own length so it never asks for more letters than exist.
 function wheelIsPlayerName(p) {
-  return !!p.team && !GAME_LINE_CATEGORIES[p.category] && p.market !== "stack";
+  return !!p.team && !GAME_LINE_CATEGORIES[p.category] && p.category !== "Puck Line" && p.market !== "stack";
 }
 function wheelAbbreviate(name, prefixLen) {
   const parts = name.trim().split(" ");

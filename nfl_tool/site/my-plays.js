@@ -88,11 +88,36 @@ function overUnder(side, actual, line) {
   if (actual === line) return "push";
   return (side === "under") === actual < line ? "win" : "loss";
 }
+// ---- Team bets (book-odds.js linePlayBox): the final score, overtime and shootout included ----
+const LINE_MARKETS = ["spread", "total", "moneyline"];
+const isLinePlay = (p) => LINE_MARKETS.includes(p.market);
+// score: [away, home], or null while there's no final.
+function gradeLinePlay(p, score) {
+  if (!score || score.some((s) => !mpHas(s))) return null;
+  const [away, home] = score.map(Number);
+  if (p.market === "total") return overUnder(p.side, away + home, Number(p.line));
+  const margin = (p.side === "home" ? home - away : away - home) + (p.market === "spread" ? Number(p.line) : 0);
+  return margin > 0 ? "win" : margin < 0 ? "loss" : "push";
+}
+// Off the schedule (it starts yesterday): the home team's box scores have the game's goals.
+function nhlFinal(p, game) {
+  if (game) return [game.away_score, game.home_score];
+  const [away, home] = p.matchup.split(" @ ");
+  const file = nhlFiles[home];
+  if (!file) return null;
+  const at = (name) => file.log_lead.indexOf(name);
+  for (const s of Object.values(file.skaters || {})) {
+    const row = s.season.log.find((r) => r[at("date")] === p.date && r[at("opp")] === away);
+    if (row) return [row[at("ga")], row[at("gf")]];
+  }
+  return null;
+}
 function gradeNhlPlay(p) {
   // nhl/data.json's schedule starts yesterday, so an older game is off it and
   // its box score alone decides (a play two days old stayed Pending, 2026-10-27).
   const game = ((NHL || {}).schedule || []).find((g) => g.game_id === p.game_id);
   if (game && game.status !== "final") return null;
+  if (isLinePlay(p)) return gradeLinePlay(p, nhlFinal(p, game));
   if (p.market === "stack") {
     const rows = p.legs.map((l) => nhlGameRow(l.id, l.team, p.date));
     if (rows.some((r) => r === undefined)) return null;
@@ -133,7 +158,7 @@ async function loadNhlForGrading() {
   if (!NHL) return;
   const upcoming = new Set(NHL.schedule.filter((g) => g.status !== "final").map((g) => g.game_id));
   const teams = new Set();
-  plays.filter((p) => !p.result && !upcoming.has(p.game_id)).forEach((p) => (p.legs || [p]).forEach((l) => teams.add(l.team)));
+  plays.filter((p) => !p.result && !upcoming.has(p.game_id)).forEach((p) => (isLinePlay(p) ? teams.add(p.matchup.split(" @ ")[1]) : (p.legs || [p]).forEach((l) => teams.add(l.team))));
   await Promise.all([...teams].filter((t) => !nhlFiles[t]).map(async (t) => {
     const file = await getJson(`nhl/players/${t}.json`);
     if (file) nhlFiles[t] = file;
@@ -153,7 +178,19 @@ function nbaGameRow(p) {
   const row = me && me.log.find((r) => String(r[block.fields.indexOf("game")]) === String(p.game_id));
   return row ? Object.fromEntries(block.fields.map((f, i) => [f, row[i] === undefined ? null : row[i]])) : null;
 }
+// A game's final: the schedule, else the home team's last games, else the season's prediction record.
+let NBA_DATA = null; // nba/data.json, fetched for grading
+function nbaFinal(p) {
+  if (!NBA_DATA) return null;
+  const is = (x) => String(x.game_id) === String(p.game_id);
+  const game = (NBA_DATA.schedule || []).find(is);
+  if (game) return game.status === "final" ? [game.away_score, game.home_score] : null;
+  const row = ((NBA_DATA.recent_games || {})[p.matchup.split(" @ ")[1]] || []).find(is);
+  if (row) return [row.pa, row.pf];
+  return ((NBA_DATA.predictions || {}).record || {})[p.game_id]?.result || null;
+}
 function gradeNbaPlay(p) {
+  if (isLinePlay(p)) return gradeLinePlay(p, nbaFinal(p));
   if (p.market === "first_basket") {
     if (!NBA_RESULTS || !(p.game_id in NBA_RESULTS)) return null;
     const scorer = NBA_RESULTS[p.game_id];
@@ -177,10 +214,11 @@ async function loadNbaForGrading() {
   const open = plays.filter((p) => !p.result);
   if (!open.length) return;
   const nba = await getJson("nba/data.json");
+  NBA_DATA = nba;
   NBA_RESULTS = (nba && nba.first_basket && nba.first_basket.results) || null;
   // The schedule starts yesterday: a game off it is an older one, graded from its box score.
   const upcoming = new Set(((nba || {}).schedule || []).filter((g) => g.status !== "final").map((g) => String(g.game_id)));
-  if (nba && open.some((p) => p.market !== "first_basket" && !upcoming.has(String(p.game_id)))) {
+  if (nba && open.some((p) => p.market !== "first_basket" && !isLinePlay(p) && !upcoming.has(String(p.game_id)))) {
     const props = await getJson("nba/props.json");
     const block = props && (props.seasons || {})[String(nba.season)];
     if (block) {
@@ -190,7 +228,7 @@ async function loadNbaForGrading() {
       NBA_LOGS = { block, games };
     }
   }
-  if (!NBA_RESULTS && !NBA_LOGS) return;
+  if (!NBA_DATA) return;
   // Grade the list as it is NOW, never the copy read before the downloads above: the profile
   // answers while they load and brings the plays saved on the NBA site, and saving the old copy
   // wiped them (the owner, 2026-11-20: a morning's checked plays gone from My Plays).
@@ -262,10 +300,14 @@ function readPrice(text) {
 // ---- drawing ----
 function mpLogo(p, size = 18) {
   if (sportOf(p) === "nfl") return exportPlayLogo(p);
-  if (p.logo) return `<img src="${p.logo}" alt="${p.team}" class="team-logo-mini" width="${size}" height="${size}">`;
-  const t = NHL && NHL.teams[p.team];
-  const src = t && (document.documentElement.dataset.theme === "light" ? t.logo : t.logo_dark || t.logo);
-  return src ? `<img src="${src}" alt="${p.team}" class="team-logo-mini" width="${size}" height="${size}">` : "";
+  const img = (src, team) => (src ? `<img src="${src}" alt="${team}" class="team-logo-mini" width="${size}" height="${size}">` : "");
+  if (p.logo) return img(p.logo, p.team);
+  const teams = p.market === "total" ? p.matchup.split(" @ ") : [p.team]; // a total shows both teams
+  if (p.logos) return p.logos.map((src, i) => img(src, teams[i])).join("");
+  return teams.map((abbr) => {
+    const t = NHL && NHL.teams[abbr];
+    return img(t && (document.documentElement.dataset.theme === "light" ? t.logo : t.logo_dark || t.logo), abbr);
+  }).join("");
 }
 // The play as it reads: a total names its game ("BUF @ KC Over 54.5").
 const playText = exportPlayText;
@@ -351,7 +393,7 @@ function renderTable() {
   renderSummary(list);
   const box = document.getElementById("mp-content");
   if (!allPlays().length) {
-    box.innerHTML = `<div class="empty-state"><p>Nothing saved yet. Check the box beside a play on any page (NFL Game Previews, TD Data and Player Props; NHL Shots, Goals, Points, Saves and Best Plays) and it shows up here.</p></div>`;
+    box.innerHTML = `<div class="empty-state"><p>Nothing saved yet. Check the box beside a play on any page (NFL Game Previews, TD Data and Player Props; NBA Matchup Keys, Dunk Digest and Prop Research; NHL Game Previews, Shots, Goals, Points, Saves and Best Plays) and it shows up here.</p></div>`;
     return;
   }
   if (!list.length) {

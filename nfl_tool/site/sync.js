@@ -412,6 +412,12 @@ window.GMGSettings = { open: openGmgSettings };
 // big announcement: a banner with the sports' status and phone screenshots in frames (the owner, 2026-12-03).
 const GMG_UPDATES = [
   {
+    id: "2026-12-31",
+    items: [
+      ["✅", "<b>Team Bets In My Plays</b>: check the box beside any spread, total or moneyline to save it, and it grades itself from the final score. NFL: the Odds table in Game Previews. NBA: Matchup Keys and Dunk Digest. NHL: The Line in Game Previews, puck line included. (Member request)"],
+    ],
+  },
+  {
     id: "2026-12-08b", // its own id: the 2026-12-08 note went live first, and a member who saw it would miss a line added there
     items: [
       ["💵", "<b>My Plays In Dollars</b>: set how much one unit is with the Set Unit Size button on My Plays (or My Plays Unit Size in Settings), and My Plays shows your results in dollars with the units beside them. Leave it blank to keep units. (Member request)"],

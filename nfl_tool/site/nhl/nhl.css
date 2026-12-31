@@ -6,6 +6,7 @@
 .nhl-view-btn small { margin-left: 6px; font-size: 0.78em; font-weight: 600; letter-spacing: 0; text-transform: none; opacity: 0.75; }
 .nhl-line.g2-line { grid-template-columns: 1.5fr 1.5fr 1fr; max-width: 1100px; }
 .nhl-line .g2-line-tile { flex-direction: column; gap: 3px; padding: 8px 10px 10px; }
+.nhl-line .g2-line-side + .g2-line-side { margin-left: 10px; }
 .nhl-line .g2-line-big small { font-size: 0.62em; font-weight: 700; color: var(--muted); }
 .nhl-tiles { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .nhl-pts { margin-left: 6px; font-size: 0.8rem; font-weight: 700; color: var(--muted); }

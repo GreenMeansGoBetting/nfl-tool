@@ -200,6 +200,67 @@ function ensureBookModal(id) {
   return overlay;
 }
 
+// ---- Game lines to My Plays (a member, 2026-12-31: "pick team spreads and money line to get on my plays") ----
+// One small box beside each side of a spread, total and moneyline: the NFL Odds table and Pick
+// Tracker, NBA Matchup Keys and Dunk Digest, the NHL's The Line. The play keeps the line and price
+// shown when it was checked; My Plays grades it from the final score. A game that has started takes
+// no new play (its saved ones stay checked, but can only be removed on My Plays).
+const LINE_CATEGORY = { spread: "Spread", total: "Total", moneyline: "Moneyline" };
+const LINE_STORE = { // each sport's own saved list (NFL: common.js, NBA / NHL: sync.js)
+  nfl: [() => loadPossiblePlays(), (list) => savePossiblePlays(list)],
+  nba: [() => loadNbaPlays(), (list) => saveNbaPlays(list)],
+  nhl: [() => loadNhlPlays(), (list) => saveNhlPlays(list)],
+};
+function gameStartMs(g) {
+  if (g.start_utc) return Date.parse(String(g.start_utc).replace(/(T\d\d:\d\d)Z$/, "$1:00Z"));
+  return g.date && g.time ? gmgEasternToDate(g.date, g.time).getTime() : NaN; // the NFL's schedule is Eastern
+}
+const gameStarted = (g) => g.status === "final" || !!g.lines_locked || (g.away_score !== null && g.away_score !== undefined) || Date.now() >= gameStartMs(g);
+// side: "away" / "home", or a total's "over" / "under". extra: the sport's own fields (logo, color).
+function linePlayEntry(sport, g, market, side, line, price, book, extra) {
+  const matchup = `${g.away} @ ${g.home}`;
+  const team = market === "total" ? null : g[side];
+  const description = market === "total" ? `${side === "over" ? "Over" : "Under"} ${boNum(line)}`
+    : market === "spread" ? `${team} ${line > 0 ? "+" : ""}${boNum(line)}` : `${team} ML`;
+  // the NFL's id and fields are the ones its Pick Tracker boxes have always saved (plays-grading.js parseGameLineId)
+  if (sport === "nfl") return { id: `${g.game_id}_${market}_${side}`, week: g.week, matchup, category: LINE_CATEGORY[market], description, odds: price > 0 ? `+${price}` : String(price), book: book || null };
+  return {
+    id: `${sport}:${market}:${g.game_id}:${side}`, sport, market, category: sport === "nhl" && market === "spread" ? "Puck Line" : LINE_CATEGORY[market],
+    date: g.date, game_id: g.game_id, matchup, team, player_id: null, side, line: market === "moneyline" ? null : line, odds: price, description, ...(book ? { book } : {}), ...(extra || {}),
+  };
+}
+function linePlayBox(sport, g, market, side, line, price, book, extra) {
+  const none = (v) => v === null || v === undefined;
+  if (none(price) || (market !== "moneyline" && none(line))) return "";
+  const entry = linePlayEntry(sport, g, market, side, line, price, book, extra);
+  const saved = LINE_STORE[sport][0]().find((p) => p.id === entry.id);
+  const started = gameStarted(g);
+  if (started && !saved) return "";
+  const tip = saved ? `In My Plays: ${saved.description} at ${showOdds(Number(saved.odds))}` : "Save to My Plays";
+  return `<label class="line-save" title="${tip}"><input type="checkbox" class="line-toggle" data-line-id="${entry.id}" data-start="${gameStartMs(g) || ""}" data-sport="${sport}" data-entry="${boEnc(entry)}"${saved ? " checked" : ""}${started ? " disabled" : ""} aria-label="Save ${entry.description} to My Plays"></label>`;
+}
+document.addEventListener("change", (e) => {
+  const box = e.target.closest(".line-toggle");
+  if (!box) return;
+  const [load, save] = LINE_STORE[box.dataset.sport];
+  const entry = boDec(box.dataset.entry);
+  // the page was open before the game started: its line is locked, saved or not
+  if (box.dataset.start && Date.now() >= Number(box.dataset.start)) {
+    box.checked = !box.checked;
+    box.disabled = true;
+    box.parentElement.title = "This game has started";
+    return;
+  }
+  const rest = load().filter((p) => p.id !== entry.id);
+  save(box.checked ? [...rest, { ...entry, added_at: new Date().toISOString() }] : rest);
+  // the same side's other box on this page (NFL: the Odds table and the Pick Tracker)
+  document.querySelectorAll(".line-toggle").forEach((b) => {
+    if (b.dataset.lineId !== entry.id) return;
+    b.checked = box.checked;
+    b.parentElement.title = box.checked ? `In My Plays: ${entry.description} at ${showOdds(Number(entry.odds))}` : "Save to My Plays";
+  });
+});
+
 let bookOddsOpen = null;
 function openBookOdds(spec) {
   bookOddsOpen = spec;
