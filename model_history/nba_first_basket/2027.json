@@ -42134,7 +42134,7 @@
    ],
    "2990992": [
     "Marcus Smart",
-    0.099,
+    0.097,
     1100,
     true,
     "bet365"
@@ -42148,21 +42148,14 @@
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.09,
+    0.088,
     950,
     false,
     "bet365"
    ],
-   "4433192": [
-    "Tari Eason",
-    0.088,
-    null,
-    false,
-    null
-   ],
    "4684740": [
     "Amen Thompson",
-    0.113,
+    0.111,
     950,
     true,
     "draftkings"
@@ -42174,9 +42167,16 @@
     false,
     "bet365"
    ],
+   "4711272": [
+    "Reed Sheppard",
+    0.097,
+    null,
+    false,
+    null
+   ],
    "4871144": [
     "Alperen Sengun",
-    0.108,
+    0.106,
     650,
     false,
     "bet365"
@@ -43373,7 +43373,7 @@
   "players": {
    "2990992": [
     "Marcus Smart",
-    0.104,
+    0.102,
     null,
     false,
     null
@@ -43401,13 +43401,6 @@
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.095,
-    null,
-    false,
-    null
-   ],
-   "4433192": [
-    "Tari Eason",
     0.093,
     null,
     false,
@@ -43415,14 +43408,21 @@
    ],
    "4684740": [
     "Amen Thompson",
-    0.119,
+    0.117,
+    null,
+    false,
+    null
+   ],
+   "4711272": [
+    "Reed Sheppard",
+    0.102,
     null,
     false,
     null
    ],
    "4871144": [
     "Alperen Sengun",
-    0.114,
+    0.112,
     null,
     false,
     null
