@@ -41751,6 +41751,11 @@
     "bet365"
    ]
   },
+  "result": {
+   "scorer": "4684742",
+   "team": "DET",
+   "tip": "NO"
+  },
   "tip_home": 0.574
  },
  "401910221": {
@@ -42600,7 +42605,7 @@
    ],
    "3138196": [
     "Cameron Johnson",
-    0.093,
+    0.094,
     null,
     false,
     null
@@ -42641,7 +42646,7 @@
     null
    ]
   },
-  "tip_home": 0.537
+  "tip_home": 0.535
  },
  "401910231": {
   "away": "BKN",
@@ -42771,7 +42776,7 @@
    ],
    "4277813": [
     "Herbert Jones",
-    0.07,
+    0.071,
     null,
     false,
     null
@@ -42813,7 +42818,7 @@
    ],
    "5144091": [
     "Jeremiah Fears",
-    0.081,
+    0.08,
     null,
     false,
     null
@@ -42824,7 +42829,7 @@
  "401910233": {
   "away": "MIA",
   "date": "2026-12-31",
-  "first_home": 0.424,
+  "first_home": 0.425,
   "home": "OKC",
   "jumpers": [
    [
@@ -42902,13 +42907,13 @@
    ],
    "6475": [
     "Klay Thompson",
-    0.103,
+    0.102,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.272
+  "tip_home": 0.273
  },
  "401910234": {
   "away": "NY",
@@ -42997,12 +43002,12 @@
     null
    ]
   },
-  "tip_home": 0.459
+  "tip_home": 0.458
  },
  "401910235": {
   "away": "SA",
   "date": "2027-01-01",
-  "first_home": 0.414,
+  "first_home": 0.415,
   "home": "WSH",
   "jumpers": [
    [
@@ -43086,12 +43091,12 @@
     null
    ]
   },
-  "tip_home": 0.242
+  "tip_home": 0.243
  },
  "401910236": {
   "away": "ORL",
   "date": "2027-01-01",
-  "first_home": 0.478,
+  "first_home": 0.469,
   "home": "DET",
   "jumpers": [
    [
@@ -43106,81 +43111,81 @@
   "players": {
    "3157465": [
     "Duncan Robinson",
-    0.089,
+    0.086,
     null,
     false,
     null
    ],
    "4066320": [
     "Desmond Bane",
-    0.132,
+    0.134,
     null,
     false,
     null
    ],
    "4277847": [
     "Wendell Carter Jr.",
-    0.095,
+    0.096,
     null,
     false,
     null
    ],
    "4395702": [
     "Isaiah Joe",
-    0.098,
+    0.095,
     null,
     false,
     null
    ],
    "4432165": [
     "Jalen Suggs",
-    0.104,
+    0.106,
     null,
     false,
     null
    ],
    "4433621": [
     "Jalen Duren",
-    0.083,
+    0.08,
     null,
     false,
     null
    ],
    "4684742": [
     "Ausar Thompson",
-    0.102,
+    0.104,
     null,
     false,
     null
    ],
    "4702382": [
     "Tristan da Silva",
-    0.086,
+    0.087,
     null,
     false,
     null
    ],
    "4712849": [
     "Anthony Black",
-    0.084,
+    0.086,
     null,
     false,
     null
    ],
    "5107199": [
     "Daniss Jenkins",
-    0.088,
+    0.085,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.434
+  "tip_home": 0.406
  },
  "401910237": {
   "away": "LAC",
   "date": "2027-01-01",
-  "first_home": 0.487,
+  "first_home": 0.488,
   "home": "TOR",
   "jumpers": [
    [
@@ -43264,7 +43269,7 @@
     null
    ]
   },
-  "tip_home": 0.462
+  "tip_home": 0.463
  },
  "401910238": {
   "away": "PHI",
@@ -43531,7 +43536,7 @@
     null
    ]
   },
-  "tip_home": 0.444
+  "tip_home": 0.443
  },
  "401937079": {
   "away": "BOS",
