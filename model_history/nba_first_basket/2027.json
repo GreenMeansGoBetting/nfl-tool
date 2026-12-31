@@ -42801,20 +42801,13 @@
    ],
    "4277813": [
     "Herbert Jones",
-    0.068,
+    0.072,
     null,
     false,
     null
    ],
    "4278104": [
     "Michael Porter Jr.",
-    0.081,
-    750,
-    false,
-    "fanduel"
-   ],
-   "4395628": [
-    "Zion Williamson",
     0.086,
     750,
     false,
@@ -42829,7 +42822,7 @@
    ],
    "4437244": [
     "Jalen Green",
-    0.09,
+    0.095,
     800,
     false,
     "fanduel"
@@ -42841,9 +42834,16 @@
     true,
     "hard_rock"
    ],
+   "5061589": [
+    "Yves Missi",
+    0.068,
+    null,
+    false,
+    null
+   ],
    "5144091": [
     "Jeremiah Fears",
-    0.077,
+    0.081,
     850,
     false,
     "fanduel"
@@ -43862,7 +43862,7 @@
    ],
    "4277813": [
     "Herbert Jones",
-    0.07,
+    0.073,
     null,
     false,
     null
@@ -43876,21 +43876,14 @@
    ],
    "4278104": [
     "Michael Porter Jr.",
-    0.083,
-    null,
-    false,
-    null
-   ],
-   "4395628": [
-    "Zion Williamson",
-    0.089,
+    0.088,
     null,
     false,
     null
    ],
    "4437244": [
     "Jalen Green",
-    0.092,
+    0.097,
     null,
     false,
     null
@@ -43902,9 +43895,16 @@
     false,
     null
    ],
+   "5061589": [
+    "Yves Missi",
+    0.07,
+    null,
+    false,
+    null
+   ],
    "5144091": [
     "Jeremiah Fears",
-    0.079,
+    0.084,
     null,
     false,
     null
