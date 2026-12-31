@@ -592,7 +592,7 @@ function propBookPrice(team, game, marketKey, name, side, line) {
 // come from the same book, two-letter codes when they differ, Novig's label
 // (with its "thin" flag) when no book has the line.
 function propPriceSource(r) {
-  const thin = r.thin ? ` <span class="ps-thin" title="Barely traded on Novig right now -- prices are wide">thin</span>` : "";
+  const thin = r.thin ? ` <span class="ps-thin" title="A thin market: few books, the price may move">thin</span>` : "";
   if (!r.overBook && !r.underBook) return r.source === "novig" ? `Novig${thin}` : "Books";
   // each priced side's book ("novig" = Novig's own feed, no book at this line)
   const sides = [[r.over, r.overBook], [r.under, r.underBook]].filter(([odds]) => odds !== null && odds !== undefined).map(([, b]) => b || "novig");
@@ -1199,7 +1199,7 @@ function renderPropsSummaryCard(away, home) {
 
 // ---- Picker: every line in the game, by section, then by player ----
 // Passing / Rushing / Receiving / Other; inside each, one block per player
-// with his lines (Novig's line, the best price across the member's books). No projections -- you draw the conclusions. Each player has
+// with his lines (the line most books post, the best price across the member's books). No projections -- you draw the conclusions. Each player has
 // an Out switch for late news the injury report doesn't have yet.
 const PROP_SECTIONS = [
   ["pass", "Passing"],
@@ -1255,7 +1255,7 @@ function renderPropsPicker() {
     </div>`;
   };
   return `<h3>${away} @ ${home} &mdash; Pick lines for the summary</h3>
-    <p class="no-data-note">Up to ${PROPS_SUMMARY_MAX_PICKS} per team. Best price across your books at Novig's line (book at right); Novig's own price when no book has that line. "Out?" hides a player for this week (late news).</p>
+    <p class="no-data-note">Up to ${PROPS_SUMMARY_MAX_PICKS} per team. Best price across your books at the line most books post (book at right). "Out?" hides a player for this week (late news).</p>
     <div class="sc-picker-actions"><button type="button" class="view-toggle-btn ps-picker-clear">Clear all</button></div>
     <div class="sc-picker-cols">${col(away, home)}${col(home, away)}</div>`;
 }

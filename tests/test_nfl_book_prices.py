@@ -104,6 +104,44 @@ class MergeWithNovig(unittest.TestCase):
         self.assertEqual(len(merged["DEN"]), 2)
 
 
+class PlayerLines(unittest.TestCase):
+    """2026-12-31: player lines and First TDs came from Novig alone, which had
+    no prices overnight, so the site said "No lines posted yet" while every
+    book priced them."""
+    def lines(self, *quotes, name="Trey McBride", stat="receiving_yards"):
+        books = {"DEN_ARI": {"props": {stat: {"x": {"name": name, "q": [[b, s, ln, o, ""] for b, s, ln, o in quotes]}}}}}
+        return nfl_lines.book_prop_lines(books, ROSTER, POS)
+
+    def test_the_line_most_sportsbooks_post_at_a_real_books_pair(self):
+        rows = self.lines(("fanduel", "o", 60.5, -110), ("fanduel", "u", 60.5, -110), ("draftkings", "o", 60.5, -120), ("draftkings", "u", 60.5, 100),
+                          ("betmgm", "o", 60.5, -115), ("betmgm", "u", 60.5, -105), ("caesars", "o", 58.5, -130), ("caesars", "u", 58.5, 105),
+                          ("underdog_dfs", "o", 58.5, -120), ("novig", "o", 58.5, -120), ("kalshi", "o", 58.5, -120))
+        self.assertEqual(rows["receiving_yards"]["ARI"], [{"name": "Trey McBride", "position": "TE", "line": 60.5,
+                         "over_odds": -115, "under_odds": -105, "source": "books", "thin": False}])
+
+    def test_one_sided_thin_and_exchange_only(self):
+        row = self.lines(("fanduel", "o", 60.5, -110), ("betmgm", "o", 60.5, 100))["receiving_yards"]["ARI"][0]
+        self.assertEqual((row["over_odds"], row["under_odds"], row["thin"]), (100, None, True))
+        self.assertEqual(self.lines(("novig", "o", 60.5, -110), ("underdog_dfs", "u", 60.5, -110)), {})
+        self.assertEqual(self.lines(("fanduel", "o", 0.5, 900), stat="first_td"), {})  # not an over/under
+
+    def test_smartstake_leads_and_novig_fills_only_what_it_lacks(self):
+        old, new, kick = {"name": "N", "line": 40.5}, {"name": "S", "line": 60.5}, {"name": "K", "line": 7.5}
+        merged = nfl_lines.merge_prop_lines({"receiving_yards": {"ARI": [new]}}, {"receiving_yards": {"ARI": [old], "DEN": []}, "kicking_points": {"ARI": [kick]}})
+        self.assertEqual(merged, {"receiving_yards": {"ARI": [new], "DEN": []}, "kicking_points": {"ARI": [kick]}})
+
+    def test_first_td(self):
+        def yes(name, *q):
+            return {"name": name, "q": [[b, "o", None, o, ""] for b, o in q]}
+        books = {"DEN_ARI": {"props": {"first_td": {"a": yes("Trey McBride", ("fanduel", 100), ("betmgm", 150)), "b": yes("Jaleel McLaughlin", ("fanduel", 100)),
+                 "c": yes("Bo Nix", ("fanduel", 300)), "d": yes("Practice Squad Guy", ("novig", 900))}}}}
+        rows = nfl_lines.book_first_td_odds(books, ROSTER, POS, {"Bo Nix"})
+        self.assertEqual([r["name"] for r in rows["DEN"]], ["Jaleel McLaughlin"])  # Nix is out
+        top = rows["ARI"][0]
+        self.assertEqual((top["best_odds"], top["best_book"]), (150, "BetMGM"))
+        self.assertAlmostEqual(top["implied_prob"], 0.4, places=3)  # 0.5 / (0.5 + 0.5 + 0.25)
+
+
 class FirstTdOnBookList(unittest.TestCase):
     def test_only_players_smartstake_lists(self):
         book = {"PHI": [{"name": "Saquon Barkley"}, {"name": "Marquise Brown"}, {"name": "A.J. Brown Jr."}],
