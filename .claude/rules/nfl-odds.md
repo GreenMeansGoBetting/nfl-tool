@@ -26,8 +26,10 @@ Split from `data-pipeline.md` (2026-11-23), which keeps building locally, rating
 - Who the odds leave off (`odds_unavailable_names`): Out / Doubtful / IR on his team's LATEST
   report up to this week, plus `roster_out`. Never an earlier week's (Barkley, Out Weeks 5-6, was
   missing from the Week 7 TD Summary).
-- First TD and the player over/unders: Novig only (SmartStake has no First TD market). First TD
-  rows are kept only for players on SmartStake's Anytime list for that team (`first_td_on_book_list`).
+- **Player over/unders and First TD: SmartStake too** (`book_prop_lines`, `book_first_td_odds`; the owner, 2026-12-31:
+  "novig doesnt matter. we pull from smartstake api"; Novig had no prices overnight and every line vanished). The line
+  most sportsbooks post, priced as one real book's middle no-vig pair (never an exchange's or pick'em app's). Novig's
+  only for a team and market SmartStake has nothing on (`merge_prop_lines`: kickers, tackles).
 - Schedule spread / total / moneyline (top level): the line most US books post at the best price
   there (`apply_book_schedule_lines`), else nflverse's. `game.novig` is Novig's own (Pick Tracker).
 
@@ -38,7 +40,7 @@ Split from `data-pipeline.md` (2026-11-23), which keeps building locally, rating
     overwrite the file.
   - Games come from `GET https://api.novig.us/v3/public/catalog/events?league=NFL`.
   - `is_consensus` marks the main line; `outcomes[].available` is the price (0–1).
-- From Novig: player props, First TD, Anytime TD's chance, and game spread/total/moneyline (`game.novig`).
+- From Novig: the lines SmartStake lacks, and game spread/total/moneyline (`game.novig`).
   Thin books are flagged `thin`. Prop over/unders need at least one side priced.
 - **TD markets keep one-sided prices.** Most First TD markets, and about 40% of Anytime ones,
   have a Yes price but no No.
@@ -78,7 +80,7 @@ Split from `data-pipeline.md` (2026-11-23), which keeps building locally, rating
   pick'em app (`PICKEM_BOOKS`, `BO_PICKEM` in book-odds.js, `sim.PICKEM_BOOKS`): it shows in every
   price list but is never the best price a play, edge, MIN_BOOKS count or record uses.
 - data.json `book_odds["AWAY_HOME"]` = props by stat id and normName, Anytime TD (`td`, the 0.5
-  line only; there is no First TD market), game `lines` (ml / spread / total); each quote is
+  line only; First TD is `props.first_td`), game `lines` (ml / spread / total); each quote is
   `[book, side, line, odds, url]`. Players are grouped by the API's `player_id` (books spell names
   differently) and take the roster spelling. `book_odds_debug` says what came back.
 - Odds lock: a started game keeps the previous build's pregame copy or shows no book prices.
@@ -91,7 +93,7 @@ Split from `data-pipeline.md` (2026-11-23), which keeps building locally, rating
   `spec.model` ({"side|line": the model's chance}) and `spec.edges`; the edge is the page's own
   measure (chance minus the price's break-even, in points: PLAY from `lean`, CHECK from `check`,
   else PASS). No model number = no tags: the NFL pop-ups (props, TDs, game lines) just rank the
-  books. Book odds never feed the model math: `over_odds` / `under_odds` stay Novig's.
+  books. The model math reads `over_odds` / `under_odds`: a middle book's pair since 2026-12-31, never the best price.
 - Shared with the NHL build (`nhl_odds.fetch_nhl_book_odds`, nhl.md): `smartstake.py` and `site/book-odds.js`
   are shared by both sports, and `/book-odds.js` is in the middleware's SHARED_FILES (the NHL
   pages load `../book-odds.js`), so book-odds.js carries its own helpers (no common.js there).

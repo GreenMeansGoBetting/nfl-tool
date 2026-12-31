@@ -17,7 +17,7 @@ from pathlib import Path
 import pandas as pd
 
 from gmg_model import eastern_now, game_has_started, kickoff_utc
-from smartstake import US_BOOKS
+from smartstake import PICKEM_BOOKS, US_BOOKS
 from nfl_common import normalize_team
 from nfl_sources import moneyline_to_implied_prob, novig_moneyline_probs
 
@@ -26,7 +26,7 @@ from nfl_sources import moneyline_to_implied_prob, novig_moneyline_probs
 # Novig's public site reads every market for a game (main lines,
 # alternates, prices) from one GraphQL request per game, no login. Every
 # book's price comes from SmartStake (smartstake.py); Novig adds the
-# over/under lines, First TD (SmartStake has no such market) and its own
+# lines SmartStake has nothing on (kickers, tackles) and its own
 # game prices. Novig only accepts the exact query its own site sends, saved
 # verbatim in novig_event_markets.graphql -- if Novig changes its site the
 # request starts erroring and this returns nothing until the file is
@@ -293,6 +293,95 @@ def odds_unavailable_names(injuries_df: pd.DataFrame, week: int, roster_out: dic
 TD_EXCHANGES = {"novig", "prophetx", "kalshi", "polymarket_us"}
 
 
+def _teams_by_player(roster_teams: dict) -> dict:
+    """{normalized name: [teams]}, oldest to newest (roster_teams' own order)."""
+    by_norm = {}
+    for name, teams in (roster_teams or {}).items():
+        have = by_norm.setdefault(_norm_player(name), [])
+        for t in teams:
+            if t in have:
+                have.remove(t)
+            have.append(t)
+    return by_norm
+
+
+def book_prop_lines(book_odds: dict, roster_teams: dict, roster_positions: dict | None) -> dict:
+    """{stat_id: {team: [rows]}} player over/unders from SmartStake, shaped
+    like extract_novig_props' `ou`. The line is the one most sportsbooks post;
+    its two prices are one real book's pair, the one with the middle no-vig
+    chance (the pages show the best price at that line themselves, bookBest).
+    `thin` = fewer than two sportsbooks price both sides. A player no
+    sportsbook has (exchanges or a pick'em app only) is left off."""
+    by_norm, prob = _teams_by_player(roster_teams), moneyline_to_implied_prob
+    out = {}
+    for key, game in (book_odds or {}).items():
+        sides = key.split("_", 1)
+        for stat, players in (game.get("props") or {}).items():
+            if stat not in PLAYER_OU_MARKETS:
+                continue
+            for row in players.values():
+                name = row.get("name")
+                team = [t for t in by_norm.get(_norm_player(name), []) if t in sides][-1:]  # the newer of the two
+                quotes = [q for q in row.get("q") or [] if q[0] in US_BOOKS and q[0] not in TD_EXCHANGES and q[0] not in PICKEM_BOOKS and q[2] is not None and q[3]]
+                if not team or not quotes:
+                    continue
+                books_at = Counter(line for _, line in {(q[0], q[2]) for q in quotes})
+                mid = sorted(q[2] for q in quotes)[len(quotes) // 2]
+                line = min(books_at, key=lambda ln: (-books_at[ln], abs(ln - mid), ln))
+                by_book = {}
+                for book, side, ln, odds, _url in quotes:
+                    if ln == line:
+                        by_book.setdefault(book, {})[side] = odds
+                pairs = sorted(((p["o"], p["u"]) for p in by_book.values() if "o" in p and "u" in p),
+                               key=lambda p: prob(p[0]) / (prob(p[0]) + prob(p[1])))
+                if pairs:
+                    over, under = pairs[len(pairs) // 2]
+                else:
+                    over, under = (min((p[s] for p in by_book.values() if s in p), key=prob, default=None) for s in ("o", "u"))
+                out.setdefault(stat, {}).setdefault(team[0], []).append({
+                    "name": name, "position": (roster_positions or {}).get(name), "line": float(line),
+                    "over_odds": over, "under_odds": under, "source": "books", "thin": len(pairs) < 2})
+    return out
+
+
+def merge_prop_lines(book: dict, novig: dict) -> dict:
+    """SmartStake's lines for every team and market it prices (the owner,
+    2026-12-31: "novig doesnt matter. we pull from smartstake api", after
+    Novig pulled its prices overnight and the site had no player lines);
+    Novig's only for what SmartStake has nothing on (kickers, tackles)."""
+    return {stat: {t: sorted((book.get(stat) or {}).get(t) or rows, key=lambda r: -(r["line"] or 0)) for t, rows in by_team.items()}
+            for stat, by_team in novig.items()}
+
+
+def book_first_td_odds(book_odds: dict, roster_teams: dict, roster_positions: dict | None, unavailable) -> dict:
+    """{team: [rows]} First TD from SmartStake's Yes prices, shaped like the
+    Anytime rows: the best price and its book. The chance is the middle
+    sportsbook's Yes over the sum of every player's in the game (one player
+    scores first; never divided by less than 1)."""
+    by_norm, prob = _teams_by_player(roster_teams), moneyline_to_implied_prob
+    out = {}
+    for key, game in (book_odds or {}).items():
+        sides, rows = key.split("_", 1), []
+        for row in ((game.get("props") or {}).get("first_td") or {}).values():
+            name = row.get("name")
+            prices = [(q[0], q[3]) for q in row.get("q") or [] if q[0] in US_BOOKS and q[0] not in PICKEM_BOOKS and q[1] == "o" and q[3]]
+            yes = sorted(prob(o) for b, o in prices if b not in TD_EXCHANGES)
+            if not name or not yes:
+                continue
+            best_book, best = min(prices, key=lambda x: prob(x[1]))
+            rows.append((name, yes[len(yes) // 2], best_book, best, len(yes)))
+        total = max(sum(r[1] for r in rows), 1.0)
+        for name, yes, best_book, best, books in rows:
+            team = [t for t in by_norm.get(_norm_player(name), []) if t in sides][-1:]
+            if not team or name in (unavailable or ()):
+                continue
+            fair = yes / total
+            out.setdefault(team[0], []).append({
+                "name": name, "position": (roster_positions or {}).get(name), "best_odds": int(best), "best_book": US_BOOKS[best_book],
+                "thin": books < 2, "fair_odds": novig_price_to_american(fair), "implied_prob": round(fair, 3)})
+    return out
+
+
 def book_td_odds(book_odds: dict, roster_teams: dict, roster_positions: dict | None, unavailable) -> dict:
     """{team: [rows]} Anytime TD from SmartStake (every US book), shaped like
     extract_novig_props' rows: the best Over 0.5 price and its book, and a
@@ -303,13 +392,7 @@ def book_td_odds(book_odds: dict, roster_teams: dict, roster_positions: dict | N
     has been on BOTH teams this season goes to the newer one (roster_teams
     lists each player's teams oldest to newest: Joe Milton III, DAL then
     PHI, was dropped from PHI @ DAL)."""
-    by_norm = {}
-    for name, teams in (roster_teams or {}).items():
-        have = by_norm.setdefault(_norm_player(name), [])
-        for t in teams:
-            if t in have:
-                have.remove(t)
-            have.append(t)
+    by_norm = _teams_by_player(roster_teams)
     prob = moneyline_to_implied_prob
     out = {}
     for key, game in (book_odds or {}).items():
@@ -361,7 +444,7 @@ def _last_name(name: str) -> str:
 
 
 def first_td_on_book_list(first: dict, book: dict) -> dict:
-    """Novig's First TD rows (SmartStake has no First TD market), kept only
+    """Novig's First TD rows (used only for a team SmartStake has no First TD on), kept only
     for players on SmartStake's Anytime list when it prices that team, in
     its spelling; a different first name with the same last name on that
     team is the same player (Novig "Hollywood Brown" = "Marquise Brown").

@@ -49,7 +49,7 @@ from line_grades import compute_line_grades, load_ngs
 from nfl_odds import fetch_nfl_book_odds
 from nfl_weather import compute_weather, stadium_ids
 from nfl_sources import build_position_lookup, build_roster_position_lookup, build_roster_team_lookup, compute_current_week, compute_espn_ratings, compute_player_headshots, compute_roster_out, compute_schedule, load_ftn_charting, load_injuries, load_pbp, load_rosters, load_snap_counts, merge_live_injuries, resolve_season
-from nfl_lines import PLAYER_OU_MARKETS, apply_book_schedule_lines, book_td_odds, canonicalize_odds_names, extract_novig_game_lines, extract_novig_props, fetch_novig_week, fetch_previous_odds_snapshot, first_td_on_book_list, lock_started_game_odds, merge_td_odds, odds_unavailable_names, previous_gmg_model, save_gmg_history
+from nfl_lines import PLAYER_OU_MARKETS, apply_book_schedule_lines, book_first_td_odds, book_prop_lines, book_td_odds, canonicalize_odds_names, extract_novig_game_lines, extract_novig_props, fetch_novig_week, fetch_previous_odds_snapshot, first_td_on_book_list, lock_started_game_odds, merge_prop_lines, merge_td_odds, odds_unavailable_names, previous_gmg_model, save_gmg_history
 from nfl_td import KOE_WEEKS_DIR, compute_first_td_per_game, compute_first_td_position_breakdown, compute_games_played, compute_koe, compute_possessions_to_score, compute_pre_first_td_player_usage, compute_pre_first_td_red_zone, compute_td_allowed_log, compute_td_matchup_model, compute_team_game_td_allowed, compute_team_game_td_counts, compute_trailing_possessions, koe_game_results, koe_week_boards, scoring_plays_with_position
 from nfl_team_stats import build_team_stats, compute_epa_per_play, compute_explosive_plays, compute_general_stats, compute_length_buckets, compute_opening_drives, compute_opponent_adjusted_stats, compute_recent_games, compute_red_zone, compute_red_zone_trips, compute_scheme_splits, compute_scoring_by_quarter
 from nfl_players import build_player_stats, compute_injury_report, compute_player_box_scores, compute_player_game_logs, compute_player_snap_shares, compute_player_td_results, compute_player_weekly_snaps, compute_target_ranks
@@ -237,8 +237,8 @@ def main():
             keep={f"{g['away']}_{g['home']}" for g in week_games})
         print(f"SmartStake book odds: {book_odds_debug}")
         apply_book_schedule_lines(week_games, book_odds)
-        # Novig (free, every build): the player over/unders, First TD, and
-        # its own game prices in each game's "novig" object.
+        # Novig: its own game prices in each game's "novig" object, and the
+        # player lines SmartStake has nothing on (kickers, tackles).
         novig_games, novig_debug = fetch_novig_week(week_games, starts_after, starts_before)
         novig_lines = extract_novig_game_lines(novig_games) if novig_games else {}
         for g in week_games:
@@ -246,10 +246,10 @@ def main():
             if direct:
                 g["novig"] = direct
         n_ou, n_any, n_first = extract_novig_props(novig_games or {}, teams, roster_positions, unavailable_names)
-        player_prop_markets = n_ou
+        player_prop_markets = merge_prop_lines(book_prop_lines(book_odds, roster_teams, roster_positions), n_ou)
         book_any = book_td_odds(book_odds, roster_teams, roster_positions, unavailable_names)
         player_td_odds = merge_td_odds(book_any, n_any)
-        player_first_td_odds = first_td_on_book_list(n_first, book_any)
+        player_first_td_odds = merge_td_odds(book_first_td_odds(book_odds, roster_teams, roster_positions, unavailable_names), first_td_on_book_list(n_first, book_any))
 
     espn_ratings = compute_espn_ratings(args.season)
     if espn_ratings is None:
