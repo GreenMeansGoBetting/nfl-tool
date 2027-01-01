@@ -57176,23 +57176,23 @@
     "Devin Booker",
     "PHX",
     "NY",
-    -0.1472,
+    -0.1479,
     "under",
     true,
     28.5,
-    -109,
-    "novig"
+    -101,
+    "prophetx"
    ],
    [
     "3907497",
     "Dejounte Murray",
     "PHX",
     "NY",
-    -0.088,
+    -0.0882,
     "under",
     false,
     11.5,
-    -119,
+    -120,
     "prophetx"
    ],
    [
@@ -57200,23 +57200,23 @@
     "Jalen Brunson",
     "NY",
     "PHX",
-    0.1045,
+    0.1036,
     "over",
     false,
     25.5,
-    -115,
-    "fanduel"
+    -118,
+    "pinnacle"
    ],
    [
     "4277869",
     "Jose Alvarado",
     "NY",
     "PHX",
-    0.0528,
+    0.0525,
     "over",
     false,
     7.5,
-    -123,
+    -119,
     "novig"
    ],
    [
@@ -57224,11 +57224,11 @@
     "Collin Gillespie",
     "PHX",
     "NY",
-    -0.0738,
+    -0.0743,
     "under",
     false,
     12.5,
-    -115,
+    -105,
     "draftkings"
    ]
   ],
@@ -57238,19 +57238,19 @@
     "Devin Booker",
     "PHX",
     "NY",
-    -0.0725,
+    -0.073,
     "under",
     false,
     2.5,
     -107,
-    "novig"
+    "draftkings"
    ],
    [
     "3934672",
     "Jalen Brunson",
     "NY",
     "PHX",
-    0.0563,
+    0.0555,
     "over",
     false,
     2.5,
