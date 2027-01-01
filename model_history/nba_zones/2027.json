@@ -57259,6 +57259,307 @@
    ]
   ]
  },
+ "401910235": {
+  "date": "2027-01-01",
+  "points": [],
+  "threes": []
+ },
+ "401910236": {
+  "date": "2027-01-01",
+  "points": [
+   [
+    "4066320",
+    "Desmond Bane",
+    "ORL",
+    "DET",
+    -0.091,
+    "under",
+    false,
+    18.5,
+    -112,
+    "fanduel"
+   ],
+   [
+    "4432165",
+    "Jalen Suggs",
+    "ORL",
+    "DET",
+    -0.0619,
+    "under",
+    false,
+    13.5,
+    -105,
+    "caesars"
+   ],
+   [
+    "4702382",
+    "Tristan da Silva",
+    "ORL",
+    "DET",
+    -0.0679,
+    "under",
+    false,
+    12.5,
+    -113,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "3157465",
+    "Duncan Robinson",
+    "DET",
+    "ORL",
+    0.0654,
+    "over",
+    false,
+    2.5,
+    -168,
+    "novig"
+   ],
+   [
+    "4066320",
+    "Desmond Bane",
+    "ORL",
+    "DET",
+    -0.124,
+    "under",
+    true,
+    2.5,
+    130,
+    "caesars"
+   ],
+   [
+    "4277847",
+    "Wendell Carter Jr.",
+    "ORL",
+    "DET",
+    -0.0924,
+    "under",
+    false,
+    0.5,
+    148,
+    "fanduel"
+   ],
+   [
+    "4702382",
+    "Tristan da Silva",
+    "ORL",
+    "DET",
+    -0.1287,
+    "under",
+    true,
+    2.5,
+    -106,
+    "caesars"
+   ],
+   [
+    "4712849",
+    "Anthony Black",
+    "ORL",
+    "DET",
+    -0.135,
+    "under",
+    true,
+    1.5,
+    -174,
+    "fanduel"
+   ],
+   [
+    "6478",
+    "Nikola Vucevic",
+    "ORL",
+    "DET",
+    -0.0932,
+    "under",
+    false,
+    1.5,
+    -205,
+    "caesars"
+   ]
+  ]
+ },
+ "401910237": {
+  "date": "2027-01-01",
+  "points": [],
+  "threes": []
+ },
+ "401910238": {
+  "date": "2027-01-01",
+  "points": [],
+  "threes": [
+   [
+    "4431678",
+    "Tyrese Maxey",
+    "PHI",
+    "MIL",
+    0.1372,
+    "over",
+    true,
+    2.5,
+    -115,
+    "fanatics"
+   ]
+  ]
+ },
+ "401910239": {
+  "date": "2027-01-01",
+  "points": [
+   [
+    "2991230",
+    "Fred VanVleet",
+    "HOU",
+    "DAL",
+    0.0544,
+    "over",
+    false,
+    10.5,
+    -107,
+    "novig"
+   ],
+   [
+    "4432582",
+    "Max Christie",
+    "DAL",
+    "HOU",
+    -0.0675,
+    "under",
+    false,
+    11.5,
+    -106,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "2991230",
+    "Fred VanVleet",
+    "HOU",
+    "DAL",
+    0.0865,
+    "over",
+    false,
+    2.5,
+    140,
+    "novig"
+   ],
+   [
+    "4432582",
+    "Max Christie",
+    "DAL",
+    "HOU",
+    -0.0857,
+    "under",
+    false,
+    2.5,
+    -120,
+    "fanduel"
+   ],
+   [
+    "4684740",
+    "Amen Thompson",
+    "HOU",
+    "DAL",
+    0.1397,
+    "over",
+    true,
+    0.5,
+    155,
+    "novig"
+   ],
+   [
+    "4871144",
+    "Alperen Sengun",
+    "HOU",
+    "DAL",
+    -0.2726,
+    "under",
+    true,
+    0.5,
+    -105,
+    "novig"
+   ]
+  ]
+ },
+ "401910240": {
+  "date": "2027-01-01",
+  "points": [
+   [
+    "4065648",
+    "Jayson Tatum",
+    "BOS",
+    "UTAH",
+    0.0992,
+    "over",
+    false,
+    27.5,
+    101,
+    "novig"
+   ],
+   [
+    "4251",
+    "Paul George",
+    "BOS",
+    "UTAH",
+    0.0947,
+    "over",
+    false,
+    22.5,
+    -106,
+    "fanduel"
+   ],
+   [
+    "4432174",
+    "Cam Thomas",
+    "UTAH",
+    "BOS",
+    -0.1047,
+    "under",
+    false,
+    13.5,
+    -104,
+    "caesars"
+   ],
+   [
+    "4433627",
+    "Keyonte George",
+    "UTAH",
+    "BOS",
+    -0.0969,
+    "under",
+    false,
+    18.5,
+    -124,
+    "caesars"
+   ]
+  ],
+  "threes": [
+   [
+    "4065648",
+    "Jayson Tatum",
+    "BOS",
+    "UTAH",
+    0.2151,
+    "over",
+    true,
+    3.5,
+    119,
+    "caesars"
+   ],
+   [
+    "4251",
+    "Paul George",
+    "BOS",
+    "UTAH",
+    0.1161,
+    "over",
+    false,
+    3.5,
+    107,
+    "novig"
+   ]
+  ]
+ },
  "401937079": {
   "date": "2026-12-08",
   "points": [
