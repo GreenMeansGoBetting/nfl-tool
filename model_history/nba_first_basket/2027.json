@@ -43267,7 +43267,7 @@
   "players": {
    "3064290": [
     "Aaron Gordon",
-    0.097,
+    0.104,
     810,
     false,
     "draftkings"
@@ -43281,21 +43281,21 @@
    ],
    "3448": [
     "Brook Lopez",
-    0.081,
+    0.085,
     950,
     false,
     "bet365"
    ],
    "3913176": [
     "Brandon Ingram",
-    0.1,
+    0.105,
     800,
     false,
     "bet365"
    ],
    "4065778": [
     "Max Strus",
-    0.092,
+    0.095,
     null,
     false,
     null
@@ -43314,13 +43314,6 @@
     false,
     "draftkings"
    ],
-   "4396907": [
-    "Darius Garland",
-    0.113,
-    800,
-    false,
-    "bet365"
-   ],
    "4684272": [
     "Ja'Kobe Walter",
     0.086,
@@ -43334,6 +43327,13 @@
     600,
     false,
     "fanduel"
+   ],
+   "5254165": [
+    "Keaton Wagler",
+    0.094,
+    null,
+    false,
+    null
    ]
   },
   "tip_home": 0.491
@@ -44863,28 +44863,28 @@
   "players": {
    "3064290": [
     "Aaron Gordon",
-    0.098,
+    0.106,
     null,
     false,
     null
    ],
    "3448": [
     "Brook Lopez",
-    0.083,
+    0.087,
     null,
     false,
     null
    ],
    "3913176": [
     "Brandon Ingram",
-    0.102,
+    0.107,
     null,
     false,
     null
    ],
    "4065778": [
     "Max Strus",
-    0.093,
+    0.096,
     null,
     false,
     null
@@ -44892,13 +44892,6 @@
    "4277905": [
     "Trae Young",
     0.079,
-    null,
-    false,
-    null
-   ],
-   "4396907": [
-    "Darius Garland",
-    0.114,
     null,
     false,
     null
@@ -44920,6 +44913,13 @@
    "5160992": [
     "Alex Sarr",
     0.091,
+    null,
+    false,
+    null
+   ],
+   "5254165": [
+    "Keaton Wagler",
+    0.095,
     null,
     false,
     null
