@@ -42800,6 +42800,13 @@
    ]
   ],
   "players": {
+   "3442": [
+    "DeAndre Jordan",
+    0.072,
+    1200,
+    false,
+    "caesars"
+   ],
    "3907498": [
     "Matisse Thybulle",
     0.067,
@@ -42821,20 +42828,6 @@
     false,
     "draftkings"
    ],
-   "4277813": [
-    "Herbert Jones",
-    0.086,
-    null,
-    false,
-    null
-   ],
-   "4278104": [
-    "Michael Porter Jr.",
-    0.103,
-    800,
-    false,
-    "bet365"
-   ],
    "4397014": [
     "Quentin Grimes",
     0.089,
@@ -42842,11 +42835,18 @@
     false,
     null
    ],
+   "4397136": [
+    "Saddiq Bey",
+    0.095,
+    950,
+    false,
+    "fanduel"
+   ],
    "4437244": [
     "Jalen Green",
-    0.113,
+    0.121,
     850,
-    false,
+    true,
     "bet365"
    ],
    "4592691": [
@@ -42858,14 +42858,14 @@
    ],
    "5061589": [
     "Yves Missi",
-    0.081,
+    0.087,
     null,
     false,
     null
    ],
    "5144091": [
     "Jeremiah Fears",
-    0.097,
+    0.105,
     800,
     false,
     "thescore"
@@ -43875,16 +43875,16 @@
     false,
     null
    ],
-   "4066261": [
-    "Bam Adebayo",
-    0.124,
+   "3442": [
+    "DeAndre Jordan",
+    0.062,
     null,
     false,
     null
    ],
-   "4277813": [
-    "Herbert Jones",
-    0.073,
+   "4066261": [
+    "Bam Adebayo",
+    0.124,
     null,
     false,
     null
@@ -43896,16 +43896,16 @@
     false,
     null
    ],
-   "4278104": [
-    "Michael Porter Jr.",
-    0.088,
+   "4397136": [
+    "Saddiq Bey",
+    0.082,
     null,
     false,
     null
    ],
    "4437244": [
     "Jalen Green",
-    0.097,
+    0.104,
     null,
     false,
     null
@@ -43919,14 +43919,14 @@
    ],
    "5061589": [
     "Yves Missi",
-    0.07,
+    0.074,
     null,
     false,
     null
    ],
    "5144091": [
     "Jeremiah Fears",
-    0.084,
+    0.09,
     null,
     false,
     null
