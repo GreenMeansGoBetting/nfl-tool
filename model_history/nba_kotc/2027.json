@@ -26913,42 +26913,42 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.3259,
+    "lead": 0.3266,
     "name": "Victor Wembanyama",
     "proj": 49.3,
     "team": "SA"
    },
    {
     "id": "5041939",
-    "lead": 0.242,
+    "lead": 0.2399,
     "name": "Cooper Flagg",
-    "proj": 46.3,
+    "proj": 46.2,
     "team": "DAL"
    },
    {
     "id": "4065648",
-    "lead": 0.1318,
+    "lead": 0.1324,
     "name": "Jayson Tatum",
     "proj": 41.9,
     "team": "BOS"
    },
    {
     "id": "4871144",
-    "lead": 0.0733,
+    "lead": 0.0724,
     "name": "Alperen Sengun",
-    "proj": 38.0,
+    "proj": 37.9,
     "team": "HOU"
    },
    {
     "id": "3059318",
-    "lead": 0.0476,
+    "lead": 0.0482,
     "name": "Joel Embiid",
     "proj": 36.1,
     "team": "PHI"
    },
    {
     "id": "4431678",
-    "lead": 0.0377,
+    "lead": 0.0382,
     "name": "Tyrese Maxey",
     "proj": 34.8,
     "team": "PHI"
@@ -26962,21 +26962,21 @@
    },
    {
     "id": "4395625",
-    "lead": 0.0141,
+    "lead": 0.0142,
     "name": "RJ Barrett",
     "proj": 31.1,
     "team": "TOR"
    },
    {
     "id": "4395724",
-    "lead": 0.0138,
+    "lead": 0.014,
     "name": "Immanuel Quickley",
     "proj": 30.6,
     "team": "TOR"
    },
    {
     "id": "4845367",
-    "lead": 0.0127,
+    "lead": 0.0128,
     "name": "Stephon Castle",
     "proj": 30.6,
     "team": "SA"
@@ -27027,7 +27027,7 @@
     "id": "4684740",
     "lead": 0.0047,
     "name": "Amen Thompson",
-    "proj": 27.2,
+    "proj": 27.1,
     "team": "HOU"
    },
    {
@@ -27223,7 +27223,7 @@
     "id": "4278049",
     "lead": 0.0,
     "name": "Daniel Gafford",
-    "proj": 20.8,
+    "proj": 20.7,
     "team": "DAL"
    },
    {
@@ -27272,7 +27272,7 @@
     "id": "2991230",
     "lead": 0.0,
     "name": "Fred VanVleet",
-    "proj": 18.4,
+    "proj": 18.3,
     "team": "HOU"
    },
    {
@@ -27352,14 +27352,14 @@
    },
    {
     "id": "3032977",
-    "lead": 0.0801,
+    "lead": 0.08,
     "name": "Giannis Antetokounmpo",
     "proj": 42.5,
     "team": "MIA"
    },
    {
     "id": "4278073",
-    "lead": 0.067,
+    "lead": 0.0669,
     "name": "Shai Gilgeous-Alexander",
     "proj": 41.6,
     "team": "OKC"
@@ -27436,9 +27436,9 @@
    },
    {
     "id": "3975",
-    "lead": 0.0163,
+    "lead": 0.0166,
     "name": "Stephen Curry",
-    "proj": 35.1,
+    "proj": 35.2,
     "team": "GS"
    },
    {
@@ -27576,7 +27576,7 @@
    },
    {
     "id": "4871145",
-    "lead": 0.001,
+    "lead": 0.0009,
     "name": "Josh Giddey",
     "proj": 26.9,
     "team": "CHI"
