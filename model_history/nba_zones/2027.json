@@ -57271,8 +57271,32 @@
     "under",
     false,
     18.5,
-    -128,
+    -121,
+    "draftkings"
+   ],
+   [
+    "4845374",
+    "Bub Carrington",
+    "WSH",
+    "SA",
+    -0.1171,
+    "under",
+    false,
+    6.5,
+    -136,
     "fanduel"
+   ],
+   [
+    "5104155",
+    "Bilal Coulibaly",
+    "WSH",
+    "SA",
+    -0.1094,
+    "under",
+    false,
+    7.5,
+    -102,
+    "draftkings"
    ],
    [
     "5142718",
@@ -57283,7 +57307,19 @@
     "under",
     false,
     18.5,
-    -130,
+    -114,
+    "draftkings"
+   ],
+   [
+    "5144126",
+    "Will Riley",
+    "WSH",
+    "SA",
+    -0.1013,
+    "under",
+    false,
+    9.5,
+    -102,
     "fanduel"
    ],
    [
@@ -57294,9 +57330,9 @@
     -0.055,
     "under",
     false,
-    12.5,
-    -115,
-    "fanatics"
+    11.5,
+    -117,
+    "caesars"
    ]
   ],
   "threes": [
@@ -57308,8 +57344,44 @@
     -0.1555,
     "under",
     true,
-    2.5,
-    -182,
+    1.5,
+    152,
+    "novig"
+   ],
+   [
+    "4845374",
+    "Bub Carrington",
+    "WSH",
+    "SA",
+    -0.1829,
+    "under",
+    true,
+    1.5,
+    -173,
+    "draftkings"
+   ],
+   [
+    "5160992",
+    "Alex Sarr",
+    "WSH",
+    "SA",
+    0.0745,
+    "over",
+    false,
+    1.5,
+    116,
+    "fanduel"
+   ],
+   [
+    "5238230",
+    "Tre Johnson",
+    "WSH",
+    "SA",
+    -0.1535,
+    "under",
+    true,
+    1.5,
+    144,
     "caesars"
    ]
   ]
@@ -57327,6 +57399,18 @@
     false,
     18.5,
     -112,
+    "fanduel"
+   ],
+   [
+    "4397140",
+    "Kevin Porter Jr.",
+    "ORL",
+    "DET",
+    -0.0508,
+    "under",
+    false,
+    11.5,
+    -118,
     "caesars"
    ],
    [
@@ -57338,8 +57422,8 @@
     "under",
     false,
     13.5,
-    -105,
-    "caesars"
+    -102,
+    "draftkings"
    ],
    [
     "4702382",
@@ -57350,8 +57434,8 @@
     "under",
     false,
     12.5,
-    -113,
-    "caesars"
+    -112,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -57364,8 +57448,8 @@
     "over",
     false,
     2.5,
-    -148,
-    "novig"
+    -153,
+    "draftkings"
    ],
    [
     "4066320",
@@ -57377,7 +57461,7 @@
     true,
     2.5,
     130,
-    "caesars"
+    "draftkings"
    ],
    [
     "4277847",
@@ -57388,8 +57472,8 @@
     "under",
     false,
     0.5,
-    148,
-    "fanduel"
+    156,
+    "draftkings"
    ],
    [
     "4702382",
@@ -57431,13 +57515,99 @@
  },
  "401910237": {
   "date": "2027-01-01",
-  "points": [],
-  "threes": []
+  "points": [
+   [
+    "4395625",
+    "RJ Barrett",
+    "TOR",
+    "LAC",
+    0.0511,
+    "over",
+    false,
+    23.5,
+    100,
+    "fanduel"
+   ],
+   [
+    "4395724",
+    "Immanuel Quickley",
+    "TOR",
+    "LAC",
+    0.057,
+    "over",
+    false,
+    18.5,
+    -108,
+    "caesars"
+   ],
+   [
+    "4702352",
+    "Kobe Sanders",
+    "LAC",
+    "TOR",
+    0.1023,
+    "over",
+    false,
+    9.5,
+    -251,
+    "prophetx"
+   ]
+  ],
+  "threes": [
+   [
+    "4702352",
+    "Kobe Sanders",
+    "LAC",
+    "TOR",
+    0.1252,
+    "over",
+    true,
+    1.5,
+    -236,
+    "prophetx"
+   ],
+   [
+    "5093267",
+    "Collin Murray-Boyles",
+    "TOR",
+    "LAC",
+    0.0935,
+    "over",
+    false,
+    0.5,
+    -105,
+    "caesars"
+   ]
+  ]
  },
  "401910238": {
   "date": "2027-01-01",
   "points": [],
   "threes": [
+   [
+    "1966",
+    "LeBron James",
+    "PHI",
+    "MIL",
+    0.0767,
+    "over",
+    false,
+    1.5,
+    -110,
+    "fanatics"
+   ],
+   [
+    "4351851",
+    "Anfernee Simons",
+    "PHI",
+    "MIL",
+    0.1242,
+    "over",
+    true,
+    1.5,
+    -112,
+    "novig"
+   ],
    [
     "4431678",
     "Tyrese Maxey",
@@ -57447,8 +57617,20 @@
     "over",
     true,
     2.5,
-    -115,
-    "fanatics"
+    -103,
+    "novig"
+   ],
+   [
+    "5124612",
+    "VJ Edgecombe",
+    "PHI",
+    "MIL",
+    0.1224,
+    "over",
+    true,
+    1.5,
+    -103,
+    "caesars"
    ]
   ]
  },
@@ -57464,8 +57646,8 @@
     "over",
     false,
     10.5,
-    -107,
-    "novig"
+    -114,
+    "pinnacle"
    ],
    [
     "4432582",
@@ -57476,7 +57658,7 @@
     "under",
     false,
     11.5,
-    -106,
+    -102,
     "draftkings"
    ]
   ],
@@ -57490,8 +57672,8 @@
     "over",
     false,
     2.5,
-    140,
-    "novig"
+    136,
+    "pinnacle"
    ],
    [
     "4432582",
@@ -57502,7 +57684,7 @@
     "under",
     false,
     2.5,
-    -120,
+    -118,
     "fanduel"
    ],
    [
@@ -57514,7 +57696,7 @@
     "over",
     true,
     0.5,
-    155,
+    162,
     "novig"
    ],
    [
@@ -57543,8 +57725,8 @@
     "over",
     false,
     27.5,
-    101,
-    "novig"
+    -110,
+    "caesars"
    ],
    [
     "4251",
@@ -57555,8 +57737,32 @@
     "over",
     false,
     22.5,
-    -102,
-    "prophetx"
+    105,
+    "novig"
+   ],
+   [
+    "4277919",
+    "Mo Bamba",
+    "UTAH",
+    "BOS",
+    -0.1537,
+    "under",
+    true,
+    5.5,
+    -104,
+    "draftkings"
+   ],
+   [
+    "4351852",
+    "Mitchell Robinson",
+    "BOS",
+    "UTAH",
+    -0.1139,
+    "under",
+    false,
+    4.5,
+    -106,
+    "draftkings"
    ],
    [
     "4432174",
@@ -57567,8 +57773,8 @@
     "under",
     false,
     13.5,
-    -104,
-    "caesars"
+    -106,
+    "fanduel"
    ],
    [
     "4433627",
@@ -57578,9 +57784,9 @@
     -0.0969,
     "under",
     false,
-    18.5,
-    -124,
-    "caesars"
+    17.5,
+    102,
+    "pinnacle"
    ]
   ],
   "threes": [
@@ -57605,8 +57811,20 @@
     "over",
     false,
     3.5,
-    107,
+    109,
     "novig"
+   ],
+   [
+    "4277919",
+    "Mo Bamba",
+    "UTAH",
+    "BOS",
+    -0.1101,
+    "under",
+    false,
+    0.5,
+    -222,
+    "draftkings"
    ]
   ]
  },

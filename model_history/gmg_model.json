@@ -7026,5 +7026,67 @@
   "total_result": "win",
   "updated": "2026-12-26T22:05Z",
   "week": 16
+ },
+ "2026_17_BAL_CIN": {
+  "away": "BAL",
+  "away_pts": 20.9,
+  "date": "2026-12-31",
+  "final": [
+   30,
+   37
+  ],
+  "frozen": true,
+  "home": "CIN",
+  "home_pts": 29.0,
+  "parts": {
+   "away": {
+    "m": {
+     "epa": 0.353,
+     "explosive": 2.79,
+     "passing": 0.707,
+     "penalties": 0.237,
+     "redzone": 0.012,
+     "rushing": 1.756,
+     "sacks": -0.213,
+     "scheme": 1.072,
+     "third": 0.803,
+     "trenches": -1.0,
+     "turnovers": -1.822
+    },
+    "r": -2.81,
+    "s": -0.062,
+    "t": 1.0
+   },
+   "home": {
+    "m": {
+     "epa": 1.65,
+     "explosive": 0.295,
+     "passing": 1.485,
+     "penalties": -0.265,
+     "redzone": 2.213,
+     "rushing": -0.967,
+     "sacks": -0.33,
+     "scheme": 1.297,
+     "third": 1.043,
+     "trenches": -1.49,
+     "turnovers": 2.902
+    },
+    "r": 4.77,
+    "s": 6.787,
+    "t": 1.0
+   },
+   "league": 22.838
+  },
+  "qb_out": [],
+  "spread": -10.5,
+  "spread_edge": 2.4,
+  "spread_pick": "away",
+  "spread_result": "win",
+  "total": 51.5,
+  "total_edge": 1.6,
+  "total_pick": "under",
+  "total_result": "loss",
+  "updated": "2026-12-31T20:11Z",
+  "week": 17
  }
 }
