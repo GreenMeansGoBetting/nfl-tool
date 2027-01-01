@@ -43087,6 +43087,13 @@
    ]
   ],
   "players": {
+   "3064560": [
+    "Luke Kornet",
+    0.084,
+    null,
+    false,
+    null
+   ],
    "4277905": [
     "Trae Young",
     0.068,
@@ -43096,31 +43103,24 @@
    ],
    "4395630": [
     "Devin Vassell",
-    0.09,
+    0.096,
     750,
     false,
     "hard_rock"
    ],
-   "4592479": [
-    "Julian Champagnie",
-    0.113,
-    900,
-    true,
-    "bet365"
-   ],
-   "4845367": [
-    "Stephon Castle",
-    0.104,
-    700,
-    false,
-    "fanduel"
-   ],
    "5037871": [
     "Dylan Harper",
-    0.093,
+    0.101,
     700,
     false,
     "bet365"
+   ],
+   "5061568": [
+    "Carter Bryant",
+    0.109,
+    null,
+    false,
+    null
    ],
    "5104155": [
     "Bilal Coulibaly",
@@ -43131,7 +43131,7 @@
    ],
    "5104157": [
     "Victor Wembanyama",
-    0.16,
+    0.17,
     350,
     false,
     "hard_rock"
@@ -45046,6 +45046,13 @@
     false,
     null
    ],
+   "3064560": [
+    "Luke Kornet",
+    0.081,
+    null,
+    false,
+    null
+   ],
    "3136196": [
     "Trey Lyles",
     0.082,
@@ -45055,7 +45062,7 @@
    ],
    "4395630": [
     "Devin Vassell",
-    0.087,
+    0.093,
     null,
     false,
     null
@@ -45081,30 +45088,23 @@
     false,
     null
    ],
-   "4592479": [
-    "Julian Champagnie",
-    0.109,
-    null,
-    false,
-    null
-   ],
-   "4845367": [
-    "Stephon Castle",
-    0.1,
-    null,
-    false,
-    null
-   ],
    "5037871": [
     "Dylan Harper",
-    0.09,
+    0.097,
+    null,
+    false,
+    null
+   ],
+   "5061568": [
+    "Carter Bryant",
+    0.106,
     null,
     false,
     null
    ],
    "5104157": [
     "Victor Wembanyama",
-    0.154,
+    0.164,
     null,
     false,
     null
