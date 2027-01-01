@@ -26913,30 +26913,30 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.321,
+    "lead": 0.3213,
     "name": "Victor Wembanyama",
     "proj": 49.3,
     "team": "SA"
    },
    {
     "id": "5041939",
-    "lead": 0.2322,
+    "lead": 0.2323,
     "name": "Cooper Flagg",
     "proj": 46.4,
     "team": "DAL"
    },
    {
     "id": "4065648",
-    "lead": 0.1368,
+    "lead": 0.1371,
     "name": "Jayson Tatum",
     "proj": 41.9,
     "team": "BOS"
    },
    {
     "id": "4871144",
-    "lead": 0.0734,
+    "lead": 0.0726,
     "name": "Alperen Sengun",
-    "proj": 38.1,
+    "proj": 38.0,
     "team": "HOU"
    },
    {
@@ -26997,7 +26997,7 @@
    },
    {
     "id": "3202",
-    "lead": 0.0088,
+    "lead": 0.0089,
     "name": "Kevin Durant",
     "proj": 29.5,
     "team": "HOU"
@@ -27025,9 +27025,9 @@
    },
    {
     "id": "4684740",
-    "lead": 0.0041,
+    "lead": 0.004,
     "name": "Amen Thompson",
-    "proj": 27.3,
+    "proj": 27.2,
     "team": "HOU"
    },
    {
@@ -27132,7 +27132,7 @@
     "id": "4432639",
     "lead": 0.0003,
     "name": "Jabari Smith Jr.",
-    "proj": 23.0,
+    "proj": 22.9,
     "team": "HOU"
    },
    {
