@@ -43356,21 +43356,21 @@
   "players": {
    "1966": [
     "LeBron James",
-    0.09,
+    0.087,
     700,
     false,
     "bet365"
    ],
    "3059318": [
     "Joel Embiid",
-    0.092,
+    0.09,
     620,
     false,
     "draftkings"
    ],
    "3917376": [
     "Jaylen Brown",
-    0.11,
+    0.105,
     600,
     false,
     "bet365"
@@ -43391,10 +43391,17 @@
    ],
    "4431678": [
     "Tyrese Maxey",
-    0.1,
+    0.096,
     800,
     false,
     "thescore"
+   ],
+   "4870562": [
+    "Dominick Barlow",
+    0.086,
+    null,
+    false,
+    null
    ],
    "5082206": [
     "Brayden Burries",
@@ -43409,13 +43416,6 @@
     800,
     false,
     "fanduel"
-   ],
-   "5124612": [
-    "VJ Edgecombe",
-    0.07,
-    950,
-    false,
-    "bet365"
    ],
    "5164559": [
     "Nate Ament",
