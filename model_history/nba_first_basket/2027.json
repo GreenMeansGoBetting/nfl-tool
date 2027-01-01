@@ -43252,7 +43252,7 @@
  "401910237": {
   "away": "LAC",
   "date": "2027-01-01",
-  "first_home": 0.497,
+  "first_home": 0.439,
   "home": "TOR",
   "jumpers": [
    [
@@ -43260,83 +43260,83 @@
     "Brook Lopez"
    ],
    [
-    "3134908",
-    "Jakob Poeltl"
+    "5093267",
+    "Collin Murray-Boyles"
    ]
   ],
   "players": {
    "3064290": [
     "Aaron Gordon",
-    0.104,
+    0.116,
     850,
-    false,
-    "draftkings"
-   ],
-   "3134908": [
-    "Jakob Poeltl",
-    0.089,
-    750,
-    false,
+    true,
     "draftkings"
    ],
    "3448": [
     "Brook Lopez",
-    0.085,
+    0.095,
     900,
     false,
     "bet365"
    ],
    "3913176": [
     "Brandon Ingram",
-    0.105,
+    0.117,
     800,
     false,
     "bet365"
    ],
    "4065778": [
     "Max Strus",
-    0.095,
+    0.106,
     null,
     false,
     null
    ],
    "4395625": [
     "RJ Barrett",
-    0.102,
+    0.088,
     700,
     false,
     "fanduel"
    ],
    "4395724": [
     "Immanuel Quickley",
-    0.077,
+    0.066,
     850,
     false,
     "fanduel"
    ],
+   "4432241": [
+    "Jamal Shead",
+    0.085,
+    null,
+    false,
+    null
+   ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.086,
+    0.074,
     1000,
     false,
     "bet365"
    ],
    "5093267": [
     "Collin Murray-Boyles",
-    0.124,
+    0.107,
     610,
     false,
     "draftkings"
    ],
    "5254165": [
     "Keaton Wagler",
-    0.094,
+    0.104,
     900,
     false,
     "bet365"
    ]
   },
-  "tip_home": 0.491
+  "tip_home": 0.317
  },
  "401910238": {
   "away": "PHI",
@@ -43377,14 +43377,14 @@
    ],
    "4395725": [
     "Tyler Herro",
-    0.118,
+    0.115,
     850,
-    true,
+    false,
     "bet365"
    ],
    "4397233": [
     "Pete Nance",
-    0.07,
+    0.071,
     null,
     false,
     null
@@ -43396,23 +43396,16 @@
     false,
     "thescore"
    ],
-   "4591725": [
-    "Ryan Rollins",
-    0.086,
-    840,
-    false,
-    "draftkings"
-   ],
    "5082206": [
     "Brayden Burries",
-    0.121,
+    0.117,
     860,
     true,
     "draftkings"
    ],
    "5105623": [
     "Kel'el Ware",
-    0.102,
+    0.101,
     800,
     false,
     "fanduel"
@@ -43423,6 +43416,13 @@
     950,
     false,
     "bet365"
+   ],
+   "5164559": [
+    "Nate Ament",
+    0.091,
+    null,
+    false,
+    null
    ]
   },
   "tip_home": 0.551
@@ -43710,6 +43710,13 @@
    ]
   ],
   "players": {
+   "2991139": [
+    "Kris Dunn",
+    0.07,
+    null,
+    false,
+    null
+   ],
    "3062679": [
     "Josh Hart",
     0.067,
@@ -43719,7 +43726,7 @@
    ],
    "3112335": [
     "Nikola Jokic",
-    0.124,
+    0.129,
     null,
     false,
     null
@@ -43733,7 +43740,7 @@
    ],
    "3138196": [
     "Cameron Johnson",
-    0.098,
+    0.102,
     null,
     false,
     null
@@ -43759,23 +43766,16 @@
     false,
     null
    ],
-   "3936099": [
-    "Derrick Jones Jr.",
-    0.085,
-    null,
-    false,
-    null
-   ],
    "3936299": [
     "Jamal Murray",
-    0.094,
+    0.097,
     null,
     false,
     null
    ],
    "4431767": [
     "Christian Braun",
-    0.085,
+    0.088,
     null,
     false,
     null
@@ -44508,16 +44508,23 @@
    ]
   ],
   "players": {
+   "2991139": [
+    "Kris Dunn",
+    0.076,
+    null,
+    false,
+    null
+   ],
    "3112335": [
     "Nikola Jokic",
-    0.134,
+    0.139,
     null,
     false,
     null
    ],
    "3138196": [
     "Cameron Johnson",
-    0.106,
+    0.11,
     null,
     false,
     null
@@ -44529,16 +44536,9 @@
     false,
     null
    ],
-   "3936099": [
-    "Derrick Jones Jr.",
-    0.092,
-    null,
-    false,
-    null
-   ],
    "3936299": [
     "Jamal Murray",
-    0.102,
+    0.105,
     null,
     false,
     null
@@ -44552,7 +44552,7 @@
    ],
    "4431767": [
     "Christian Braun",
-    0.092,
+    0.096,
     null,
     false,
     null
@@ -44613,7 +44613,7 @@
    ],
    "4395725": [
     "Tyler Herro",
-    0.123,
+    0.121,
     null,
     false,
     null
@@ -44627,7 +44627,7 @@
    ],
    "4397233": [
     "Pete Nance",
-    0.073,
+    0.075,
     null,
     false,
     null
@@ -44646,16 +44646,9 @@
     false,
     null
    ],
-   "4591725": [
-    "Ryan Rollins",
-    0.09,
-    null,
-    false,
-    null
-   ],
    "5082206": [
     "Brayden Burries",
-    0.126,
+    0.123,
     null,
     false,
     null
@@ -44663,6 +44656,13 @@
    "5105623": [
     "Kel'el Ware",
     0.106,
+    null,
+    false,
+    null
+   ],
+   "5164559": [
+    "Nate Ament",
+    0.096,
     null,
     false,
     null
@@ -44767,18 +44767,11 @@
   "jumpers": [
    null,
    [
-    "3134908",
-    "Jakob Poeltl"
+    "5093267",
+    "Collin Murray-Boyles"
    ]
   ],
   "players": {
-   "3134908": [
-    "Jakob Poeltl",
-    0.089,
-    null,
-    false,
-    null
-   ],
    "3907498": [
     "Matisse Thybulle",
     0.066,
@@ -44802,14 +44795,14 @@
    ],
    "4395625": [
     "RJ Barrett",
-    0.102,
+    0.1,
     null,
     false,
     null
    ],
    "4395724": [
     "Immanuel Quickley",
-    0.078,
+    0.076,
     null,
     false,
     null
@@ -44817,6 +44810,13 @@
    "4397014": [
     "Quentin Grimes",
     0.088,
+    null,
+    false,
+    null
+   ],
+   "4432241": [
+    "Jamal Shead",
+    0.097,
     null,
     false,
     null
@@ -44830,14 +44830,14 @@
    ],
    "4684272": [
     "Ja'Kobe Walter",
-    0.086,
+    0.085,
     null,
     false,
     null
    ],
    "5093267": [
     "Collin Murray-Boyles",
-    0.124,
+    0.122,
     null,
     false,
     null
