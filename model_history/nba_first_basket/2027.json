@@ -43064,6 +43064,11 @@
     null
    ]
   },
+  "result": {
+   "scorer": "5211983",
+   "team": "NY",
+   "tip": "PHX"
+  },
   "tip_home": 0.465
  },
  "401910235": {
@@ -43158,7 +43163,7 @@
  "401910236": {
   "away": "ORL",
   "date": "2027-01-01",
-  "first_home": 0.464,
+  "first_home": 0.465,
   "home": "DET",
   "jumpers": [
    [
@@ -43208,7 +43213,7 @@
    ],
    "4433621": [
     "Jalen Duren",
-    0.079,
+    0.08,
     null,
     false,
     null
@@ -43242,7 +43247,7 @@
     null
    ]
   },
-  "tip_home": 0.392
+  "tip_home": 0.394
  },
  "401910237": {
   "away": "LAC",
@@ -43336,7 +43341,7 @@
  "401910238": {
   "away": "PHI",
   "date": "2027-01-01",
-  "first_home": 0.516,
+  "first_home": 0.517,
   "home": "MIL",
   "jumpers": [
    [
@@ -43351,7 +43356,7 @@
   "players": {
    "1966": [
     "LeBron James",
-    0.091,
+    0.09,
     null,
     false,
     null
@@ -43414,13 +43419,13 @@
    ],
    "5124612": [
     "VJ Edgecombe",
-    0.071,
+    0.07,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.549
+  "tip_home": 0.551
  },
  "401910239": {
   "away": "DAL",
@@ -43598,7 +43603,7 @@
     null
    ]
   },
-  "tip_home": 0.407
+  "tip_home": 0.406
  },
  "401910241": {
   "away": "CLE",
@@ -43692,7 +43697,7 @@
  "401910242": {
   "away": "NY",
   "date": "2027-01-02",
-  "first_home": 0.502,
+  "first_home": 0.507,
   "home": "DEN",
   "jumpers": [
    [
@@ -43714,49 +43719,49 @@
    ],
    "3062679": [
     "Josh Hart",
-    0.069,
+    0.068,
     null,
     false,
     null
    ],
    "3112335": [
     "Nikola Jokic",
-    0.128,
+    0.129,
     null,
     false,
     null
    ],
    "3136195": [
     "Karl-Anthony Towns",
-    0.103,
+    0.102,
     null,
     false,
     null
    ],
    "3138196": [
     "Cameron Johnson",
-    0.101,
+    0.102,
     null,
     false,
     null
    ],
    "3147657": [
     "Mikal Bridges",
-    0.098,
+    0.097,
     null,
     false,
     null
    ],
    "3934672": [
     "Jalen Brunson",
-    0.12,
+    0.119,
     null,
     false,
     null
    ],
    "3936299": [
     "Jamal Murray",
-    0.096,
+    0.097,
     null,
     false,
     null
@@ -43776,12 +43781,12 @@
     null
    ]
   },
-  "tip_home": 0.507
+  "tip_home": 0.521
  },
  "401910243": {
   "away": "MIN",
   "date": "2027-01-02",
-  "first_home": 0.482,
+  "first_home": 0.481,
   "home": "IND",
   "jumpers": [
    [
@@ -43838,7 +43843,7 @@
    ],
    "4396909": [
     "Aaron Nesmith",
-    0.078,
+    0.077,
     null,
     false,
     null
@@ -43865,7 +43870,7 @@
     null
    ]
   },
-  "tip_home": 0.445
+  "tip_home": 0.444
  },
  "401910244": {
   "away": "MIA",
@@ -43959,7 +43964,7 @@
  "401910245": {
   "away": "DAL",
   "date": "2027-01-02",
-  "first_home": 0.511,
+  "first_home": 0.51,
   "home": "ATL",
   "jumpers": [
    [
@@ -44043,7 +44048,7 @@
     null
    ]
   },
-  "tip_home": 0.532
+  "tip_home": 0.531
  },
  "401910246": {
   "away": "LAL",
@@ -44163,7 +44168,7 @@
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.117,
+    0.116,
     null,
     false,
     null
@@ -44184,7 +44189,7 @@
    ],
    "4278073": [
     "Shai Gilgeous-Alexander",
-    0.111,
+    0.112,
     null,
     false,
     null
@@ -44218,7 +44223,7 @@
     null
    ]
   },
-  "tip_home": 0.52
+  "tip_home": 0.522
  },
  "401910248": {
   "away": "BKN",
@@ -44307,12 +44312,12 @@
     null
    ]
   },
-  "tip_home": 0.589
+  "tip_home": 0.59
  },
  "401910249": {
   "away": "SAC",
   "date": "2027-01-02",
-  "first_home": 0.562,
+  "first_home": 0.566,
   "home": "PHX",
   "jumpers": [
    [
@@ -44327,21 +44332,21 @@
   "players": {
    "3064440": [
     "Zach LaVine",
-    0.073,
+    0.072,
     null,
     false,
     null
    ],
    "3136193": [
     "Devin Booker",
-    0.153,
+    0.158,
     null,
     false,
     null
    ],
    "3155942": [
     "Domantas Sabonis",
-    0.104,
+    0.103,
     null,
     false,
     null
@@ -44362,7 +44367,7 @@
    ],
    "4431679": [
     "Precious Achiuwa",
-    0.075,
+    0.074,
     null,
     false,
     null
@@ -44383,20 +44388,20 @@
    ],
    "5142620": [
     "Darius Acuff Jr.",
-    0.101,
+    0.1,
     null,
     false,
     null
    ],
    "5203685": [
     "Khaman Maluach",
-    0.076,
+    0.074,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.686
+  "tip_home": 0.7
  },
  "401910250": {
   "away": "BOS",
@@ -44423,7 +44428,7 @@
    ],
    "4065648": [
     "Jayson Tatum",
-    0.115,
+    0.114,
     null,
     false,
     null
@@ -44485,7 +44490,7 @@
     null
    ]
   },
-  "tip_home": 0.71
+  "tip_home": 0.711
  },
  "401937079": {
   "away": "BOS",
