@@ -43074,7 +43074,7 @@
  "401910235": {
   "away": "SA",
   "date": "2027-01-01",
-  "first_home": 0.408,
+  "first_home": 0.416,
   "home": "WSH",
   "jumpers": [
    [
@@ -43082,83 +43082,83 @@
     "Victor Wembanyama"
    ],
    [
-    "5160992",
-    "Alex Sarr"
+    "6583",
+    "Anthony Davis"
    ]
   ],
   "players": {
    "4277905": [
     "Trae Young",
-    0.071,
+    0.068,
     1200,
     false,
     "bet365"
    ],
    "4395630": [
     "Devin Vassell",
-    0.091,
+    0.09,
     750,
     false,
     "hard_rock"
    ],
    "4592479": [
     "Julian Champagnie",
-    0.115,
+    0.113,
     900,
     true,
     "bet365"
    ],
    "4845367": [
     "Stephon Castle",
-    0.105,
+    0.104,
     700,
     false,
     "fanduel"
    ],
    "5037871": [
     "Dylan Harper",
-    0.095,
+    0.093,
     700,
     false,
     "bet365"
    ],
    "5104155": [
     "Bilal Coulibaly",
-    0.081,
+    0.077,
     1400,
     true,
     "bet365"
    ],
    "5104157": [
     "Victor Wembanyama",
-    0.162,
+    0.16,
     350,
     false,
     "hard_rock"
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.08,
+    0.075,
     980,
     false,
     "draftkings"
    ],
    "5160992": [
     "Alex Sarr",
-    0.083,
+    0.077,
     950,
     false,
     "fanduel"
    ],
-   "5238230": [
-    "Tre Johnson",
-    0.077,
-    1100,
+   "6583": [
+    "Anthony Davis",
+    0.102,
+    null,
     false,
-    "bet365"
+    null
    ]
   },
-  "tip_home": 0.223
+  "tip_home": 0.247
  },
  "401910236": {
   "away": "ORL",
@@ -44848,7 +44848,7 @@
  "401910255": {
   "away": "LAC",
   "date": "2027-01-03",
-  "first_home": 0.478,
+  "first_home": 0.489,
   "home": "WSH",
   "jumpers": [
    [
@@ -44856,83 +44856,83 @@
     "Brook Lopez"
    ],
    [
-    "5160992",
-    "Alex Sarr"
+    "6583",
+    "Anthony Davis"
    ]
   ],
   "players": {
    "3064290": [
     "Aaron Gordon",
-    0.1,
+    0.098,
     null,
     false,
     null
    ],
    "3448": [
     "Brook Lopez",
-    0.084,
+    0.083,
     null,
     false,
     null
    ],
    "3913176": [
     "Brandon Ingram",
-    0.104,
+    0.102,
     null,
     false,
     null
    ],
    "4065778": [
     "Max Strus",
-    0.095,
+    0.093,
     null,
     false,
     null
    ],
    "4277905": [
     "Trae Young",
-    0.083,
+    0.079,
     null,
     false,
     null
    ],
    "4396907": [
     "Darius Garland",
-    0.117,
+    0.114,
     null,
     false,
     null
    ],
    "5104155": [
     "Bilal Coulibaly",
-    0.095,
+    0.091,
     null,
     false,
     null
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.093,
+    0.089,
     null,
     false,
     null
    ],
    "5160992": [
     "Alex Sarr",
-    0.098,
+    0.091,
     null,
     false,
     null
    ],
-   "5238230": [
-    "Tre Johnson",
-    0.09,
+   "6583": [
+    "Anthony Davis",
+    0.12,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.433
+  "tip_home": 0.467
  },
  "401910256": {
   "away": "CLE",
