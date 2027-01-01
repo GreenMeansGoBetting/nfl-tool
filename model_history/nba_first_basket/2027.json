@@ -43499,7 +43499,7 @@
  "401910240": {
   "away": "BOS",
   "date": "2027-01-01",
-  "first_home": 0.531,
+  "first_home": 0.469,
   "home": "UTAH",
   "jumpers": [
    [
@@ -43507,83 +43507,83 @@
     "Neemias Queta"
    ],
    [
-    "4397077",
-    "Jaxson Hayes"
+    "4277961",
+    "Jaren Jackson Jr."
    ]
   ],
   "players": {
    "3078576": [
     "Derrick White",
-    0.08,
+    0.091,
+    null,
+    false,
+    null
+   ],
+   "3133602": [
+    "Svi Mykhailiuk",
+    0.072,
     null,
     false,
     null
    ],
    "4065648": [
     "Jayson Tatum",
-    0.125,
+    0.141,
     null,
     false,
     null
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.129,
+    0.111,
     null,
     false,
     null
    ],
    "4251": [
     "Paul George",
-    0.123,
+    0.139,
     null,
     false,
     null
    ],
    "4277961": [
     "Jaren Jackson Jr.",
-    0.1,
-    null,
-    false,
-    null
-   ],
-   "4397077": [
-    "Jaxson Hayes",
-    0.073,
+    0.087,
     null,
     false,
     null
    ],
    "4397424": [
     "Neemias Queta",
-    0.068,
+    0.076,
     null,
     false,
     null
    ],
    "4433627": [
     "Keyonte George",
-    0.108,
+    0.094,
     null,
     false,
     null
    ],
    "4683689": [
     "Jordan Walsh",
-    0.055,
+    0.062,
     null,
     false,
     null
    ],
    "4873138": [
     "Ace Bailey",
-    0.099,
+    0.086,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.593
+  "tip_home": 0.408
  },
  "401910241": {
   "away": "CLE",
@@ -44119,12 +44119,12 @@
  "401910247": {
   "away": "UTAH",
   "date": "2027-01-02",
-  "first_home": 0.446,
+  "first_home": 0.506,
   "home": "OKC",
   "jumpers": [
    [
-    "4397077",
-    "Jaxson Hayes"
+    "4277961",
+    "Jaren Jackson Jr."
    ],
    [
     "4222252",
@@ -44132,78 +44132,78 @@
    ]
   ],
   "players": {
+   "3133602": [
+    "Svi Mykhailiuk",
+    0.075,
+    null,
+    false,
+    null
+   ],
    "3133626": [
     "Kenrich Williams",
-    0.07,
+    0.079,
     null,
     false,
     null
    ],
    "4066336": [
     "Lauri Markkanen",
-    0.135,
+    0.117,
     null,
     false,
     null
    ],
    "4222252": [
     "Isaiah Hartenstein",
-    0.077,
+    0.087,
     null,
     false,
     null
    ],
    "4277961": [
     "Jaren Jackson Jr.",
-    0.104,
+    0.092,
     null,
     false,
     null
    ],
    "4278073": [
     "Shai Gilgeous-Alexander",
-    0.094,
-    null,
-    false,
-    null
-   ],
-   "4397077": [
-    "Jaxson Hayes",
-    0.076,
+    0.107,
     null,
     false,
     null
    ],
    "4433627": [
     "Keyonte George",
-    0.113,
+    0.099,
     null,
     false,
     null
    ],
    "4683778": [
     "Jared McCain",
-    0.085,
+    0.096,
     null,
     false,
     null
    ],
    "4873138": [
     "Ace Bailey",
-    0.104,
+    0.091,
     null,
     false,
     null
    ],
    "5174983": [
     "Aday Mara",
-    0.103,
+    0.116,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.338
+  "tip_home": 0.518
  },
  "401910248": {
   "away": "BKN",
