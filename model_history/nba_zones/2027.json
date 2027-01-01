@@ -57319,8 +57319,8 @@
     "under",
     false,
     10.5,
-    -124,
-    "caesars"
+    -123,
+    "novig"
    ],
    [
     "5238230",
@@ -57381,8 +57381,8 @@
     "under",
     true,
     1.5,
-    120,
-    "fanduel"
+    124,
+    "novig"
    ]
   ]
  },
@@ -57484,7 +57484,7 @@
     "under",
     false,
     0.5,
-    105,
+    107,
     "novig"
    ],
    [
@@ -57537,8 +57537,8 @@
     "over",
     false,
     13.5,
-    -117,
-    "draftkings"
+    -120,
+    "circa"
    ],
    [
     "3448",
@@ -57653,8 +57653,8 @@
     "under",
     true,
     0.5,
-    113,
-    "prophetx"
+    105,
+    "novig"
    ],
    [
     "4351851",
@@ -57665,7 +57665,7 @@
     "over",
     true,
     1.5,
-    -137,
+    -134,
     "novig"
    ],
    [
@@ -57689,7 +57689,7 @@
     "over",
     true,
     1.5,
-    109,
+    111,
     "draftkings"
    ]
   ]
@@ -57717,9 +57717,9 @@
     -0.0675,
     "under",
     false,
-    10.5,
-    100,
-    "fanduel"
+    11.5,
+    -127,
+    "draftkings"
    ]
   ],
   "threes": [
@@ -57777,18 +57777,6 @@
   "date": "2027-01-01",
   "points": [
    [
-    "4065648",
-    "Jayson Tatum",
-    "BOS",
-    "UTAH",
-    0.0992,
-    "over",
-    false,
-    27.5,
-    -101,
-    "novig"
-   ],
-   [
     "4251",
     "Paul George",
     "BOS",
@@ -57796,21 +57784,9 @@
     0.0947,
     "over",
     false,
-    21.5,
-    -124,
-    "draftkings"
-   ],
-   [
-    "4351852",
-    "Mitchell Robinson",
-    "BOS",
-    "UTAH",
-    -0.1139,
-    "under",
-    false,
-    4.5,
-    -103,
-    "novig"
+    22.5,
+    101,
+    "pinnacle"
    ],
    [
     "4432174",
@@ -57834,22 +57810,10 @@
     false,
     18.5,
     100,
-    "fanduel"
+    "circa"
    ]
   ],
   "threes": [
-   [
-    "4065648",
-    "Jayson Tatum",
-    "BOS",
-    "UTAH",
-    0.2151,
-    "over",
-    true,
-    3.5,
-    129,
-    "novig"
-   ],
    [
     "4251",
     "Paul George",
@@ -57861,18 +57825,6 @@
     3.5,
     114,
     "prophetx"
-   ],
-   [
-    "4277919",
-    "Mo Bamba",
-    "UTAH",
-    "BOS",
-    -0.1101,
-    "under",
-    false,
-    0.5,
-    -230,
-    "fliff"
    ]
   ]
  },
