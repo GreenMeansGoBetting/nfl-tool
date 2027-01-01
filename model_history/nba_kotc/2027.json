@@ -26913,21 +26913,21 @@
   "board": [
    {
     "id": "5104157",
-    "lead": 0.325,
+    "lead": 0.3259,
     "name": "Victor Wembanyama",
     "proj": 49.3,
     "team": "SA"
    },
    {
     "id": "5041939",
-    "lead": 0.2434,
+    "lead": 0.242,
     "name": "Cooper Flagg",
-    "proj": 46.4,
+    "proj": 46.3,
     "team": "DAL"
    },
    {
     "id": "4065648",
-    "lead": 0.1316,
+    "lead": 0.1318,
     "name": "Jayson Tatum",
     "proj": 41.9,
     "team": "BOS"
@@ -26941,21 +26941,21 @@
    },
    {
     "id": "3059318",
-    "lead": 0.0474,
+    "lead": 0.0476,
     "name": "Joel Embiid",
     "proj": 36.1,
     "team": "PHI"
    },
    {
     "id": "4431678",
-    "lead": 0.0376,
+    "lead": 0.0377,
     "name": "Tyrese Maxey",
     "proj": 34.8,
     "team": "PHI"
    },
    {
     "id": "1966",
-    "lead": 0.0251,
+    "lead": 0.0252,
     "name": "LeBron James",
     "proj": 33.6,
     "team": "PHI"
@@ -26969,7 +26969,7 @@
    },
    {
     "id": "4395724",
-    "lead": 0.0135,
+    "lead": 0.0138,
     "name": "Immanuel Quickley",
     "proj": 30.6,
     "team": "TOR"
@@ -26983,21 +26983,21 @@
    },
    {
     "id": "4433627",
-    "lead": 0.0098,
+    "lead": 0.0095,
     "name": "Keyonte George",
-    "proj": 29.3,
+    "proj": 29.2,
     "team": "UTAH"
    },
    {
     "id": "3202",
-    "lead": 0.0091,
+    "lead": 0.009,
     "name": "Kevin Durant",
-    "proj": 29.5,
+    "proj": 29.4,
     "team": "HOU"
    },
    {
     "id": "3917376",
-    "lead": 0.0088,
+    "lead": 0.0089,
     "name": "Jaylen Brown",
     "proj": 29.8,
     "team": "PHI"
@@ -27025,7 +27025,7 @@
    },
    {
     "id": "4684740",
-    "lead": 0.0046,
+    "lead": 0.0047,
     "name": "Amen Thompson",
     "proj": 27.2,
     "team": "HOU"
@@ -27041,7 +27041,7 @@
     "id": "4251",
     "lead": 0.0028,
     "name": "Paul George",
-    "proj": 26.5,
+    "proj": 26.4,
     "team": "BOS"
    },
    {
@@ -27080,6 +27080,13 @@
     "team": "BOS"
    },
    {
+    "id": "4066320",
+    "lead": 0.0013,
+    "name": "Desmond Bane",
+    "proj": 24.7,
+    "team": "ORL"
+   },
+   {
     "id": "4684742",
     "lead": 0.0013,
     "name": "Ausar Thompson",
@@ -27087,17 +27094,10 @@
     "team": "DET"
    },
    {
-    "id": "4066320",
-    "lead": 0.0012,
-    "name": "Desmond Bane",
-    "proj": 24.7,
-    "team": "ORL"
-   },
-   {
     "id": "4066354",
     "lead": 0.0011,
     "name": "Payton Pritchard",
-    "proj": 24.3,
+    "proj": 24.2,
     "team": "BOS"
    },
    {
