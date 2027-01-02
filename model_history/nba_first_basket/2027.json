@@ -43635,12 +43635,12 @@
  "401910241": {
   "away": "CLE",
   "date": "2027-01-02",
-  "first_home": 0.462,
+  "first_home": 0.471,
   "home": "CHA",
   "jumpers": [
    [
-    "4066328",
-    "Jarrett Allen"
+    "4432158",
+    "Evan Mobley"
    ],
    [
     "4433249",
@@ -43650,76 +43650,76 @@
   "players": {
    "3032979": [
     "Dennis Schroder",
-    0.084,
+    0.086,
     1500,
     true,
     "bet365"
    ],
    "3135045": [
     "Grayson Allen",
-    0.085,
+    0.087,
     1040,
     false,
     "draftkings"
    ],
    "3908809": [
     "Donovan Mitchell",
-    0.119,
+    0.122,
     650,
     false,
     "fanduel"
    ],
    "3992": [
     "James Harden",
-    0.088,
+    0.089,
     1000,
     false,
     "fanduel"
    ],
-   "4066328": [
-    "Jarrett Allen",
-    0.096,
-    550,
+   "4066757": [
+    "Sam Merrill",
+    0.077,
+    1100,
     false,
-    "hard_rock"
+    "bet365"
    ],
    "4396971": [
     "Naz Reid",
-    0.096,
+    0.098,
     800,
     false,
     "bet365"
    ],
    "4432158": [
     "Evan Mobley",
-    0.13,
+    0.134,
     500,
     false,
     "bet365"
    ],
    "4433249": [
     "Moussa Diabate",
-    0.078,
+    0.08,
     1180,
     false,
     "draftkings"
    ],
    "4433287": [
     "Brandon Miller",
-    0.1,
+    0.102,
     700,
     false,
     "bet365"
    ],
    "4576087": [
     "Peyton Watson",
-    0.084,
+    0.085,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.386
+  "tip_home": 0.412
  },
  "401910242": {
   "away": "NY",
@@ -44970,12 +44970,12 @@
  "401910256": {
   "away": "CLE",
   "date": "2027-01-03",
-  "first_home": 0.495,
+  "first_home": 0.504,
   "home": "HOU",
   "jumpers": [
    [
-    "4066328",
-    "Jarrett Allen"
+    "4432158",
+    "Evan Mobley"
    ],
    [
     "4871144",
@@ -44985,76 +44985,76 @@
   "players": {
    "2991230": [
     "Fred VanVleet",
-    0.086,
+    0.087,
     null,
     false,
     null
    ],
    "3202": [
     "Kevin Durant",
-    0.114,
+    0.116,
     null,
     false,
     null
    ],
    "3908809": [
     "Donovan Mitchell",
-    0.112,
+    0.114,
     null,
     false,
     null
    ],
    "3992": [
     "James Harden",
-    0.083,
+    0.084,
     null,
     false,
     null
    ],
-   "4066328": [
-    "Jarrett Allen",
-    0.09,
+   "4066757": [
+    "Sam Merrill",
+    0.073,
     null,
     false,
     null
    ],
    "4432158": [
     "Evan Mobley",
-    0.122,
+    0.126,
     null,
     false,
     null
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.08,
+    0.082,
     null,
     false,
     null
    ],
    "4576087": [
     "Peyton Watson",
-    0.079,
+    0.08,
     null,
     false,
     null
    ],
    "4684740": [
     "Amen Thompson",
-    0.099,
+    0.101,
     null,
     false,
     null
    ],
    "4871144": [
     "Alperen Sengun",
-    0.096,
+    0.098,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.485
+  "tip_home": 0.512
  },
  "401910257": {
   "away": "SA",
