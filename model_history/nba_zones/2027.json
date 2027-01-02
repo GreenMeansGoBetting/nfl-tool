@@ -58022,8 +58022,8 @@
     "over",
     false,
     1.5,
-    131,
-    "novig"
+    130,
+    "draftkings"
    ]
   ]
  },
@@ -58190,7 +58190,7 @@
     "under",
     false,
     14.5,
-    -119,
+    -123,
     "novig"
    ]
   ],
@@ -58245,8 +58245,44 @@
     "over",
     false,
     12.5,
-    -106,
+    -102,
     "fanduel"
+   ],
+   [
+    "4395628",
+    "Zion Williamson",
+    "NO",
+    "MIA",
+    -0.1195,
+    "under",
+    false,
+    21.5,
+    -130,
+    "fanduel"
+   ],
+   [
+    "4431772",
+    "Myron Gardner",
+    "MIA",
+    "NO",
+    0.0697,
+    "over",
+    false,
+    9.5,
+    -103,
+    "draftkings"
+   ],
+   [
+    "4437244",
+    "Jalen Green",
+    "NO",
+    "MIA",
+    0.083,
+    "over",
+    false,
+    15.5,
+    110,
+    "fliff"
    ],
    [
     "5107157",
@@ -58257,8 +58293,20 @@
     "over",
     false,
     7.5,
-    105,
-    "novig"
+    102,
+    "fanduel"
+   ],
+   [
+    "5144091",
+    "Jeremiah Fears",
+    "NO",
+    "MIA",
+    0.0875,
+    "over",
+    false,
+    16.5,
+    -130,
+    "fanduel"
    ],
    [
     "6475",
@@ -58269,7 +58317,7 @@
     "over",
     false,
     13.5,
-    102,
+    100,
     "fanduel"
    ]
   ],
@@ -58307,8 +58355,32 @@
     "over",
     false,
     1.5,
-    -110,
+    -114,
     "draftkings"
+   ],
+   [
+    "4431772",
+    "Myron Gardner",
+    "MIA",
+    "NO",
+    0.0578,
+    "over",
+    false,
+    1.5,
+    -112,
+    "draftkings"
+   ],
+   [
+    "4437244",
+    "Jalen Green",
+    "NO",
+    "MIA",
+    0.097,
+    "over",
+    false,
+    1.5,
+    -135,
+    "fliff"
    ],
    [
     "5107157",
@@ -58319,7 +58391,7 @@
     "over",
     false,
     1.5,
-    -109,
+    -110,
     "draftkings"
    ],
    [
@@ -58331,8 +58403,8 @@
     "over",
     false,
     3.5,
-    113,
-    "caesars"
+    117,
+    "prophetx"
    ]
   ]
  },
@@ -58386,6 +58458,18 @@
     8.5,
     -130,
     "fanduel"
+   ],
+   [
+    "4066336",
+    "Lauri Markkanen",
+    "UTAH",
+    "OKC",
+    0.0577,
+    "over",
+    false,
+    19.5,
+    -120,
+    "fliff"
    ]
   ],
   "threes": [
@@ -58398,8 +58482,80 @@
     "over",
     false,
     1.5,
-    -205,
+    -150,
+    "fliff"
+   ],
+   [
+    "3133602",
+    "Svi Mykhailiuk",
+    "UTAH",
+    "OKC",
+    0.1465,
+    "over",
+    true,
+    2.5,
+    135,
+    "fliff"
+   ],
+   [
+    "3133626",
+    "Kenrich Williams",
+    "OKC",
+    "UTAH",
+    0.0883,
+    "over",
+    false,
+    1.5,
+    -110,
+    "fliff"
+   ],
+   [
+    "4066336",
+    "Lauri Markkanen",
+    "UTAH",
+    "OKC",
+    0.1428,
+    "over",
+    true,
+    3.5,
+    -134,
     "novig"
+   ],
+   [
+    "4277961",
+    "Jaren Jackson Jr.",
+    "UTAH",
+    "OKC",
+    0.1955,
+    "over",
+    true,
+    1.5,
+    170,
+    "fliff"
+   ],
+   [
+    "4433627",
+    "Keyonte George",
+    "UTAH",
+    "OKC",
+    0.0951,
+    "over",
+    false,
+    2.5,
+    -112,
+    "novig"
+   ],
+   [
+    "4873138",
+    "Ace Bailey",
+    "UTAH",
+    "OKC",
+    0.2183,
+    "over",
+    true,
+    1.5,
+    -145,
+    "fliff"
    ]
   ]
  },
@@ -58428,7 +58584,7 @@
     "under",
     false,
     0.5,
-    150,
+    155,
     "fliff"
    ],
    [
@@ -58457,8 +58613,8 @@
     "over",
     false,
     18.5,
-    -101,
-    "novig"
+    -108,
+    "fanduel"
    ],
    [
     "4066383",
