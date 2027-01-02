@@ -58022,8 +58022,8 @@
     "over",
     false,
     1.5,
-    130,
-    "draftkings"
+    131,
+    "novig"
    ]
   ]
  },
@@ -58063,7 +58063,7 @@
     "under",
     false,
     25.5,
-    -110,
+    -112,
     "fanduel"
    ],
    [
@@ -58075,7 +58075,7 @@
     "under",
     false,
     13.5,
-    -108,
+    -106,
     "fanduel"
    ],
    [
@@ -58216,7 +58216,7 @@
     "under",
     false,
     1.5,
-    -102,
+    -104,
     "fanduel"
    ],
    [
@@ -58245,7 +58245,7 @@
     "over",
     false,
     12.5,
-    -104,
+    -106,
     "fanduel"
    ],
    [
@@ -58257,8 +58257,8 @@
     "over",
     false,
     7.5,
-    100,
-    "fanduel"
+    105,
+    "novig"
    ],
    [
     "6475",
@@ -58269,7 +58269,7 @@
     "over",
     false,
     13.5,
-    100,
+    102,
     "fanduel"
    ]
   ],
@@ -58283,7 +58283,7 @@
     "under",
     false,
     0.5,
-    -102,
+    100,
     "fanduel"
    ],
    [
@@ -58294,9 +58294,9 @@
     -0.2407,
     "under",
     true,
-    0.5,
-    165,
-    "fliff"
+    1.5,
+    -202,
+    "draftkings"
    ],
    [
     "4278053",
@@ -58307,8 +58307,8 @@
     "over",
     false,
     1.5,
-    -115,
-    "caesars"
+    -110,
+    "draftkings"
    ],
    [
     "5107157",
@@ -58319,8 +58319,8 @@
     "over",
     false,
     1.5,
-    -132,
-    "caesars"
+    -109,
+    "draftkings"
    ],
    [
     "6475",
@@ -58331,7 +58331,7 @@
     "over",
     false,
     3.5,
-    118,
+    113,
     "caesars"
    ]
   ]
@@ -58339,17 +58339,69 @@
  "401910245": {
   "date": "2027-01-02",
   "points": [],
-  "threes": []
+  "threes": [
+   [
+    "5041939",
+    "Cooper Flagg",
+    "DAL",
+    "ATL",
+    0.0552,
+    "over",
+    false,
+    1.5,
+    -135,
+    "fanatics"
+   ]
+  ]
  },
  "401910246": {
   "date": "2027-01-02",
-  "points": [],
+  "points": [
+   [
+    "4395626",
+    "Tre Jones",
+    "CHI",
+    "LAL",
+    0.0523,
+    "over",
+    false,
+    14.5,
+    -120,
+    "draftkings"
+   ]
+  ],
   "threes": []
  },
  "401910247": {
   "date": "2027-01-02",
-  "points": [],
-  "threes": []
+  "points": [
+   [
+    "3133602",
+    "Svi Mykhailiuk",
+    "UTAH",
+    "OKC",
+    0.0706,
+    "over",
+    false,
+    8.5,
+    -130,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "2991350",
+    "Alex Caruso",
+    "OKC",
+    "UTAH",
+    0.0576,
+    "over",
+    false,
+    1.5,
+    -205,
+    "novig"
+   ]
+  ]
  },
  "401910248": {
   "date": "2027-01-02",
@@ -58364,8 +58416,8 @@
     "over",
     false,
     4.5,
-    -110,
-    "fliff"
+    -113,
+    "caesars"
    ],
    [
     "4997536",
@@ -58376,7 +58428,7 @@
     "under",
     false,
     0.5,
-    145,
+    150,
     "fliff"
    ],
    [
@@ -58388,8 +58440,8 @@
     "under",
     false,
     1.5,
-    -106,
-    "fanduel"
+    111,
+    "draftkings"
    ]
   ]
  },
@@ -58405,8 +58457,8 @@
     "over",
     false,
     18.5,
-    -106,
-    "fanduel"
+    -101,
+    "novig"
    ],
    [
     "4066383",
@@ -58441,8 +58493,8 @@
     "over",
     false,
     24.5,
-    -115,
-    "prophetx"
+    -108,
+    "caesars"
    ]
   ],
   "threes": []
