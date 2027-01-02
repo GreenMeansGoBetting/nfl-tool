@@ -27338,7 +27338,7 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.2946,
+    "lead": 0.2949,
     "name": "Luka Doncic",
     "proj": 51.1,
     "team": "LAL"
@@ -27352,49 +27352,49 @@
    },
    {
     "id": "4278073",
-    "lead": 0.0929,
+    "lead": 0.093,
     "name": "Shai Gilgeous-Alexander",
     "proj": 42.2,
     "team": "OKC"
    },
    {
     "id": "3136193",
-    "lead": 0.0804,
+    "lead": 0.0794,
     "name": "Devin Booker",
-    "proj": 41.0,
+    "proj": 40.9,
     "team": "PHX"
    },
    {
     "id": "3136195",
-    "lead": 0.0645,
+    "lead": 0.0646,
     "name": "Karl-Anthony Towns",
     "proj": 40.1,
     "team": "NY"
    },
    {
     "id": "6583",
-    "lead": 0.0486,
+    "lead": 0.0487,
     "name": "Anthony Davis",
     "proj": 38.4,
     "team": "GS"
    },
    {
     "id": "4066457",
-    "lead": 0.041,
+    "lead": 0.0411,
     "name": "Austin Reaves",
     "proj": 37.6,
     "team": "LAL"
    },
    {
     "id": "3112335",
-    "lead": 0.0356,
+    "lead": 0.0358,
     "name": "Nikola Jokic",
     "proj": 37.0,
     "team": "DEN"
    },
    {
     "id": "3936299",
-    "lead": 0.0302,
+    "lead": 0.0303,
     "name": "Jamal Murray",
     "proj": 36.3,
     "team": "DEN"
@@ -27408,7 +27408,7 @@
    },
    {
     "id": "5142620",
-    "lead": 0.0253,
+    "lead": 0.0255,
     "name": "Darius Acuff Jr.",
     "proj": 35.6,
     "team": "SAC"
@@ -27512,13 +27512,6 @@
     "team": "UTAH"
    },
    {
-    "id": "4066383",
-    "lead": 0.0017,
-    "name": "Miles Bridges",
-    "proj": 27.0,
-    "team": "PHX"
-   },
-   {
     "id": "4431680",
     "lead": 0.0016,
     "name": "Onyeka Okongwu",
@@ -27531,6 +27524,13 @@
     "name": "Damian Lillard",
     "proj": 27.0,
     "team": "POR"
+   },
+   {
+    "id": "4066383",
+    "lead": 0.0016,
+    "name": "Miles Bridges",
+    "proj": 26.9,
+    "team": "PHX"
    },
    {
     "id": "4431671",
@@ -27561,18 +27561,18 @@
     "team": "ATL"
    },
    {
-    "id": "3155942",
-    "lead": 0.0012,
-    "name": "Domantas Sabonis",
-    "proj": 26.9,
-    "team": "SAC"
-   },
-   {
     "id": "4278104",
     "lead": 0.0011,
     "name": "Michael Porter Jr.",
     "proj": 27.8,
     "team": "NO"
+   },
+   {
+    "id": "3155942",
+    "lead": 0.0011,
+    "name": "Domantas Sabonis",
+    "proj": 26.8,
+    "team": "SAC"
    },
    {
     "id": "4397002",
