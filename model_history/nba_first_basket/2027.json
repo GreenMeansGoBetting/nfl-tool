@@ -43158,6 +43158,11 @@
     null
    ]
   },
+  "result": {
+   "scorer": "5142718",
+   "team": "WSH",
+   "tip": "SA"
+  },
   "tip_home": 0.247
  },
  "401910236": {
@@ -43336,7 +43341,7 @@
     "bet365"
    ]
   },
-  "tip_home": 0.317
+  "tip_home": 0.316
  },
  "401910238": {
   "away": "PHI",
@@ -43430,10 +43435,13 @@
  "401910239": {
   "away": "DAL",
   "date": "2027-01-01",
-  "first_home": 0.5,
+  "first_home": 0.547,
   "home": "HOU",
   "jumpers": [
-   null,
+   [
+    "4278049",
+    "Daniel Gafford"
+   ],
    [
     "4871144",
     "Alperen Sengun"
@@ -43442,76 +43450,76 @@
   "players": {
    "2991230": [
     "Fred VanVleet",
-    0.083,
+    0.09,
     1100,
     false,
     "bet365"
    ],
+   "3138160": [
+    "Caleb Martin",
+    0.07,
+    null,
+    false,
+    null
+   ],
    "3202": [
     "Kevin Durant",
-    0.116,
+    0.127,
     600,
     false,
     "fanduel"
    ],
+   "4278049": [
+    "Daniel Gafford",
+    0.082,
+    null,
+    false,
+    null
+   ],
    "4278594": [
     "Naji Marshall",
-    0.101,
+    0.091,
     1100,
-    true,
+    false,
     "fanduel"
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.082,
+    0.09,
     800,
     false,
     "bet365"
    ],
-   "4593125": [
-    "Santi Aldama",
-    0.081,
-    1000,
-    false,
-    "draftkings"
-   ],
    "4684740": [
     "Amen Thompson",
-    0.101,
+    0.111,
     700,
     false,
     "thescore"
    ],
    "4871144": [
     "Alperen Sengun",
-    0.098,
+    0.107,
     525,
     false,
     "bet365"
    ],
-   "4873153": [
-    "Morez Johnson Jr.",
-    0.081,
-    850,
-    false,
-    "fanduel"
-   ],
    "5041939": [
     "Cooper Flagg",
-    0.132,
+    0.117,
     null,
     false,
     null
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.085,
+    0.076,
     1000,
     false,
     "bet365"
    ]
   },
-  "tip_home": 0.5
+  "tip_home": 0.64
  },
  "401910240": {
   "away": "BOS",
@@ -43648,7 +43656,7 @@
    ],
    "4066328": [
     "Jarrett Allen",
-    0.096,
+    0.095,
     null,
     false,
     null
@@ -43689,7 +43697,7 @@
     null
    ]
   },
-  "tip_home": 0.386
+  "tip_home": 0.387
  },
  "401910242": {
   "away": "NY",
@@ -43961,10 +43969,13 @@
  "401910245": {
   "away": "DAL",
   "date": "2027-01-02",
-  "first_home": 0.5,
+  "first_home": 0.51,
   "home": "ATL",
   "jumpers": [
-   null,
+   [
+    "4278049",
+    "Daniel Gafford"
+   ],
    [
     "4431680",
     "Onyeka Okongwu"
@@ -43973,76 +43984,76 @@
   "players": {
    "2490149": [
     "CJ McCollum",
-    0.098,
+    0.1,
+    null,
+    false,
+    null
+   ],
+   "3138160": [
+    "Caleb Martin",
+    0.075,
     null,
     false,
     null
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
-    0.105,
+    0.108,
+    null,
+    false,
+    null
+   ],
+   "4278049": [
+    "Daniel Gafford",
+    0.088,
     null,
     false,
     null
    ],
    "4278594": [
     "Naji Marshall",
-    0.101,
+    0.098,
     null,
     false,
     null
    ],
    "4431680": [
     "Onyeka Okongwu",
-    0.085,
-    null,
-    false,
-    null
-   ],
-   "4593125": [
-    "Santi Aldama",
-    0.081,
+    0.087,
     null,
     false,
     null
    ],
    "4869342": [
     "Dyson Daniels",
-    0.097,
-    null,
-    false,
-    null
-   ],
-   "4873153": [
-    "Morez Johnson Jr.",
-    0.081,
+    0.099,
     null,
     false,
     null
    ],
    "5041939": [
     "Cooper Flagg",
-    0.132,
+    0.127,
     null,
     false,
     null
    ],
    "5149077": [
     "Kingston Flemings",
-    0.094,
+    0.096,
     null,
     false,
     null
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.085,
+    0.082,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.5
+  "tip_home": 0.531
  },
  "401910246": {
   "away": "LAL",
@@ -44131,7 +44142,7 @@
     null
    ]
   },
-  "tip_home": 0.361
+  "tip_home": 0.36
  },
  "401910247": {
   "away": "UTAH",
@@ -44309,7 +44320,7 @@
     null
    ]
   },
-  "tip_home": 0.59
+  "tip_home": 0.591
  },
  "401910249": {
   "away": "SAC",
@@ -44487,7 +44498,7 @@
     null
    ]
   },
-  "tip_home": 0.711
+  "tip_home": 0.71
  },
  "401910251": {
   "away": "DET",
@@ -44638,7 +44649,7 @@
    ],
    "4433287": [
     "Brandon Miller",
-    0.099,
+    0.1,
     null,
     false,
     null
@@ -44670,7 +44681,7 @@
  "401910253": {
   "away": "MEM",
   "date": "2027-01-03",
-  "first_home": 0.517,
+  "first_home": 0.516,
   "home": "ORL",
   "jumpers": [
    [
@@ -44898,21 +44909,21 @@
    ],
    "5104155": [
     "Bilal Coulibaly",
-    0.091,
+    0.09,
     null,
     false,
     null
    ],
    "5142718": [
     "AJ Dybantsa",
-    0.089,
+    0.092,
     null,
     false,
     null
    ],
    "5160992": [
     "Alex Sarr",
-    0.091,
+    0.089,
     null,
     false,
     null
@@ -44932,7 +44943,7 @@
     null
    ]
   },
-  "tip_home": 0.467
+  "tip_home": 0.466
  },
  "401910256": {
   "away": "CLE",
@@ -45021,12 +45032,12 @@
     null
    ]
   },
-  "tip_home": 0.5
+  "tip_home": 0.501
  },
  "401910257": {
   "away": "SA",
   "date": "2027-01-03",
-  "first_home": 0.436,
+  "first_home": 0.434,
   "home": "MIN",
   "jumpers": [
    [
@@ -45041,21 +45052,21 @@
   "players": {
    "3032976": [
     "Rudy Gobert",
-    0.072,
+    0.071,
     null,
     false,
     null
    ],
    "3064560": [
     "Luke Kornet",
-    0.081,
+    0.082,
     null,
     false,
     null
    ],
    "3136196": [
     "Trey Lyles",
-    0.082,
+    0.081,
     null,
     false,
     null
@@ -45076,41 +45087,41 @@
    ],
    "4431671": [
     "Jaden McDaniels",
-    0.083,
+    0.082,
     null,
     false,
     null
    ],
    "4432816": [
     "LaMelo Ball",
-    0.108,
+    0.107,
     null,
     false,
     null
    ],
    "5037871": [
     "Dylan Harper",
-    0.097,
+    0.103,
     null,
     false,
     null
    ],
    "5061568": [
     "Carter Bryant",
-    0.106,
+    0.102,
     null,
     false,
     null
    ],
    "5104157": [
     "Victor Wembanyama",
-    0.164,
+    0.163,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.308
+  "tip_home": 0.302
  },
  "401910258": {
   "away": "SAC",
