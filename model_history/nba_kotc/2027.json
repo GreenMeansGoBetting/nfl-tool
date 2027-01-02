@@ -27338,28 +27338,28 @@
   "board": [
    {
     "id": "3945274",
-    "lead": 0.2453,
+    "lead": 0.2452,
     "name": "Luka Doncic",
     "proj": 51.2,
     "team": "LAL"
    },
    {
     "id": "5041939",
-    "lead": 0.1984,
+    "lead": 0.198,
     "name": "Cooper Flagg",
     "proj": 49.1,
     "team": "DAL"
    },
    {
     "id": "4278073",
-    "lead": 0.0749,
+    "lead": 0.0746,
     "name": "Shai Gilgeous-Alexander",
     "proj": 42.4,
     "team": "OKC"
    },
    {
     "id": "3032977",
-    "lead": 0.0743,
+    "lead": 0.0741,
     "name": "Giannis Antetokounmpo",
     "proj": 42.5,
     "team": "MIA"
@@ -27373,14 +27373,14 @@
    },
    {
     "id": "4065648",
-    "lead": 0.0563,
+    "lead": 0.0572,
     "name": "Jayson Tatum",
-    "proj": 40.7,
+    "proj": 40.8,
     "team": "BOS"
    },
    {
     "id": "3136195",
-    "lead": 0.0468,
+    "lead": 0.0466,
     "name": "Karl-Anthony Towns",
     "proj": 40.2,
     "team": "NY"
@@ -27401,7 +27401,7 @@
    },
    {
     "id": "3112335",
-    "lead": 0.0243,
+    "lead": 0.0242,
     "name": "Nikola Jokic",
     "proj": 37.0,
     "team": "DEN"
@@ -27415,9 +27415,9 @@
    },
    {
     "id": "4683021",
-    "lead": 0.018,
+    "lead": 0.0189,
     "name": "Deni Avdija",
-    "proj": 35.7,
+    "proj": 35.8,
     "team": "POR"
    },
    {
@@ -27429,7 +27429,7 @@
    },
    {
     "id": "5142620",
-    "lead": 0.0159,
+    "lead": 0.0158,
     "name": "Darius Acuff Jr.",
     "proj": 35.6,
     "team": "SAC"
@@ -27443,7 +27443,7 @@
    },
    {
     "id": "3064514",
-    "lead": 0.0122,
+    "lead": 0.012,
     "name": "Julius Randle",
     "proj": 34.5,
     "team": "BKN"
@@ -27506,7 +27506,7 @@
    },
    {
     "id": "5175737",
-    "lead": 0.0017,
+    "lead": 0.0016,
     "name": "Yaxel Lendeborg",
     "proj": 28.8,
     "team": "GS"
@@ -27599,7 +27599,7 @@
     "id": "4279888",
     "lead": 0.0005,
     "name": "Ja Morant",
-    "proj": 26.4,
+    "proj": 26.5,
     "team": "POR"
    },
    {
@@ -27613,7 +27613,7 @@
     "id": "6606",
     "lead": 0.0004,
     "name": "Damian Lillard",
-    "proj": 26.9,
+    "proj": 27.0,
     "team": "POR"
    },
    {
@@ -27750,11 +27750,11 @@
     "team": "POR"
    },
    {
-    "id": "4278049",
+    "id": "4066354",
     "lead": 0.0,
-    "name": "Daniel Gafford",
-    "proj": 22.0,
-    "team": "DAL"
+    "name": "Payton Pritchard",
+    "proj": 22.1,
+    "team": "BOS"
    }
   ],
   "season_used": "2026-27"
