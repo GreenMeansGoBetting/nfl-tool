@@ -27547,18 +27547,18 @@
     "team": "NO"
    },
    {
-    "id": "4871145",
-    "lead": 0.0008,
-    "name": "Josh Giddey",
-    "proj": 27.1,
-    "team": "CHI"
-   },
-   {
     "id": "3149673",
     "lead": 0.0008,
     "name": "Pascal Siakam",
     "proj": 27.0,
     "team": "IND"
+   },
+   {
+    "id": "4871145",
+    "lead": 0.0008,
+    "name": "Josh Giddey",
+    "proj": 27.0,
+    "team": "CHI"
    },
    {
     "id": "4869342",
@@ -27704,7 +27704,7 @@
     "id": "4433136",
     "lead": 0.0001,
     "name": "Walker Kessler",
-    "proj": 25.6,
+    "proj": 25.5,
     "team": "LAL"
    },
    {
@@ -27743,18 +27743,18 @@
     "team": "IND"
    },
    {
-    "id": "4711294",
-    "lead": 0.0,
-    "name": "Matas Buzelis",
-    "proj": 22.3,
-    "team": "CHI"
-   },
-   {
     "id": "4431736",
     "lead": 0.0,
     "name": "Toumani Camara",
     "proj": 22.3,
     "team": "POR"
+   },
+   {
+    "id": "4711294",
+    "lead": 0.0,
+    "name": "Matas Buzelis",
+    "proj": 22.2,
+    "team": "CHI"
    }
   ],
   "season_used": "2026-27"
