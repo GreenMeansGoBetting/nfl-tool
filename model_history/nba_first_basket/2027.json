@@ -43435,13 +43435,10 @@
  "401910239": {
   "away": "DAL",
   "date": "2027-01-01",
-  "first_home": 0.547,
+  "first_home": 0.5,
   "home": "HOU",
   "jumpers": [
-   [
-    "4278049",
-    "Daniel Gafford"
-   ],
+   null,
    [
     "4871144",
     "Alperen Sengun"
@@ -43450,76 +43447,76 @@
   "players": {
    "2991230": [
     "Fred VanVleet",
-    0.09,
+    0.083,
     1100,
     false,
     "bet365"
    ],
-   "3138160": [
-    "Caleb Martin",
-    0.07,
-    null,
-    false,
-    null
-   ],
    "3202": [
     "Kevin Durant",
-    0.127,
+    0.116,
     600,
     false,
     "fanduel"
    ],
-   "4278049": [
-    "Daniel Gafford",
-    0.082,
-    null,
-    false,
-    null
-   ],
    "4278594": [
     "Naji Marshall",
-    0.091,
+    0.121,
+    1100,
+    true,
+    "fanduel"
+   ],
+   "4432582": [
+    "Max Christie",
+    0.081,
     1100,
     false,
-    "fanduel"
+    "bet365"
    ],
    "4432639": [
     "Jabari Smith Jr.",
-    0.09,
+    0.082,
     800,
     false,
     "bet365"
    ],
+   "4593125": [
+    "Santi Aldama",
+    0.084,
+    1000,
+    false,
+    "draftkings"
+   ],
    "4684740": [
     "Amen Thompson",
-    0.111,
+    0.101,
     700,
     false,
     "thescore"
    ],
    "4871144": [
     "Alperen Sengun",
-    0.107,
+    0.098,
     525,
     false,
     "bet365"
    ],
-   "5041939": [
-    "Cooper Flagg",
-    0.117,
-    null,
+   "4873153": [
+    "Morez Johnson Jr.",
+    0.086,
+    850,
     false,
-    null
+    "fanduel"
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.076,
+    0.108,
     1000,
-    false,
+    true,
     "bet365"
    ]
   },
-  "tip_home": 0.64
+  "tip_home": 0.5
  },
  "401910240": {
   "away": "BOS",
@@ -43969,13 +43966,10 @@
  "401910245": {
   "away": "DAL",
   "date": "2027-01-02",
-  "first_home": 0.51,
+  "first_home": 0.5,
   "home": "ATL",
   "jumpers": [
-   [
-    "4278049",
-    "Daniel Gafford"
-   ],
+   null,
    [
     "4431680",
     "Onyeka Okongwu"
@@ -43984,76 +43978,76 @@
   "players": {
    "2490149": [
     "CJ McCollum",
-    0.1,
-    null,
-    false,
-    null
-   ],
-   "3138160": [
-    "Caleb Martin",
-    0.075,
+    0.098,
     null,
     false,
     null
    ],
    "4278039": [
     "Nickeil Alexander-Walker",
-    0.108,
-    null,
-    false,
-    null
-   ],
-   "4278049": [
-    "Daniel Gafford",
-    0.088,
+    0.105,
     null,
     false,
     null
    ],
    "4278594": [
     "Naji Marshall",
-    0.098,
+    0.121,
     null,
     false,
     null
    ],
    "4431680": [
     "Onyeka Okongwu",
-    0.087,
+    0.085,
+    null,
+    false,
+    null
+   ],
+   "4432582": [
+    "Max Christie",
+    0.081,
+    null,
+    false,
+    null
+   ],
+   "4593125": [
+    "Santi Aldama",
+    0.084,
     null,
     false,
     null
    ],
    "4869342": [
     "Dyson Daniels",
-    0.099,
+    0.097,
     null,
     false,
     null
    ],
-   "5041939": [
-    "Cooper Flagg",
-    0.127,
+   "4873153": [
+    "Morez Johnson Jr.",
+    0.086,
     null,
     false,
     null
    ],
    "5149077": [
     "Kingston Flemings",
-    0.096,
+    0.094,
     null,
     false,
     null
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.082,
+    0.108,
     null,
     false,
     null
    ]
   },
-  "tip_home": 0.531
+  "tip_home": 0.5
  },
  "401910246": {
   "away": "LAL",
