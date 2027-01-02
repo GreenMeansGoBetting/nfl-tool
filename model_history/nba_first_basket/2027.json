@@ -44013,7 +44013,7 @@
    ],
    "3138160": [
     "Caleb Martin",
-    0.075,
+    0.074,
     1320,
     false,
     "draftkings"
@@ -44032,13 +44032,6 @@
     false,
     "draftkings"
    ],
-   "4278594": [
-    "Naji Marshall",
-    0.098,
-    null,
-    false,
-    null
-   ],
    "4431680": [
     "Onyeka Okongwu",
     0.087,
@@ -44055,7 +44048,7 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.127,
+    0.126,
     550,
     false,
     "fanduel"
@@ -44069,10 +44062,17 @@
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.081,
+    0.079,
     1000,
     false,
     "fanduel"
+   ],
+   "6442": [
+    "Kyrie Irving",
+    0.102,
+    null,
+    false,
+    null
    ]
   },
   "tip_home": 0.531
@@ -45430,7 +45430,7 @@
   "players": {
    "3138160": [
     "Caleb Martin",
-    0.081,
+    0.08,
     null,
     false,
     null
@@ -45456,13 +45456,6 @@
     false,
     null
    ],
-   "4278594": [
-    "Naji Marshall",
-    0.106,
-    null,
-    false,
-    null
-   ],
    "4395628": [
     "Zion Williamson",
     0.097,
@@ -45479,7 +45472,7 @@
    ],
    "5041939": [
     "Cooper Flagg",
-    0.138,
+    0.136,
     null,
     false,
     null
@@ -45493,7 +45486,14 @@
    ],
    "5211175": [
     "Zaccharie Risacher",
-    0.088,
+    0.086,
+    null,
+    false,
+    null
+   ],
+   "6442": [
+    "Kyrie Irving",
+    0.111,
     null,
     false,
     null
