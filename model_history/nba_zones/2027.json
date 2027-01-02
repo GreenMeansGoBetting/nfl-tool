@@ -57984,6 +57984,474 @@
    ]
   ]
  },
+ "401910241": {
+  "date": "2027-01-02",
+  "points": [
+   [
+    "4066218",
+    "Grant Williams",
+    "CHA",
+    "CLE",
+    0.0837,
+    "over",
+    false,
+    6.5,
+    -130,
+    "fliff"
+   ],
+   [
+    "4433249",
+    "Moussa Diabate",
+    "CHA",
+    "CLE",
+    -0.1409,
+    "under",
+    true,
+    8.5,
+    -112,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "4066218",
+    "Grant Williams",
+    "CHA",
+    "CLE",
+    0.0587,
+    "over",
+    false,
+    1.5,
+    130,
+    "draftkings"
+   ]
+  ]
+ },
+ "401910242": {
+  "date": "2027-01-02",
+  "points": [
+   [
+    "3147657",
+    "Mikal Bridges",
+    "NY",
+    "DEN",
+    0.0618,
+    "over",
+    false,
+    14.5,
+    -109,
+    "novig"
+   ],
+   [
+    "3934719",
+    "OG Anunoby",
+    "NY",
+    "DEN",
+    0.0612,
+    "over",
+    false,
+    15.5,
+    -107,
+    "novig"
+   ],
+   [
+    "3936299",
+    "Jamal Murray",
+    "DEN",
+    "NY",
+    -0.0966,
+    "under",
+    false,
+    25.5,
+    -110,
+    "fanduel"
+   ],
+   [
+    "4432181",
+    "Julian Strawther",
+    "DEN",
+    "NY",
+    -0.0925,
+    "under",
+    false,
+    13.5,
+    -108,
+    "fanduel"
+   ],
+   [
+    "4698719",
+    "Trevon Brazile",
+    "DEN",
+    "NY",
+    0.1269,
+    "over",
+    true,
+    7.5,
+    -129,
+    "draftkings"
+   ]
+  ],
+  "threes": [
+   [
+    "3112335",
+    "Nikola Jokic",
+    "DEN",
+    "NY",
+    0.3589,
+    "over",
+    true,
+    1.5,
+    -105,
+    "draftkings"
+   ],
+   [
+    "3136195",
+    "Karl-Anthony Towns",
+    "NY",
+    "DEN",
+    0.2791,
+    "over",
+    true,
+    1.5,
+    112,
+    "caesars"
+   ],
+   [
+    "3934672",
+    "Jalen Brunson",
+    "NY",
+    "DEN",
+    -0.0704,
+    "under",
+    false,
+    1.5,
+    148,
+    "fanduel"
+   ],
+   [
+    "4698719",
+    "Trevon Brazile",
+    "DEN",
+    "NY",
+    0.3294,
+    "over",
+    true,
+    0.5,
+    -286,
+    "novig"
+   ]
+  ]
+ },
+ "401910243": {
+  "date": "2027-01-02",
+  "points": [
+   [
+    "3032976",
+    "Rudy Gobert",
+    "MIN",
+    "IND",
+    -0.1637,
+    "under",
+    true,
+    12.5,
+    -110,
+    "draftkings"
+   ],
+   [
+    "3133603",
+    "Kelly Oubre Jr.",
+    "IND",
+    "MIN",
+    -0.0598,
+    "under",
+    false,
+    12.5,
+    101,
+    "draftkings"
+   ],
+   [
+    "4017837",
+    "Ivica Zubac",
+    "IND",
+    "MIN",
+    -0.0505,
+    "under",
+    false,
+    13.5,
+    -124,
+    "draftkings"
+   ],
+   [
+    "4396909",
+    "Aaron Nesmith",
+    "IND",
+    "MIN",
+    -0.075,
+    "under",
+    false,
+    14.5,
+    -119,
+    "novig"
+   ]
+  ],
+  "threes": [
+   [
+    "3133603",
+    "Kelly Oubre Jr.",
+    "IND",
+    "MIN",
+    -0.1242,
+    "under",
+    true,
+    1.5,
+    -107,
+    "draftkings"
+   ],
+   [
+    "3149673",
+    "Pascal Siakam",
+    "IND",
+    "MIN",
+    -0.0749,
+    "under",
+    false,
+    1.5,
+    -102,
+    "fanduel"
+   ],
+   [
+    "4278355",
+    "Obi Toppin",
+    "IND",
+    "MIN",
+    -0.0889,
+    "under",
+    false,
+    1.5,
+    -124,
+    "draftkings"
+   ]
+  ]
+ },
+ "401910244": {
+  "date": "2027-01-02",
+  "points": [
+   [
+    "4278053",
+    "Davion Mitchell",
+    "MIA",
+    "NO",
+    0.086,
+    "over",
+    false,
+    12.5,
+    -104,
+    "fanduel"
+   ],
+   [
+    "5107157",
+    "Ryan Conwell",
+    "MIA",
+    "NO",
+    0.065,
+    "over",
+    false,
+    7.5,
+    100,
+    "fanduel"
+   ],
+   [
+    "6475",
+    "Klay Thompson",
+    "MIA",
+    "NO",
+    0.064,
+    "over",
+    false,
+    13.5,
+    100,
+    "fanduel"
+   ]
+  ],
+  "threes": [
+   [
+    "3032977",
+    "Giannis Antetokounmpo",
+    "MIA",
+    "NO",
+    -0.1024,
+    "under",
+    false,
+    0.5,
+    -102,
+    "fanduel"
+   ],
+   [
+    "4066261",
+    "Bam Adebayo",
+    "MIA",
+    "NO",
+    -0.2407,
+    "under",
+    true,
+    0.5,
+    165,
+    "fliff"
+   ],
+   [
+    "4278053",
+    "Davion Mitchell",
+    "MIA",
+    "NO",
+    0.0924,
+    "over",
+    false,
+    1.5,
+    -115,
+    "caesars"
+   ],
+   [
+    "5107157",
+    "Ryan Conwell",
+    "MIA",
+    "NO",
+    0.0711,
+    "over",
+    false,
+    1.5,
+    -132,
+    "caesars"
+   ],
+   [
+    "6475",
+    "Klay Thompson",
+    "MIA",
+    "NO",
+    0.0827,
+    "over",
+    false,
+    3.5,
+    118,
+    "caesars"
+   ]
+  ]
+ },
+ "401910245": {
+  "date": "2027-01-02",
+  "points": [],
+  "threes": []
+ },
+ "401910246": {
+  "date": "2027-01-02",
+  "points": [],
+  "threes": []
+ },
+ "401910247": {
+  "date": "2027-01-02",
+  "points": [],
+  "threes": []
+ },
+ "401910248": {
+  "date": "2027-01-02",
+  "points": [],
+  "threes": [
+   [
+    "3975",
+    "Stephen Curry",
+    "GS",
+    "BKN",
+    0.1015,
+    "over",
+    false,
+    4.5,
+    -110,
+    "fliff"
+   ],
+   [
+    "4997536",
+    "Gui Santos",
+    "GS",
+    "BKN",
+    -0.0701,
+    "under",
+    false,
+    0.5,
+    145,
+    "fliff"
+   ],
+   [
+    "5175737",
+    "Yaxel Lendeborg",
+    "GS",
+    "BKN",
+    -0.1001,
+    "under",
+    false,
+    1.5,
+    -106,
+    "fanduel"
+   ]
+  ]
+ },
+ "401910249": {
+  "date": "2027-01-02",
+  "points": [
+   [
+    "3064440",
+    "Zach LaVine",
+    "SAC",
+    "PHX",
+    0.0673,
+    "over",
+    false,
+    18.5,
+    -106,
+    "fanduel"
+   ],
+   [
+    "4066383",
+    "Miles Bridges",
+    "PHX",
+    "SAC",
+    0.0918,
+    "over",
+    false,
+    17.5,
+    -107,
+    "caesars"
+   ],
+   [
+    "4278402",
+    "Jordan Goodwin",
+    "PHX",
+    "SAC",
+    0.065,
+    "over",
+    false,
+    8.5,
+    102,
+    "fanduel"
+   ],
+   [
+    "5142620",
+    "Darius Acuff Jr.",
+    "SAC",
+    "PHX",
+    0.092,
+    "over",
+    false,
+    24.5,
+    -115,
+    "prophetx"
+   ]
+  ],
+  "threes": []
+ },
+ "401910250": {
+  "date": "2027-01-02",
+  "points": [],
+  "threes": []
+ },
  "401937079": {
   "date": "2026-12-08",
   "points": [
